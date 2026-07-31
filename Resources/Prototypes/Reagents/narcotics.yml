@@ -628,6 +628,13 @@
         conditions: # because of the remainding after effect, threshold is given so the effects ends simultaniously
         - !type:ReagentThreshold
           min: 4
+      # Starlight Begin
+      - !type:ForceSneeze
+        conditions:
+        - !type:ReagentCondition
+          reagent: TearGas
+          min: 4
+      # Starlight End
 
 - type: reagent
   id: Happiness

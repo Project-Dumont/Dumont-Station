@@ -311,7 +311,8 @@ namespace Content.Server.Forensics
 
         private void OnUtilityVerb(Entity<CleansForensicsComponent> entity, ref GetVerbsEvent<UtilityVerb> args)
         {
-            if (!args.CanInteract || !args.CanAccess)
+            if (!args.CanInteract || !args.CanAccess
+                || HasComp<CleansScentComponent>(entity.Owner)) // Starlight - prevent scent system conflict
                 return;
 
             // Check if target is a cleanable rune or has forensics
