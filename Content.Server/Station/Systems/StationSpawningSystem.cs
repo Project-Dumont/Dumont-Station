@@ -102,6 +102,7 @@ using Content.Server.IdentityManagement;
 using Content.Server.Mind;
 using Content.Server.PDA;
 using Content.Server.Station.Components;
+using Content.Shared._Starlight.Roles;
 using Content.Shared.Access.Components;
 using Content.Shared.Access.Systems;
 using Content.Shared.CCVar;
@@ -213,10 +214,16 @@ public sealed class StationSpawningSystem : SharedStationSpawningSystem
             var jobEntity = Spawn(prototype.JobEntity, coordinates);
             _mindSystem.MakeSentient(jobEntity);
 
+            // Starlight - match Grammar gender to profile for jobEntity roles that have it (K9)
+            if (profile != null && TryComp<GrammarComponent>(jobEntity, out var jobEntityGrammar))
+                _grammarSystem.SetGender((jobEntity, jobEntityGrammar), profile.Gender);
+
             // Make sure custom names get handled, what is gameticker control flow whoopy.
             if (loadout != null)
             {
+                // Starlight - jobEntity mobs skipped the humanoid name/loadout-reaction pipeline entirely
                 EquipRoleName(jobEntity, loadout, roleProto!);
+                RaiseLocalEvent(jobEntity, new RoleLoadoutAppliedEvent(loadout));
             }
 
             DoJobSpecials(job, jobEntity);
