@@ -779,3 +779,7 @@ binds:
   type: State
   key: F
   mod1: Alt
+# Shares Space with Jump at a higher priority; only takes the key while struggling.
+- function: LatchStruggle
+  type: State
+  key: Space
