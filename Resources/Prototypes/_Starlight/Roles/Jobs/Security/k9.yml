@@ -16,12 +16,18 @@
   canBeAntag: false
   weight:
   jobEntity: MobK9
+  access:
+  - Security
+  - Brig
+  - Maintenance
+  - External
+  - Cryogenics
   special:
   - !type:AddComponentSpecial
     components:
     - type: SkipLoadingCharacterRecords
   - !type:AddImplantSpecial
-    implants: [ TrackingImplant, MindShieldImplant ]
+    implants: [ MindShieldImplant ]
   - !type:EquipStartingGearSpecial
     gear: K9Gear
   applyTraits: false

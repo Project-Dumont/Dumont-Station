@@ -144,17 +144,11 @@ public sealed class HandsUIController : UIController, IOnStateEntered<GameplaySt
 
     private void UnloadPlayerHands()
     {
-        if (HandsGui != null)
-            HandsGui.Visible = false;
-
-        _handContainerIndices.Clear();
-        _handLookup.Clear();
+        // HandsGui?.Visible = false; // Starlight - only hide the hand parts, mobs without hands can still have hotbar slots
+        HandsGui?.HandContainer.ClearButtons();
+        HandsGui?.FunctionalHandContainer.ClearButtons(); // Starlight
         _playerHandsComponent = null;
-
-        foreach (var container in _handsContainers)
-        {
-            container.Clear();
-        }
+        UpdateVisibleStatusPanels(); // Starlight
     }
 
     private void LoadPlayerHands(Entity<HandsComponent> handsComp)
@@ -519,11 +513,8 @@ public sealed class HandsUIController : UIController, IOnStateEntered<GameplaySt
         return success;
     }
 
-    public void OnStateEntered(GameplayState state)
-    {
-        if (HandsGui != null)
-            HandsGui.Visible = _playerHandsComponent != null;
-    }
+    public void OnStateEntered(GameplayState state) =>
+        UpdateVisibleStatusPanels(); // Starlight-edit: hotbar stays visible without hands, see UnloadPlayerHands.
 
     public override void FrameUpdate(FrameEventArgs args)
     {

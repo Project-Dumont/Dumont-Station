@@ -12,12 +12,13 @@
   - name: mask
     slotTexture: mask
     slotFlags: MASK
-    uiWindowPos: 0,2
-    strippingWindowPos: 1,2
+    uiWindowPos: 1,2
+    strippingWindowPos: 1,1
     displayName: Mask
     whitelist:
       tags:
       - PetWearable
+      - CorgiWearable
   - name: suitstorage
     slotTexture: suit_storage
     slotFlags: SUITSTORAGE
@@ -29,7 +30,7 @@
       components:
       - GasTank
   - name: id
-    slotTexture: id
+    slotTexture: collar
     fullTextureName: template_small
     slotFlags: IDCARD
     slotGroup: SecondHotbar
@@ -37,6 +38,13 @@
     uiWindowPos: 2,1
     strippingWindowPos: 2,4
     displayName: ID
+    # Unlike K9s, smart corgis can also wear a normal PDA or ID, e.g. after a corgium polymorph.
+    whitelist:
+      components:
+      - Pda
+      - IdCard
+      tags:
+      - CorgiWearable
   - name: belt
     slotTexture: belt
     fullTextureName: template_small
@@ -51,7 +59,7 @@
     slotFlags: OUTERCLOTHING
     stripTime: 6
     uiWindowPos: 1,1
-    strippingWindowPos: 1,3
+    strippingWindowPos: 1,2
     displayName: Suit
     whitelist:
       tags:
@@ -59,12 +67,13 @@
   - name: eyes
     slotTexture: glasses
     slotFlags: EYES
-    uiWindowPos: 1,2
-    strippingWindowPos: 1,1
+    uiWindowPos: 0,3
+    strippingWindowPos: 0,0
     displayName: Eyes
     whitelist:
       tags:
       - PetWearable
+      - CorgiWearable
   - name: head
     slotTexture: head
     slotFlags: HEAD
@@ -83,6 +92,15 @@
     uiWindowPos: 3,0
     strippingWindowPos: 0,5
     displayName: Back
+    whitelist:
+      tags:
+      - CorgiWearable
+  - name: neck
+    slotTexture: neck
+    slotFlags: NECK
+    uiWindowPos: 0,2
+    strippingWindowPos: 0,1
+    displayName: Neck
     whitelist:
       tags:
       - CorgiWearable
