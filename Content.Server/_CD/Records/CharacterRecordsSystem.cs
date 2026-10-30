@@ -42,11 +42,23 @@ public sealed class CharacterRecordsSystem : EntitySystem
             return;
         }
 
-        if (HasComp<SkipLoadingCharacterRecordsComponent>(args.Mob))
+        // Starlight-start: mobs that skip profile records (e.g. K9s) still get a blank record if they have a station
+        // record, so security consoles can select them, e.g. to clear a Wanted status.
+        var skipProfileRecords = HasComp<SkipLoadingCharacterRecordsComponent>(args.Mob);
+        if (skipProfileRecords && FindStationRecordsKey(args.Mob) == null)
             return;
+        // Starlight-end
 
         var profile = args.Profile;
-        if (profile.CDCharacterRecords == null)
+
+        // Use the player's saved records when available; otherwise seed with the default template.
+        var profileRecords = skipProfileRecords // Starlight-edit: their profile's records belong to their other character
+            ? PlayerProvidedCharacterRecords.DefaultRecords()
+            : profile.CDCharacterRecords ?? PlayerProvidedCharacterRecords.DefaultRecords();
+
+        if (skipProfileRecords) // Starlight-edit: 0 shows as unknown; their profile's size belongs to their other character
+            profileRecords = profileRecords.WithHeight(0).WithWeight(0);
+        else if (!CharacterRecordSizeHelper.TryCalculateMetrics(profile, _prototype, out var derivedHeight, out var derivedWeight))
         {
             Log.Error($"Null records in CharacterRecordsSystem::OnPlayerSpawn for character {args.Profile.Name} played by {args.Player.Name}.");
             return;
@@ -71,12 +83,22 @@ public sealed class CharacterRecordsSystem : EntitySystem
             jobTitle = stationRecords.JobTitle;
         }
 
+        // Resolve a readable species display name:
+        // - If a custom species name is set and differs from the base, show "Custom (Base)".
+        // - Otherwise show only the base display (localized if possible).
+        var speciesName = skipProfileRecords // Starlight-edit: e.g. "security K9", not their other character's species
+            ? MetaData(player).EntityPrototype?.Name ?? UnknownSpeciesDisplay
+            : GetReadableSpeciesName(profile);
+
+        var chosenName = MetaData(player).EntityName; // Starlight
+
+        // Build the composite record that consoles consume, mixing profile data with live round metadata.
         var records = new FullCharacterRecords(
             pRecords: new PlayerProvidedCharacterRecords(profile.CDCharacterRecords),
             stationRecordsKey: stationRecordsKey?.Id,
-            name: profile.Name,
-            age: profile.Age,
-            species: profile.Species,
+            name: chosenName, // Starlight
+            age: skipProfileRecords ? 0 : profile.Age, // Starlight-edit: 0 shows as unknown
+            species: speciesName,
             jobTitle: jobTitle,
             jobIcon: jobPrototype.Icon,
             gender: profile.Gender,
