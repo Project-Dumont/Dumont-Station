@@ -126,8 +126,11 @@
     tags:
     - Structure
     - IgnoreImmovableRod
-  - type: RadiationSource # Dumont
+  - type: RadiationSource # Dumont - Start
     intensity: 0
+  - type: OverheatMachine  
+    temperatureShutdown: null
+    heatDamageTemperature: null # Dumont - End
 
 - type: entity
   id: GravityGeneratorMini

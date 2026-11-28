@@ -61,6 +61,10 @@
         node: monitorBroken
       - !type:DoActsBehavior
         acts: ["Destruction"]
+  - type: AtmosExposed  #Dumont - Start
+  - type: OverheatMachine  
+    temperatureShutdown: 373.15
+    heatDamageTemperature: 2273.15 #Dumont - End
 
 - type: entity
   id: ComputerFrame

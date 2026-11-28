@@ -126,6 +126,9 @@
   - type: ResearchPointSource # Goobstation
     pointspersecond: 15
     active: true
+  - type: OverheatMachine #Dumont - Start
+    temperatureShutdown: null
+    heatDamageTemperature: null # Dumont - End
 
 - type: entity
   id: BaseResearchAndDevelopmentPointSource
