@@ -5222,3 +5222,11 @@ Entries:
       message: Secreto médio deveria ter mais antags roundstart.
   id: 627
   time: '2026-11-27T22:50:51.0000000+00:00'
+- author: cristalyssd
+  changes:
+    - type: Add
+      message: Máquinas desligam automaticamente ao atingir 100 °C.
+    - type: Add
+      message: Máquinas começam a sofrer dano a partir de 1500 °C.
+  id: 628
+  time: '2026-11-28T19:51:16.0000000+00:00'
