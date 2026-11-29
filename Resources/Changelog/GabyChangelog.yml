@@ -5250,3 +5250,11 @@ Entries:
       message: armas letais dos abductores.
   id: 631
   time: '2026-11-29T17:33:36.0000000+00:00'
+- author: Heartbeat
+  changes:
+    - type: Fix
+      message: >-
+        Sprites de hardsuit pra vulpkanin agora usam a versão pras pernas
+        animais deles.
+  id: 632
+  time: '2026-11-29T17:47:44.0000000+00:00'
