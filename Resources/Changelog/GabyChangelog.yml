@@ -5230,3 +5230,17 @@ Entries:
       message: Máquinas começam a sofrer dano a partir de 1500 °C.
   id: 628
   time: '2026-11-28T19:51:16.0000000+00:00'
+- author: Heartbeat
+  changes:
+    - type: Tweak
+      message: Todas as jetpacks agora podem serem usadas no slot de tanque.
+  id: 629
+  time: '2026-11-29T17:30:49.0000000+00:00'
+- author: Janie-Smith
+  changes:
+    - type: Tweak
+      message: >-
+        Changeling Não Aplica mais Não Reanimável por Desfibrilador a Vitima ao
+        sugar o DNA.
+  id: 630
+  time: '2026-11-29T17:32:16.0000000+00:00'
