@@ -172,7 +172,6 @@
     ammoSlots: [ null, null, null, null, null, null ]
   - type: Gun
     quality: 4000 # Dumont Change: Weapon Jamming - Decent detective gun
-    timeToUnjam: 0.3
 
 - type: entity
   name: Mateba
@@ -189,7 +188,6 @@
     soundGunshot:
       path: /Audio/Weapons/Guns/Gunshots/mateba.ogg
     quality: 10000 # Dumont Change: Weapon Jamming - Damn good reolver
-    timeToUnjam: 0.8
   - type: RevolverAmmoProvider
     whitelist:
       tags:
@@ -226,7 +224,6 @@
     selectedMode: SemiAuto
     fireRate: 2.5 # Goobstation
     quality: 5000 # Dumont Change: Weapon Jamming
-    timeToUnjam: 0.8
     availableModes:
     - SemiAuto
     soundGunshot:

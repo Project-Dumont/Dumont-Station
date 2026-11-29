@@ -176,8 +176,7 @@
   - type: Gun
     soundGunshot:
       path: /Audio/Weapons/Guns/Gunshots/rifle2.ogg
-    quality: 890 # # Dumont Change: Weapon Jamming - Its an AK
-    timeToUnjam: 7
+    quality: 8900 # # Dumont Change: Weapon Jamming - Its an AK
   - type: ChamberMagazineAmmoProvider
     boltClosed: null # Goobstation
     soundRack:
