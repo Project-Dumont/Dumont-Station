@@ -38,8 +38,8 @@ alert-level-white-instructions = Tripulantes devem pedir por evacuação emergen
 # Special
 
 alert-level-omega = Omega
-alert-level-omega-announcement = O mecanismo de auto destruição da estação foi acionado. Todas as estruturas e sereves vivos nesse setores irão ser aniquilados. 
-alert-level-omega-instructions = Todos os tripulantes devem correr ou lutar pela sua vida. Glória a NanoTrasen.
+alert-level-omega-announcement = Há uma ameaça de destruição em massa na estação.
+alert-level-omega-instructions = Todo o pessoal disponivel deve parar a ameaça ou evacuar, imediatamente.
 
 alert-level-epsilon = Epsilon
 alert-level-epsilon-announcement = Comando Central ordenou a anulação de todos os contratos.
