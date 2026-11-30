@@ -52,8 +52,8 @@ alert-level-white-instructions = Crewmembers are to request for immediate emerge
 # Special
 
 alert-level-omega = Omega
-alert-level-omega-announcement = The station's self destruct mechanism has been activated. All living things and structures within this sector face imminent destruction.
-alert-level-omega-instructions = All personnel are to run for their lives. Glory to NanoTrasen.
+alert-level-omega-announcement = There is a threat of mass destruction on the station.
+alert-level-omega-instructions = All available personnel must either stop the threat or evacuate.
 
 alert-level-epsilon = Epsilon
 alert-level-epsilon-announcement = Central Command has ordered the voiding of all contracts.
