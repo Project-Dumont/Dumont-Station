@@ -91,6 +91,7 @@
       types:
         Structural: 20 
   - type: DamageOnInteract
+    isDamageActive: false
     damage:
       types:
         Heat: 5
