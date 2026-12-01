@@ -553,7 +553,7 @@ public sealed class GhostRoleSystem : EntitySystem
     }
 
     /// <summary>
-    /// True se o ghost role dá um antagonista do qual o jogador está banido.
+    /// True if the ghost role provides an antagonist for which the player is banned.
     /// </summary>
     public bool IsAntagBanned(Entity<GhostRoleComponent> role, ICommonSession player)
     {
