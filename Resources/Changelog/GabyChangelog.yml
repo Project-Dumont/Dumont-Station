@@ -5264,3 +5264,11 @@ Entries:
       message: Corrigido bug de tu queimar a sua mão tocando em máquinas.
   id: 633
   time: '2026-12-01T01:35:11.0000000+00:00'
+- author: isTheSuperN0va
+  changes:
+    - type: Remove
+      message: removido tempo de destravamento de algumas armas
+    - type: Tweak
+      message: armas agora travam dez vezes menos
+  id: 634
+  time: '2026-12-01T01:37:08.0000000+00:00'
