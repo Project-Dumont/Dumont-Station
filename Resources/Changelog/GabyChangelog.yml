@@ -5024,3 +5024,251 @@ Entries:
       message: Pequena mudança no texto dos revs do end-round
   id: 600
   time: '2026-11-15T03:02:06.0000000+00:00'
+- author: Pushinka
+  changes:
+    - type: Add
+      message: >-
+        Os trajes de paramédico agora vêm equipados com uma sirene e uma luz
+        azul giratória.
+  id: 601
+  time: '2026-11-17T04:47:49.0000000+00:00'
+- author: CRISO
+  changes:
+    - type: Add
+      message: Adicionado 178 novas áreas para mapping.
+  id: 602
+  time: '2026-11-17T04:49:45.0000000+00:00'
+- author: OnFeKion
+  changes:
+    - type: Add
+      message: Adicionado Guaraná Judas
+    - type: Add
+      message: Adicionado Skal
+  id: 603
+  time: '2026-11-17T21:24:21.0000000+00:00'
+- author: CRISO
+  changes:
+    - type: Tweak
+      message: >-
+        Mudanças foram feitas em como alguns antagonistas de início de round
+        funcionam. Veja a PR para mais detalhes.
+  id: 604
+  time: '2026-11-17T21:25:33.0000000+00:00'
+- author: CRISO
+  changes:
+    - type: Add
+      message: Todos os aplicativos do PDA agora possuem sprites únicos.
+  id: 605
+  time: '2026-11-17T21:26:07.0000000+00:00'
+- author: Crono209
+  changes:
+    - type: Add
+      message: Reativa o tamanho dos personagens
+  id: 606
+  time: '2026-11-17T21:26:35.0000000+00:00'
+- author: Struater
+  changes:
+    - type: Remove
+      message: Removido sintéticos
+  id: 607
+  time: '2026-11-17T21:26:44.0000000+00:00'
+- author: CRISO
+  changes:
+    - type: Tweak
+      message: >-
+        Agora é possível jogar de NCT sem precisar de admin. Mas você precisa de
+        whitelist.
+  id: 608
+  time: '2026-11-17T21:27:06.0000000+00:00'
+- author: AgentePanela
+  changes:
+    - type: Add
+      message: Feliz aniversario!
+  id: 609
+  time: '2026-11-17T22:29:44.0000000+00:00'
+- author: Crono209
+  changes:
+    - type: Tweak
+      message: Troca anomalia santa pela liquida no gerador
+  id: 610
+  time: '2026-11-18T02:23:15.0000000+00:00'
+- author: Struater
+  changes:
+    - type: Remove
+      message: Removido o Sandevistan do uplink de Loneops
+    - type: Tweak
+      message: >-
+        Alterado o ganho de TC por declaração de guerra de lone ops 5 > 2, 60 >
+        40
+  id: 611
+  time: '2026-11-18T02:27:20.0000000+00:00'
+- author: Will-Oliver-Br
+  changes:
+    - type: Add
+      message: Agora artes no lobby podem ser animadas.
+  id: 612
+  time: '2026-11-18T23:45:41.0000000+00:00'
+- author: CRISO
+  changes:
+    - type: Tweak
+      message: Station AI não precisa mais de whitelist.
+  id: 613
+  time: '2026-11-19T08:15:48.0000000+00:00'
+- author: TheRealHeartbeat
+  changes:
+    - type: Add
+      message: >-
+        Você pode abrir o armazenamento de mochilas e jaquetas equipadas por
+        outras pessoas.
+    - type: Add
+      message: >-
+        Você pode vasculhar pessoas no menu de contexto. Isso irá te notificar
+        quais itens que aquela pessoa tem equipado tem itens dentro.
+  id: 614
+  time: '2026-11-19T12:06:41.0000000+00:00'
+- author: supernova
+  changes:
+    - type: Tweak
+      message: Aumentado o tamanho dos icones de aplicativos do pda.
+  id: 615
+  time: '2026-11-20T16:17:00.0000000+00:00'
+- author: cristalyssd
+  changes:
+    - type: Tweak
+      message: Electrolyzer explodem a partir de 30000K(29726,85°C). Cuidado!
+  id: 616
+  time: '2026-11-20T20:26:12.0000000+00:00'
+- author: Kion
+  changes:
+    - type: Add
+      message: >-
+        Adiciona I Really Want To Stay At Your House ao lobby como recompensa do
+        catarse
+  id: 617
+  time: '2026-11-21T13:36:03.0000000+00:00'
+- author: Heartbeat
+  changes:
+    - type: Fix
+      message: Missão de armas laser da logística.
+  id: 618
+  time: '2026-11-23T14:48:42.0000000+00:00'
+- author: Crenissis
+  changes:
+    - type: Tweak
+      message: Resprite nos computadores.
+  id: 619
+  time: '2026-11-24T19:13:35.0000000+00:00'
+- author: Struater
+  changes:
+    - type: Tweak
+      message: Menus de Personagem estão mais dinâmicos.
+  id: 620
+  time: '2026-11-26T11:19:34.0000000+00:00'
+- author: Will-Oliver-Br
+  changes:
+    - type: Add
+      message: Adiciona saco de evidência.
+  id: 621
+  time: '2026-11-26T12:19:50.0000000+00:00'
+- author: Kion
+  changes:
+    - type: Add
+      message: >-
+        Adiciona: Viva La Vida, Lambada, Rios da Babilônia, I Gotta Feeling,
+        Intruso, Impacto, RadioHead (Creep, Let Down, Jigsaw Falling Into Place,
+        No Surprises), Tusk, Paisley Park, Bullseye, Long Distance Runaround,
+        Roundabout, All My Exes Live in Texas, Far From Any Road para a Jukebox
+    - type: Add
+      message: 'Adiciona:  Roundabout e Long Distance Runaround para o Lobby'
+  id: 622
+  time: '2026-11-27T11:26:15.0000000+00:00'
+- author: Kion
+  changes:
+    - type: Add
+      message: Adiciona martelo de juiz e uma base pro martelo!
+  id: 623
+  time: '2026-11-27T11:27:11.0000000+00:00'
+- author: Kion
+  changes:
+    - type: Add
+      message: >-
+        Papelada de DNR, Perdão do Capitão, Testemunha, Testamento e Termo de
+        Transferência de Comando.
+  id: 624
+  time: '2026-11-27T11:29:47.0000000+00:00'
+- author: Heartbeat
+  changes:
+    - type: Add
+      message: Traduções pros pentes de armas laser avançadas.
+    - type: Tweak
+      message: Espada de energia reflete menos.
+    - type: Tweak
+      message: Modsuit de atmos não tem 80% resistência contra lasers mais.
+    - type: Add
+      message: Célula de energia de raios gamma pra Hera. Porque não tinha antes?...
+    - type: Tweak
+      message: Munição da Hera agora tem resistência a EMP.
+  id: 625
+  time: '2026-11-27T11:40:35.0000000+00:00'
+- author: cristalyssd
+  changes:
+    - type: Add
+      message: Adiciona cilindro de plasma líquido comprável pela cargo.
+  id: 626
+  time: '2026-11-27T22:03:36.0000000+00:00'
+- author: Heartbeat
+  changes:
+    - type: Tweak
+      message: Secreto médio deveria ter mais antags roundstart.
+  id: 627
+  time: '2026-11-27T22:50:51.0000000+00:00'
+- author: cristalyssd
+  changes:
+    - type: Add
+      message: Máquinas desligam automaticamente ao atingir 100 °C.
+    - type: Add
+      message: Máquinas começam a sofrer dano a partir de 1500 °C.
+  id: 628
+  time: '2026-11-28T19:51:16.0000000+00:00'
+- author: Heartbeat
+  changes:
+    - type: Tweak
+      message: Todas as jetpacks agora podem serem usadas no slot de tanque.
+  id: 629
+  time: '2026-11-29T17:30:49.0000000+00:00'
+- author: Janie-Smith
+  changes:
+    - type: Tweak
+      message: >-
+        Changeling Não Aplica mais Não Reanimável por Desfibrilador a Vitima ao
+        sugar o DNA.
+  id: 630
+  time: '2026-11-29T17:32:16.0000000+00:00'
+- author: Redmagician14
+  changes:
+    - type: Remove
+      message: armas letais dos abductores.
+  id: 631
+  time: '2026-11-29T17:33:36.0000000+00:00'
+- author: Heartbeat
+  changes:
+    - type: Fix
+      message: >-
+        Sprites de hardsuit pra vulpkanin agora usam a versão pras pernas
+        animais deles.
+  id: 632
+  time: '2026-11-29T17:47:44.0000000+00:00'
+- author: cristalyssd
+  changes:
+    - type: Fix
+      message: Corrigido bug de tu queimar a sua mão tocando em máquinas.
+  id: 633
+  time: '2026-12-01T01:35:11.0000000+00:00'
+- author: isTheSuperN0va
+  changes:
+    - type: Remove
+      message: removido tempo de destravamento de algumas armas
+    - type: Tweak
+      message: armas agora travam dez vezes menos
+  id: 634
+  time: '2026-12-01T01:37:08.0000000+00:00'
