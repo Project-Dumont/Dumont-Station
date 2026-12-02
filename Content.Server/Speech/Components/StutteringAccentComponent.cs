@@ -43,10 +43,10 @@ namespace Content.Server.Speech.Components
         public float CutRandomProb = 0.05f;
 
         /// <summary>
-        /// Percentage chance that a stutter cut off.
+        /// Whether this component was added as part of a trait and is thus intrinsic to the entity.
         /// </summary>
-        [DataField("isFromSocialAnxiety")]
+        [DataField("isIntrinsic")]
         [ViewVariables(VVAccess.ReadWrite)]
-        public bool IsFromSocialAnxiety = false;        
+        public bool IsIntrinsic = false;
     }
 }

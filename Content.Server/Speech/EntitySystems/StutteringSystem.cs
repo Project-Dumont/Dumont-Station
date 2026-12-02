@@ -67,7 +67,7 @@ namespace Content.Server.Speech.EntitySystems
                 return;
 
             // maybe there was a better way to do this. but whatever
-            if (stutter.IsFromSocialAnxiety)
+            if (stutter.IsIntrinsic)
                 return;
 
             RemComp<StutteringAccentComponent>(args.Target);
