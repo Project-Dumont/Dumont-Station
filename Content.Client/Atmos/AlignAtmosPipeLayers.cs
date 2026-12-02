@@ -19,6 +19,7 @@ using Robust.Shared.Enums;
 using Robust.Shared.Map;
 using Robust.Shared.Map.Components;
 using Robust.Shared.Prototypes;
+using Robust.Shared.Reflection; // Dumont
 using Robust.Shared.Utility;
 using System.Numerics;
 using static Robust.Client.Placement.PlacementManager;
@@ -31,11 +32,14 @@ namespace Content.Client.Atmos;
 /// <remarks>
 /// This placement mode is not on the engine because it is content specific.
 /// </remarks>
-public sealed class AlignAtmosPipeLayers : SnapgridCenter
+public sealed partial class AlignAtmosPipeLayers : SnapgridCenter // Dumont
 {
-    [Dependency] private readonly IEntityManager _entityManager = default!;
-    [Dependency] private readonly IPrototypeManager _protoManager = default!;
-    [Dependency] private readonly IEyeManager _eyeManager = default!;
+    // Dumont changes start
+    [Dependency] private IEntityManager _entityManager = default!;
+    [Dependency] private IPrototypeManager _protoManager = default!;
+    [Dependency] private IEyeManager _eyeManager = default!;
+    [Dependency] private IReflectionManager _reflection = default!;
+    // Dumont end
 
     private readonly SharedMapSystem _mapSystem;
     private readonly SharedTransformSystem _transformSystem;
@@ -205,16 +209,46 @@ public sealed class AlignAtmosPipeLayers : SnapgridCenter
             {
                 var textures = new List<IDirectionalTextureProvider>();
 
+                // Dumont changes start
+                var layerRsis = GetLayerRsiOverrides(newProto, sprite);
+                var index = 0;
                 foreach (var spriteLayer in sprite.AllLayers)
                 {
-                    if (spriteLayer.ActualRsi?.Path != null && spriteLayer.RsiState.Name != null)
-                        textures.Add(_spriteSystem.RsiStateLike(new SpriteSpecifier.Rsi(spriteLayer.ActualRsi.Path, spriteLayer.RsiState.Name)));
+                    var rsiPath = layerRsis.TryGetValue(index++, out var path) ? path : spriteLayer.ActualRsi?.Path;
+                    if (rsiPath != null && spriteLayer.RsiState.Name != null)
+                        textures.Add(_spriteSystem.RsiStateLike(new SpriteSpecifier.Rsi(rsiPath.Value, spriteLayer.RsiState.Name)));
                 }
+                // Dumont end
 
                 pManager.CurrentTextures = textures;
             }
         }
     }
+
+    // Dumont changes start
+    private Dictionary<int, ResPath> GetLayerRsiOverrides(EntityPrototype proto, SpriteComponent sprite)
+    {
+        var result = new Dictionary<int, ResPath>();
+
+        if (!proto.TryGetComponent<AtmosPipeLayersComponent>(out var pipeLayers, _entityManager.ComponentFactory))
+            return result;
+
+        foreach (var (layerKey, rsiPaths) in pipeLayers.SpriteLayersRsiPaths)
+        {
+            if (!rsiPaths.TryGetValue(pipeLayers.CurrentPipeLayer, out var path))
+                continue;
+
+            var found = _reflection.TryParseEnumReference(layerKey, out var @enum)
+                ? _spriteSystem.LayerMapTryGet((sprite.Owner, sprite), @enum, out var index, false)
+                : _spriteSystem.LayerMapTryGet((sprite.Owner, sprite), layerKey, out index, false);
+
+            if (found)
+                result[index] = new ResPath(path);
+        }
+
+        return result;
+    }
+    // Dumont end
 
     private void RefreshGrid(ScreenCoordinates mouseScreen)
     {
