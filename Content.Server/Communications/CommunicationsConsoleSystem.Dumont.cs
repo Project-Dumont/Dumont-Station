@@ -125,7 +125,7 @@ public sealed partial class CommunicationsConsoleSystem
             pair => !pair.Value.IsAlive &&
             _mind.TryGetMind(GetEntity(pair.Value.OwnerUid), out var mindId, out var _) &&
             _job.MindTryGetJob(mindId, out var mindJob) &&
-            mindJob?.Equals("Captain") == true);
+            _job.IsHead(mindJob));
 
         if (deadCount < proto.RequiredDeadHeads)
             return false;

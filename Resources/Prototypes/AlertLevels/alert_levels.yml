@@ -157,6 +157,7 @@
       color: White
       emergencyLightColor: White
       forceEnableEmergencyLights: true
+      requiredDeadHeads: 3
       shuttleTime: 600 #No reduction in time as we don't have swiping for red alert like in /tg/. Shuttle times are intended to create friction, so having a way to brainlessly bypass that would be dumb
     omega:
       announcement: alert-level-omega-announcement
