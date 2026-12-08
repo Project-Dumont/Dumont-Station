@@ -24,7 +24,6 @@
 - type: entity
   id: !type:CreateVariants
     values:
-    - AssistantCollarPDA
     - TechnicalAssistantCollarPDA
     - MedicalInternCollarPDA
     - SecurityCadetCollarPDA
@@ -60,9 +59,6 @@
     - AtmosCollarPDA
     - ClearCollarPDA
     - SyndiCollarPDA
-    - SyndiOperativeCollarPDA
-    - SyndiCorpsmanCollarPDA
-    - SyndiCommanderCollarPDA
     - ERTLeaderCollarPDA
     - ERTChaplainCollarPDA
     - ERTEngineerCollarPDA
@@ -80,58 +76,15 @@
     - SeniorResearcherCollarPDA
     - SeniorPhysicianCollarPDA
     - SeniorOfficerCollarPDA
-    - SeniorCourierCollarPDA
-    - NinjaCollarPDA
     - PirateCollarPDA
-    - ChameleonAgentCollarPDA
     - WizardCollarPDA
     - ScurretCollarPDA
-    - SeniorChemistCollarPDA
-    - VeteranBrigmedicCollarPDA
-    - CorpsmanCollarPDA
-    - VeteranCorpsmanCollarPDA
-    - DutyOfficerCollarPDA
-    - MagistrateCollarPDA
-    - NanoTrasenRepresentativeCollarPDA
-    - CentCommOperatorCollarPDA
-    - IAACollarPDA
-    - BlueShieldCollarPDA
-    - VeteranBlueShieldCollarPDA
-    - AssistantManagerCollarPDA
     - SalvageLeadCollarPDA
-    - VeteranSalvageLeadCollarPDA
-    - VeteranSalvageCollarPDA
-    - MiningCollarPDA
-    - VeteranMiningCollarPDA
-    - MailCollarPDA
-    - SeniorMailCollarPDA
-    - PerformerCollarPDA
-    - PunPunCollarPDA
-    - KikiCollarPDA
-    - StirStirCollarPDA
     - PrisonerCollarPDA
-    - CommanderCollarPDA
-    - NTNCBlueShieldCollarPDA
-    - CentCommGreenShieldCollarPDA
-    - NTNCCSCollarPDA
-    - SeniorParamedicCollarPDA
-    - NanoTrasenCareerTrainerCollarPDA
     - SolGovCollarPDA
-    - SolGovPDAOfficerCollarPDA
-    - SolGovPDAOfficerSheriffCollarPDA
-    - SolGovPDACrewCollarPDA
-    - SolGovPDAMarineCollarPDA
-    - SolGovPDASpecOpsCollarPDA
-    - BlackstarCollarPDA
-    - CluwneBeastCollarPDA
-    - CentCommServiceWorkerCollarPDA
-    - CentCommChefCollarPDA
-    - CentCommBartenderCollarPDA
-    - CentCommJanitorCollarPDA
     - RadioHostCollarPDA
   parent: !type:CreateVariants
     sequences:
-    - [ DogCollarMixin, AssistantPDA ]
     - [ DogCollarMixin, TechnicalAssistantPDA ]
     - [ DogCollarMixin, MedicalInternPDA ]
     - [ DogCollarMixin, SecurityCadetPDA ]
@@ -167,9 +120,6 @@
     - [ DogCollarMixin, AtmosPDA ]
     - [ DogCollarMixin, ClearPDA ]
     - [ DogCollarMixin, SyndiPDA ]
-    - [ DogCollarMixin, SyndiOperativePDA ]
-    - [ DogCollarMixin, SyndiCorpsmanPDA ]
-    - [ DogCollarMixin, SyndiCommanderPDA ]
     - [ DogCollarMixin, ERTLeaderPDA ]
     - [ DogCollarMixin, ERTChaplainPDA ]
     - [ DogCollarMixin, ERTEngineerPDA ]
@@ -187,58 +137,15 @@
     - [ DogCollarMixin, SeniorResearcherPDA ]
     - [ DogCollarMixin, SeniorPhysicianPDA ]
     - [ DogCollarMixin, SeniorOfficerPDA ]
-    - [ DogCollarMixin, SeniorCourierPDA ]
-    - [ DogCollarMixin, NinjaPDA ]
     - [ DogCollarMixin, PiratePDA ]
-    - [ DogCollarMixin, ChameleonAgentPDA ]
     - [ DogCollarMixin, WizardPDA ]
     - [ DogCollarMixin, ScurretPDA ]
-    - [ DogCollarMixin, SeniorChemistPDA ]
-    - [ DogCollarMixin, VeteranBrigmedicPDA ]
-    - [ DogCollarMixin, CorpsmanPDA ]
-    - [ DogCollarMixin, VeteranCorpsmanPDA ]
-    - [ DogCollarMixin, DutyOfficerPDA ]
-    - [ DogCollarMixin, MagistratePDA ]
-    - [ DogCollarMixin, NanoTrasenRepresentativePDA ]
-    - [ DogCollarMixin, CentCommOperatorPDA ]
-    - [ DogCollarMixin, IAAPDA ]
-    - [ DogCollarMixin, BlueShieldPDA ]
-    - [ DogCollarMixin, VeteranBlueShieldPDA ]
-    - [ DogCollarMixin, AssistantManagerPDA ]
     - [ DogCollarMixin, SalvageLeadPDA ]
-    - [ DogCollarMixin, VeteranSalvageLeadPDA ]
-    - [ DogCollarMixin, VeteranSalvagePDA ]
-    - [ DogCollarMixin, MiningPDA ]
-    - [ DogCollarMixin, VeteranMiningPDA ]
-    - [ DogCollarMixin, MailPDA ]
-    - [ DogCollarMixin, SeniorMailPDA ]
-    - [ DogCollarMixin, PerformerPDA ]
-    - [ DogCollarMixin, PunPunPDA ]
-    - [ DogCollarMixin, KikiPDA ]
-    - [ DogCollarMixin, StirStirPDA ]
     - [ DogCollarMixin, PrisonerPDA ]
-    - [ DogCollarMixin, CommanderPDA ]
-    - [ DogCollarMixin, NTNCBlueShieldPDA ]
-    - [ DogCollarMixin, CentCommGreenShieldPDA ]
-    - [ DogCollarMixin, NTNCCSPDA ]
-    - [ DogCollarMixin, SeniorParamedicPDA ]
-    - [ DogCollarMixin, NanoTrasenCareerTrainerPDA ]
     - [ DogCollarMixin, SolGovPDA ]
-    - [ DogCollarMixin, SolGovPDAOfficer ]
-    - [ DogCollarMixin, SolGovPDAOfficerSheriff ]
-    - [ DogCollarMixin, SolGovPDACrew ]
-    - [ DogCollarMixin, SolGovPDAMarine ]
-    - [ DogCollarMixin, SolGovPDASpecOps ]
-    - [ DogCollarMixin, BlackstarPDA ]
-    - [ DogCollarMixin, CluwneBeastPDA ]
-    - [ DogCollarMixin, CentCommServiceWorkerPDA ]
-    - [ DogCollarMixin, CentCommChefPDA ]
-    - [ DogCollarMixin, CentCommBartenderPDA ]
-    - [ DogCollarMixin, CentCommJanitorPDA ]
     - [ DogCollarMixin, RadioHostPDA ]
   name: !type:CreateVariants
     values:
-    - assistant collar
     - technical assistant collar
     - medical intern collar
     - security cadet collar
@@ -274,9 +181,6 @@
     - atmos collar
     - clear collar
     - syndicate collar
-    - syndicate operative collar
-    - syndicate corpsman collar
-    - syndicate commander collar
     - ERT leader collar
     - ERT chaplain collar
     - ERT engineer collar
@@ -294,54 +198,12 @@
     - senior researcher collar
     - senior physician collar
     - senior officer collar
-    - senior courier collar
-    - ninja collar
     - pirate collar
-    - chameleon agent collar
     - wizard collar
     - scurret collar
-    - senior chemist collar
-    - veteran brigmedic collar
-    - corpsman collar
-    - veteran corpsman collar
-    - duty officer collar
-    - magistrate collar
-    - NanoTrasen representative collar
-    - CentComm operator collar
-    - internal affairs agent collar
-    - blue shield collar
-    - veteran blue shield collar
-    - assistant manager collar
     - salvage lead collar
-    - veteran salvage lead collar
-    - veteran salvage collar
-    - mining collar
-    - veteran mining collar
-    - mail collar
-    - senior mail collar
-    - performer collar
-    - pun pun's collar
-    - kiki's collar
-    - stir stir's collar
     - prisoner collar
-    - commander collar
-    - naval officer's collar
-    - greenshield collar
-    - nt nc naval officer's collar
-    - senior paramedic collar
-    - NanoTrasen career trainer collar
     - SolGov collar
-    - SolGov officer collar
-    - SolGov officer sheriff collar
-    - SolGov crew collar
-    - SolGov marine collar
-    - SolGov spec ops collar
-    - Blackstar collar
-    - cluwne collar
-    - CentComm service worker collar
-    - CentComm chef collar
-    - CentComm bartender collar
-    - CentComm janitor collar
     - radio host collar
   components:
   - type: Sprite
@@ -350,7 +212,6 @@
     - map: [ "enum.PdaVisualLayers.Base" ]
       state: !type:CreateVariants
         values: &pda_states_main
-        - pda
         - pda-interntech
         - pda-internmed
         - pda-interncadet
@@ -386,9 +247,6 @@
         - pda-atmos
         - pda-clear
         - pda-syndi
-        - pda-syndi-operative
-        - pda-syndi-corpsman
-        - pda-syndi-commander
         - pda-ert
         - pda-ert
         - pda-ert
@@ -406,54 +264,12 @@
         - pda-seniorresearcher
         - pda-seniorphysician
         - pda-seniorofficer
-        - pda-seniorcourier
-        - pda-ninja
         - pda-pirate
-        - pda
         - pda-wizard
         - pda-clear
-        - pda-seniorchemist
-        - pda-veteranbrigmedic
-        - pda-corpsman
-        - pda-veterancorpsman
-        - pda-dutyofficer
-        - pda-magi
-        - pda-ntrep
-        - pda-centcom
-        - pda-lawyer
-        - pda-blueshield
-        - pda-veteranblueshield
-        - pda-assistantmanager
         - pda-salvagelead
-        - pda-veteransalvagelead
-        - pda-veteransalvage
-        - pda-mining
-        - pda-veteranmining
-        - pda-mailtech
-        - pda-seniormailtech
-        - pda-internservice
-        - pda-punpun
-        - pda-hydro
         - pda-clear
-        - pda-clear
-        - pda-commander
-        - pda-blueshield
-        - pda-ntnc-cs
-        - pda-ntnc-cs
-        - pda-seniorparamedic
-        - pda-ntrep
         - pda-solgov
-        - pda-solgov
-        - pda-solgov
-        - pda-solgov
-        - pda-solgov
-        - pda-solgov
-        - pda
-        - pda-cluwne
-        - pda-centcom
-        - pda-centcom
-        - pda-centcom
-        - pda-centcom
         - pda-internservice
     - sprite: _Starlight/Objects/Devices/dog_collars.rsi
       state: collar-light-overlay
@@ -490,9 +306,6 @@
     - DeathsquadCollarPDA
     - VisitorMusicianCollarPDA
     - VisitorCollarPDA
-    - BorgiClearCollarPDA
-    - NTSFCollarPDA
-    - DecimusCollarPDA
   parent: !type:CreateVariants
     sequences:
     - [ DogCollarMixin, VisitorClownPDA ]
@@ -504,9 +317,6 @@
     - [ DogCollarMixin, DeathsquadPDA ]
     - [ DogCollarMixin, VisitorMusicianPDA ]
     - [ DogCollarMixin, VisitorPDA ]
-    - [ DogCollarMixin, BorgiClearPDA ]
-    - [ DogCollarMixin, NTSFPDA ]
-    - [ DogCollarMixin, DecimusPDA ]
   name: !type:CreateVariants
     values:
     - visitor clown collar
@@ -518,9 +328,6 @@
     - deathsquad collar
     - visitor musician collar
     - visitor collar
-    - borgi clear collar
-    - NT collar
-    - jailbroken collar
   components:
   - type: Sprite
     sprite: _Starlight/Objects/Devices/dog_collars.rsi
@@ -537,9 +344,6 @@
         - pda-centcom
         - pda-musician
         - pda-clear
-        - pda-clear
-        - pda-ntsf
-        - pda-decimus
     - sprite: _Starlight/Objects/Devices/dog_collars.rsi
       state: collar-light-overlay
       map: [ "enum.PdaVisualLayers.Flashlight" ]
@@ -554,39 +358,6 @@
     sprite: _Starlight/Objects/Devices/dog_collars.rsi
     state: !type:CreateVariants
       values: *pda_states_nonchameleon
-  - type: Tag
-    tags:
-    - DoorBumpOpener
-    - CorgiWearable
-
-- type: entity
-  parent: [ DogCollarMixin, XenoborgiClearPDA ]
-  id: XenoborgiClearCollarPDA
-  name: xenoborgi clear collar
-  components:
-  - type: Appearance
-    appearanceDataInit:
-     enum.PdaVisuals.PdaType:
-       !type:String
-       pda-clear-xeno
-  - type: Sprite
-    sprite: _Starlight/Objects/Devices/dog_collars.rsi
-    layers:
-    - map: [ "enum.PdaVisualLayers.Base" ]
-      state: pda-clear-xeno
-    - sprite: _Starlight/Objects/Devices/dog_collars.rsi
-      state: collar-light-overlay
-      map: [ "enum.PdaVisualLayers.Flashlight" ]
-      shader: unshaded
-      visible: false
-    - sprite: Objects/Devices/pda.rsi
-      state: id_overlay
-      map: [ "enum.PdaVisualLayers.IdLight" ]
-      shader: unshaded
-      visible: false
-  - type: Icon
-    sprite: _Starlight/Objects/Devices/dog_collars.rsi
-    state: pda-clear-xeno
   - type: Tag
     tags:
     - DoorBumpOpener
@@ -718,32 +489,3 @@
 
 # MedTakPDA's own tag list excludes WhitelistChameleon/WhitelistChameleonPDA ("Ignore Chameleon
 # tags" pattern, same as the admin/deathsquad/visitor collars above) - kept consistent with that.
-- type: entity
-  parent: [DogCollarMixin, MedTakPDASecurity]
-  id: MedTakPDASecurityCollarPDA
-  name: MedTak security collar
-  components:
-  - type: Pda
-    id: MedTakIDCardSecurity
-  - type: Sprite
-    sprite: _Starlight/Objects/Devices/dog_collars.rsi
-    layers:
-    - map: [ "enum.PdaVisualLayers.Base" ]
-      state: pda-medtak
-    - sprite: _Starlight/Objects/Devices/dog_collars.rsi
-      state: collar-light-overlay
-      map: [ "enum.PdaVisualLayers.Flashlight" ]
-      shader: unshaded
-      visible: false
-    - sprite: Objects/Devices/pda.rsi
-      state: id_overlay
-      map: [ "enum.PdaVisualLayers.IdLight" ]
-      shader: unshaded
-      visible: false
-  - type: Icon
-    sprite: _Starlight/Objects/Devices/dog_collars.rsi
-    state: pda-medtak
-  - type: Tag
-    tags:
-    - DoorBumpOpener
-    - CorgiWearable
