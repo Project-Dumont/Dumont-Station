@@ -54,7 +54,7 @@
     horizontalRotation: 180
   - type: RandomMetadata
     nameSegments:
-    - NamesCorgi
+    - NamesK9
   - type: Grammar
     attributes:
       gender: epicene

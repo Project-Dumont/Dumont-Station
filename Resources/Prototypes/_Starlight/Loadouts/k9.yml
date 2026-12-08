@@ -1,7 +1,7 @@
 - type: roleLoadout
   id: JobK9
   canCustomizeName: true
-  nameDataset: NamesCorgi
+  nameDataset: NamesK9
   groups:
   - K9Variant
   - K9OuterClothing
