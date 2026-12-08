@@ -30,6 +30,7 @@ using Content.Server.Access.Systems;
 using Content.Server.Administration.Logs;
 using Content.Server.CriminalRecords.Systems;
 using Content.Server.Humanoid;
+using Content.Shared._Starlight.IdentityManagement.Components;
 using Content.Shared.Clothing;
 using Content.Shared.Database;
 using Content.Shared.Hands;
@@ -38,6 +39,7 @@ using Content.Shared.IdentityManagement;
 using Content.Shared.IdentityManagement.Components;
 using Content.Shared.Inventory;
 using Content.Shared.Inventory.Events;
+using Content.Shared.Silicons.Borgs.Components;
 using Robust.Shared.Containers;
 using Robust.Shared.Enums;
 using Robust.Shared.GameObjects.Components.Localization;
@@ -163,10 +165,19 @@ public sealed class IdentitySystem : SharedIdentitySystem
 
     private string GetIdentityName(EntityUid target, IdentityRepresentation representation)
     {
+        if (IsAlwaysIdentifiable(target))
+            return representation.ToStringKnown(true);
+
         var ev = new SeeIdentityAttemptEvent();
 
         RaiseLocalEvent(target, ev);
         return representation.ToStringKnown(!ev.Cancelled);
+    }
+
+    private bool IsAlwaysIdentifiable(EntityUid target)
+    {
+        return HasComp<BorgChassisComponent>(target)
+            || HasComp<AlwaysIdentifiableComponent>(target);
     }
 
     /// <summary>
