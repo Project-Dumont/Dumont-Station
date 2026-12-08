@@ -14,7 +14,6 @@
   icon: "JobIconK9"
   supervisors: job-supervisors-security
   canBeAntag: false
-  weight:
   jobEntity: MobK9
   access:
   - Security

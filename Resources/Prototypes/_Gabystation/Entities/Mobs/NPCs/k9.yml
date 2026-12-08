@@ -62,7 +62,6 @@
   - type: Vocal
     screamAction: null
   - type: StatusIcon
-  - type: JobStatus
   - type: SpriteVariant
     availableVariants:
     - k9-brown
@@ -97,9 +96,7 @@
     - DogEmotes
     - DoorBumpOpener
     - VimPilot
-  - type: AlwaysRevolutionaryConvertible
   - type: CanEnterCryostorage
-  - type: Zoomies
     action: K9Sprint
     speedModifier: 1.6
     thirstDrain: null
