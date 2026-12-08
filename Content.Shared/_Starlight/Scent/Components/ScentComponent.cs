@@ -6,7 +6,7 @@ namespace Content.Shared._Starlight.Scent.Components;
 /// <summary>
 /// Marks an entity as having a unique, personal scent, same as DnaComponent for DNA.
 /// </summary>
-[RegisterComponent, NetworkedComponent, AutoGenerateComponentState, Access(typeof(SharedScentSystem))]
+[RegisterComponent, ComponentProtoName("ScentSource"), NetworkedComponent, AutoGenerateComponentState, Access(typeof(SharedScentSystem))]
 public sealed partial class ScentComponent : Component
 {
     /// <summary>

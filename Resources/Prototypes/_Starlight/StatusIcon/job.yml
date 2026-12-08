@@ -2,7 +2,7 @@
   parent: JobIcon
   id: JobIconK9
   icon:
-    sprite: *starlight-job-icon-rsi
+    sprite: /Textures/_Starlight/Interface/Misc/job_icons.rsi
     state: K9
   jobName: job-name-k9
   tags:
