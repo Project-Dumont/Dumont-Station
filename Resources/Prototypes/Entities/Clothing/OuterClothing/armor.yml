@@ -343,9 +343,7 @@
     reflects:
     - Energy
     reflectingInHands: false
-  # STARLIGHT: Component for set bonus system. Stores original reflection and tag for vest piece.
-  - type: ReflectiveSetBonus
-    vestTag: ReflectiveArmorVest
+
 # Starlight
   - type: Tag
     tags:
