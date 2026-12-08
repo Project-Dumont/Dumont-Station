@@ -16,6 +16,7 @@
     department: Security
     time: 18000 # 5 hrs
   salary: 50 # Gaby content
+  displayWeight: 8
   startingGear: BrigmedicGear
   icon: "JobIconBrigmedic"
   supervisors: job-supervisors-hos
