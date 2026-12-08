@@ -34,6 +34,11 @@
     sprite: Objects/Fun/figurines.rsi
     layers:
       - state: fig_box
+        map: [ "enum.DamageStateVisualLayers.Base" ] # Dumont // Revert post christmas
+  - type: RandomSprite # Dumont // Revert post christmas
+    available:
+    - enum.DamageStateVisualLayers.Base:
+        fig_box: ""
   - type: SpawnItemsOnUse
     items:
       - id: MysteryFigureBoxTrash
