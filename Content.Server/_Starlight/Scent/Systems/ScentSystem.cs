@@ -1,14 +1,15 @@
 using Content.Server.Atmos.Components;
 using Content.Server.Atmos.EntitySystems;
 using Content.Server.DoAfter;
+using Content.Server.Disposal.Unit;
 using Content.Server.Forensics;
 using Content.Server.Popups;
-using Content.Server._Funkystation.Stains;
+using Content.Server.Stains;
 using Content.Server._Starlight.Scent.Components;
 using Content.Shared._Starlight.Scent;
 using Content.Shared._Starlight.Scent.Components;
 using Content.Shared._Starlight.Scent.Systems;
-using Content.Shared._Starlight.VentCrawl.Components;
+using Content.Shared._Starlight.VentCrawling.Components;
 using Content.Shared.Atmos;
 using Content.Shared.Disposal.Unit;
 using Content.Shared.DoAfter;
@@ -16,6 +17,7 @@ using Content.Shared.Doors;
 using Content.Shared.Doors.Components;
 using Content.Shared.Doors.Systems;
 using Content.Shared.Eye;
+using Content.Shared.Forensics.Components;
 using Content.Shared.Humanoid;
 using Content.Shared.Humanoid.Prototypes;
 using Content.Shared.IdentityManagement;
@@ -26,6 +28,7 @@ using Content.Shared.Localizations;
 using Content.Shared.Nutrition.EntitySystems;
 using Content.Shared.Popups;
 using Content.Shared.Storage.Components;
+using Content.Shared.Stains;
 using Content.Shared.Stealth;
 using Content.Shared.Stealth.Components;
 using Content.Shared.Tag;
@@ -55,7 +58,7 @@ public sealed partial class ScentSystem : SharedScentSystem
     [Dependency] private InventorySystem _inventory = default!;
     [Dependency] private TagSystem _tags = default!;
     [Dependency] private SharedStealthSystem _stealth = default!;
-    [Dependency] private StainSystem _stains = default!;
+    [Dependency] private StainableSystem _stains = default!;
 
     private const string ScentMarkerPrototype = "ScentMarker";
     private const int ScentIdByteLength = 8;
@@ -311,12 +314,12 @@ public sealed partial class ScentSystem : SharedScentSystem
 
         if (!isSelf)
         {
-            if (trace != null && forensics != null && hasScent && hasForensics)
-                doAfterArgs.DistanceThreshold = Math.Min(trace.CleanDistance, forensics.CleanDistance);
+            if (trace != null && forensics is { } forensicsComp && hasScent && hasForensics)
+                doAfterArgs.DistanceThreshold = Math.Min(trace.CleanDistance, forensicsComp.CleanDistance);
             else if (trace != null && hasScent)
                 doAfterArgs.DistanceThreshold = trace.CleanDistance;
-            else if (forensics != null && hasForensics)
-                doAfterArgs.DistanceThreshold = forensics.CleanDistance;
+            else if (forensics is { } forensicsComp2 && hasForensics)
+                doAfterArgs.DistanceThreshold = forensicsComp2.CleanDistance;
         }
 
         _doAfterSystem.TryStartDoAfter(doAfterArgs);
@@ -561,10 +564,10 @@ public sealed partial class ScentSystem : SharedScentSystem
     // Suppressed everywhere in the gas pipe network except at a terminus (vent/scrubber), where
     // the scent is genuinely reaching open air.
     private bool IsHiddenVentCrawl(EntityUid uid) =>
-        TryComp<BeingVentCrawlComponent>(uid, out var ventCrawl) &&
-        (!TryComp<VentCrawlHolderComponent>(ventCrawl.Holder, out var holder) ||
+        TryComp<BeingVentCrawlerComponent>(uid, out var ventCrawl) &&
+        (!TryComp<VentCrawlerHolderComponent>(ventCrawl.Holder, out var holder) ||
         holder.CurrentTube is not { } tube ||
-        !HasComp<VentCrawlEntryComponent>(tube));
+        !HasComp<VentCrawlerEntryComponent>(tube));
 
     // Only merges into our own chain tail, never any other nearby marker. Revisiting an old spot
     // would otherwise rewrite the trail's visit order.

@@ -2,13 +2,16 @@ using Content.Server.Forensics;
 using Content.Server.GameTicking;
 using Content.Server.StationRecords.Systems;
 using Content.Server.StationRecords;
+using Content.Shared.Humanoid.Prototypes;
 using Content.Shared.Inventory;
 using Content.Shared.PDA;
+using Content.Shared.Preferences;
 using Content.Shared.Roles;
 using Content.Shared.StationRecords;
 using Content.Shared._CD.Records;
 using Content.Shared.Forensics.Components;
 using Content.Shared.GameTicking;
+using Robust.Shared.Localization;
 using Robust.Shared.Prototypes;
 
 namespace Content.Server._CD.Records;
@@ -18,6 +21,8 @@ public sealed class CharacterRecordsSystem : EntitySystem
     [Dependency] private readonly IPrototypeManager _prototype = default!;
     [Dependency] private readonly InventorySystem _inventory = default!;
     [Dependency] private readonly StationRecordsSystem _records = default!;
+
+    private const string UnknownSpeciesDisplay = "Unknown";
 
     public override void Initialize()
     {
@@ -63,6 +68,10 @@ public sealed class CharacterRecordsSystem : EntitySystem
             Log.Error($"Null records in CharacterRecordsSystem::OnPlayerSpawn for character {args.Profile.Name} played by {args.Player.Name}.");
             return;
         }
+        else
+        {
+            profileRecords = profileRecords.WithHeight(derivedHeight).WithWeight(derivedWeight);
+        }
 
         var player = args.Mob;
 
@@ -94,7 +103,7 @@ public sealed class CharacterRecordsSystem : EntitySystem
 
         // Build the composite record that consoles consume, mixing profile data with live round metadata.
         var records = new FullCharacterRecords(
-            pRecords: new PlayerProvidedCharacterRecords(profile.CDCharacterRecords),
+            pRecords: new PlayerProvidedCharacterRecords(profileRecords),
             stationRecordsKey: stationRecordsKey?.Id,
             name: chosenName, // Starlight
             age: skipProfileRecords ? 0 : profile.Age, // Starlight-edit: 0 shows as unknown
@@ -107,6 +116,28 @@ public sealed class CharacterRecordsSystem : EntitySystem
             dna: dnaComponent?.DNA,
             owner: player);
         AddRecord(args.Station, args.Mob, records);
+    }
+
+    private string ResolveBaseSpeciesDisplayName(string? speciesId)
+    {
+        if (string.IsNullOrWhiteSpace(speciesId))
+            return UnknownSpeciesDisplay;
+
+        if (_prototype.TryIndex<SpeciesPrototype>(speciesId, out var proto))
+        {
+            if (Loc.TryGetString(proto.Name, out var localized) && !string.IsNullOrWhiteSpace(localized))
+                return localized;
+
+            if (!string.IsNullOrWhiteSpace(proto.Name))
+                return proto.Name;
+        }
+
+        return speciesId;
+    }
+
+    private string GetReadableSpeciesName(HumanoidCharacterProfile profile)
+    {
+        return ResolveBaseSpeciesDisplayName(profile.Species);
     }
 
     private StationRecordKey? FindStationRecordsKey(EntityUid uid)

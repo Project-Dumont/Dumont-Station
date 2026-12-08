@@ -1,6 +1,6 @@
 using Content.Shared.Alert;
 using Content.Shared.Damage;
-using Content.Shared.FixedPoint;
+using Content.Goobstation.Maths.FixedPoint;
 using Content.Shared.Whitelist;
 using Robust.Shared.Audio;
 using Robust.Shared.GameStates;
@@ -91,6 +91,12 @@ public sealed partial class LatchComponent : Component
     /// </summary>
     [DataField]
     public float MaxJointLength = 1.5f;
+
+    [DataField]
+    public float UiObscureNorthRange = 2.5f;
+
+    [DataField]
+    public float UiObscureHorizontalTolerance = 2.5f;
 
     /// <summary>
     /// Physics joint keeping latcher and target from drifting apart (e.g. in
@@ -247,6 +253,12 @@ public sealed partial class LatchComponent : Component
     /// </summary>
     [ViewVariables, AutoNetworkedField]
     public EntityUid? Target;
+
+    [ViewVariables, AutoNetworkedField]
+    public bool TargetUiBelow;
+
+    [ViewVariables, AutoNetworkedField]
+    public bool LatcherUiBelow;
 
     /// <summary>
     /// The specific, discrete end time designated for the latch.

@@ -50,7 +50,7 @@ public sealed class LatchStatusControl : PanelContainer
         MouseFilter = MouseFilterMode.Ignore;
         MinWidth = PanelWidth;
         MaxWidth = PanelWidth;
-        StyleClasses.Add(StyleClass.TooltipPanel);
+        StyleClasses.Add(StyleNano.StyleClassTooltipPanel);
 
         var layout = new BoxContainer
         {
@@ -64,7 +64,7 @@ public sealed class LatchStatusControl : PanelContainer
         {
             Text = Loc.GetString("latch-title"),
             Align = Label.AlignMode.Center,
-            StyleClasses = { StyleClass.TooltipTitle },
+            StyleClasses = { StyleNano.StyleClassTooltipActionTitle },
             MouseFilter = MouseFilterMode.Ignore,
         };
 
@@ -90,7 +90,7 @@ public sealed class LatchStatusControl : PanelContainer
         _instruction = new Label
         {
             Align = Label.AlignMode.Center,
-            StyleClasses = { StyleClass.TooltipDesc },
+            StyleClasses = { StyleNano.StyleClassTooltipActionDescription },
             MouseFilter = MouseFilterMode.Ignore,
         };
 
@@ -107,7 +107,7 @@ public sealed class LatchStatusControl : PanelContainer
         _struggleStatus = new Label
         {
             Align = Label.AlignMode.Center,
-            StyleClasses = { StyleClass.TooltipDesc },
+            StyleClasses = { StyleNano.StyleClassTooltipActionDescription },
             MouseFilter = MouseFilterMode.Ignore,
         };
 
@@ -153,7 +153,7 @@ public sealed class LatchStatusControl : PanelContainer
         {
             Text = label,
             MinWidth = LabelWidth,
-            StyleClasses = { StyleClass.TooltipDesc },
+            StyleClasses = { StyleNano.StyleClassTooltipActionDescription },
             MouseFilter = MouseFilterMode.Ignore,
         });
         row.AddChild(bar);

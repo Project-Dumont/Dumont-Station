@@ -49,6 +49,23 @@ public abstract partial class SharedStainableSystem : EntitySystem
         SubscribeLocalEvent<StainableComponent, WringStainDoAfterEvent>(OnWringDoAfter); // Gaby
     }
 
+    public bool HasStains(EntityUid uid)
+    {
+        return TryComp<StainableComponent>(uid, out var stainable)
+               && Solution.TryGetSolution(uid, stainable.SolutionId, out _, out var solution)
+               && solution.Volume > 0;
+    }
+
+    public void CleanStains(EntityUid uid)
+    {
+        if (!TryComp<StainableComponent>(uid, out var stainable)
+            || !Solution.TryGetSolution(uid, stainable.SolutionId, out var solution))
+            return;
+
+        Solution.RemoveAllSolution(solution.Value);
+        UpdateVisuals((uid, stainable));
+    }
+
     private void OnInit(Entity<StainableComponent> ent, ref ComponentInit args)
     {
         if (!Solution.EnsureSolution(ent.Owner, ent.Comp.SolutionId, out var solution, ent.Comp.MaxVolume))

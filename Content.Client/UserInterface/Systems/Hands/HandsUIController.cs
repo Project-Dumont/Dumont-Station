@@ -146,7 +146,6 @@ public sealed class HandsUIController : UIController, IOnStateEntered<GameplaySt
     {
         // HandsGui?.Visible = false; // Starlight - only hide the hand parts, mobs without hands can still have hotbar slots
         HandsGui?.HandContainer.ClearButtons();
-        HandsGui?.FunctionalHandContainer.ClearButtons(); // Starlight
         _playerHandsComponent = null;
         UpdateVisibleStatusPanels(); // Starlight
     }

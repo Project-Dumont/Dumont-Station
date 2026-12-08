@@ -1,3 +1,4 @@
+using Content.Shared._Starlight.Scent;
 using Content.Shared._Starlight.Scent.Components;
 using Content.Shared.Actions;
 using Content.Shared.Actions.Components;

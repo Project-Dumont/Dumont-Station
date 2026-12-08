@@ -1,5 +1,5 @@
-using Content.Shared._Starlight.Medical.Body.Systems;
 using Content.Shared._Starlight.Scent.Components;
+using Content.Shared.Body.Systems;
 using Content.Shared.Storage.Components;
 using Robust.Client.Animations;
 using Robust.Client.GameObjects;

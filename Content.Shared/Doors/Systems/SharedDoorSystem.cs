@@ -208,7 +208,7 @@ public abstract partial class SharedDoorSystem : EntitySystem
         RaiseLocalEvent(ent, new DoorStateChangedEvent(door.State));
     }
 
-    public bool SetState(EntityUid uid, DoorState state, DoorComponent? door = null)
+    public bool SetState(EntityUid uid, DoorState state, DoorComponent? door = null, EntityUid? user = null)
     {
         if (!Resolve(uid, ref door))
             return false;
@@ -252,7 +252,7 @@ public abstract partial class SharedDoorSystem : EntitySystem
 
         door.State = state;
         Dirty(uid, door);
-        RaiseLocalEvent(uid, new DoorStateChangedEvent(state));
+        RaiseLocalEvent(uid, new DoorStateChangedEvent(state, user));
 
         AppearanceSystem.SetData(uid, DoorVisuals.State, door.State);
         return true;
@@ -419,7 +419,7 @@ public abstract partial class SharedDoorSystem : EntitySystem
 
         var lastState = door.State;
 
-        if (!SetState(uid, DoorState.Opening, door))
+        if (!SetState(uid, DoorState.Opening, door, user))
             return;
 
         if (predicted)

@@ -46,21 +46,6 @@ public sealed partial class LatchUIController : UIController
     // How long to hold a press locally before giving up on the server's answer.
     private static readonly TimeSpan _pendingTimeout = TimeSpan.FromSeconds(1);
 
-<<<<<<< HEAD
-    private const float BodyClearance = 0.75f;
-
-    private const float FlipBackHysteresis = 1.0f;
-
-=======
->>>>>>> 2721bad1f03 (Latch - Player feedback adjustments (#6382))
-    // Bar shake on Bite Harder. Small, since K9s can bite every 0.75s.
-    private static readonly TimeSpan _shakeDuration = TimeSpan.FromSeconds(0.2);
-    private const float ShakeMagnitude = 1.5f;
-    private const float ShakeFrequency = 60f;
-
-    // How long to hold a press locally before giving up on the server's answer.
-    private static readonly TimeSpan _pendingTimeout = TimeSpan.FromSeconds(1);
-
     private LatchStatusControl? _control;
     private LayoutContainer? _viewport;
     private bool _placedBelow;
@@ -99,17 +84,6 @@ public sealed partial class LatchUIController : UIController
 
         _viewport = viewport;
 
-        if (_latch is null)
-        {
-            _latch = _entities.System<LatchSystem>();
-            _latch.LocalTargetBitten += OnLocalTargetBitten;
-        }
-
-<<<<<<< HEAD
-        _viewport = viewport;
-
-=======
->>>>>>> 2721bad1f03 (Latch - Player feedback adjustments (#6382))
         if (_latch is null)
         {
             _latch = _entities.System<LatchSystem>();
@@ -296,7 +270,7 @@ public sealed partial class LatchUIController : UIController
 
         string instruction;
         TimeSpan endTime, maxEndTime, maxDuration;
-        bool isLatcher, below;
+        bool isLatcher, below = false;
         EntityUid? partner;
         LatchComponent? targetLatch = null;
 
@@ -309,6 +283,7 @@ public sealed partial class LatchUIController : UIController
             maxDuration = latchComp.MaxDuration;
             isLatcher = true;
             partner = latchComp.Target;
+            below = latchComp.LatcherUiBelow;
         }
         // As the target.
         else if (_entities.TryGetComponent<LatchedComponent>(local, out var latchedComp) &&

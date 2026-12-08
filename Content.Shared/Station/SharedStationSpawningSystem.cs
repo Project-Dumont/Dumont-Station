@@ -91,6 +91,7 @@
 using System.Linq;
 using Content.Shared._Starlight.Station;
 using Content.Shared.Administration.Logs;
+using Content.Shared.Containers.ItemSlots;
 using Content.Shared.Database;
 using Content.Shared.Hands.Components;
 using Content.Shared.Hands.EntitySystems;
@@ -109,16 +110,19 @@ namespace Content.Shared.Station;
 public abstract class SharedStationSpawningSystem : EntitySystem
 {
     [Dependency] protected readonly IPrototypeManager PrototypeManager = default!;
+    [Dependency] private readonly ISharedAdminLogManager _adminLogger = default!;
     [Dependency] private readonly IRobustRandom _random = default!;
     [Dependency] protected readonly InventorySystem InventorySystem = default!;
     [Dependency] private readonly SharedHandsSystem _handsSystem = default!;
     [Dependency] private readonly MetaDataSystem _metadata = default!;
     [Dependency] private readonly SharedStorageSystem _storage = default!;
     [Dependency] private readonly SharedTransformSystem _xformSystem = default!;
+    [Dependency] private readonly ItemSlotsSystem _itemSlots = default!;
     [Dependency] private readonly InternalEncryptionKeySpawner _internalEncryption = default!; // DeltaV
     [Dependency] private readonly EntityWhitelistSystem _whitelist = default!; // Goobstation
     private EntityQuery<HandsComponent> _handsQuery;
     private EntityQuery<InventoryComponent> _inventoryQuery;
+    private EntityQuery<ItemSlotsComponent> _itemSlotsQuery;
     private EntityQuery<StorageComponent> _storageQuery;
     private EntityQuery<TransformComponent> _xformQuery;
 
@@ -127,6 +131,7 @@ public abstract class SharedStationSpawningSystem : EntitySystem
         base.Initialize();
         _handsQuery = GetEntityQuery<HandsComponent>();
         _inventoryQuery = GetEntityQuery<InventoryComponent>();
+        _itemSlotsQuery = GetEntityQuery<ItemSlotsComponent>();
         _storageQuery = GetEntityQuery<StorageComponent>();
         _xformQuery = GetEntityQuery<TransformComponent>();
     }
@@ -469,14 +474,14 @@ public abstract class SharedStationSpawningSystem : EntitySystem
                     }
                 }
             }
-            else if (!prioritize && slotEntity != null && _itemSlotsQuery.TryComp(slotEntity, out var itemSlots))
+            else if (!prioritize && slotEntity is { } itemSlotEntity && _itemSlotsQuery.TryComp(itemSlotEntity, out var itemSlots))
             {
                 foreach (var entProto in entProtos)
                 {
                     var spawnedEntity = Spawn(entProto, coords);
                     // Because we need an Entity<ItemSlotsComponent?>
-                    Entity<ItemSlotsComponent?> typed = (slotEntity.Value, itemSlots);
-                    InsertIntoItemSlots(typed, spawnedEntity);
+                    Entity<ItemSlotsComponent?> typed = (itemSlotEntity, itemSlots);
+                    InsertIntoItemSlots(typed, itemSlots, spawnedEntity);
                 }
             }
             else if (prioritize)
@@ -636,35 +641,28 @@ public abstract class SharedStationSpawningSystem : EntitySystem
     }
     #endregion
 
-    private void InsertIntoItemSlots(Entity<ItemSlotsComponent?> typed, EntityUid entity) {
-        bool foundEmpty = _itemSlots.TryInsertEmpty(typed, entity, null, excludeUserAudio: true, suppressSound: true);
+    private void InsertIntoItemSlots(Entity<ItemSlotsComponent?> typed, ItemSlotsComponent itemSlots, EntityUid entity) {
+        if (_itemSlots.TryInsertEmpty(typed, entity, null, excludeUserAudio: true))
+            return;
 
-        if (!foundEmpty)
+        if (_itemSlots.TryGetAvailableSlot(typed, entity, null, out var writeSlot, emptyOnly: false))
         {
-            // Since we're not filling in an empty slot, try to stack
-            bool foundSlot = _itemSlots.TryGetAvailableSlot(typed, entity, null, out var writeSlot, emptyOnly: false, allowSwap: false);
-            if (foundSlot)
-            {
-                _itemSlots.TryInsert(typed, writeSlot!, entity, null, excludeUserAudio: true, suppressSound: true);
-            }
-            else
-            {
-                // We can't stack - go for a swap instead, and we'll delete the removed item
-                foundSlot = _itemSlots.TryGetAvailableSlot(typed, entity, null, out var writeSlotSwap, emptyOnly: false, allowSwap: true);
-                if (foundSlot)
-                {
-                    var xform = _xformQuery.GetComponent(entity);
-                    // If we don't specify that we're ejecting it to invalid coordinates, then
-                    // when demo entities are loaded for the profile view in testing we'll try
-                    // to eject into a nonexistent map coordinate space, which fails the test.
-                    var gotDeletable = _itemSlots.TryEject(typed, writeSlotSwap!, null, out var removedItem, excludeUserAudio: true, xform.Coordinates, suppressSound: true);
-                    if (gotDeletable)
-                    {
-                        QueueDel(removedItem);
-                    }
-                    _itemSlots.TryInsert(typed, writeSlotSwap!, entity, null, excludeUserAudio: true, suppressSound: true);
-                }
-            }
+            _itemSlots.TryInsert(typed, writeSlot!, entity, null, excludeUserAudio: true);
+            return;
+        }
+
+        // Swap an existing item out if no compatible empty slot is available.
+        foreach (var slot in itemSlots.Slots.Values)
+        {
+            if (!_itemSlots.CanInsert(typed.Owner, entity, null, slot, swap: true))
+                continue;
+
+            if (!_itemSlots.TryEject(typed.Owner, slot, null, out var removedItem, excludeUserAudio: true, doAfter: false))
+                continue;
+
+            QueueDel(removedItem);
+            _itemSlots.TryInsert(typed, slot, entity, null, excludeUserAudio: true);
+            return;
         }
     }
     // Starlight end

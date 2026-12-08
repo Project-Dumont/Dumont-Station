@@ -1,6 +1,8 @@
 using System.Numerics;
 using Content.Server.Actions;
+using Content.Server.Chat.Systems;
 using Content.Server.CombatMode;
+using Content.Goobstation.Maths.FixedPoint;
 using Content.Shared._Starlight.Actions.Components;
 using Content.Shared._Starlight.Actions.EntitySystems;
 using Content.Shared._Starlight.Actions.Events;
@@ -8,12 +10,9 @@ using Content.Shared.Alert;
 using Content.Shared.Bed.Sleep;
 using Content.Shared.Camera;
 using Content.Shared.Charges.Systems;
-using Content.Shared.Chat;
 using Content.Shared.Damage;
 using Content.Shared.Damage.Components;
-using Content.Shared.Gravity;
 using Content.Shared.Damage.Systems;
-using Content.Shared.FixedPoint;
 using Content.Shared.Mobs;
 using Content.Shared.Mobs.Systems;
 using Content.Shared.Movement.Components;
@@ -24,6 +23,7 @@ using Content.Shared.Standing;
 using Content.Shared.Stunnable;
 using Content.Shared.Whitelist;
 using Robust.Server.Audio;
+using Robust.Shared.Maths;
 using Robust.Shared.Physics.Components;
 using Robust.Shared.Physics.Systems;
 using Robust.Shared.Prototypes;
@@ -42,7 +42,7 @@ public sealed partial class LatchSystem : SharedLatchSystem
     [Dependency] private AlertsSystem _alert = default!;
     [Dependency] private AudioSystem _audio = default!;
     [Dependency] private SharedChargesSystem _charges = default!;
-    [Dependency] private SharedChatSystem _chat = default!;
+    [Dependency] private ChatSystem _chat = default!;
     [Dependency] private CombatModeSystem _combatMode = default!;
     [Dependency] private DamageableSystem _damageable = default!;
     [Dependency] private SharedJointSystem _joints = default!;
@@ -55,7 +55,6 @@ public sealed partial class LatchSystem : SharedLatchSystem
     [Dependency] private SharedStaminaSystem _stamina = default!;
     [Dependency] private SharedTransformSystem _transform = default!;
     [Dependency] private StandingStateSystem _standing = default!;
-    [Dependency] private SharedGravitySystem _gravity = default!;
     [Dependency] private EntityWhitelistSystem _entityWhitelist = default!;
 
     // Subtle relative to explosions (which scale up to ~0.4f) - a jolt, not a blast.
@@ -238,7 +237,6 @@ public sealed partial class LatchSystem : SharedLatchSystem
         _speed.RefreshMovementSpeedModifiers(target);
         _speed.RefreshWeightlessModifiers(uid);
         _speed.RefreshWeightlessModifiers(target);
-        _gravity.RefreshWeightless(uid);
 
         _alert.ShowAlert(uid, comp.LatcherAlert);
         _alert.ShowAlert(target, comp.LatchAlert);
@@ -309,7 +307,6 @@ public sealed partial class LatchSystem : SharedLatchSystem
 
         _speed.RefreshMovementSpeedModifiers(uid);
         _speed.RefreshWeightlessModifiers(uid);
-        _gravity.RefreshWeightless(uid);
         _alert.ClearAlert(uid, comp.LatcherAlert);
 
         if (target is { } targetUid && Exists(targetUid))
@@ -329,7 +326,7 @@ public sealed partial class LatchSystem : SharedLatchSystem
     /// </summary>
     private DamageSpecifier DealTick(EntityUid uid, LatchComponent comp, EntityUid target)
     {
-        _damageable.TryChangeDamage(target, comp.DamagePerTick, out var dealt, origin: uid);
+        var dealt = _damageable.TryChangeDamage(target, comp.DamagePerTick, origin: uid);
 
         if (_random.Prob(comp.ScreamChance))
             _chat.TryEmoteWithoutChat(target, "Scream");
@@ -337,7 +334,7 @@ public sealed partial class LatchSystem : SharedLatchSystem
         if (_random.Prob(comp.ScreamChance))
             _chat.TryEmoteWithoutChat(uid, "Snarl");
 
-        return dealt;
+        return dealt ?? new DamageSpecifier();
     }
 
     /// <summary>
@@ -570,7 +567,6 @@ public sealed partial class LatchSystem : SharedLatchSystem
             if (comp.LatcherWeightless != targetFloating)
             {
                 comp.LatcherWeightless = targetFloating;
-                _gravity.RefreshWeightless(uid);
                 Dirty(uid, comp);
             }
 
