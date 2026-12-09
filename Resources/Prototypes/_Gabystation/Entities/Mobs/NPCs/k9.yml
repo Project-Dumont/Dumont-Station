@@ -61,6 +61,8 @@
       proper: true
   - type: Vocal
     screamAction: null
+    sounds:
+      Unsexed: MobDog
   - type: StatusIcon
   - type: SpriteVariant
     availableVariants:
@@ -97,10 +99,9 @@
     - DoorBumpOpener
     - VimPilot
   - type: CanEnterCryostorage
+  - type: Zoomies
     action: K9Sprint
     speedModifier: 1.6
-    thirstDrain: null
-    hungerDrain: null
     duration: 3
     zoomiesAlert: K9Sprint
   - type: Latch

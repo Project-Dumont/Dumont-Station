@@ -43,8 +43,8 @@
   defaultSelected: 1
   loadouts:
   - K9ArmorVest
-  - K9ArmorVestBulletproof
-  - K9ArmorRiot
+  - K9ArmorVestSlim
+  - K9ArmorReflective
 
 - type: loadout
   id: K9ArmorVest
@@ -52,14 +52,14 @@
     outerClothing: ClothingOuterArmorBasic
 
 - type: loadout
-  id: K9ArmorVestBulletproof
+  id: K9ArmorVestSlim
   equipment:
-    outerClothing: ClothingOuterArmorBulletproof
+    outerClothing: ClothingOuterArmorBasicSlim
 
 - type: loadout
-  id: K9ArmorRiot
+  id: K9ArmorReflective
   equipment:
-    outerClothing: ClothingOuterArmorRiot
+    outerClothing: ClothingOuterArmorReflective
 
 # Eyes
 - type: loadoutGroup
