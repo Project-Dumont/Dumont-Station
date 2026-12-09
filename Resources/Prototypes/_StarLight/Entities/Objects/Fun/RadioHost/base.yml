@@ -44,6 +44,8 @@
   - type: ContainerContainer
     containers:
       cd: !type:ContainerSlot
+  - type: DVSeenInsertedItem
+    itemSlot: cd
   - type: Tag
     tags:
     - CDCase

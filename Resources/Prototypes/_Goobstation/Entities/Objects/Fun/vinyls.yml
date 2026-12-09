@@ -70,6 +70,8 @@
   - type: DiscCover
   - type: Item
     size: Normal
+  - type: DVSeenInsertedItem
+    itemSlot: vinyl
   - type: Tag
     tags:
     - VinylSleeve
