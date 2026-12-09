@@ -85,6 +85,7 @@ using System.Linq;
 using Content.Goobstation.Common.CCVar; // Goobstation
 using Content.Server._Dumont.StationTraits; // Dumont
 using Content.Server.GameTicking;
+using Content.Server.Holiday; // Dumont
 using Content.Server.RoundEnd;
 using Content.Server.StationEvents.Components;
 using Content.Shared.CCVar;
@@ -107,6 +108,7 @@ public sealed class EventManagerSystem : EntitySystem
     [Dependency] public readonly GameTicker GameTicker = default!;
     [Dependency] private readonly RoundEndSystem _roundEnd = default!;
     [Dependency] private StationEventWeightRuleSystem _eventWeight = default!; // Dumont
+    [Dependency] private readonly HolidaySystem _holiday = default!; // Dumont
 
     public bool EventsEnabled { get; private set; }
     private void SetEnabled(bool value) => EventsEnabled = value;
@@ -359,6 +361,10 @@ public sealed class EventManagerSystem : EntitySystem
                        float reoccurrenceMult = 1f) // Goobstation
     {
         if (GameTicker.IsGameRuleActive(prototype.ID))
+            return false;
+
+        // Dumont
+        if (stationEvent.RequiredHoliday is { } holiday && !_holiday.IsCurrentlyHoliday(holiday))
             return false;
 
         if (stationEvent.MaxOccurrences.HasValue && GetOccurrences(prototype) >= stationEvent.MaxOccurrences.Value)

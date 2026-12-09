@@ -626,6 +626,7 @@
   parent: BaseGameRule
   components:
   - type: StationEvent
+    requiredHoliday: FestiveSeason # Dumont
     weight: 1
     earliestStart: 3
     minimumPlayers: 10
@@ -634,9 +635,18 @@
   - type: GameRule
     chaosScore: 100
   - type: VentCrittersRule # like a chimney
-    max: 1
+    min: 0 # Dumont - always exactly one santa, the default min of 2 is above max and throws
+    max: 0 # Dumont
     table:
       id: SantaClaus
+
+- type: entity
+  id: SantaClausSpawnChristmasDay # higher chance during christmas day
+  parent: SantaClausSpawn
+  components:
+  - type: StationEvent
+    requiredHoliday: Christmas # Dumont
+    weight: 25
 
 #Contractor
 - type: entity
