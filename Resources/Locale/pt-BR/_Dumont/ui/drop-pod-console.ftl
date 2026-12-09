@@ -26,7 +26,7 @@ drop-pod-console-notice = AVISO: Operativos que não estiverem sentados durante 
 ## {$seconds} – tempo restante em segundos
 # Dumont // Revert post christmas
 # drop-pod-console-launch-announcement = ALERTA: Um objeto de hipervelocidade foi detectado com destino a estação. Preparem-se para o impacto em { $seconds } segundos!
-drop-pod-console-launch-announcement = FELIZ NATAL A TODOS!
+drop-pod-console-launch-announcement = FELIZ NATAL A TODOS EM { $seconds } SEGUNDOS!
 
 # Dumont // Revert post christmas
 # drop-pod-console-sender = Central de Comando
