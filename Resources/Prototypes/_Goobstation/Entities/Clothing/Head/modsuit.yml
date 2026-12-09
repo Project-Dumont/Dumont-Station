@@ -449,6 +449,7 @@
   description: A robust brain bucket for working on barely salvageable brains.
   categories: [ HideSpawnMenu ]
   components:
+  - type: ModsuitSiren
   - type: Appearance
   - type: Sprite
     sprite: _Goobstation/Clothing/Head/Modsuits/paramedic.rsi
@@ -670,7 +671,7 @@
         Blunt: 0.8
         Slash: 0.85
         Piercing: 0.85
-        Heat: 0.2
+        Heat: 0.5 # Dumont edit - Lasersec
         Radiation: 0.05
   - type: EyeProtection # goob
   - type: ComponentToggler

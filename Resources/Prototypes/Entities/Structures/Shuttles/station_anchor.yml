@@ -60,6 +60,9 @@
   - type: Tag # Goobstation
     tags:
     - IgnoreImmovableRod
+  - type: OverheatMachine #Dumont - Start
+    temperatureShutdown: null
+    heatDamageTemperature: null # Dumont - End
 
 - type: entity
   id: StationAnchorIndestructible
