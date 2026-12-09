@@ -183,7 +183,9 @@
   whitelist:
     components:
     - Vocal
-    - DogEmotes # Starlight
+  blacklist:
+     tags:
+     - DogEmotes # Starlight
   chatMessages: ["chat-emote-msg-whistle"]
   chatTriggers:
     - whistle
@@ -200,6 +202,9 @@
   whitelist:
     components:
     - Vocal
+  blacklist:
+    tags:
+    - DogEmotes # Starlight
   chatMessages: ["chat-emote-msg-crying"]
   chatTriggers:
     - cry
@@ -494,7 +499,6 @@
     - Explosive
     tags:
     - SiliconEmotes
-    - DogEmotes # Starlight
   chatTriggers:
     - beep
     - beeps
