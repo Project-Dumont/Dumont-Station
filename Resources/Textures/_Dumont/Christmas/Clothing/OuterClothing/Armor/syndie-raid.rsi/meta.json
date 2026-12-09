@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-3.0",
+  "copyright": "Snowman costume taken from tgstation (icons/mob/clothing/suits/costume.dmi and icons/obj/clothing/suits/costume.dmi, state snowman). Light states left empty since the snowman has no shoulder light. In-hand sprites from the original syndie-raid.rsi: Made by alzore_(Discord) for SS14 using the colors of the blood-red hardsuit, - resomi part made by Pofitlo (taken from Corvax_next)",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "icon"
+    },
+    {
+      "name": "light-overlay"
+    },
+    {
+      "name": "equipped-OUTERCLOTHING",
+      "directions": 4
+    },
+    {
+      "name": "equipped-OUTERCLOTHING-light",
+      "directions": 4
+    },
+    {
+      "name": "equipped-OUTERCLOTHING-light-vox",
+      "directions": 4
+    },
+    {
+      "name": "equipped-OUTERCLOTHING-light-resomi",
+      "directions": 4
+    },
+    {
+      "name": "inhand-left",
+      "directions": 4
+    },
+    {
+      "name": "inhand-right",
+      "directions": 4
+    }
+  ]
+}

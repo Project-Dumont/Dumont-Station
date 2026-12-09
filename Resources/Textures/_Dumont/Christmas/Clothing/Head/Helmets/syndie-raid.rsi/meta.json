@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-3.0",
+  "copyright": "Snowman head taken from tgstation (icons/mob/clothing/head/costume.dmi and icons/obj/clothing/head/costume.dmi, state snowman_h). In-hand sprites from the original syndie-raid.rsi: Made by alzore_(Discord) for SS14 using the colors of the blood-red hardsuit, vulp version by YERO",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "icon"
+    },
+    {
+      "name": "equipped-HELMET",
+      "directions": 4
+    },
+    {
+      "name": "inhand-left",
+      "directions": 4
+    },
+    {
+      "name": "inhand-right",
+      "directions": 4
+    }
+  ]
+}

@@ -50,7 +50,8 @@
 - type: hailerEntry
   id: DeathToNanoTrasen
   sound:
-    path: /Audio/_Starlight/Effects/nano_death.ogg
+    path: /Audio/_Dumont/Christmas/Dreadnought/ho_ho_ho_dreadnought.ogg # Dumont // Revert post christmas
+    # path: /Audio/_Starlight/Effects/nano_death.ogg # Dumont // Revert post christmas
     params:
       variation: 0.09
       pitch: 0.5

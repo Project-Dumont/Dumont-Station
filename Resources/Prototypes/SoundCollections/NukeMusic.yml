@@ -79,17 +79,19 @@
 - type: soundCollection
   id: NukeMusic
   files:
-    - /Audio/StationEvents/running_out.ogg
-    - /Audio/StationEvents/countdown.ogg
-    - /Audio/StationEvents/sound_station_14.ogg
+    # - /Audio/StationEvents/running_out.ogg # Dumont // Revert post christmas
+    # - /Audio/StationEvents/countdown.ogg # Dumont // Revert post christmas
+    # - /Audio/StationEvents/sound_station_14.ogg # Dumont // Revert post christmas
 
     # Goobstation
-    - /Audio/StationEvents/blatantly_nuclear.ogg
-    - /Audio/StationEvents/last_call.ogg
-    - /Audio/StationEvents/tansume.ogg
-    - /Audio/StationEvents/sponsored-by-syndicate.ogg
-    - /Audio/StationEvents/EphedrineOverdose.ogg
+    # - /Audio/StationEvents/blatantly_nuclear.ogg # Dumont // Revert post christmas
+    # - /Audio/StationEvents/last_call.ogg # Dumont // Revert post christmas
+    # - /Audio/StationEvents/tansume.ogg # Dumont // Revert post christmas
+    # - /Audio/StationEvents/sponsored-by-syndicate.ogg # Dumont // Revert post christmas
+    # - /Audio/StationEvents/EphedrineOverdose.ogg # Dumont // Revert post christmas
 
     # Gabystation
-    - /Audio/_Gabystation/StationEvents/Alpha_Detonation.ogg
+    # - /Audio/_Gabystation/StationEvents/Alpha_Detonation.ogg # Dumont // Revert post christmas
 
+    - /Audio/_Dumont/Christmas/Nuke/tower_defense_x_exo_santa.ogg # Dumont // Revert post christmas
+    - /Audio/_Dumont/Christmas/Nuke/tdx_exo_nightmare.ogg # Dumont // Revert post christmas
