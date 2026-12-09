@@ -51,8 +51,8 @@
   - type: RecordCrate
     containerId: records
     capacity: 10
-    fullLoc: cd-rack-full
-    examineLoc: cd-rack-examine
+    full: cd-rack-full
+    examine: cd-rack-examine
     whitelist:
       tags:
         - CD
