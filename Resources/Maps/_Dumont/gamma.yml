@@ -213040,7 +213040,7 @@ entities:
     - type: Transform
       parent: 2
       pos: 40.5,-0.5
-- proto: SpawnMobHorseTrevor
+- proto: SpawnPointK9
   entities:
   - uid: 30049
     components:
