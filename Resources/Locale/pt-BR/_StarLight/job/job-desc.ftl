@@ -1,1 +1,2 @@
 job-description-salvagelead = Lidere sua equipe de exploração e mantenha todos seguros. Lembre-se, você é os olhos e ouvidos do Líder da Logistíca fora da estação.
+job-description-k9 = Patrulhe a estação, rastreie odores e imobilize suspeitos até que a segurança possa algemá-los.
