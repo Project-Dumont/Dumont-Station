@@ -78,6 +78,8 @@ cosmiccult-role-conversion-briefing =
     Seus objetivos estão listados no menu de personagem.
     Leia mais sobre o seu papel na entrada do livro guia.
 
+cosmiccult-break-control = Você sente a energia maligna dentro de você se dissipando...
+
 cosmiccult-role-deconverted-fluff =
     Um grande vazio toma a sua mente. Um vazio reconfortante, mas estranho...
     Todos os pensamentos e memórias do seu tempo no culto começam a sumir e embaralhar.
