@@ -6,13 +6,21 @@ using Content.Shared.EntityEffects;
 
 namespace Content.Server._Starlight.EntityEffects.Effects.Scent;
 
-/// <inheritdoc cref="EntityEffectSystem{T,TEffect}"/>
-public sealed partial class ForceSneezeEntityEffectSystem : EntityEffectSystem<SmellerComponent, ForceSneeze>
+public sealed partial class ForceSneezeEntityEffectSystem : EntitySystem
 {
     [Dependency] private readonly SharedScentSystem _scent = default!;
 
-    protected override void Effect(Entity<SmellerComponent> entity, ref EntityEffectEvent<ForceSneeze> args)
+    public override void Initialize()
     {
-        _scent.ForceSneeze(entity, args.Effect.Lockout);
+        base.Initialize();
+        SubscribeLocalEvent<ExecuteEntityEffectEvent<ForceSneeze>>(OnEffect);
+    }
+
+    private void OnEffect(ref ExecuteEntityEffectEvent<ForceSneeze> args)
+    {
+        if (!TryComp<SmellerComponent>(args.Args.TargetEntity, out var smeller))
+            return;
+
+        _scent.ForceSneeze((args.Args.TargetEntity, smeller), args.Effect.Lockout);
     }
 }

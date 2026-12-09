@@ -118,6 +118,7 @@ using Content.Shared.Hands.Components;
 using Content.Shared.Inventory.Events;
 using Robust.Shared.Timing; // Goobstation
 using Content.Shared.BloodCult.Components;
+using Content.Server._Starlight.Scent.Components;
 
 namespace Content.Server.Forensics
 {

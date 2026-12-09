@@ -1,3 +1,4 @@
+using Content.Shared._Starlight.Eye;
 using Content.Shared._Starlight.Scent.Components;
 using Content.Shared.Eye.Blinding.Components;
 using Robust.Client.GameObjects;
@@ -7,10 +8,13 @@ using Robust.Shared.Enums;
 
 namespace Content.Client._Starlight.Scent.Overlays;
 
-public sealed partial class ScentPerceptionOverlay : Overlay
+// Redraws visible ScentMarker sprites after BlindOverlay, DarkenedVisionOverlay, and
+// BlurryVisionOverlay paint over the screen. Only draws markers the client already has and
+// ScentTrackingSystem still marks Visible.
+public sealed class ScentPerceptionOverlay : Robust.Client.Graphics.Overlay
 {
-    [Dependency] private IEntityManager _entityManager = default!;
-    [Dependency] private IPlayerManager _playerManager = default!;
+    [Dependency] private readonly IEntityManager _entityManager = default!;
+    [Dependency] private readonly IPlayerManager _playerManager = default!;
 
     private readonly SpriteSystem _sprite;
     private readonly TransformSystem _transform;
@@ -18,6 +22,8 @@ public sealed partial class ScentPerceptionOverlay : Overlay
 
     public override OverlaySpace Space => OverlaySpace.WorldSpace;
 
+    // BlindOverlay, DarkenedVisionOverlay, and BlurryVisionOverlay never set ZIndex, so they
+    // draw at the default 0. Anything higher draws after them.
     public ScentPerceptionOverlay()
     {
         IoCManager.InjectDependencies(this);
@@ -29,15 +35,31 @@ public sealed partial class ScentPerceptionOverlay : Overlay
 
     protected override bool BeforeDraw(in OverlayDrawArgs args)
     {
-        if (_playerManager.LocalSession?.AttachedEntity is not { } player ||
-            !_entityManager.TryGetComponent(player, out EyeComponent? eye) ||
-            args.Viewport.Eye != eye.Eye)
-        {
+        if (!_entityManager.TryGetComponent(_playerManager.LocalSession?.AttachedEntity, out EyeComponent? eyeComp))
             return false;
-        }
 
-        return _entityManager.TryGetComponent(player, out BlindableComponent? blindable) && blindable.IsBlind
-               || _entityManager.TryGetComponent(player, out BlurryVisionComponent? blurry) && blurry.Magnitude > 0f;
+        if (args.Viewport.Eye != eyeComp.Eye)
+            return false;
+
+        if (_playerManager.LocalSession?.AttachedEntity is not { } player)
+            return false;
+
+        return IsVisionObscured(player);
+    }
+
+    private bool IsVisionObscured(EntityUid player)
+    {
+        if (_entityManager.TryGetComponent(player, out BlindableComponent? blindable) && blindable.IsBlind)
+            return true;
+
+        if (_entityManager.TryGetComponent(player, out DarkenedVisionComponent? darkened) &&
+            darkened.Strength > 0f && darkened.Strength < darkened.BlindTreshold)
+            return true;
+
+        if (_entityManager.TryGetComponent(player, out BlurryVisionComponent? blurry) && blurry.Magnitude > 0f)
+            return true;
+
+        return false;
     }
 
     protected override void Draw(in OverlayDrawArgs args)
@@ -48,10 +70,17 @@ public sealed partial class ScentPerceptionOverlay : Overlay
         var query = _entityManager.EntityQueryEnumerator<ScentMarkerComponent, SpriteComponent, TransformComponent, MetaDataComponent>();
         while (query.MoveNext(out var uid, out _, out var sprite, out var xform, out var meta))
         {
-            if (xform.MapID != args.MapId || !sprite.Visible || _container.IsEntityInContainer(uid, meta))
+            if (xform.MapID != args.MapId)
+                continue;
+
+            if (!sprite.Visible)
+                continue;
+
+            if (_container.IsEntityInContainer(uid, meta))
                 continue;
 
             var (position, rotation) = _transform.GetWorldPositionRotation(xform);
+
             if (!args.WorldBounds.Contains(position))
                 continue;
 
