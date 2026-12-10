@@ -64,3 +64,6 @@ alert-level-amber = Âmbar
 alert-level-amber-announcement = Há uma ameaça perigosa na estação. Os seguranças devem se equipar e utilizar força letal caso necessário, e os demais tripulantes devem procurar um local seguro e seguir ordens das autoridades.
 alert-level-amber-instructions = os demais tripulantes procurarem um local seguro, evitar a ameaça e seguir ordens das autoridades.
 
+alert-level-martial = Lei marcial
+alert-level-martial-announcement = A Central de Comando, com solicitação do Comando, decretou Lei Marcial na estação. O departamento de segurança é a autoridade suprema na estação e todas as suas ordens devem ser seguidas sem questionar.
+alert-level-martial-instructions = Siga todas as ordens do Departamento de Segurança e evite circular pelos corredores.
