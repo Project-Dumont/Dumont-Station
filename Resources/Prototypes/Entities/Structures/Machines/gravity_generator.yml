@@ -189,7 +189,7 @@
   - type: GravityGenerator
     lightRadiusMin: 0.75
     lightRadiusMax: 2.5
-    activeRadiation: 0.2 # Dumont
+    activeRadiation: 0 # Dumont
   - type: StaticPrice
     price: 2000
   - type: Tag # Goobstation

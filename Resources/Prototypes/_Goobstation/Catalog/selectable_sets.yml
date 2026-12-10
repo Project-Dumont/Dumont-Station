@@ -238,7 +238,7 @@
   name: selectable-set-syndicate-fluclear-name
   description: selectable-set-syndicate-fluclear-description
   sprite:
-    sprite: Clothing/OuterClothing/Hardsuits/syndicate.rsi
+    sprite: _Dumont/Christmas/Clothing/OuterClothing/Hardsuits/syndicate.rsi # Dumont // Revert post christmas
     state: icon
   content:
   - ClothingHeadsetAltSyndicate

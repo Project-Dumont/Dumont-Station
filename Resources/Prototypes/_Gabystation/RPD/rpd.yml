@@ -8,7 +8,7 @@
 - type: rcd
   id: ManifoldGas
   category: Piping
-  sprite: /Textures/Interface/Radial/RPD/manifold.png
+  sprite: /Textures/_Starlight/Interface/Radial/RPD/manifold.png
   mode: ConstructObject
   prototype: GasPipeManifold
   cost: 1
@@ -21,7 +21,7 @@
 - type: rcd
   id: PipeHalf
   category: Piping
-  sprite: /Textures/Interface/Radial/RPD/pipe_half.png
+  sprite: /Textures/_Starlight/Interface/Radial/RPD/half.png
   mode: ConstructObject
   prototype: GasPipeHalf
   cost: 1
@@ -33,7 +33,7 @@
 - type: rcd
   id: Alarm
   category: SensorsMonitors
-  sprite: /Textures/Interface/Radial/RPD/alarm.png
+  sprite: /Textures/_Starlight/Interface/Radial/RPD/airalarm.png
   mode: ConstructObject
   prototype: AirAlarm
   cost: 2
@@ -45,7 +45,7 @@
 - type: rcd
   id: Sensor
   category: SensorsMonitors
-  sprite: /Textures/Interface/Radial/RPD/sensor.png
+  sprite: /Textures/_Starlight/Interface/Radial/RPD/airsensor.png
   mode: ConstructObject
   prototype: AirSensor
   cost: 1
@@ -58,7 +58,7 @@
 - type: rcd
   id: SensorPipe
   category: SensorsMonitors
-  sprite: /Textures/Interface/Radial/RPD/sensorpipe.png
+  sprite: /Textures/_Starlight/Interface/Radial/RPD/sensor.png
   mode: ConstructObject
   prototype: GasPipeSensor
   cost: 1
