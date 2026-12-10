@@ -100,6 +100,7 @@
             PermaPrisoner: [ 3, 3 ] # HARMONY
             PrisonGuard: [ 1, 1 ] # Gaby
             Brigmedic: [ 1, 1 ]
+            K9: [ 1, 1 ]
             #supply
             Quartermaster: [ 1, 1 ]
             SalvageSpecialist: [ 3, 3 ]
