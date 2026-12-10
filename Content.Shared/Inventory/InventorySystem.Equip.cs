@@ -181,10 +181,13 @@ public abstract partial class InventorySystem
         if (eventArgs.SenderSession.AttachedEntity is not { Valid: true } actor)
             return;
 
-        if (!TryComp(actor, out InventoryComponent? inventory) || !TryComp<HandsComponent>(actor, out var hands))
+        if (!TryComp(actor, out InventoryComponent? inventory))
             return;
 
-        var held = _handsSystem.GetActiveItem((actor, hands));
+        TryComp(actor, out HandsComponent? hands);
+        var held = hands != null
+            ? _handsSystem.GetActiveItem((actor, hands))
+            : null;
         TryGetSlotEntity(actor, ev.Slot, out var itemUid, inventory);
 
         // attempt to perform some interaction
@@ -192,6 +195,14 @@ public abstract partial class InventorySystem
         {
             _interactionSystem.InteractUsing(actor, held.Value, itemUid.Value,
                 Transform(itemUid.Value).Coordinates);
+            return;
+        }
+
+        // Entities without available hands cannot unequip an item into a hand.
+        // Match E activation instead of dropping the item on the floor.
+        if (itemUid != null && (hands == null || hands.Count == 0 || hands.ActiveHandId == null))
+        {
+            _interactionSystem.InteractionActivate(actor, itemUid.Value);
             return;
         }
 
@@ -207,6 +218,9 @@ public abstract partial class InventorySystem
 
         // finally, just try to equip the held item.
         if (held == null)
+            return;
+
+        if (hands == null)
             return;
 
         // before we drop the item, check that it can be equipped in the first place.

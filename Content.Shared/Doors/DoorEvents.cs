@@ -27,10 +27,12 @@ namespace Content.Shared.Doors
     public sealed class DoorStateChangedEvent : EntityEventArgs
     {
         public readonly DoorState State;
+        public readonly EntityUid? User;
 
-        public DoorStateChangedEvent(DoorState state)
+        public DoorStateChangedEvent(DoorState state, EntityUid? user = null)
         {
             State = state;
+            User = user;
         }
     }
 

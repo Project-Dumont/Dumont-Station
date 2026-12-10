@@ -272,5 +272,10 @@ namespace Content.Shared.Input
         public static readonly BoundKeyFunction MappingRemoveDecal = "MappingRemoveDecal";
         public static readonly BoundKeyFunction MappingCancelEraseDecal = "MappingCancelEraseDecal";
         public static readonly BoundKeyFunction MappingOpenContextMenu = "MappingOpenContextMenu";
+
+        // Starlight Begin
+        public static readonly BoundKeyFunction Jump = "Jump";
+        public static readonly BoundKeyFunction LatchStruggle = "LatchStruggle";
+        // Starlight End
     }
 }

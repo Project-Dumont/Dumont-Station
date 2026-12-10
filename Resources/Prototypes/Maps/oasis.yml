@@ -156,6 +156,7 @@
             PermaPrisoner: [ 3, 3 ] # Dumont Station
             PrisonGuard: [ 2, 2 ] # Dumont Station
             Brigmedic: [ 1, 1 ]
+            K9: [ 1, 1 ]
             #supply
             Quartermaster: [ 1, 1 ]
             SalvageSpecialist: [ 3, 3 ]

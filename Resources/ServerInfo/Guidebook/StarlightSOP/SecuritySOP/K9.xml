@@ -1,0 +1,51 @@
+<Document>
+	# Unidade K9
+
+	<GuideEntityEmbed Entity="MobK9" Caption="Unidade K9"/>
+
+	- 1.\n
+	Os equipamentos padrão de [color=#00a933]Código Verde[/color] são:
+
+	<Box>
+		<GuideEntityEmbed Entity="DoubleEmergencyOxygenTankFilled"/>
+	</Box>
+	<Box>
+		<GuideEntityEmbed Entity="ClothingOuterArmorBasic"/>
+		ou
+		<GuideEntityEmbed Entity="ClothingOuterArmorBasicSlim"/>
+		ou
+		<GuideEntityEmbed Entity="ClothingOuterArmorReflective"/>
+	</Box>
+	<Box>
+		<GuideEntityEmbed Entity="ClothingEyesHudSecurity"/>
+		ou
+		<GuideEntityEmbed Entity="ClothingEyesEyepatchHudSecurity"/>
+		ou
+		<GuideEntityEmbed Entity="ClothingEyesGlassesSecurity"/>
+	</Box>
+
+	- 2.\n
+	O Chefe de Segurança ou o Carcereiro pode designar um membro específico da segurança como condutor do K9.\n\n
+	2.1\n
+	Se nenhum condutor tiver sido designado, o K9 deve acompanhar e obedecer a um membro devidamente autorizado da segurança em todos os momentos.\n\n
+	2.2\n
+	Um K9 encontrado circulando sem escolta deve receber um condutor, de preferência designado pelo Carcereiro ou pelo Chefe de Segurança.
+	- 3.\n
+	O K9 deve seguir os procedimentos padrão de escalada conforme [textlink="§4 do POP de Segurança" link="security-sop-intro"] e acatar as orientações de seu condutor (ou de qualquer membro da segurança) sobre como lidar com cada situação. Deve evitar agressividade contra suspeitos que estejam cooperando e não demonstrar hostilidade aberta à tripulação ou a pessoas suspeitas de cometer crimes.\n\n
+	3.1\n
+	Isso inclui respeitar expectativas razoáveis, como não desobedecer a ordens, causar danos desnecessários à tripulação, a suspeitos ou a prisioneiros, destruir propriedade ou fugir de seu condutor ou de outros membros da segurança sem motivo.\n\n
+	3.2\n
+	A mordida de um K9 é considerada força menos letal. O K9 não deve morder ninguém sem um bom motivo.\n\n
+	3.3\n
+	O K9 só deve agarrar um suspeito quando seu condutor ou outro membro da segurança estiver presente ou participando da perseguição.\n\n
+	3.4\n
+	Se, por circunstâncias como a incapacitação de seu condutor ou uma situação que evolua rápido demais para esperar pela segurança, o K9 ficar sem acompanhamento, ele poderá agir segundo seu próprio julgamento.
+	- 4.\n
+	O K9 deve ser treinado e comandado por seu condutor, que também é responsável por relatar e punir qualquer conduta inadequada. Na ausência do condutor, essa responsabilidade pode ser assumida por qualquer membro da segurança.\n\n
+	4.1\n
+	A punição deve ser proporcional à conduta inadequada e não deve envolver dano físico direto.
+	- 5.\n
+	Se necessário, o Chefe de Segurança pode assinar a documentação para rebaixar o K9 ou, em último caso, autorizar sua eutanásia.
+	- 6.\n
+	O K9 está dispensado dos requisitos de uniforme estabelecidos em [textlink="§2 do POP de Segurança" link="security-sop-intro"].
+</Document>

@@ -1,0 +1,29 @@
+- type: entity
+  parent: [ IDCardStandard, BaseCargoContraband ]
+  id: SalvageLeadIDCard
+  name: salvage lead ID card
+  components:
+    - type: Sprite
+      sprite: Objects/Misc/id_cards.rsi
+      layers:
+        - state: default
+        - state: idsalvagelead
+    - type: PresetIdCard
+      job: SalvageLead
+
+- type: entity
+  parent: [ IDCardStandard, BaseSecurityContraband ]
+  id: K9IDCard
+  name: K9 ID card
+  components:
+  - type: Sprite
+    layers:
+    - state: default
+    - state: idsecurityofficer
+  - type: PresetIdCard
+    job: K9
+
+- type: entity
+  parent: K9IDCard
+  id: SeniorK9IDCard
+  name: senior K9 ID card
