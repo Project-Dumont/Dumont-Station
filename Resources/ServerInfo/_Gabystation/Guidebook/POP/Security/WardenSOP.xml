@@ -2,7 +2,7 @@
 
   # Carcereiro
 
-  ## Código Verde
+[head=2][color=green]Nenhuma Ameaça (Código Verde)[/color][/head]
 
   [bold]1.[/bold] O Carcereiro não pode sair do seu posto sem bom motivo se houver Oficiais de Segurança ativos;
 
@@ -24,13 +24,13 @@
 
   [bold]10.[/bold] O Carcereiro é permitido usar suas luvas de Krav-Maga.
 
-  ## Código Azul
+[head=2][color=cyan]Investigação (Código Azul) [/color][/head]
 
-  [bold]1.[/bold] As diretrizes 1, 2, 3, 4, 5, 6, 8, 9 e 10 são mantidas do [color=green]Código Verde[/color];
+  [bold]1.[/bold] As diretrizes 1, 2, 3, 4, 5, 6, 8, 9 e 10 são mantidas do [color=green]procedimento normal[/color];
 
-  ## Código Âmbar
+[head=2][color=red]Ameaça Hostil (Código Laranja, Vermelho, Violeta, Etc.)[/color][/head]
 
-  [bold]1.[/bold] As diretrizes 1, 2, 4, 5, 6, 8, 9 e 10 são mantidas do [color=green]Código Verde[/color];
+  [bold]1.[/bold] As diretrizes 1, 2, 4, 5, 6, 8, 9 e 10 são mantidas do [color=green]procedimento normal[/color];
 
   [bold]2.[/bold] O Carcereiro pode posicionar flashes portáteis dentro do Departamento de Segurança;
 
@@ -38,9 +38,9 @@
 
   [bold]4.[/bold] O Carcereiro pode distribuir armas e outros equipamentos do arsenal, porém apenas uma arma por oficial;
 
-  ## Código Vermelho
+[head=2][color=pink]Colapso departamental (Código Branco, Gamma, Etc.)[/color][/head]
 
-  [bold]1.[/bold] As diretrizes 2, 4, 6, 10, 11 e 12 são mantidas do [color=green]Código Verde[/color], As diretrizes 2 e 3 são mantidas do [color=orangered] Código Âmbar.[/color] 
+  [bold]1.[/bold] As diretrizes 2, 4, 6, 10, 11 e 12 são mantidas do [color=green]procedimento normal[/color], As diretrizes 2 e 3 são mantidas do [color=red]procedimento de ameaça hostil[/color].
 
   [bold]2.[/bold] O Carcereiro pode distribuir qualquer arma ou equipamento do Arsenal.
 

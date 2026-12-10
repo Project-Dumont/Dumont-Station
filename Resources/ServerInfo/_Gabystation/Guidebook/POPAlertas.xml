@@ -5,59 +5,66 @@ O comando deveria gerenciar o nível de alerta atual da estação, garantindo qu
 
 <ColorBox Color="#388c34">
   <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="10">
-    [bold][color=#ffffff]Código Verde[/color][/bold]
+    [bold][color=#ffffff]Verde[/color][/bold]
   </Box>
 </ColorBox>
-Indica condições boas e seguras de trabalho. Mandatos são necessários para execução de revistas. 
+Indica condições boas e seguras de trabalho. Mandatos são necessários para execução de revistas.
 
 <ColorBox Color="#1b67a5">
   <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="10">
-    [bold][color=#ffffff]Código Azul[/color][/bold]
+    [bold][color=#ffffff]Azul[/color][/bold]
   </Box>
 </ColorBox>
 Ativo caso haja recente suspeita ou pequena ameaça confirmada à segurança da tripulação presente a bordo. Seguranças podem executar revistas aleatórias sem a necessidade de mandatos.
-Estabelecido em casos de crimes de nível 2.
 
 <ColorBox Color="#ff5e00">
   <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="10">
-    [bold][color=#ffffff]Código Âmbar[/color][/bold]
+    [bold][color=#ffffff]Laranja[/color][/bold]
   </Box>
 </ColorBox>
-Ativo caso haja uma ameaça hostil e ativa a bordo. Seguranças podem executar revistas aleatórias sem a necessidade de mandatos. Porte de armas do arsenal é autorizada para o departamento de segurança combater a ameaça.
-Estabelecido em casos de crimes de nível 3.
+Há um ameaça hostil perigosa na estação. Segurança deve caçar a ameaça com força letal. Tripulantes devem se abrigar e se manter longe do conflito.
 
 <ColorBox Color="#ba292c">
   <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="10">
-    [bold][color=#ffffff]Código Vermelho[/color][/bold]
+    [bold][color=#ffffff]Vermelho[/color][/bold]
   </Box>
 </ColorBox>
-Ativo quando há uma ameaça capaz de matar grande parte da tripulação. Oficiais de segurança podem cooperar com os outros tripulantes para tentar combater a ameaça, porém restrições de equipamento e a lei espacial ainda aplicam.
-Estabelecido em casos de crimes de nível 4 e 5.
+Há uma ameaça corporativa na estação. Segurança deve estar armada a todo momento. Chefes de departamento deveriam manter vigilância sobre seus funcionários para garantir sua segurança.
 
-<ColorBox Color="#04c1c8">
+<ColorBox Color="#e5b5ff">
   <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="10">
-    [bold][color=#ffffff]Código Ciano[/color][/bold]
+    [bold][color=#000000]Rosa[/color][/bold]
   </Box>
 </ColorBox>
-Ativo caso os siliconos da estação se tornarem hostis. Porte de armas é autorizada para o departamento de segurança. Todos os tripulantes devem evitar siliconos e tratar eles como uma ameaça.
+Foi confirmado que um grupo de individuos estão indo contra os interesses da estação. Tripulantes devem se manter fora de lugares isolados, e reportar qualquer atividade suspeita. Nenhuma organização em grupo é permitida.
+
+<ColorBox Color="#ff4c88">
+  <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="10">
+    [bold][color=#ffffff]Violeta[/color][/bold]
+  </Box>
+</ColorBox>
+Uma ameaça biológica foi detectada na estação. Tripulantes devem se abrigar na Medbay. Médicos devem isolar membros da estação exibindo sintomas. Seguranças devem estar armados.
+
+<ColorBox Color="#ffffff">
+  <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="10">
+    [bold][color=#000000]Branco[/color][/bold]
+  </Box>
+</ColorBox>
+O colapso da coesão departamental foi declarado. Tripulantes devem pedir por evacuação emergencial imediata. Você está sozinho.
 
 <ColorBox Color="#c8a404">
   <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="10">
-    [bold][color=#ffffff]Código Amarelo[/color][/bold]
+    [bold][color=#ffffff]Amarelo[/color][/bold]
   </Box>
 </ColorBox>
 Ativo quando há quedas de energia, dano ao casco da estação ou falha catastrófica de um gerador de energia. Engenheiros são aconselhados a vestir trajes pressurizados e trabalharem rápido. Revistas e Porte de armas funcionam como no Código Verde.
 
-<ColorBox Color="#cc74fc">
-  <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="10">
-    [bold][color=#ffffff]Código Violeta[/color][/bold]
-  </Box>
-</ColorBox>
-Ativo quando á um patógeno ou organismo alienígena agressivo na estação. Médicos devem produzir vacinas e utilizar trajes de proteção biológica. Revistas precisam de mandatos. Porte de armas é permitido para seguranças.
+## Alertas especiais
+Declarados pela Central de Comando devido a eventos na estação ou a solicitação do Comando.
 
 <ColorBox Color="#8b0000">
   <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="10">
-    [bold][color=#ffffff]Código Delta[/color][/bold]
+    [bold][color=#ffffff]Omega[/color][/bold]
   </Box>
 </ColorBox>
 A estação corre risco de ser completamente obliterada. Todos os tripulantes devem colaborar a neutralizar a ameaça. Porte de armas é permitido a todos.
@@ -71,14 +78,14 @@ A Central de Comando, com solicitação do Comando, decretou Lei Marcial na esta
 
 <ColorBox Color="#db7093">
   <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="10">
-    [bold][color=#ffffff]Código Gamma[/color][/bold]
+    [bold][color=#ffffff]Gamma[/color][/bold]
   </Box>
 </ColorBox>
 A Central de Comando decretou estado de calamidade total na estação, e autorizou a tripulação a fazer o que for necessário para sobreviver. Porte de armas é permitido para todos. Lei espacial é secundária a sobrevivência imediata.
 
 <ColorBox Color="#fffff0">
   <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="10">
-    [bold][color=#00000f]Código Omicron[/color][/bold]
+    [bold][color=#00000f]Omicron[/color][/bold]
   </Box>
 </ColorBox>
 A Central de Comando tomou controle total da estação. Aguardem ordens futuras dos oficiais da Central de Comando, os tripulantes devem ficar em seus departamentos enquanto aguardam as ordems da Central de Comando.
@@ -95,14 +102,14 @@ A IA da estação ativou o protocolo doomsday. Os organismos orgânicos tem minu
 
 <ColorBox Color="#5f9ea0">
   <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="10">
-    [bold][color=#00000f]Código Octarina[/color][/bold]
+    [bold][color=#00000f]Octarina[/color][/bold]
   </Box>
 </ColorBox>
 Um evento noosférico cataclísmico ameaça envolver o espaço real. A tripulação da estação deve conter o evento se possível, ou evacuar.
 
 <ColorBox Color="#9400d3">
   <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="10">
-    [bold][color=#ffffff]Código Épsilon[/color][/bold]
+    [bold][color=#ffffff]Épsilon[/color][/bold]
   </Box>
 </ColorBox>
 Toda tripulação foi demitida. Dirijam-se pacificamente para a doca de evacuação para serem levados de volta para o Comando Central.
