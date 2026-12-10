@@ -510,7 +510,7 @@
     - Dog
     understands:
     - Dog
-    - GalacticCommon
+    - TauCetiBasic
     - Canilunzt
   - type: Vocal
     sounds:
@@ -645,7 +645,7 @@
     - Dog
     understands:
     - Dog
-    - GalacticCommon
+    - TauCetiBasic
     - Canilunzt
   - type: Vocal
     sounds:

@@ -14,7 +14,7 @@
     speaks:
     - Dog
     understands:
-    - GalacticCommon
+    - TauCetiBasic
     - Dog
     - Canilunzt
   - type: LanguageGrantImmune
