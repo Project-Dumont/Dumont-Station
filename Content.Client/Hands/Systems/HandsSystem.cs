@@ -108,7 +108,6 @@ namespace Content.Client.Hands.Systems
                 AddHand(ent.AsNullable(), handId, state.Hands[handId]);
             }
             ent.Comp.SortedHands = new (state.SortedHands);
-            ent.Comp.CanPickupItems = state.CanPickupItems;
 
             SetActiveHand(ent.AsNullable(), state.ActiveHandId);
 

@@ -67,7 +67,6 @@ namespace Content.IntegrationTests.Tests.Interaction.Click
   id: PickupDisabledHandsUser
   components:
   - type: Hands
-    canPickupItems: false
   - type: ComplexInteraction
 ";
 
