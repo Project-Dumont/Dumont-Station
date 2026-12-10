@@ -168,8 +168,8 @@
       - !type:ForceSneeze # _Starlight - anti-sniffer countermeasure, see Content.Shared/_Starlight/EntityEffects/Effects/Scent/ForceSneeze.cs
         conditions:
         - !type:Breathing
-        - !type:InternalsCondition
-          inverted: true
+        - !type:Internals
+          usingInternals: false
       # Starlight End
 
 - type: reagent
