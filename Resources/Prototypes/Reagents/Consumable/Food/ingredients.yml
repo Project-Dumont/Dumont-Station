@@ -149,7 +149,7 @@
       # Starlight Begin
       - !type:ForceSneeze
         conditions:
-        - !type:ReagentCondition
+        - !type:ReagentThreshold
           reagent: Blackpepper
           min: 2
       # Starlight End
@@ -167,7 +167,7 @@
       # Starlight Begin
       - !type:ForceSneeze # _Starlight - anti-sniffer countermeasure, see Content.Shared/_Starlight/EntityEffects/Effects/Scent/ForceSneeze.cs
         conditions:
-        - !type:BreathingCondition
+        - !type:Breathing
         - !type:InternalsCondition
           inverted: true
       # Starlight End
@@ -284,7 +284,7 @@
         # Starlight Begin
         - !type:ForceSneeze
           conditions:
-            - !type:ReagentCondition
+            - !type:ReagentThreshold
               reagent: CapsaicinOil
               min: 5
         # Starlight End

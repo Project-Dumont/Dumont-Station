@@ -10,7 +10,7 @@
   - type: Transform
     gridTraversal: false
   - type: Visibility
-    layer: 64 # VisibilityFlags.Scent
+    layer: 256 # VisibilityFlags.Scent (1 << 8)
   - type: Sprite
     drawdepth: Effects
     layers:

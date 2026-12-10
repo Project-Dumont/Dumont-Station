@@ -223,8 +223,8 @@ public sealed class StationSpawningSystem : SharedStationSpawningSystem
             // Make sure custom names get handled, what is gameticker control flow whoopy.
             if (loadout != null)
             {
-                // Starlight - jobEntity mobs skipped the humanoid name/loadout-reaction pipeline entirely
-                EquipRoleName(jobEntity, loadout, roleProto!);
+                // Job entities skip the humanoid equipment/name pipeline.
+                EquipRoleLoadout(jobEntity, loadout, roleProto!);
                 RaiseLocalEvent(jobEntity, new RoleLoadoutAppliedEvent(loadout));
             }
 

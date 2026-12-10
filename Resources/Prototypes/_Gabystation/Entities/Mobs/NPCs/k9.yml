@@ -48,6 +48,7 @@
           32:
             sprite: _Starlight/Mobs/Pets/k9_displacement.rsi
             state: id
+  - type: Hands
   - type: Stripping
   - type: RotationVisuals
     defaultRotation: 90

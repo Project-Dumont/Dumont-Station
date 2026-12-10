@@ -631,7 +631,7 @@
       # Starlight Begin
       - !type:ForceSneeze
         conditions:
-        - !type:ReagentCondition
+        - !type:ReagentThreshold
           reagent: TearGas
           min: 4
       # Starlight End

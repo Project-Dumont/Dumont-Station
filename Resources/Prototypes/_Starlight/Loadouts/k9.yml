@@ -39,8 +39,7 @@
 - type: loadoutGroup
   id: K9OuterClothing
   name: loadout-group-k9-outerclothing
-  minLimit: 0
-  defaultSelected: 1
+  minLimit: 1
   loadouts:
   - K9ArmorVest
   - K9ArmorVestSlim
@@ -65,8 +64,7 @@
 - type: loadoutGroup
   id: K9Eyes
   name: loadout-group-k9-eyes
-  minLimit: 0
-  defaultSelected: 1
+  minLimit: 1
   loadouts:
   - K9SecHud
   - K9SecHudEyepatch

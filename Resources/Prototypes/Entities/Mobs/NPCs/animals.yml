@@ -3540,10 +3540,6 @@
       0: Alive
       100: Critical
       200: Dead
-    stateAlertDict:
-      Alive: CorgiHealth
-      Critical: CorgiCrit
-      Dead: CorgiDead
   - type: Blindable # why is this not base?
   - type: Emoting
   - type: Scent

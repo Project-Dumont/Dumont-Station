@@ -281,6 +281,9 @@
       map: [ "enum.PdaVisualLayers.IdLight" ]
       shader: unshaded
       visible: false
+    - sprite: Objects/Devices/pda.rsi
+      state: "insert_overlay"
+      map: [ "enum.PdaVisualLayers.Pen" ]
   - type: Icon
     sprite: _Starlight/Objects/Devices/dog_collars.rsi
     state: !type:CreateVariants
@@ -354,6 +357,9 @@
       map: [ "enum.PdaVisualLayers.IdLight" ]
       shader: unshaded
       visible: false
+    - sprite: Objects/Devices/pda.rsi
+      state: "insert_overlay"
+      map: [ "enum.PdaVisualLayers.Pen" ]
   - type: Icon
     sprite: _Starlight/Objects/Devices/dog_collars.rsi
     state: !type:CreateVariants
@@ -384,6 +390,9 @@
       map: [ "enum.PdaVisualLayers.IdLight" ]
       shader: unshaded
       visible: false
+    - sprite: Objects/Devices/pda.rsi
+      state: "insert_overlay"
+      map: [ "enum.PdaVisualLayers.Pen" ]
   - type: Icon
     sprite: _Starlight/Objects/Devices/dog_collars.rsi
     state: pda-cluwne
@@ -415,6 +424,9 @@
       map: [ "enum.PdaVisualLayers.IdLight" ]
       shader: unshaded
       visible: false
+    - sprite: Objects/Devices/pda.rsi
+      state: "insert_overlay"
+      map: [ "enum.PdaVisualLayers.Pen" ]
   - type: Icon
     sprite: _Starlight/Objects/Devices/dog_collars.rsi
     state: pda
@@ -445,6 +457,9 @@
       map: [ "enum.PdaVisualLayers.IdLight" ]
       shader: unshaded
       visible: false
+    - sprite: Objects/Devices/pda.rsi
+      state: "insert_overlay"
+      map: [ "enum.PdaVisualLayers.Pen" ]
   - type: Icon
     sprite: _Starlight/Objects/Devices/dog_collars.rsi
     state: pda-security
@@ -477,6 +492,9 @@
       map: [ "enum.PdaVisualLayers.IdLight" ]
       shader: unshaded
       visible: false
+    - sprite: Objects/Devices/pda.rsi
+      state: "insert_overlay"
+      map: [ "enum.PdaVisualLayers.Pen" ]
   - type: Icon
     sprite: _Starlight/Objects/Devices/dog_collars.rsi
     state: pda-seniorofficer
