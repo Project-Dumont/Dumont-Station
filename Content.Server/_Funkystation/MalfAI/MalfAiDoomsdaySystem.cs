@@ -85,6 +85,7 @@ public sealed partial class MalfAiDoomsdaySystem : EntitySystem // Dumont
                 var songDurationWithBuffer = TimeSpan.FromSeconds(comp.SongDuration.Value + DoomsdaySongBuffer);
                 if (comp.RemainingTime <= songDurationWithBuffer)
                 {
+                    StopDoomsdayMusic(comp.Station); // Dumont
                     _sound.DispatchStationEventMusic(comp.Station, comp.SelectedDoomsdaySong, StationEventMusicType.Doomsday);
                     comp.MusicStarted = true;
                 }

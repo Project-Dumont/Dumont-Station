@@ -3,6 +3,7 @@ using Content.Server._Dumont.Saae;
 using Content.Server._Funkystation.MalfAI.Components;
 using Content.Shared._Funkystation.CCVar;
 using Content.Shared._Funkystation.MalfAI.Events;
+using Content.Shared.Audio;
 using Content.Shared.Silicons.StationAi;
 using Robust.Shared.Audio;
 using Robust.Shared.Timing;
@@ -14,10 +15,17 @@ public sealed partial class MalfAiDoomsdaySystem
     [Dependency] private IGameTiming _timing = default!;
     [Dependency] private SaaeAnnouncerSystem _saae = default!;
 
-    private static readonly SoundSpecifier SaaeHackedFirst = new SoundPathSpecifier("/Audio/_Dumont/Announcements/hacked_saae_1.ogg");
-    private static readonly SoundSpecifier SaaeHackedSecond = new SoundPathSpecifier("/Audio/_Dumont/Announcements/hacked_saae_2.ogg");
+    private static readonly SoundSpecifier SaaeHackedFirst = new SoundPathSpecifier("/Audio/_Dumont/Announcements/hacked_saae_1.ogg", AudioParams.Default.WithVolume(-4f));
+    private static readonly SoundSpecifier SaaeHackedSecond = new SoundPathSpecifier("/Audio/_Dumont/Announcements/hacked_saae_2.ogg", AudioParams.Default.WithVolume(-4f));
+    private static readonly SoundSpecifier SaaeTakeoverMusic = new SoundPathSpecifier("/Audio/_Dumont/MalfAI/parabellum.ogg");
     private static readonly LocId SaaeSender = "saae-announcement-sender";
     private static readonly TimeSpan SaaeHoldPadding = TimeSpan.FromSeconds(5);
+    private static readonly TimeSpan SaaeHackedSecondTime = TimeSpan.FromSeconds(86);
+
+    /// <summary>
+    /// How long before the second hacked announcement ends the takeover music starts.
+    /// </summary>
+    private static readonly TimeSpan SaaeMusicLead = TimeSpan.FromSeconds(45);
 
     private readonly record struct SaaeStep(TimeSpan Time, LocId Message, SoundSpecifier? Sound = null, bool StartCountdown = false);
 
@@ -25,7 +33,7 @@ public sealed partial class MalfAiDoomsdaySystem
     [
         new(TimeSpan.Zero, "saae-doomsday-firewall", SaaeHackedFirst),
         new(TimeSpan.FromSeconds(26), "saae-doomsday-compromised"),
-        new(TimeSpan.FromSeconds(86), "saae-doomsday-reactivated", SaaeHackedSecond),
+        new(SaaeHackedSecondTime, "saae-doomsday-reactivated", SaaeHackedSecond),
         new(TimeSpan.FromSeconds(116), "saae-doomsday-intruders"),
         new(TimeSpan.FromSeconds(143), "saae-doomsday-requested"),
         new(TimeSpan.FromSeconds(155), "saae-doomsday-accepted"),
@@ -44,6 +52,8 @@ public sealed partial class MalfAiDoomsdaySystem
         intro.StartTime = _timing.CurTime;
         intro.NextStep = 0;
         intro.Audio = null;
+        intro.MusicTime = SaaeHackedSecondTime + _audio.GetAudioLength(_audio.ResolveSound(SaaeHackedSecond)) - SaaeMusicLead;
+        intro.MusicStarted = false;
     }
 
     private void UpdateSaaeIntro()
@@ -60,6 +70,12 @@ public sealed partial class MalfAiDoomsdaySystem
             }
 
             var elapsed = now - intro.StartTime;
+            if (!intro.MusicStarted && elapsed >= intro.MusicTime)
+            {
+                intro.MusicStarted = true;
+                _sound.DispatchStationEventMusic(intro.Station, SaaeTakeoverMusic, StationEventMusicType.Doomsday);
+            }
+
             while (intro.NextStep < SaaeSteps.Length && elapsed >= SaaeSteps[intro.NextStep].Time)
             {
                 RunSaaeStep(uid, intro, SaaeSteps[intro.NextStep]);
@@ -127,6 +143,8 @@ public sealed partial class MalfAiDoomsdaySystem
 
         intro.NextStep = SaaeSteps.Length;
         _saae.Stop(intro.Audio);
+        if (intro.MusicStarted)
+            StopDoomsdayMusic(intro.Station);
         RemCompDeferred<SaaeDoomsdayIntroComponent>(ai);
     }
 }

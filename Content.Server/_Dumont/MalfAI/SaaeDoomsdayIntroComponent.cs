@@ -40,4 +40,13 @@ public sealed partial class SaaeDoomsdayIntroComponent : Component
     /// </summary>
     [DataField]
     public EntityUid? Audio;
+
+    /// <summary>
+    /// When the takeover music starts, timed from <see cref="StartTime"/>.
+    /// </summary>
+    [DataField]
+    public TimeSpan MusicTime;
+
+    [DataField]
+    public bool MusicStarted;
 }
