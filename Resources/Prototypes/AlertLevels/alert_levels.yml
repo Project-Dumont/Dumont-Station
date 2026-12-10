@@ -98,13 +98,19 @@
   levels:
     green:
       announcement: alert-level-green-announcement
-      sound: /Audio/_Gabystation/Misc/alerta_verde_saae.ogg
+      sound: # Dumont
+        path: /Audio/_Dumont/Announcements/Alerts/green_saae.ogg
+        params:
+          volume: -4
       color: Green
       emergencyLightColor: LawnGreen
       shuttleTime: 600
     blue:
       announcement: alert-level-blue-announcement
-      sound: /Audio/_Gabystation/Misc/azul_saae.ogg
+      sound: # Dumont
+        path: /Audio/_Dumont/Announcements/Alerts/blue_saae.ogg
+        params:
+          volume: -4
       color: DodgerBlue
       forceEnableEmergencyLights: true
       emergencyLightColor: DodgerBlue
@@ -118,7 +124,10 @@
     #   shuttleTime: 600
     yellow:
       announcement: alert-level-yellow-announcement
-      sound: /Audio/_Gabystation/Misc/amarelo_saae.ogg
+      sound: # Dumont
+        path: /Audio/_Dumont/Announcements/Alerts/yellow_alert_saae.ogg
+        params:
+          volume: -4
       color: Yellow
       emergencyLightColor: Goldenrod
       forceEnableEmergencyLights: true
@@ -132,45 +141,61 @@
     #   shuttleTime: 600
     red:
       announcement: alert-level-red-announcement
-      sound: /Audio/_Gabystation/Misc/vermelho_saae.ogg
+      sound: # Dumont
+        path: /Audio/_Dumont/Announcements/Alerts/red_alert_saae.ogg
+        params:
+          volume: -4
       color: Red
       emergencyLightColor: Red
       forceEnableEmergencyLights: true
       shuttleTime: 600 #No reduction in time as we don't have swiping for red alert like in /tg/. Shuttle times are intended to create friction, so having a way to brainlessly bypass that would be dumb.
     pink:
       announcement: alert-level-pink-announcement
-      sound: /Audio/_Gabystation/Misc/vermelho_saae.ogg
+      sound: # Dumont
+        path: /Audio/_Dumont/Announcements/Alerts/pink_alert_saae.ogg
+        params:
+          volume: -4
       color: Pink
       emergencyLightColor: Pink
       forceEnableEmergencyLights: true
       shuttleTime: 600 #No reduction in time as we don't have swiping for red alert like in /tg/. Shuttle times are intended to create friction, so having a way to brainlessly bypass that would be dumb
     orange:
       announcement: alert-level-orange-announcement
-      sound: /Audio/_Gabystation/Misc/vermelho_saae.ogg
+      sound: # Dumont
+        path: /Audio/_Dumont/Announcements/Alerts/orange_alert_saae.ogg
+        params:
+          volume: -4
       color: Orange
       emergencyLightColor: Orange
       forceEnableEmergencyLights: true
       shuttleTime: 600 #No reduction in time as we don't have swiping for red alert like in /tg/. Shuttle times are intended to create friction, so having a way to brainlessly bypass that would be dumb
     white:
       announcement: alert-level-white-announcement
-      sound: /Audio/_Gabystation/Misc/vermelho_saae.ogg
+      sound: # Dumont
+        path: /Audio/_Dumont/Announcements/Alerts/white_alert_saae.ogg
+        params:
+          volume: -4
       color: White
       emergencyLightColor: White
       forceEnableEmergencyLights: true
       requiredDeadHeads: 3
       shuttleTime: 600 #No reduction in time as we don't have swiping for red alert like in /tg/. Shuttle times are intended to create friction, so having a way to brainlessly bypass that would be dumb
     omega:
-      announcement: alert-level-omega-announcement
+      announcement: saae-alert-omega-announcement # Dumont
       selectable: false
-      sound:
-        path: /Audio/_Gabystation/Misc/delta_saae.ogg
+      sound: # Dumont
+        path: /Audio/_Dumont/Announcements/Alerts/omega_alert_saae.ogg
         params:
-          volume: -3
+          volume: -4
       disableSelection: true
       color: DarkRed
       emergencyLightColor: Orange
       forceEnableEmergencyLights: true
       shuttleTime: 1200
+      emergencyAccessDelay: 35 # Dumont
+      escapePodsDelay: 107 # Dumont
+      stopSoundOnChange: true # Dumont
+      playSoundOnce: true # Dumont
     epsilon:
       announcement: alert-level-epsilon-announcement
       selectable: false
@@ -186,10 +211,10 @@
     gamma:
       announcement: alert-level-gamma-announcement
       selectable: false
-      sound:
-        path: /Audio/_Gabystation/Misc/gamma_saae.ogg
+      sound: # Dumont
+        path: /Audio/_Dumont/Announcements/Alerts/gamma_saae.ogg
         params:
-          volume: -2
+          volume: -4
       disableSelection: true
       color: PaleVioletRed
       emergencyLightColor: PaleVioletRed
@@ -197,8 +222,10 @@
     omicron: # Goobstation
       announcement: alert-level-omicron-announcement
       selectable: false
-      sound:
-        path: /Audio/_Gabystation/Misc/omicron_saae.ogg
+      sound: # Dumont
+        path: /Audio/_Dumont/Announcements/Alerts/omicron_saae.ogg
+        params:
+          volume: -4
       disableSelection: true
       color: Ivory
       emergencyLightColor: Ivory
@@ -214,12 +241,12 @@
     #   forceEnableEmergencyLights: true
     #   shuttleTime: 600
     martial: # Gabystation - Lei marcial
-      #announcement: alert-level-martial-announcement
+      announcement: alert-level-martial-announcement # Por que isso tava desativado?
       selectable: false
-      sound:
-        path: /Audio/_Gabystation/Announcements/Alerts/lei_marcial_saae.ogg
+      sound: # Dumont
+        path: /Audio/_Dumont/Announcements/Alerts/martial_law_saae.ogg
         params:
-          volume: 7      # positive raises loudness; verify it does not clip
+          volume: -4
       disableSelection: true
       color: Crimson
       emergencyLightColor: Crimson
@@ -245,8 +272,10 @@
       announcement: alert-level-honk-announcement
       selectable: false
       emagSelectable: true
-      sound:
-        path: /Audio/Items/bikehorn.ogg
+      sound: # Dumont
+        path: /Audio/_Dumont/Announcements/Alerts/honk_alert_intercom.ogg
+        params:
+          volume: -4
       color: Magenta
       emergencyLightColor: Magenta
       forceEnableEmergencyLights: true

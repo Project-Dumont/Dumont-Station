@@ -55,6 +55,11 @@ alert-level-omega = Omega
 alert-level-omega-announcement = There is a threat of mass destruction on the station.
 alert-level-omega-instructions = All available personnel must either stop the threat or evacuate.
 
+## GabyStation - Martial Law
+alert-level-martial = Martial Law
+alert-level-martial-announcement = Central Command has declared martial law for the entire station, and the chain of command has been updated. Failure to follow the instructions of security or martial law will result in immediate capital punishment.
+alert-level-martial-instructions = Follow security's orders and stay in your department.
+
 alert-level-epsilon = Epsilon
 alert-level-epsilon-announcement = Central Command has ordered the voiding of all contracts.
 alert-level-epsilon-instructions = All former employees are to shelter in place and await severance measures.
