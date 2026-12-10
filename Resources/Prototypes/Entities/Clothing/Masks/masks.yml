@@ -441,9 +441,6 @@
       Plastic: 25
   - type: StaticPrice
     price: 30 # increases in price after decomposed into raw materials
-  - type: Tag
-    tags:
-    - PetWearable
 
 - type: entity
   parent: ClothingMaskBase
