@@ -72,4 +72,4 @@ borg-type-service-transponder = service cyborg
 
 
 # Borg Notification UI
-borg-notification-window-title = Notificações
+borg-notification-window-title = Notifications
