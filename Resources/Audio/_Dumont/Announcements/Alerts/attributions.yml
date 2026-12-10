@@ -12,12 +12,12 @@
   copyright: "Made by Struater"
   source: "https://github.com/Project-Dumont/Dumont-Station"
 
-- files: ["violet_saae.ogg"]
+- files: ["violet_alert_saae.ogg"]
   license: "CC-BY-SA-3.0"
   copyright: "Made by Struater"
   source: "https://github.com/Project-Dumont/Dumont-Station"
 
-- files: ["yellow_saae.ogg"]
+- files: ["yellow_alert_saae.ogg"]
   license: "CC-BY-SA-3.0"
   copyright: "Made by Struater"
   source: "https://github.com/Project-Dumont/Dumont-Station"
@@ -27,7 +27,7 @@
   copyright: "Made by Struater"
   source: "https://github.com/Project-Dumont/Dumont-Station"
 
-- files: ["red_saae.ogg"]
+- files: ["red_alert_saae.ogg"]
   license: "CC-BY-SA-3.0"
   copyright: "Made by Struater"
   source: "https://github.com/Project-Dumont/Dumont-Station"
@@ -37,7 +37,7 @@
   copyright: "Made by Struater"
   source: "https://github.com/Project-Dumont/Dumont-Station"
 
-- files: ["delta_saae.ogg"]
+- files: ["omega_alert_saae.ogg"]
   license: "CC-BY-SA-3.0"
   copyright: "Made by Struater"
   source: "https://github.com/Project-Dumont/Dumont-Station"
@@ -63,6 +63,21 @@
   source: "https://github.com/Project-Dumont/Dumont-Station"
 
 - files: ["honk_alert_intercom.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Made by Struater"
+  source: "https://github.com/Project-Dumont/Dumont-Station"
+
+- files: ["pink_alert_saae.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Made by Struater"
+  source: "https://github.com/Project-Dumont/Dumont-Station"
+
+- files: ["orange_alert_saae.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Made by Struater"
+  source: "https://github.com/Project-Dumont/Dumont-Station"
+
+- files: ["white_alert_saae.ogg"]
   license: "CC-BY-SA-3.0"
   copyright: "Made by Struater"
   source: "https://github.com/Project-Dumont/Dumont-Station"

@@ -118,7 +118,7 @@
     #   shuttleTime: 600
     yellow:
       announcement: alert-level-yellow-announcement
-      sound: /Audio/_Dumont/Announcements/Alerts/yellow_saae.ogg # Dumont
+      sound: /Audio/_Dumont/Announcements/Alerts/yellow_alert_saae.ogg # Dumont
       color: Yellow
       emergencyLightColor: Goldenrod
       forceEnableEmergencyLights: true
@@ -132,28 +132,28 @@
     #   shuttleTime: 600
     red:
       announcement: alert-level-red-announcement
-      sound: /Audio/_Dumont/Announcements/Alerts/red_saae.ogg # Dumont
+      sound: /Audio/_Dumont/Announcements/Alerts/red_alert_saae.ogg # Dumont
       color: Red
       emergencyLightColor: Red
       forceEnableEmergencyLights: true
       shuttleTime: 600 #No reduction in time as we don't have swiping for red alert like in /tg/. Shuttle times are intended to create friction, so having a way to brainlessly bypass that would be dumb.
     pink:
       announcement: alert-level-pink-announcement
-      sound: /Audio/_Dumont/Announcements/Alerts/red_saae.ogg # Dumont
+      sound: /Audio/_Dumont/Announcements/Alerts/pink_alert_saae.ogg # Dumont
       color: Pink
       emergencyLightColor: Pink
       forceEnableEmergencyLights: true
       shuttleTime: 600 #No reduction in time as we don't have swiping for red alert like in /tg/. Shuttle times are intended to create friction, so having a way to brainlessly bypass that would be dumb
     orange:
       announcement: alert-level-orange-announcement
-      sound: /Audio/_Dumont/Announcements/Alerts/red_saae.ogg # Dumont
+      sound: /Audio/_Dumont/Announcements/Alerts/orange_alert_saae.ogg # Dumont
       color: Orange
       emergencyLightColor: Orange
       forceEnableEmergencyLights: true
       shuttleTime: 600 #No reduction in time as we don't have swiping for red alert like in /tg/. Shuttle times are intended to create friction, so having a way to brainlessly bypass that would be dumb
     white:
       announcement: alert-level-white-announcement
-      sound: /Audio/_Dumont/Announcements/Alerts/red_saae.ogg # Dumont
+      sound: /Audio/_Dumont/Announcements/Alerts/white_alert_saae.ogg # Dumont
       color: White
       emergencyLightColor: White
       forceEnableEmergencyLights: true
@@ -162,7 +162,7 @@
     omega:
       announcement: alert-level-omega-announcement
       selectable: false
-      sound: /Audio/_Dumont/Announcements/Alerts/delta_saae.ogg # Dumont
+      sound: /Audio/_Dumont/Announcements/Alerts/omega_alert_saae.ogg # Dumont
       disableSelection: true
       color: DarkRed
       emergencyLightColor: Orange
