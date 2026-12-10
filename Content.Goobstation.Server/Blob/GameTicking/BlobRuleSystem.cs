@@ -115,7 +115,7 @@ public sealed partial class BlobRuleSystem : GameRuleSystem<BlobRuleComponent> /
     }
 
     private const string StationAlertCritical = "omega";
-    private const string StationAlertDetected = "red";
+    private const string StationAlertDetected = "orange"; // Dumont - was red
 
     private void CheckChangeStage(
         Entity<StationBlobConfigComponent?> stationUid,
