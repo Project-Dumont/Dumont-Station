@@ -44,14 +44,21 @@ public sealed partial class AlertLevelSystem : EntitySystem // Dumont
     [Dependency] private readonly StationSystem _stationSystem = default!;
     [Dependency] private SaaeAnnouncerSystem _saae = default!; // Dumont
 
+
     // Until stations are a prototype, this is how it's going to have to be.
     public const string DefaultAlertLevelSet = "stationAlerts";
+
+
+
 
     public override void Initialize()
     {
         SubscribeLocalEvent<StationInitializedEvent>(OnStationInitialize);
         SubscribeLocalEvent<PrototypesReloadedEventArgs>(OnPrototypeReload);
+
     }
+
+
 
     public override void Update(float time)
     {
@@ -247,7 +254,11 @@ public sealed partial class AlertLevelSystem : EntitySystem // Dumont
 
         component.Locked = locked;
     }
+
+
 }
+
+
 
 public sealed class AlertLevelDelayFinishedEvent : EntityEventArgs
 {}

@@ -577,6 +577,9 @@
     sprite: Structures/Machines/protolathe_hypercon.rsi
   - type: Machine
     board: ProtolatheHyperConvectionMachineCircuitboard
+  - type: OverheatMachine #Dumont - Start
+    temperatureShutdown: null
+    heatDamageTemperature: null # Dumont - End
 
 - type: entity
   id: CircuitImprinter

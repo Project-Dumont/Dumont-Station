@@ -274,7 +274,7 @@
     soundGunshot:
       path: /Audio/Weapons/Guns/Gunshots/sniper.ogg
     resetOnHandSelected: false # Goobstation - quickscope pro
-    quality: 320 # # Dumont Change: Weapon Jamming - You don't shoot this much
+    quality: 3200 # # Dumont Change: Weapon Jamming - You don't shoot this much
     timeToUnjam: 0.6
   #- type: BallisticAmmoProvider - Goobstation - Magazine Sniper
   #  whitelist:

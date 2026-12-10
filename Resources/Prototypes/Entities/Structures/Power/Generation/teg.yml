@@ -121,6 +121,9 @@
       - Power
     - type: StealTarget
       stealGroup: Teg
+    - type: OverheatMachine #Dumont - Start
+      temperatureShutdown: null
+      heatDamageTemperature: null # Dumont - End
 
 - type: entity
   id: TegCirculator
@@ -135,13 +138,29 @@
 
     # visuals
     - type: Sprite
-      sprite: Structures/Power/Generation/teg.rsi
+      sprite: _Carpmosia/Structures/Power/Generation/teg.rsi # Dumont
       layers:
         - state: circ-0
           map: [ "enum.TegVisualLayers.CirculatorBase" ]
         - state: circ-0-light
           shader: unshaded
           map: [ "enum.TegVisualLayers.CirculatorLight" ]
+    # Dumont changes start
+    - type: AtmosPipeLayers
+      spriteLayersRsiPaths:
+        enum.TegVisualLayers.CirculatorBase:
+          Primary: _Carpmosia/Structures/Power/Generation/teg.rsi
+          Secondary: _Carpmosia/Structures/Power/Generation/teg_alt1.rsi
+          Tertiary: _Carpmosia/Structures/Power/Generation/teg_alt2.rsi
+          Quaternary: _Carpmosia/Structures/Power/Generation/teg_alt3.rsi
+          Quinary: _Carpmosia/Structures/Power/Generation/teg_alt4.rsi
+        enum.TegVisualLayers.CirculatorLight:
+          Primary: _Carpmosia/Structures/Power/Generation/teg.rsi
+          Secondary: _Carpmosia/Structures/Power/Generation/teg_alt1.rsi
+          Tertiary: _Carpmosia/Structures/Power/Generation/teg_alt2.rsi
+          Quaternary: _Carpmosia/Structures/Power/Generation/teg_alt3.rsi
+          Quinary: _Carpmosia/Structures/Power/Generation/teg_alt4.rsi
+    # Dumont end
 
     - type: GenericVisualizer
       visuals:
@@ -203,6 +222,9 @@
     - type: TegCirculator
     - type: StealTarget
       stealGroup: Teg
+    - type: OverheatMachine #Dumont - Start
+      temperatureShutdown: null
+      heatDamageTemperature: null # Dumont - End
 
 - # Spawned by the client-side circulator examine code to indicate the inlet/outlet direction.
   type: entity

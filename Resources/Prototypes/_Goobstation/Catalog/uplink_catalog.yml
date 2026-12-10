@@ -566,7 +566,7 @@
   id: UplinkClothingDreadnought
   name: uplink-hardsuit-cybersun-dreadnought-name
   description: uplink-hardsuit-cybersun-dreadnought-desc
-  icon: { sprite: _Goobstation/Clothing/OuterClothing/Hardsuits/dreadnought.rsi, state: icon }
+  icon: { sprite: _Dumont/Christmas/Clothing/OuterClothing/Hardsuits/dreadnought.rsi, state: icon } # Dumont // Revert post christmas
   productEntity: CrateSyndicateDreadnought
   cost:
     Telecrystal: 150
@@ -608,7 +608,7 @@
   id: UplinkHardsuitSyndieMedic
   name: uplink-hardsuit-syndiemedic-name
   description: uplink-hardsuit-syndiemedic-desc
-  icon: { sprite: /Textures/Clothing/OuterClothing/Hardsuits/syndiemedic.rsi, state: icon }
+  icon: { sprite: /Textures/_Dumont/Christmas/Clothing/OuterClothing/Hardsuits/syndiemedic.rsi, state: icon } # Dumont // Revert post christmas
   productEntity: ClothingBackpackDuffelSyndicateMedicHardsuitBundle
   cost:
     Telecrystal: 50 # novelty item for the larp
@@ -627,7 +627,7 @@
   id: UplinkHardsuitSyndieCommander
   name: uplink-hardsuit-syndiecommander-name
   description: uplink-hardsuit-syndiecommander-desc
-  icon: { sprite: /Textures/Clothing/OuterClothing/Hardsuits/syndiecommander.rsi, state: icon }
+  icon: { sprite: /Textures/_Dumont/Christmas/Clothing/OuterClothing/Hardsuits/syndiecommander.rsi, state: icon } # Dumont // Revert post christmas
   productEntity: ClothingOuterHardsuitSyndieCommander
   cost:
     Telecrystal: 100 # novelty item for the larp, doesnt come with bundle though because bulky fuck
@@ -646,7 +646,7 @@
   id: UplinkHardsuitCybersunStealth
   name: uplink-hardsuit-cybersun-stealth-name
   description: uplink-hardsuit-cybersun-stealth-desc
-  icon: { sprite: /Textures/_Goobstation/Clothing/OuterClothing/Hardsuits/cybersunstealth.rsi, state: icon }
+  icon: { sprite: /Textures/_Dumont/Christmas/Clothing/OuterClothing/Hardsuits/cybersunstealth.rsi, state: icon } # Dumont // Revert post christmas
   productEntity: ClothingBackpackDuffelSyndicateStealthHardsuitBundle
   cost:
     Telecrystal: 75
@@ -1141,37 +1141,37 @@
       tags:
       - NukeOpsUplink
 
-- type: listing
-  id: NukieUplinkAutosurgeonSandevistan
-  name: uplink-autosurgeon-sandevistan-name
-  description: uplink-autosurgeon-sandevistan-desc
-  icon: { sprite: _Goobstation/Objects/Misc/sandevistan.rsi, state: icon }
-  productEntity: AutosurgeonSandevistan
-  cost:
-    Telecrystal: 324
-  categories:
-  - UplinkImplants
-  conditions:
-  - !type:StoreWhitelistCondition
-    whitelist:
-      tags:
-      - LoneOpsUplink
+# - type: listing
+#  id: NukieUplinkAutosurgeonSandevistan
+#  name: uplink-autosurgeon-sandevistan-name
+#  description: uplink-autosurgeon-sandevistan-desc
+#  icon: { sprite: _Goobstation/Objects/Misc/sandevistan.rsi, state: icon }
+#  productEntity: AutosurgeonSandevistan
+#  cost:
+#    Telecrystal: 324
+#  categories:
+#  - UplinkImplants
+#  conditions:
+#  - !type:StoreWhitelistCondition                                                         // Item slop meta que dificilmente da pra balancear, disponivel apenas para traidores agora.
+#    whitelist:
+#      tags:
+#      - LoneOpsUplink
 
-- type: listing
-  id: NukieUplinkAutosurgeonStatvekaSandevistan
-  name: uplink-autosurgeon-statveka-sandevistan-name
-  description: uplink-autosurgeon-statveka-sandevistan-desc
-  icon: { sprite: _Goobstation/Objects/Misc/sandevistan.rsi, state: icon }
-  productEntity: AutosurgeonStatvekaSandevistan
-  cost:
-    Telecrystal: 124
-  categories:
-  - UplinkImplants
-  conditions:
-  - !type:StoreWhitelistCondition
-    whitelist:
-      tags:
-      - LoneOpsUplink
+# - type: listing
+#  id: NukieUplinkAutosurgeonStatvekaSandevistan
+#  name: uplink-autosurgeon-statveka-sandevistan-name
+#  description: uplink-autosurgeon-statveka-sandevistan-desc
+#  icon: { sprite: _Goobstation/Objects/Misc/sandevistan.rsi, state: icon }
+#  productEntity: AutosurgeonStatvekaSandevistan
+#  cost:
+#    Telecrystal: 124
+#  categories:
+#  - UplinkImplants
+#  conditions:
+#  - !type:StoreWhitelistCondition
+#    whitelist:
+#      tags:
+#      - LoneOpsUplink
 
 - type: listing
   id: UplinkClothingOuterDavidsJacketValid

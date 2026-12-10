@@ -140,11 +140,11 @@
   description: A hardsuit with photo-reactive plating for sneaky operations, the shielding doesn't work while you're moving though! Needs the helmet on to finish the stealth field.
   components:
   - type: Sprite
-    sprite: _Goobstation/Clothing/OuterClothing/Hardsuits/cybersunstealth.rsi
+    sprite: _Dumont/Christmas/Clothing/OuterClothing/Hardsuits/cybersunstealth.rsi # Dumont // Revert post christmas
   - type: Item
     size: Huge
   - type: Clothing
-    sprite: _Goobstation/Clothing/OuterClothing/Hardsuits/cybersunstealth.rsi
+    sprite: _Dumont/Christmas/Clothing/OuterClothing/Hardsuits/cybersunstealth.rsi # Dumont // Revert post christmas
   - type: PressureProtection
     highPressureMultiplier: 0.05
     lowPressureMultiplier: 1000
@@ -196,11 +196,11 @@
   description: The Syndicate places its glory on your shoulders, do not disappoint.
   components:
   - type: Sprite
-    sprite: _Goobstation/Clothing/OuterClothing/Hardsuits/dreadnought.rsi
+    sprite: _Dumont/Christmas/Clothing/OuterClothing/Hardsuits/dreadnought.rsi # Dumont // Revert post christmas
   - type: Item
     size: Ginormous
   - type: Clothing
-    sprite: _Goobstation/Clothing/OuterClothing/Hardsuits/dreadnought.rsi
+    sprite: _Dumont/Christmas/Clothing/OuterClothing/Hardsuits/dreadnought.rsi # Dumont // Revert post christmas
     equipSound: /Audio/Mecha/mechmove03.ogg
     unequipSound: /Audio/Mecha/mechmove03.ogg
     equipDelay: 15

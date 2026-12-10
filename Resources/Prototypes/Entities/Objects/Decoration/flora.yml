@@ -445,6 +445,13 @@
           Log:
             min: 2
             max: 8
+      # Start Delta V - Add Christmas kobold mob spawn. Plan to remove when we have our own tree variant
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          MobChristmasKobold:
+            min: 4
+            max: 8
+      # End Delta V - Spawn Christmas kobold.
 
 - type: entity
   parent: FloraTreeChristmas02
