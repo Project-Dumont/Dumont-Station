@@ -33,4 +33,10 @@ public sealed partial class AlertLevelTimerComponent : Component
     /// </summary>
     [DataField]
     public HashSet<EntityUid> Airlocks = new();
+
+    /// <summary>
+    /// Levels whose sound already played this round.
+    /// </summary>
+    [DataField]
+    public HashSet<string> PlayedSounds = new();
 }

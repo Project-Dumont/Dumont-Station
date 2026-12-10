@@ -23,6 +23,7 @@ public sealed partial class SaaeAnnouncerSystem : EntitySystem
     private readonly List<QueuedAnnouncement> _queue = new();
     private TimeSpan _busyUntil;
     private EntityUid? _current;
+    private string? _currentKey;
 
     /// <summary>
     /// Nothing is playing and nothing is waiting.
@@ -38,7 +39,7 @@ public sealed partial class SaaeAnnouncerSystem : EntitySystem
 
         var next = _queue[0];
         _queue.RemoveAt(0);
-        Start(next.Sound, next.Filter, next.Params);
+        Start(next.Sound, next.Filter, next.Params, next.Key);
         next.Started?.Invoke();
     }
 
@@ -48,6 +49,7 @@ public sealed partial class SaaeAnnouncerSystem : EntitySystem
         _queue.Clear();
         _busyUntil = TimeSpan.Zero;
         _current = null;
+        _currentKey = null;
     }
 
     /// <summary>
@@ -64,7 +66,7 @@ public sealed partial class SaaeAnnouncerSystem : EntitySystem
         var finalParams = audioParams ?? sound.Params;
         if (_queue.Count == 0 && _timing.CurTime >= _busyUntil)
         {
-            Start(resolved, filter, finalParams);
+            Start(resolved, filter, finalParams, key);
             started?.Invoke();
             return;
         }
@@ -82,6 +84,7 @@ public sealed partial class SaaeAnnouncerSystem : EntitySystem
     {
         _audio.Stop(_current);
         _current = null;
+        _currentKey = null;
         _busyUntil = _timing.CurTime + hold;
         return _audio.PlayGlobal(sound, filter, true);
     }
@@ -95,9 +98,24 @@ public sealed partial class SaaeAnnouncerSystem : EntitySystem
         _busyUntil = _timing.CurTime;
     }
 
-    private void Start(ResolvedSoundSpecifier sound, Filter filter, AudioParams audioParams)
+    /// <summary>
+    /// Cuts the announcement with this <paramref name="key"/> if it's playing and drops any queued one.
+    /// </summary>
+    public void Stop(string key)
+    {
+        _queue.RemoveAll(queued => queued.Key == key);
+        if (_currentKey != key || _timing.CurTime >= _busyUntil)
+            return;
+
+        _current = _audio.Stop(_current);
+        _currentKey = null;
+        _busyUntil = _timing.CurTime;
+    }
+
+    private void Start(ResolvedSoundSpecifier sound, Filter filter, AudioParams audioParams, string? key)
     {
         _current = _audio.PlayGlobal(sound, filter, true, audioParams)?.Entity;
+        _currentKey = key;
         _busyUntil = _timing.CurTime + _audio.GetAudioLength(sound) + Gap;
     }
 }

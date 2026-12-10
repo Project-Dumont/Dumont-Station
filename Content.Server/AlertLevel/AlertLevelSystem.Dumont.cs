@@ -40,6 +40,21 @@ public sealed partial class AlertLevelSystem
         timer.EscapePodsDone = true;
     }
 
+    private void StopLevelSound(AlertLevelComponent alert)
+    {
+        if (alert.AlertLevels is not { } levels ||
+            !levels.Levels.TryGetValue(alert.CurrentLevel, out var detail) ||
+            !detail.StopSoundOnChange)
+            return;
+
+        _saae.Stop("alert");
+    }
+
+    private bool CanPlayLevelSound(EntityUid station, string level, AlertLevelDetail detail)
+    {
+        return !detail.PlaySoundOnce || EnsureComp<AlertLevelTimerComponent>(station).PlayedSounds.Add(level);
+    }
+
     private void StartLevelTimer(EntityUid station, string level, bool waitForSound)
     {
         var timer = EnsureComp<AlertLevelTimerComponent>(station);

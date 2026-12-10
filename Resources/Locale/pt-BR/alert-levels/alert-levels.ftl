@@ -41,6 +41,11 @@ alert-level-omega = Omega
 alert-level-omega-announcement = Há uma ameaça de destruição em massa na estação.
 alert-level-omega-instructions = Todo o pessoal disponivel deve parar a ameaça ou evacuar, imediatamente.
 
+## GabyStation - Lei Marcial
+alert-level-martial = Lei Marcial
+alert-level-martial-announcement = A Central de Comando decretou Lei Marcial para toda estação, A cadeia de comando foi atualizada. A falha em seguir instruções da equipe de segurança ou da lei marcial resultará em pena capital imediata.
+alert-level-martial-instructions = Siga as ordens da equipe de segurança, mantenha-se em seu departamento.
+
 alert-level-epsilon = Epsilon
 alert-level-epsilon-announcement = Comando Central ordenou a anulação de todos os contratos.
 alert-level-epsilon-instructions = Todos os ex-empregados devem se manter parados e esperar medidas de demissão.

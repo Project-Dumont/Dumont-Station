@@ -27,15 +27,12 @@ public sealed partial class NukeSystem
     }
 
     /// <summary>
-    /// Returns true if the S.A.A.E. plays its own audio instead of the alert level sound.
+    /// Plays the S.A.A.E. disarm audio, call it after the alert level changes so it doesn't get cut.
     /// </summary>
-    private bool SaaeDisarmed(EntityUid uid)
+    private void SaaeDisarmed(EntityUid uid)
     {
-        if (!TryComp<NukeSaaeComponent>(uid, out var saae))
-            return false;
-
-        _saae.Play(saae.DisarmSound, GetSaaeFilter(uid), key: "alert");
-        return true;
+        if (TryComp<NukeSaaeComponent>(uid, out var saae))
+            _saae.Play(saae.DisarmSound, GetSaaeFilter(uid), key: "alert");
     }
 
     private Filter GetSaaeFilter(EntityUid uid)

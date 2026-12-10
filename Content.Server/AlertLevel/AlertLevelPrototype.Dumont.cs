@@ -16,6 +16,18 @@ public sealed partial class AlertLevelDetail
     [DataField]
     public TimeSpan? EscapePodsDelay;
 
+    /// <summary>
+    /// Cuts this level's sound when the station switches to another level.
+    /// </summary>
+    [DataField]
+    public bool StopSoundOnChange;
+
+    /// <summary>
+    /// Only plays this level's sound the first time the station goes to it.
+    /// </summary>
+    [DataField]
+    public bool PlaySoundOnce;
+
     [DataField]
     public LocId EscapePodsAnnouncement = "saae-escape-pods-unlocked";
 }

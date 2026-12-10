@@ -194,6 +194,8 @@
       shuttleTime: 1200
       emergencyAccessDelay: 35 # Dumont
       escapePodsDelay: 107 # Dumont
+      stopSoundOnChange: true # Dumont
+      playSoundOnce: true # Dumont
     epsilon:
       announcement: alert-level-epsilon-announcement
       selectable: false

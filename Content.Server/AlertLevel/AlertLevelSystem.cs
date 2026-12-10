@@ -202,6 +202,10 @@ public sealed partial class AlertLevelSystem : EntitySystem // Dumont
             component.ActiveDelay = true;
         }
 
+        // Dumont changes start
+        StopLevelSound(component);
+        playSound = playSound && CanPlayLevelSound(station, level, detail);
+        // Dumont end
         component.CurrentLevel = level;
         component.IsLevelLocked = locked;
         StartLevelTimer(station, level, playSound && detail.Sound != null); // Dumont

@@ -114,6 +114,7 @@
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+using Content.Server._Dumont.Nuke;
 using Content.Server.AlertLevel;
 using Content.Server.Audio;
 using Content.Server.Chat.Systems;
@@ -704,9 +705,12 @@ public sealed partial class NukeSystem : EntitySystem // Dumont
             return;
 
         var stationUid = _station.GetOwningStation(uid);
-        var alertSound = !SaaeDisarmed(uid); // Dumont
+        // Dumont changes start
         if (stationUid != null)
-            _alertLevel.SetLevel(stationUid.Value, component.AlertLevelOnDeactivate, alertSound, true, true); // Dumont
+            _alertLevel.SetLevel(stationUid.Value, component.AlertLevelOnDeactivate, !HasComp<NukeSaaeComponent>(uid), true, true);
+
+        SaaeDisarmed(uid);
+        // Dumont end
 
         // warn a crew
         var announcement = Loc.GetString("nuke-component-announcement-unarmed");
