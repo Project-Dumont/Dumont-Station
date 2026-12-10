@@ -11,3 +11,9 @@ saae-doomsday-minutes = Todos os seres vivos, da estação, serão eliminados em
 saae-doomsday-months = Todos os seres vivos, do setor, serão eliminados em 7 meses.
 saae-doomsday-years = Todos os seres vivos, da galáxia, serão eliminados em 7 anos.
 saae-doomsday-good-luck = Boa sorte.
+
+saae-alert-omega-announcement =
+    Há uma ameaça de destruição em massa na estação.
+    Todos devem auxiliar a segurança para parar a ameaça, ou então, evacuar.
+    A estação entrará em modo de emergência e as cápsulas de fuga serão liberadas em 1 minuto.
+saae-escape-pods-unlocked = As cápsulas de fuga foram liberadas.

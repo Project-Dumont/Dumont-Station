@@ -6,17 +6,11 @@ using Robust.Shared.Audio;
 namespace Content.Server._Dumont.Nuke;
 
 /// <summary>
-/// S.A.A.E. audio for a nuke: siren while it's armed, and its own announcements for rearming and disarming.
+/// S.A.A.E. announcements for rearming and disarming a nuke.
 /// </summary>
 [RegisterComponent, Access(typeof(NukeSystem))]
 public sealed partial class NukeSaaeComponent : Component
 {
-    /// <summary>
-    /// Loops once the S.A.A.E. is done talking, until the nuke song starts.
-    /// </summary>
-    [DataField]
-    public SoundSpecifier Siren = new SoundPathSpecifier("/Audio/_Dumont/Machines/Nuke/nuclear_siren.ogg", AudioParams.Default.WithLoop(true).WithVolume(-10f));
-
     /// <summary>
     /// Replaces the alert level sound when the nuke gets armed again.
     /// </summary>
@@ -31,10 +25,4 @@ public sealed partial class NukeSaaeComponent : Component
 
     [ViewVariables]
     public bool ArmedBefore;
-
-    [ViewVariables]
-    public bool SirenPending;
-
-    [ViewVariables]
-    public EntityUid? SirenStream;
 }

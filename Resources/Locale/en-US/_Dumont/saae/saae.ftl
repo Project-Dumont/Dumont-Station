@@ -11,3 +11,9 @@ saae-doomsday-minutes = All living beings, on the station, will be eliminated in
 saae-doomsday-months = All living beings, on the station, will be eliminated in 7 months.
 saae-doomsday-years = All living beings, on the station, will be eliminated in 7 years.
 saae-doomsday-good-luck = Good luck.
+
+saae-alert-omega-announcement =
+    There is a threat of mass destruction on the station.
+    Everyone must assist security in stopping the threat, or else evacuate.
+    The station will enter emergency mode and the escape pods will be released in 1 minute.
+saae-escape-pods-unlocked = The escape pods have been released.

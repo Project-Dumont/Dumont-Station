@@ -107,6 +107,7 @@ public sealed partial class MalfAiDoomsdaySystem
         InitializeDoomsdayComponent(comp, intro.Station, intro.CoreHolder, duration > 0 ? duration : 1f);
 
         _alerts.SetLevel(intro.Station, DoomsdayAlertLevel, playSound: false, announce: false, force: true, locked: true);
+        _alerts.SkipLevelEvents(intro.Station);
         SetupDoomsdayMusic(comp);
         RaiseLocalEvent(new MalfAiDoomsdayStartedEvent(intro.Station, ai));
     }

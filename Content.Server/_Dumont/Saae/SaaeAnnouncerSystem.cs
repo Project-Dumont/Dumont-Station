@@ -18,7 +18,7 @@ public sealed partial class SaaeAnnouncerSystem : EntitySystem
 
     private static readonly TimeSpan Gap = TimeSpan.FromSeconds(1);
 
-    private readonly record struct QueuedAnnouncement(ResolvedSoundSpecifier Sound, Filter Filter, AudioParams Params, string? Key);
+    private readonly record struct QueuedAnnouncement(ResolvedSoundSpecifier Sound, Filter Filter, AudioParams Params, string? Key, Action? Started);
 
     private readonly List<QueuedAnnouncement> _queue = new();
     private TimeSpan _busyUntil;
@@ -39,6 +39,7 @@ public sealed partial class SaaeAnnouncerSystem : EntitySystem
         var next = _queue[0];
         _queue.RemoveAt(0);
         Start(next.Sound, next.Filter, next.Params);
+        next.Started?.Invoke();
     }
 
     [SubscribeLocalEvent]
@@ -52,8 +53,9 @@ public sealed partial class SaaeAnnouncerSystem : EntitySystem
     /// <summary>
     /// Plays an announcement now if nothing else is playing, otherwise queues it.
     /// A queued announcement with the same <paramref name="key"/> is replaced, so only the latest one plays.
+    /// <paramref name="started"/> gets called once it actually starts playing.
     /// </summary>
-    public void Play(SoundSpecifier? sound, Filter filter, AudioParams? audioParams = null, string? key = null)
+    public void Play(SoundSpecifier? sound, Filter filter, AudioParams? audioParams = null, string? key = null, Action? started = null)
     {
         if (sound == null)
             return;
@@ -63,13 +65,14 @@ public sealed partial class SaaeAnnouncerSystem : EntitySystem
         if (_queue.Count == 0 && _timing.CurTime >= _busyUntil)
         {
             Start(resolved, filter, finalParams);
+            started?.Invoke();
             return;
         }
 
         if (key != null)
             _queue.RemoveAll(queued => queued.Key == key);
 
-        _queue.Add(new QueuedAnnouncement(resolved, filter, finalParams, key));
+        _queue.Add(new QueuedAnnouncement(resolved, filter, finalParams, key, started));
     }
 
     /// <summary>

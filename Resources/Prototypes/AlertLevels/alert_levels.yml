@@ -181,7 +181,7 @@
       requiredDeadHeads: 3
       shuttleTime: 600 #No reduction in time as we don't have swiping for red alert like in /tg/. Shuttle times are intended to create friction, so having a way to brainlessly bypass that would be dumb
     omega:
-      announcement: alert-level-omega-announcement
+      announcement: saae-alert-omega-announcement # Dumont
       selectable: false
       sound: # Dumont
         path: /Audio/_Dumont/Announcements/Alerts/omega_alert_saae.ogg
@@ -192,6 +192,8 @@
       emergencyLightColor: Orange
       forceEnableEmergencyLights: true
       shuttleTime: 1200
+      emergencyAccessDelay: 35 # Dumont
+      escapePodsDelay: 107 # Dumont
     epsilon:
       announcement: alert-level-epsilon-announcement
       selectable: false

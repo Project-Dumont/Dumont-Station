@@ -180,7 +180,6 @@ public sealed partial class NukeSystem : EntitySystem // Dumont
     public override void Initialize()
     {
         base.Initialize();
-        InitializeSaae(); // Dumont
 
         SubscribeLocalEvent<NukeComponent, ComponentInit>(OnInit);
         SubscribeLocalEvent<NukeComponent, ComponentRemove>(OnRemove);
@@ -216,7 +215,6 @@ public sealed partial class NukeSystem : EntitySystem // Dumont
     public override void Update(float frameTime)
     {
         base.Update(frameTime);
-        UpdateSaae(); // Dumont
 
         var query = EntityQueryEnumerator<NukeComponent>();
         while (query.MoveNext(out var uid, out var nuke))
@@ -460,7 +458,6 @@ public sealed partial class NukeSystem : EntitySystem // Dumont
         if (nuke.RemainingTime <= _nukeSongLength + nuke.AlertSoundTime + NukeSongBuffer && !nuke.PlayedNukeSong && !ResolvedSoundSpecifier.IsNullOrEmpty(_selectedNukeSong))
         {
             _sound.DispatchStationEventMusic(uid, _selectedNukeSong, StationEventMusicType.Nuke);
-            StopSaaeSiren(uid); // Dumont
             nuke.PlayedNukeSong = true;
         }
 
@@ -469,7 +466,6 @@ public sealed partial class NukeSystem : EntitySystem // Dumont
         {
             _sound.PlayGlobalOnStation(uid, _audio.ResolveSound(nuke.AlertSound), new AudioParams{Volume = -5f});
             _sound.StopStationEventMusic(uid, StationEventMusicType.Nuke);
-            StopSaaeSiren(uid); // Dumont
             nuke.PlayedAlertSound = true;
             UpdateAppearance(uid, nuke);
         }

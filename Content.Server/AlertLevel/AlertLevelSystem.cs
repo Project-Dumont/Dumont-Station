@@ -62,6 +62,7 @@ public sealed partial class AlertLevelSystem : EntitySystem // Dumont
 
     public override void Update(float time)
     {
+        UpdateLevelTimers(); // Dumont
         var query = EntityQueryEnumerator<AlertLevelComponent>();
 
         while (query.MoveNext(out var station, out var alert))
@@ -203,6 +204,7 @@ public sealed partial class AlertLevelSystem : EntitySystem // Dumont
 
         component.CurrentLevel = level;
         component.IsLevelLocked = locked;
+        StartLevelTimer(station, level, playSound && detail.Sound != null); // Dumont
 
         var stationName = dataComponent.EntityName;
 
@@ -230,7 +232,7 @@ public sealed partial class AlertLevelSystem : EntitySystem // Dumont
             if (detail.Sound != null)
             {
                 var filter = _stationSystem.GetInOwningStation(station);
-                _saae.Play(detail.Sound, filter, key: "alert"); // Dumont
+                _saae.Play(detail.Sound, filter, key: "alert", started: () => OnLevelSoundStarted(station, level)); // Dumont
             }
             else
             {
