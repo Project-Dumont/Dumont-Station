@@ -47,7 +47,7 @@ public sealed partial class MalfAiDoomsdaySystem : EntitySystem // Dumont
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
     [Dependency] private readonly StationAiSystem _stationAi = default!;
 
-    private const string DoomsdayAlertLevel = "doomsday";
+    private const string DoomsdayAlertLevel = "omega"; // Dumont
     private const float DoomsdaySongBuffer = 1.5f; // seconds before alert
 
     public override void Initialize()

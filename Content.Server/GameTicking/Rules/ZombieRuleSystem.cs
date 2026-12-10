@@ -210,7 +210,7 @@ public sealed partial class ZombieRuleSystem : GameRuleSystem<ZombieRuleComponen
                     colorOverride: Color.Pink);
             }
 
-            _saae.Play(new SoundPathSpecifier("/Audio/_Dumont/Announcements/disease_outbreak_saae.ogg"), Filter.Broadcast(), AudioParams.Default.WithVolume(-7f)); // Dumont
+            _saae.Play(new SoundPathSpecifier("/Audio/_Dumont/Announcements/disease_outbreak_saae.ogg"), Filter.Broadcast(), AudioParams.Default.WithVolume(-8f)); // Dumont
         }
 
         if (GetInfectedFraction(false) > zombieRuleComponent.ZombieShuttleCallPercentage && !_roundEnd.IsRoundEndRequested())

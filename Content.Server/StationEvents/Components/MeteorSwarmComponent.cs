@@ -42,7 +42,7 @@ public sealed partial class MeteorSwarmComponent : Component
     {
         Params = new()
         {
-            Volume = -7 // Dumont
+            Volume = -8 // Dumont
         }
     };
 

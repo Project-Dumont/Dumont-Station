@@ -260,7 +260,7 @@
     startAudio:
       collection: SaaeAnomalySpawn # Dumont
       params: # Dumont
-        volume: -7 # Dumont
+        volume: -8 # Dumont
     weight: 8
     duration: 35
     chaos: # Goobstation
@@ -285,7 +285,7 @@
     startAudio:
       collection: SaaeArtifact # Dumont
       params: # Dumont
-        volume: -7 # Dumont
+        volume: -8 # Dumont
     weight: 8
     duration: 35
     chaos: # Goobstation
@@ -318,7 +318,7 @@
     startAudio:
       path: /Audio/_Dumont/Announcements/breaker_saae.ogg # Dumont
       params: # Dumont
-        volume: -7 # Dumont
+        volume: -8 # Dumont
     weight: 7
     duration: 1
     minimumPlayers: 15
@@ -339,7 +339,7 @@
     startAudio:
       path: /Audio/_Dumont/Announcements/burocratic_saae.ogg # Dumont
       params: # Dumont
-        volume: -7 # Dumont
+        volume: -8 # Dumont
     minimumPlayers: 25
     weight: 3
     duration: 1
@@ -360,7 +360,7 @@
     startAudio:
       path: /Audio/_Dumont/Announcements/burocratic_saae_2.ogg # Dumont
       params: # Dumont
-        volume: -7 # Dumont
+        volume: -8 # Dumont
     minimumPlayers: 15
     weight: 5
     duration: 1
@@ -624,12 +624,12 @@
     startAudio:
       path: /Audio/_Dumont/Announcements/gasleak_on_saae.ogg # Dumont
       params: # Dumont
-        volume: -7 # Dumont
+        volume: -8 # Dumont
     endAnnouncement: station-event-gas-leak-end-announcement
     endAudio:
       path: /Audio/_Dumont/Announcements/gasleak_off_saae.ogg # Dumont
       params: # Dumont
-        volume: -7 # Dumont
+        volume: -8 # Dumont
     weight: 8
     chaos:
       Atmos: 100
@@ -649,7 +649,7 @@
     startAudio:
       path: /Audio/_Dumont/Announcements/kudzu_saae.ogg # Dumont
       params: # Dumont
-        volume: -7 # Dumont
+        volume: -8 # Dumont
     earliestStart: 15
     minimumPlayers: 15
     weight: 3.5 # Not very interessting to be common
@@ -674,7 +674,7 @@
     startAudio:
       path: /Audio/_Dumont/Announcements/power_off_saae.ogg # Dumont
       params: # Dumont
-        volume: -7 # Dumont
+        volume: -8 # Dumont
     endAnnouncement: station-event-power-grid-check-end-announcement
     duration: 60
     maxDuration: 120
@@ -694,12 +694,12 @@
     startAudio:
       collection: SaaeSolarFlare # Dumont
       params: # Dumont
-        volume: -7 # Dumont
+        volume: -8 # Dumont
     endAnnouncement: station-event-solar-flare-end-announcement
     endAudio:
       path: /Audio/_Dumont/Announcements/solarflare_una_saae.ogg # Dumont
       params: # Dumont
-        volume: -7 # Dumont
+        volume: -8 # Dumont
     duration: 120
     maxDuration: 240
     chaos: # Goobstation
@@ -733,7 +733,7 @@
     startAudio:
       path: /Audio/_Dumont/Announcements/scrubbers_saae.ogg # Dumont
       params: # Dumont
-        volume: -7 # Dumont
+        volume: -8 # Dumont
     earliestStart: 15
     minimumPlayers: 15
     weight: 5
@@ -759,7 +759,7 @@
     startAudio:
       path: /Audio/_Dumont/Announcements/vent_saae.ogg # Dumont
       params: # Dumont
-        volume: -7 # Dumont
+        volume: -8 # Dumont
     earliestStart: 20
     minimumPlayers: 15
     weight: 7 # Goobstation - was 5
@@ -785,7 +785,7 @@
     startAudio:
       path: /Audio/_Dumont/Announcements/vent_saae.ogg # Dumont
       params: # Dumont
-        volume: -7 # Dumont
+        volume: -8 # Dumont
     earliestStart: 20
     minimumPlayers: 15
     weight: 7 # Goobstation - was 5
@@ -813,7 +813,7 @@
     startAudio:
       path: /Audio/_Dumont/Announcements/vent_saae.ogg # Dumont
       params: # Dumont
-        volume: -7 # Dumont
+        volume: -8 # Dumont
     earliestStart: 20
     minimumPlayers: 15
     weight: 7 # Goobstation - was 5
@@ -838,7 +838,7 @@
     startAudio:
       path: /Audio/_Dumont/Announcements/vent_saae.ogg # Dumont
       params: # Dumont
-        volume: -7 # Dumont
+        volume: -8 # Dumont
     earliestStart: 45 # DeltaV - was 20
     minimumPlayers: 30 # DeltaV - was 20
     weight: 3 # Goobstation - was 1.5
@@ -864,7 +864,7 @@
     startAudio:
       path: /Audio/_Dumont/Announcements/zombie_outbreak_saae.ogg # Dumont
       params: # Dumont
-        volume: -7 # Dumont
+        volume: -8 # Dumont
     earliestStart: 60 # Goobstation - was 90 (impossible on goob)
     minimumPlayers: 40
     weight: 1 # Zombies was happening basically every single survival round, so now it's super rare
@@ -971,7 +971,7 @@
     startAudio:
       path: /Audio/_Dumont/Announcements/intercept_saae.ogg # Dumont
       params: # Dumont
-        volume: -7 # Dumont
+        volume: -8 # Dumont
     duration: null # the rule has to last the whole round not 1 second
     occursDuringRoundEnd: false
     eventType: HostilesSpawn # Goobstation
@@ -1024,7 +1024,7 @@
     startAudio:
       path: /Audio/_Dumont/Announcements/ions_saae.ogg # Dumont
       params: # Dumont
-        volume: -7 # Dumont
+        volume: -8 # Dumont
     weight: 8
     reoccurrenceDelay: 20
     duration: 1

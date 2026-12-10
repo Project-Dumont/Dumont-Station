@@ -26,7 +26,7 @@
     startAudio:
       path: /Audio/_Dumont/Announcements/intercept_saae.ogg # Dumont
       params: # Dumont
-        volume: -7 # Dumont
+        volume: -8 # Dumont
     duration: null
     occursDuringRoundEnd: false
     chaos:
