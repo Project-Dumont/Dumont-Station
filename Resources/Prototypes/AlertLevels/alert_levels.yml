@@ -109,13 +109,27 @@
       forceEnableEmergencyLights: true
       emergencyLightColor: DodgerBlue
       shuttleTime: 600
-    # violet:
-    #   announcement: alert-level-violet-announcement
-    #   sound: /Audio/_Gabystation/Misc/violeta_saae.ogg
-    #   color: Violet
-    #   emergencyLightColor: Violet
-    #   forceEnableEmergencyLights: true
-    #   shuttleTime: 600
+    orange:
+      announcement: alert-level-orange-announcement
+      sound: /Audio/_Gabystation/Misc/vermelho_saae.ogg
+      color: Orange
+      emergencyLightColor: Orange
+      forceEnableEmergencyLights: true
+      shuttleTime: 600 #No reduction in time as we don't have swiping for red alert like in /tg/. Shuttle times are intended to create friction, so having a way to brainlessly bypass that would be dumb
+    red:
+      announcement: alert-level-red-announcement
+      sound: /Audio/_Gabystation/Misc/vermelho_saae.ogg
+      color: Red
+      emergencyLightColor: Red
+      forceEnableEmergencyLights: true
+      shuttleTime: 600 #No reduction in time as we don't have swiping for red alert like in /tg/. Shuttle times are intended to create friction, so having a way to brainlessly bypass that would be dumb.
+    violet:
+       announcement: alert-level-violet-announcement
+       sound: /Audio/_Gabystation/Misc/violeta_saae.ogg
+       color: Violet
+       emergencyLightColor: Violet
+       forceEnableEmergencyLights: true
+       shuttleTime: 600
     yellow:
       announcement: alert-level-yellow-announcement
       sound: /Audio/_Gabystation/Misc/amarelo_saae.ogg
@@ -130,25 +144,11 @@
     #   emergencyLightColor: Orangered
     #   forceEnableEmergencyLights: true
     #   shuttleTime: 600
-    red:
-      announcement: alert-level-red-announcement
-      sound: /Audio/_Gabystation/Misc/vermelho_saae.ogg
-      color: Red
-      emergencyLightColor: Red
-      forceEnableEmergencyLights: true
-      shuttleTime: 600 #No reduction in time as we don't have swiping for red alert like in /tg/. Shuttle times are intended to create friction, so having a way to brainlessly bypass that would be dumb.
     pink:
       announcement: alert-level-pink-announcement
       sound: /Audio/_Gabystation/Misc/vermelho_saae.ogg
       color: Pink
       emergencyLightColor: Pink
-      forceEnableEmergencyLights: true
-      shuttleTime: 600 #No reduction in time as we don't have swiping for red alert like in /tg/. Shuttle times are intended to create friction, so having a way to brainlessly bypass that would be dumb
-    orange:
-      announcement: alert-level-orange-announcement
-      sound: /Audio/_Gabystation/Misc/vermelho_saae.ogg
-      color: Orange
-      emergencyLightColor: Orange
       forceEnableEmergencyLights: true
       shuttleTime: 600 #No reduction in time as we don't have swiping for red alert like in /tg/. Shuttle times are intended to create friction, so having a way to brainlessly bypass that would be dumb
     white:

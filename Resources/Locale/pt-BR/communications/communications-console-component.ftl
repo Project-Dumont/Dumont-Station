@@ -65,6 +65,9 @@ comms-red-alert = Vermelho
 comms-violet-alert = Violeta
 comms-cyan-alert = Ciano
 comms-amber-alert = Âmbar
+comms-pink-alert = Rosa
+comms-white-alert = Branco
+comms-orange-alert = Laranja
 
 # rename
 station-rename = A estação {$oldName} foi renomeada para {$newName}
