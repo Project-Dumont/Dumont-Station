@@ -16,7 +16,6 @@ Indica condições boas e seguras de trabalho. Mandatos são necessários para e
   </Box>
 </ColorBox>
 Ativo caso haja recente suspeita ou pequena ameaça confirmada à segurança da tripulação presente a bordo. Seguranças podem executar revistas aleatórias sem a necessidade de mandatos.
-Estabelecido em casos de crimes de nível 2.
 
 <ColorBox Color="#ff5e00">
   <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="10">
@@ -34,12 +33,12 @@ Há uma ameaça corporativa na estação. Segurança deve estar armada a todo mo
 
 <ColorBox Color="#e5b5ff">
   <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="10">
-    [bold][color=#ffffff]Rosa[/color][/bold]
+    [bold][color=#000000]Rosa[/color][/bold]
   </Box>
 </ColorBox>
 Foi confirmado que um grupo de individuos estão indo contra os interesses da estação. Tripulantes devem se manter fora de lugares isolados, e reportar qualquer atividade suspeita. Nenhuma organização em grupo é permitida.
 
-<ColorBox Color="#db7093">
+<ColorBox Color="#ff4c88">
   <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="10">
     [bold][color=#ffffff]Violeta[/color][/bold]
   </Box>
