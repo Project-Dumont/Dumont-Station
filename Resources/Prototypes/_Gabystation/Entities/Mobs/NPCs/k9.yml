@@ -100,6 +100,8 @@
     - DoorBumpOpener
     - VimPilot
   - type: CanEnterCryostorage
+  - type: StatusIcon
+  - type: HasJobIcons
   - type: Zoomies
     action: K9Sprint
     speedModifier: 1.6
