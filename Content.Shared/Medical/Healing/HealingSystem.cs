@@ -124,7 +124,9 @@ public sealed class HealingSystem : EntitySystem
             TargetBodyPart.LeftLeg,
             TargetBodyPart.LeftFoot,
             TargetBodyPart.RightLeg,
-            TargetBodyPart.RightFoot
+            TargetBodyPart.RightFoot,
+            TargetBodyPart.Tail, // Dumont
+            TargetBodyPart.Wings // Dumont
         };
     // Goobstation end
 
