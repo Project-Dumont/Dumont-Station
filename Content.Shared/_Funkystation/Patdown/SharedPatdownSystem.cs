@@ -8,6 +8,7 @@ using Content.Shared.Popups;
 using Content.Shared.Storage;
 using Content.Shared.Tag;
 using Content.Shared.Verbs;
+using Content.Shared.Administration.Managers;
 using Robust.Shared.Audio;
 using Robust.Shared.Audio.Systems;
 using Robust.Shared.Network;
@@ -29,6 +30,8 @@ public sealed partial class SharedPatdownSystem : EntitySystem
     [Dependency] private SharedAudioSystem _audio = null!;
     [Dependency] private TagSystem _tag = null!;
     [Dependency] private INetManager _net = null!;
+
+    [Dependency] private ISharedAdminManager _admin = null!;
 
     private static readonly ProtoId<TagPrototype> ConcealedTag = "PatdownConcealed";
     private static readonly SoundSpecifier RustleSound = new SoundCollectionSpecifier("storageRustle");
@@ -68,11 +71,13 @@ public sealed partial class SharedPatdownSystem : EntitySystem
             return;
 
         // red alert popup
-        _popup.PopupEntity(
-            Loc.GetString("patdown-alert-target", ("user", Identity.Entity(user, EntityManager))),
-            target,
-            target,
-            PopupType.LargeCaution);
+        // Dumont, only show the popup to the target if the user isn't an admin.
+        if (!_admin.IsAdmin(user))
+            _popup.PopupEntity(
+                Loc.GetString("patdown-alert-target", ("user", Identity.Entity(user, EntityManager))),
+                target,
+                target,
+                PopupType.LargeCaution);
 
         if (_net.IsServer)
             _activeSearches[target] = BuildSearchState(user, target, component.Delay);
