@@ -13,14 +13,44 @@ SPDX-License-Identifier: AGPL-3.0-or-later
     <GuideEntityEmbed Entity="MobMoth" Caption=""/>
   </Box>
 
-Eles podem comer algodão, tecidos e roupas, mas praticamente nenhum dos alimentos que outros considerariam "comestíveis". Preferem uma faixa de temperatura um pouco mais baixa do que os humanos. São obcecados pelo número "65".
+  Eles podem comer algodão, tecidos e roupas, mas praticamente nenhum dos alimentos que outros considerariam "comestíveis". Preferem uma faixa de temperatura um pouco mais baixa do que os humanos. São obcecados pelo número "65".
 
-Suas asas lhes dão [color=#ffa500]melhor aceleração se não houver gravidade na estação, mas ainda assim não conseguem se mover sem equipamento quando estão flutuando no espaço[/color].
+  Suas asas lhes dão [color=#ffa500]melhor aceleração se não houver gravidade na estação, mas ainda assim não conseguem se mover sem equipamento quando estão flutuando no espaço[/color].
 
-Também podem dar pequenos impulsos a cada 6,5 segundos usando as asas, mas isso requer a presença de gravidade. No entanto, [color=#ffa500]se movem 6,5% mais devagar[/color] do que outras espécies devido às pernas fracas.
+  Também podem dar pequenos impulsos a cada 6,5 segundos usando as asas, mas isso requer a presença de gravidade. No entanto, [color=#ffa500]se movem 6,5% mais devagar[/color] do que outras espécies devido às pernas fracas.
 
-Eles recebem [color=#1e90ff]30% menos dano por Frio[/color], mas [color=#ec3a3a]30% mais dano por Calor e 6,5% mais dano físico (Bruto)[/color], além de pegarem fogo com mais facilidade.
+  Eles recebem [color=#1e90ff]30% menos dano por Frio[/color], mas [color=#ec3a3a]30% mais dano por Calor e 6,5% mais dano físico (Bruto)[/color], além de pegarem fogo com mais facilidade.
 
-Também são [color=yellow]6,5% mais leves[/color] do que a maioria das espécies.
+  Também são [color=yellow]6,5% mais leves[/color] do que a maioria das espécies.
+
+  # Nomenclatura da espécie
+
+  ## Pessoas Mariposa
+
+  - Moths devem usar nomes ou sobrenomes em latim/tematizados de luz. Apelidos de algo que o Moth goste também são permitidos.
+
+  Exemplos
+  - [color=#449944]Bom:[/color] Socrates Temnora
+  - [color=#449944]Bom:[/color] Sierra Lightseeker
+  - [color=#449944]Bom:[/color] James Nightflitter
+  - [color=#994444]Ruim:[/color] João Voador
+  - [color=#994444]Ruim:[/color] Wesley Redbull
+  - [color=#994444]Ruim:[/color] Voador
+
+  - Nomes e Sobrenomes de esforço baixo, letras aleatórias, nomes de objetos ou afins que sejam implausíveis não são permitidos.
+  - Sem nomes de pessoas ou personagens, fictícios ou reais. Nós iremos perceber se você simplesmente mudar algumas letras.
+  - Nomes devem seguir todas as outras regras (sem expressões preconceituosas, piadinhas sexuais, etc).
+  - A palavra dos Admins é final, e devem ser obedecidas. Caso discorde da decisão, crie um Ticket de Suporte no nosso discord.
+  - Nomes "meta" são nomes que tentam obter alguma vantagem de um design ou mecânica do jogo. Por exemplo, "Urist McHands" é um nome meta pois é o nome padrão para humanos spawnados por admins. "Operator Whiskey" também é um nome meta, pois segue a prática de nomeamento dos operativos nucleares.
+  - Nomes rodados nas pools aleatórias do jogo serão aceitos.
+
+  ## Exceções
+  - Nomes de Silícios, Palhaço e Mímico podem conter referências. Referências politicamente carregadas e vulgares não são permitidas.
+  - Apelidos são permitidos entre apóstrofos e devem ser apropriados para um ambiente corporativo.
+  Apelidos podem conter referências indiretas ou relacionadas ao seu trabalho na estação.
+  O formato para apelidos depende da espécie, mas em geral segue um dos formatos abaixo:
+  \n - [color=000000] Nome 'Apelido' Sobrenome[/color]
+  \n - [color=000000] 'Apelido' Sobrenome[/color]
+  \n - [color=000000] Nome 'Apelido'[/color]
 
 </Document>

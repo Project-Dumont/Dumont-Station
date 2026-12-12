@@ -66,4 +66,35 @@ SPDX-License-Identifier: AGPL-3.0-or-later
     [color=red]NUNCA ELETROCUTE UM IPC com um desfibrilador ou qualquer outra forma quando ele estiver morto, já que isso fará a bateria soltar raios de energia![/color]
   </Box>
 
+  # Nomenclatura da espécie
+
+  ## IPCs
+
+  IPCs devem usar nomes conforme o modelo: 2-4 letras + Hífen + 3-4 Números
+
+  Exemplos
+  - [color=#449944]Bom:[/color] GRIN-467
+  - [color=#449944]Bom:[/color] CDB-357
+  - [color=#449944]Bom:[/color] JRD-073
+  - [color=#994444]Ruim:[/color] CU-6767
+  - [color=#994444]Ruim:[/color] AB3LH4
+  - [color=#994444]Ruim:[/color] NUKIE-324
+  - [color=#994444]Ruim:[/color] A.P.O.L.O
+
+  - Nomes e Sobrenomes de esforço baixo, letras aleatórias, nomes de objetos ou afins que sejam implausíveis não são permitidos.
+  - Sem nomes de pessoas ou personagens, fictícios ou reais. Nós iremos perceber se você simplesmente mudar algumas letras.
+  - Nomes devem seguir todas as outras regras (sem expressões preconceituosas, piadinhas sexuais, etc).
+  - A palavra dos Admins é final, e devem ser obedecidas. Caso discorde da decisão, crie um Ticket de Suporte no nosso discord.
+  - Nomes "meta" são nomes que tentam obter alguma vantagem de um design ou mecânica do jogo. Por exemplo, "Urist McHands" é um nome meta pois é o nome padrão para humanos spawnados por admins. "Operator Whiskey" também é um nome meta, pois segue a prática de nomeamento dos operativos nucleares.
+  - Nomes rodados nas pools aleatórias do jogo serão aceitos.
+
+  ## Exceções
+  - Nomes de Silícios, Palhaço e Mímico podem conter referências. Referências politicamente carregadas e vulgares não são permitidas.
+  - Apelidos são permitidos entre apóstrofos e devem ser apropriados para um ambiente corporativo.
+  Apelidos podem conter referências indiretas ou relacionadas ao seu trabalho na estação.
+  O formato para apelidos depende da espécie, mas em geral segue um dos formatos abaixo:
+  \n - [color=000000] Nome 'Apelido' Sobrenome[/color]
+  \n - [color=000000] 'Apelido' Sobrenome[/color]
+  \n - [color=000000] Nome 'Apelido'[/color]
+
 </Document>
