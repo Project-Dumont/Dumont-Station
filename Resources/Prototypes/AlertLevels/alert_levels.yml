@@ -196,6 +196,18 @@
       escapePodsDelay: 107 # Dumont
       stopSoundOnChange: true # Dumont
       playSoundOnce: true # Dumont
+    cataclysm: # Dumont
+      announcement: alert-level-cataclysm-announcement
+      selectable: false
+      sound:
+        path: /Audio/_Dumont/Announcements/Alerts/cataclysm_alert_saae.ogg
+        params:
+          volume: -4
+      disableSelection: true
+      color: "#FDFFCF"
+      emergencyLightColor: "#FDFFCF"
+      forceEnableEmergencyLights: true
+      shuttleTime: 1200
     epsilon:
       announcement: alert-level-epsilon-announcement
       selectable: false
