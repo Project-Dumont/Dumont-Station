@@ -207,7 +207,7 @@
       color: "#FDFFCF"
       emergencyLightColor: "#FDFFCF"
       forceEnableEmergencyLights: true
-      shuttleTime: 1200
+      shuttleTime: 600
     epsilon:
       announcement: alert-level-epsilon-announcement
       selectable: false
