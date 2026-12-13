@@ -99,9 +99,9 @@
     green:
       announcement: alert-level-green-announcement
       sound: # Dumont
-        path: /Audio/_Dumont/Announcements/Alerts/green_saae.ogg
+        path: /Audio/_Dumont/Announcements/Alerts/green_alert_saae.ogg
         params:
-          volume: -4
+          volume: -8
       color: Green
       emergencyLightColor: LawnGreen
       shuttleTime: 600
@@ -110,7 +110,7 @@
       sound: # Dumont
         path: /Audio/_Dumont/Announcements/Alerts/blue_saae.ogg
         params:
-          volume: -4
+          volume: -8
       color: DodgerBlue
       forceEnableEmergencyLights: true
       emergencyLightColor: DodgerBlue
@@ -127,7 +127,7 @@
       sound: # Dumont
         path: /Audio/_Dumont/Announcements/Alerts/yellow_alert_saae.ogg
         params:
-          volume: -4
+          volume: -8
       color: Yellow
       emergencyLightColor: Goldenrod
       forceEnableEmergencyLights: true
@@ -144,7 +144,7 @@
       sound: # Dumont
         path: /Audio/_Dumont/Announcements/Alerts/red_alert_saae.ogg
         params:
-          volume: -4
+          volume: -8
       color: Red
       emergencyLightColor: Red
       forceEnableEmergencyLights: true
@@ -154,7 +154,7 @@
       sound: # Dumont
         path: /Audio/_Dumont/Announcements/Alerts/pink_alert_saae.ogg
         params:
-          volume: -4
+          volume: -8
       color: Pink
       emergencyLightColor: Pink
       forceEnableEmergencyLights: true
@@ -164,7 +164,7 @@
       sound: # Dumont
         path: /Audio/_Dumont/Announcements/Alerts/orange_alert_saae.ogg
         params:
-          volume: -4
+          volume: -8
       color: Orange
       emergencyLightColor: Orange
       forceEnableEmergencyLights: true
@@ -174,7 +174,7 @@
       sound: # Dumont
         path: /Audio/_Dumont/Announcements/Alerts/white_alert_saae.ogg
         params:
-          volume: -4
+          volume: -8
       color: White
       emergencyLightColor: White
       forceEnableEmergencyLights: true
@@ -200,9 +200,9 @@
       announcement: alert-level-lambda-announcement
       selectable: false
       sound:
-        path: /Audio/_Dumont/Announcements/Alerts/lambda_alert_saae.ogg
+        path: /Audio/Announcements/Alerts/code_octarine.ogg
         params:
-          volume: -4
+          volume: -8
       disableSelection: true
       color: "#FDFFCF"
       emergencyLightColor: "#FDFFCF"
@@ -214,7 +214,7 @@
       sound:
         path: /Audio/_Gabystation/Misc/epsilon_saae.ogg
         params:
-          volume: -2
+          volume: -4
       disableSelection: true
       color: DarkViolet
       emergencyLightColor: DarkViolet
@@ -226,7 +226,7 @@
       sound: # Dumont
         path: /Audio/_Dumont/Announcements/Alerts/gamma_saae.ogg
         params:
-          volume: -4
+          volume: -8
       disableSelection: true
       color: PaleVioletRed
       emergencyLightColor: PaleVioletRed
@@ -237,7 +237,7 @@
       sound: # Dumont
         path: /Audio/_Dumont/Announcements/Alerts/omicron_saae.ogg
         params:
-          volume: -4
+          volume: -8
       disableSelection: true
       color: Ivory
       emergencyLightColor: Ivory
@@ -258,7 +258,7 @@
       sound: # Dumont
         path: /Audio/_Dumont/Announcements/Alerts/martial_law_saae.ogg
         params:
-          volume: -4
+          volume: -8
       disableSelection: true
       color: Crimson
       emergencyLightColor: Crimson
@@ -284,10 +284,10 @@
       announcement: alert-level-honk-announcement
       selectable: false
       emagSelectable: true
-      sound: # Dumont
-        path: /Audio/_Dumont/Announcements/Alerts/honk_alert_intercom.ogg
-        params:
-          volume: -4
+      sound:
+        path: /Audio/Items/bikehorn.ogg
+        params: # Dumont
+          volume: -1
       color: Magenta
       emergencyLightColor: Magenta
       forceEnableEmergencyLights: true
