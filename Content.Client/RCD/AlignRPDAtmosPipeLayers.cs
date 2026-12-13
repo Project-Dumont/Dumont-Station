@@ -55,8 +55,8 @@ public sealed class AlignRPDAtmosPipeLayers : PlacementMode
     private const float SearchBoxSize = 2f;
     private const float MouseDeadzoneRadius = 0.25f;
     private const float PlaceColorBaseAlpha = 0.5f;
-    private const float GuideRadius = 0.1f;
-    private const float GuideOffset = 0.21875f;
+    private const float GuideRadius = 0.05f; // Dumont - was 0.1f
+    private const float GuideOffset = 0.125f; // Dumont - was 0.21875f
 
     private EntityCoordinates _mouseCoordsRaw = default;
     private static AtmosPipeLayer _currentLayer = AtmosPipeLayer.Primary;
@@ -102,6 +102,10 @@ public sealed class AlignRPDAtmosPipeLayers : PlacementMode
             args.WorldHandle.DrawCircle(worldPosition, GuideRadius, _guideColor);
             args.WorldHandle.DrawCircle(worldPosition + gridRotation.RotateVec(new Vector2(multi * GuideOffset, GuideOffset)), GuideRadius, _guideColor);
             args.WorldHandle.DrawCircle(worldPosition - gridRotation.RotateVec(new Vector2(multi * GuideOffset, GuideOffset)), GuideRadius, _guideColor);
+            // Dumont changes start
+            args.WorldHandle.DrawCircle(worldPosition + gridRotation.RotateVec(new Vector2(multi * GuideOffset * 2, GuideOffset * 2)), GuideRadius, _guideColor);
+            args.WorldHandle.DrawCircle(worldPosition - gridRotation.RotateVec(new Vector2(multi * GuideOffset * 2, GuideOffset * 2)), GuideRadius, _guideColor);
+            // Dumont end
         }
 
         base.Render(args);
@@ -136,13 +140,19 @@ public sealed class AlignRPDAtmosPipeLayers : PlacementMode
         // Calculate the position of the mouse cursor with respect to the center of the tile to determine which layer to use
         var mouseCoordsDiff = _mouseCoordsRaw.Position - MouseCoords.Position;
         var newLayer = AtmosPipeLayer.Primary;
-        if (mouseCoordsDiff.Length() > MouseDeadzoneRadius)
+        if (mouseCoordsDiff.Length() > MouseDeadzoneRadius / 2) // Dumont
         {
             var gridRotation = _transformSystem.GetWorldRotation(gridId.Value);
             var rawAngle = new Angle(mouseCoordsDiff);
             var eyeRotation = _eyeManager.CurrentEye.Rotation;
             var direction = (rawAngle + eyeRotation + gridRotation + Math.PI / 2).GetCardinalDir();
-            newLayer = (direction == Direction.North || direction == Direction.East) ? AtmosPipeLayer.Secondary : AtmosPipeLayer.Tertiary;
+            // Dumont changes start
+            var north = direction == Direction.North || direction == Direction.East;
+            if (mouseCoordsDiff.Length() > MouseDeadzoneRadius)
+                newLayer = north ? AtmosPipeLayer.Quaternary : AtmosPipeLayer.Quinary;
+            else
+                newLayer = north ? AtmosPipeLayer.Secondary : AtmosPipeLayer.Tertiary;
+            // Dumont end
         }
 
         // Update the layer only if within interaction range and layer has changed

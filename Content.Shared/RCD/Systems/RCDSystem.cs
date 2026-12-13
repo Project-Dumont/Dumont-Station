@@ -207,13 +207,19 @@ public sealed class RCDSystem : EntitySystem
 
             _currentLayer = AtmosPipeLayer.Primary;
 
-            if (mouseCoordsDiff.Length() > mouseDeadzoneRadius && component.LastKnownEyeRotation.HasValue)
+            if (mouseCoordsDiff.Length() > mouseDeadzoneRadius / 2 && component.LastKnownEyeRotation.HasValue) // Dumont
             {
                 var gridRotation = _transform.GetWorldRotation(gridUid.Value);
                 var angle = new Angle(mouseCoordsDiff);
                 var eyeRotation = new Angle(component.LastKnownEyeRotation.Value);
                 var direction = (angle + eyeRotation + gridRotation + Math.PI / 2).GetCardinalDir();
-                _currentLayer = (direction == Direction.North || direction == Direction.East) ? AtmosPipeLayer.Secondary : AtmosPipeLayer.Tertiary;
+                // Dumont changes start
+                var north = direction == Direction.North || direction == Direction.East;
+                if (mouseCoordsDiff.Length() > mouseDeadzoneRadius)
+                    _currentLayer = north ? AtmosPipeLayer.Quaternary : AtmosPipeLayer.Quinary;
+                else
+                    _currentLayer = north ? AtmosPipeLayer.Secondary : AtmosPipeLayer.Tertiary;
+                // Dumont end
             }
         }
         // Funky - end of changes

@@ -660,6 +660,17 @@
   placementMode: SnapgridCenter
   canBuildInImpassable: true
 
+# Dumont changes start
+- type: construction
+  id: GasPipeManifoldQuintuple
+  graph: GasPipe
+  startNode: start
+  targetNode: manifoldQuintuple
+  category: construction-category-utilities
+  placementMode: SnapgridCenter
+  canBuildInImpassable: true
+# Dumont end
+
 # ATMOS UNARY
 
 # GasVentPump
