@@ -45,19 +45,19 @@ Foi confirmado que um grupo de individuos estão indo contra os interesses da es
 </ColorBox>
 Uma ameaça biológica foi detectada na estação. Tripulantes devem se abrigar na Medbay. Médicos devem isolar membros da estação exibindo sintomas. Seguranças devem estar armados.
 
-<ColorBox Color="#ffffff">
-  <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="10">
-    [bold][color=#000000]Branco[/color][/bold]
-  </Box>
-</ColorBox>
-O colapso da coesão departamental foi declarado. Tripulantes devem pedir por evacuação emergencial imediata. Você está sozinho.
-
 <ColorBox Color="#c8a404">
   <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="10">
     [bold][color=#ffffff]Amarelo[/color][/bold]
   </Box>
 </ColorBox>
 Ativo quando há quedas de energia, dano ao casco da estação ou falha catastrófica de um gerador de energia. Engenheiros são aconselhados a vestir trajes pressurizados e trabalharem rápido. Revistas e Porte de armas funcionam como no Código Verde.
+
+<ColorBox Color="#ffffff">
+  <Box HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="10">
+    [bold][color=#000000]Branco[/color][/bold]
+  </Box>
+</ColorBox>
+O colapso da coesão departamental foi declarado. Tripulantes devem pedir por evacuação emergencial imediata. Você está sozinho.
 
 ## Alertas especiais
 Declarados pela Central de Comando devido a eventos na estação ou a solicitação do Comando.

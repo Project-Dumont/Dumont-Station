@@ -2,7 +2,7 @@
 #
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
-- files: ["green_saae.ogg"]
+- files: ["green_alert_saae.ogg"]
   license: "CC-BY-SA-3.0"
   copyright: "Made by Struater"
   source: "https://github.com/Project-Dumont/Dumont-Station"
@@ -58,11 +58,6 @@
   source: "https://github.com/Project-Dumont/Dumont-Station"
 
 - files: ["cyan_saae.ogg"]
-  license: "CC-BY-SA-3.0"
-  copyright: "Made by Struater"
-  source: "https://github.com/Project-Dumont/Dumont-Station"
-
-- files: ["honk_alert_intercom.ogg"]
   license: "CC-BY-SA-3.0"
   copyright: "Made by Struater"
   source: "https://github.com/Project-Dumont/Dumont-Station"
