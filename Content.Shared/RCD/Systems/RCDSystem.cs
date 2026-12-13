@@ -203,7 +203,7 @@ public sealed class RCDSystem : EntitySystem
             var tileSize = mapGrid.TileSize;
             var tileCenter = new Vector2(tileRef.X + tileSize / 2, tileRef.Y + tileSize / 2);
             var mouseCoordsDiff = args.ClickLocation.Position - tileCenter - new Vector2(0.5f, 0.5f);
-            var mouseDeadzoneRadius = 0.25f;
+            var mouseDeadzoneRadius = 0.38f; // Dumont - was 0.25f
 
             _currentLayer = AtmosPipeLayer.Primary;
 

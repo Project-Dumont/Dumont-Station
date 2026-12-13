@@ -53,10 +53,10 @@ public sealed class AlignRPDAtmosPipeLayers : PlacementMode
     private readonly SharedHandsSystem _handsSystem;
 
     private const float SearchBoxSize = 2f;
-    private const float MouseDeadzoneRadius = 0.25f;
+    private const float MouseDeadzoneRadius = 0.38f; // Dumont - was 0.25f
     private const float PlaceColorBaseAlpha = 0.5f;
     private const float GuideRadius = 0.05f; // Dumont - was 0.1f
-    private const float GuideOffset = 0.125f; // Dumont - was 0.21875f
+    private const float GuideOffset = 0.1875f; // Dumont - was 0.21875f
 
     private EntityCoordinates _mouseCoordsRaw = default;
     private static AtmosPipeLayer _currentLayer = AtmosPipeLayer.Primary;
