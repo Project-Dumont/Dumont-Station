@@ -60,7 +60,7 @@
   description: A bloodstained altar dedicated to Nar'Sie.
   components:
   - type: Sprite
-    sprite: WhiteDream/BloodCult/Entities/Structures/altar.rsi
+    sprite: _Dumont/BloodCult/Structures/hell_altar.rsi
   - type: TimedFactory
     productionSound:
       path: /Audio/WhiteDream/BloodCult/rites.ogg
@@ -78,7 +78,7 @@
   description: A forge used in crafting the unholy weapons used by the armies of Nar'Sie.
   components:
   - type: Sprite
-    sprite: WhiteDream/BloodCult/Entities/Structures/forge.rsi
+    sprite: _Dumont/BloodCult/Structures/hell_forge.rsi
   - type: TimedFactory
     productionSound:
       path: /Audio/WhiteDream/BloodCult/enter_blood.ogg
@@ -103,7 +103,7 @@
   description: A desk covered in arcane manuscripts and tomes in unknown languages. Looking at the text makes your skin crawl.
   components:
   - type: Sprite
-    sprite: WhiteDream/BloodCult/Entities/Structures/archives.rsi
+    sprite: _Dumont/BloodCult/Structures/hell_archives.rsi
   - type: TimedFactory
     productionSound:
       path: /Audio/WhiteDream/BloodCult/magic.ogg

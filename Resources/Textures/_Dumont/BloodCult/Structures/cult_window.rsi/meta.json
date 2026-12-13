@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "license": "CC-BY-SA-3.0",
+  "copyright": "Adapted from tgstation/tgstation at 76d15a300c11c4a9f28c3ec60a06b889efd6d969, icons/obj/smooth_structures/cult_window.dmi. Converted the 47 bitmask tiles to directional corners for SS14.",
+  "states": [
+    {
+      "name": "cultwindow0",
+      "directions": 4
+    },
+    {
+      "name": "cultwindow1",
+      "directions": 4
+    },
+    {
+      "name": "cultwindow2",
+      "directions": 4
+    },
+    {
+      "name": "cultwindow3",
+      "directions": 4
+    },
+    {
+      "name": "cultwindow4",
+      "directions": 4
+    },
+    {
+      "name": "cultwindow5",
+      "directions": 4
+    },
+    {
+      "name": "cultwindow6",
+      "directions": 4
+    },
+    {
+      "name": "cultwindow7",
+      "directions": 4
+    },
+    {
+      "name": "full"
+    }
+  ]
+}

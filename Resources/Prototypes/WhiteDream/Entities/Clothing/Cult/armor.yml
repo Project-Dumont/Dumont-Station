@@ -60,9 +60,9 @@
   description: Blood-soaked robes infused with dark magic; allows the user to move at inhuman speeds, but at the cost of increased damage.
   components:
   - type: Sprite
-    sprite: _Dumont/BloodCult/Clothing/cult_janitor_robe.rsi # Dumont
+    sprite: WhiteDream/BloodCult/Entities/Clothes/Outer/cult_robe.rsi # Dumont
   - type: Clothing
-    sprite: _Dumont/BloodCult/Clothing/cult_janitor_robe.rsi # Dumont
+    sprite: WhiteDream/BloodCult/Entities/Clothes/Outer/cult_robe.rsi # Dumont
     # Dumont changes start
     clothingVisuals:
       outerClothing:
@@ -103,9 +103,9 @@
   categories: [ HideSpawnMenu ]
   components:
   - type: Sprite
-    sprite: _Dumont/BloodCult/Clothing/cult_janitor_helmet.rsi # Dumont
+    sprite: WhiteDream/BloodCult/Entities/Clothes/Helmet/cult_hood.rsi # Dumont
   - type: Clothing
-    sprite: _Dumont/BloodCult/Clothing/cult_janitor_helmet.rsi # Dumont
+    sprite: WhiteDream/BloodCult/Entities/Clothes/Helmet/cult_hood.rsi # Dumont
     equipSound: /Audio/Effects/rustle1.ogg
     unequipSound: /Audio/Effects/rustle2.ogg
   - type: ClothingSpeedModifier
@@ -170,10 +170,12 @@
   description: Heavy robes woven for those who answered the call. They still reek of the rite that summoned them.
   components:
   - type: Sprite
-    sprite: _Dumont/BloodCult/Clothing/cult_robes.rsi # Dumont
+    sprite: _Dumont/BloodCult/Clothing/cult_summoned_robes.rsi # Dumont
     state: icon
+  - type: Item
+    sprite: _Dumont/BloodCult/Clothing/cult_summoned_robes.rsi
   - type: Clothing
-    sprite: _Dumont/BloodCult/Clothing/cult_robes.rsi # Dumont
+    sprite: _Dumont/BloodCult/Clothing/cult_summoned_robes.rsi # Dumont
   - type: Armor
     modifiers:
       coefficients: # 20% resist
@@ -201,10 +203,12 @@
   categories: [ HideSpawnMenu ] # Dumont
   components:
   - type: Sprite
-    sprite: _Dumont/BloodCult/Clothing/cult_hood.rsi # Dumont
+    sprite: _Dumont/BloodCult/Clothing/cult_summoned_hood.rsi # Dumont
     state: icon
+  - type: Item
+    sprite: _Dumont/BloodCult/Clothing/cult_summoned_hood.rsi
   - type: Clothing
-    sprite: _Dumont/BloodCult/Clothing/cult_hood.rsi # Dumont
+    sprite: _Dumont/BloodCult/Clothing/cult_summoned_hood.rsi # Dumont
   - type: HideLayerClothing # Dumont
     slots:
     - Hair

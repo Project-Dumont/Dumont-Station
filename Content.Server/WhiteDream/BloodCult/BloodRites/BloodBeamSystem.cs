@@ -38,10 +38,11 @@ namespace Content.Server.WhiteDream.BloodCult.BloodRites;
 public sealed partial class BloodBeamSystem : EntitySystem
 {
     private static readonly ProtoId<TagPrototype> WallTag = "Wall"; // Dumont
+    private static readonly ProtoId<TagPrototype> WindowTag = "Window";
 
     private readonly HashSet<EntityUid> _queuedStructureConversions = new();
 
-    [Dependency] private readonly TagSystem _tag = default!; // Dumont
+    [Dependency] private TagSystem _tag = default!; // Dumont
 
     [Dependency] private IGameTiming _timing = default!;
     [Dependency] private IPrototypeManager _prototypes = default!;
@@ -255,6 +256,8 @@ public sealed partial class BloodBeamSystem : EntitySystem
             replacement = projectile.CultDoor;
         else if (_tag.HasTag(target, WallTag)) // Dumont
             replacement = projectile.CultWall;
+        else if (_tag.HasTag(target, WindowTag))
+            replacement = projectile.CultWindow;
 
         if (replacement is not { } prototype)
             return false;
@@ -274,7 +277,9 @@ public sealed partial class BloodBeamSystem : EntitySystem
     private bool IsCultStructure(EntityUid target, BloodBeamProjectileComponent projectile)
     {
         var prototype = MetaData(target).EntityPrototype?.ID;
-        return prototype == projectile.CultWall.Id || prototype == projectile.CultDoor.Id;
+        return prototype == projectile.CultWall.Id ||
+               prototype == projectile.CultDoor.Id ||
+               prototype == projectile.CultWindow.Id;
     }
 
     private void HealCultist(EntityUid target, float amount)

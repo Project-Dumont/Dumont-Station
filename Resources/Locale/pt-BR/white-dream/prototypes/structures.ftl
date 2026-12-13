@@ -19,3 +19,5 @@ ent-CultDoor = porta rúnica
 ent-CultGirder = viga rúnica
     .desc = Estrutura feita de um metal estranho e chocantemente frio. Não parece ter nenhum parafuso.
 ent-CultTileSpawnEffect = efeito de piso do culto
+ent-WindowCult = janela do culto
+    .desc = Uma vidraça vermelho-sangue sustentada por metal rúnico.

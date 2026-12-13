@@ -98,6 +98,9 @@ public sealed partial class BloodBeamProjectileComponent : Component
     [DataField]
     public EntProtoId CultDoor = "CultDoor";
 
+    [DataField]
+    public EntProtoId CultWindow = "WindowCult";
+
     public readonly HashSet<EntityUid> HitEntities = new();
     public Vector2i? LastTile;
 }

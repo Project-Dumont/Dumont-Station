@@ -65,7 +65,7 @@
   description: Used by veteran cultists to instantly transport items to their needful brethren
   components:
   - type: Sprite
-    sprite: WhiteDream/BloodCult/Entities/Items/void_torch.rsi
+    sprite: _Dumont/BloodCult/Items/void_tome.rsi
     layers:
     - state: icon
       map: [ "enum.GenericCultVisuals.Layer" ]
@@ -119,8 +119,8 @@
     visuals:
       enum.GenericCultVisuals.State:
         enum.GenericCultVisuals.Layer:
-          True: { state: icon }
-          False: { state: icon_off }
+          True: { state: icon, color: "#ffffff" }
+          False: { state: icon, color: "#777777" }
   - type: Tag
     tags:
     - Torch

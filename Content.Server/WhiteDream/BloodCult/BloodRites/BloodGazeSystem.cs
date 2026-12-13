@@ -34,8 +34,9 @@ namespace Content.Server.WhiteDream.BloodCult.BloodRites;
 public sealed partial class BloodGazeSystem : EntitySystem
 {
     private static readonly ProtoId<TagPrototype> WallTag = "Wall"; // Dumont
+    private static readonly ProtoId<TagPrototype> WindowTag = "Window";
 
-    [Dependency] private readonly TagSystem _tag = default!; // Dumont
+    [Dependency] private TagSystem _tag = default!; // Dumont
     [Dependency] private IGameTiming _timing = default!;
     [Dependency] private AudioSystem _audio = default!;
     [Dependency] private BloodCultCommuneSystem _commune = default!;
@@ -214,6 +215,8 @@ public sealed partial class BloodGazeSystem : EntitySystem
             replacement = gaze.CultDoor;
         else if (_tag.HasTag(target, WallTag)) // Dumont
             replacement = gaze.CultWall;
+        else if (_tag.HasTag(target, WindowTag))
+            replacement = gaze.CultWindow;
 
         if (replacement is not { } prototype || !gaze.ConvertedStructures.Add(target))
             return replacement is not null;
@@ -230,7 +233,9 @@ public sealed partial class BloodGazeSystem : EntitySystem
     private bool IsCultStructure(BloodGazeComponent gaze, EntityUid target)
     {
         var prototype = MetaData(target).EntityPrototype?.ID;
-        return prototype == gaze.CultWall.Id || prototype == gaze.CultDoor.Id;
+        return prototype == gaze.CultWall.Id ||
+               prototype == gaze.CultDoor.Id ||
+               prototype == gaze.CultWindow.Id;
     }
 
     private void OnStopped(Entity<BloodGazeComponent> gaze, ref ContinuousBeamStoppedFiringEvent args)

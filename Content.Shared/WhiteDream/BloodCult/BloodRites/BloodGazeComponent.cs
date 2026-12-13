@@ -47,6 +47,9 @@ public sealed partial class BloodGazeComponent : Component
     public EntProtoId CultDoor = "CultDoor"; // Dumont
 
     [DataField]
+    public EntProtoId CultWindow = "WindowCult"; // Dumont
+
+    [DataField]
     public SoundSpecifier ChargeSound = new SoundPathSpecifier(
         "/Audio/_Goobstation/Wizard/lightning_chargeup.ogg"); // Dumont
 

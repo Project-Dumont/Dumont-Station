@@ -1,0 +1,24 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- type: entity
+  parent: Window
+  id: WindowCult
+  name: cult window
+  description: A pane of blood-red glass held together by runed metal.
+  components:
+  - type: Sprite
+    sprite: _Dumont/BloodCult/Structures/cult_window.rsi
+  - type: Icon
+    sprite: _Dumont/BloodCult/Structures/cult_window.rsi
+  - type: IconSmooth
+    base: cultwindow
+  - type: Construction
+    graph: CultWindow
+    node: window
+
+- type: constructionGraph
+  id: CultWindow
+  start: window
+  graph:
+  - node: window
+    entity: WindowCult
