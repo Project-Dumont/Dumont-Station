@@ -18,6 +18,6 @@ saae-alert-omega-announcement =
     The station will enter emergency mode and the escape pods will be released in 1 minute.
 saae-escape-pods-unlocked = The escape pods have been released.
 
-alert-level-cataclysm = Cataclysm
-alert-level-cataclysm-announcement = The Veil has been torn. Seek shelter, follow the clergy's instructions and prepare for the worst.
-alert-level-cataclysm-instructions = Evacuate immediately.
+alert-level-lambda = Lambda
+alert-level-lambda-announcement = The Veil has been torn. Seek shelter, follow the clergy's instructions and prepare for the worst.
+alert-level-lambda-instructions = Evacuate immediately.

@@ -18,6 +18,6 @@ saae-alert-omega-announcement =
     A estação entrará em modo de emergência e as cápsulas de fuga serão liberadas em 1 minuto.
 saae-escape-pods-unlocked = As cápsulas de fuga foram liberadas.
 
-alert-level-cataclysm = Cataclisma
-alert-level-cataclysm-announcement = O Véu foi rompido. Procurem abrigo, sigam as instruções do clero e preparem-se para o pior.
-alert-level-cataclysm-instructions = Evacuar imediatamente.
+alert-level-lambda = Lambda
+alert-level-lambda-announcement = O Véu foi rompido. Procurem abrigo, sigam as instruções do clero e preparem-se para o pior.
+alert-level-lambda-instructions = Evacuar imediatamente.

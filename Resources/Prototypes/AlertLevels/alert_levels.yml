@@ -196,11 +196,11 @@
       escapePodsDelay: 107 # Dumont
       stopSoundOnChange: true # Dumont
       playSoundOnce: true # Dumont
-    cataclysm: # Dumont
-      announcement: alert-level-cataclysm-announcement
+    lambda: # Dumont
+      announcement: alert-level-lambda-announcement
       selectable: false
       sound:
-        path: /Audio/_Dumont/Announcements/Alerts/cataclysm_alert_saae.ogg
+        path: /Audio/_Dumont/Announcements/Alerts/lambda_alert_saae.ogg
         params:
           volume: -4
       disableSelection: true
