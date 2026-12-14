@@ -1216,7 +1216,7 @@
     state: pda-centcom
   - type: CartridgeLoader
     uiKey: enum.PdaUiKey.Key
-    diskSpace: 12 # DeltaV
+    diskSpace: 13 # DeltaV
     preinstalled:
       - CrewManifestCartridge
       - NotekeeperCartridge
@@ -1247,7 +1247,7 @@
   - type: CartridgeLoader
     uiKey: enum.PdaUiKey.Key
     notificationsEnabled: false
-    diskSpace: 12 # DeltaV
+    diskSpace: 13 # DeltaV
     preinstalled:
       - CrewManifestCartridge
       - NotekeeperCartridge
