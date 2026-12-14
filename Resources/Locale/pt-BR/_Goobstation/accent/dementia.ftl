@@ -1,0 +1,95 @@
+accent-dementia-prefix-1 = Olha, não tenho certeza, mas
+accent-dementia-prefix-2 = Ei-… droga, esqueci… Ah, é!
+accent-dementia-prefix-3 = O que era mesmo… Ah!
+accent-dementia-prefix-4 = Hã,
+accent-dementia-prefix-5 = Ahn,
+
+accent-dementia-suffix-1 = , pera, o que eu tava falando mesmo?
+accent-dementia-suffix-2 = , ou algo assim…
+accent-dementia-suffix-3 = , você- pera, quem é você mesmo?
+accent-dementia-suffix-4 = , eu acho.
+accent-dementia-suffix-5 = . Ah, aliás, você viu meus remédios?
+accent-dementia-suffix-6 = . Hã, onde eu tô?
+
+# Departamentos
+accent-dementia-words-1 = segurança
+accent-dementia-words-replace-1 = algum departamento
+accent-dementia-words-2 = enfermaria
+accent-dementia-words-replace-2 = algum departamento
+accent-dementia-words-3 = logística
+accent-dementia-words-replace-3 = algum departamento
+accent-dementia-words-4 = engenharia
+accent-dementia-words-replace-4 = algum departamento
+accent-dementia-words-5 = ciência
+accent-dementia-words-replace-5 = algum departamento
+accent-dementia-words-6 = serviço
+accent-dementia-words-replace-6 = algum departamento
+accent-dementia-words-7 = comando
+accent-dementia-words-replace-7 = algum departamento
+accent-dementia-words-8 = sec
+accent-dementia-words-replace-8 = algum departamento
+accent-dementia-words-9 = pesquisa
+accent-dementia-words-replace-9 = algum departamento
+accent-dementia-words-10 = med
+accent-dementia-words-replace-10 = algum departamento
+accent-dementia-words-11 = engi
+accent-dementia-words-replace-11 = algum departamento
+accent-dementia-words-12 = carga
+accent-dementia-words-replace-12 = algum departamento
+accent-dementia-words-13 = medbay
+accent-dementia-words-replace-13 = algum departamento
+
+# Antagonistas
+accent-dementia-words-14 = sindicato
+accent-dementia-words-replace-14 = algum tipo de vilão, esqueci qual
+accent-dementia-words-15 = nukies
+accent-dementia-words-replace-15 = uns vilões aí, esqueci quais
+accent-dementia-words-16 = nukie
+accent-dementia-words-replace-16 = algum tipo de vilão, esqueci qual
+accent-dementia-words-17 = ling
+accent-dementia-words-replace-17 = algum tipo de vilão, esqueci qual
+accent-dementia-words-18 = lings
+accent-dementia-words-replace-18 = uns vilões aí, esqueci quais
+accent-dementia-words-19 = revolucionário
+accent-dementia-words-replace-19 = algum tipo de vilão, esqueci qual
+accent-dementia-words-20 = revolucionários
+accent-dementia-words-replace-20 = uns vilões aí, esqueci quais
+accent-dementia-words-21 = dragão
+accent-dementia-words-replace-21 = algum tipo de vilão, esqueci qual
+accent-dementia-words-22 = herege
+accent-dementia-words-replace-22 = algum tipo de vilão, esqueci qual
+accent-dementia-words-23 = hereges
+accent-dementia-words-replace-23 = uns vilões aí, esqueci quais
+accent-dementia-words-24 = ninja
+accent-dementia-words-replace-24 = algum tipo de vilão, esqueci qual
+accent-dementia-words-25 = esquadrão da morte
+accent-dementia-words-replace-25 = alguma lenda aí, esqueci qual
+accent-dementia-words-26 = ladrão
+accent-dementia-words-replace-26 = algum tipo de vilão, esqueci qual
+
+accent-dementia-words-27 = ponte
+accent-dementia-words-replace-27 = algum departamento
+accent-dementia-words-28 = traidor
+accent-dementia-words-replace-28 = algum tipo de vilão, esqueci qual
+accent-dementia-words-29 = metamorfo
+accent-dementia-words-replace-29 = algum tipo de vilão, esqueci qual
+accent-dementia-words-30 = abdutor
+accent-dementia-words-replace-30 = algum tipo de vilão, esqueci qual
+accent-dementia-words-31 = alien
+accent-dementia-words-replace-31 = algum tipo de vilão, esqueci qual
+accent-dementia-words-32 = blob
+accent-dementia-words-replace-32 = algum tipo de vilão, esqueci qual
+accent-dementia-words-33 = mago
+accent-dementia-words-replace-33 = algum tipo de vilão, esqueci qual
+accent-dementia-words-34 = feiticeiro
+accent-dementia-words-replace-34 = algum tipo de vilão, esqueci qual
+
+# Direções
+accent-dementia-words-35 = sul
+accent-dementia-words-replace-35 = algum lugar
+accent-dementia-words-36 = norte
+accent-dementia-words-replace-36 = algum lugar
+accent-dementia-words-37 = leste
+accent-dementia-words-replace-37 = algum lugar
+accent-dementia-words-38 = oeste
+accent-dementia-words-replace-38 = algum lugar

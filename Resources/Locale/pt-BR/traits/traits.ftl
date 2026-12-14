@@ -38,3 +38,31 @@ trait-socialanxiety-desc = Você fica ansioso quando fala e gagueja.
 
 trait-snoring-name = Ronco
 trait-snoring-desc = Você roncará quando dormir.
+
+trait-poor-vision-name = Miopia
+trait-poor-vision-desc = Seus olhos já não são mais os mesmos, você tem dificuldade de enxergar de longe sem óculos de grau.
+trait-monochromacy-name = Monocromacia
+trait-monochromacy-desc = Você é totalmente daltônico, tudo o que você enxerga vai do preto ao branco.
+trait-painnumbness-name = Insensível à dor
+trait-painnumbness-desc = Você não sente dor nenhuma, e por isso não percebe o quanto está ferido.
+trait-dementia-name = Demência
+trait-dementia-desc = E-... é, do que essa aqui falava mesmo? Ah, é verdade! Às vezes você esquece muita coisa.
+trait-liar-name = Mentiroso compulsivo
+trait-liar-desc = Você mal consegue dizer a verdade. Às vezes você mente mesmo assim.
+
+trait-british-name = Sotaque britânico (em inglês)
+trait-british-desc = Você fala direitinho, ao contrário daqueles malditos ianques.
+trait-cowboy-name = Sotaque de caubói
+trait-cowboy-desc = Você fala com um sotaque de caubói inconfundível!
+trait-french-name = Sotaque francês
+trait-french-desc = Seu sotaque parece ter um certo «je ne sais quoi».
+trait-german-name = Sotaque alemão
+trait-german-desc = Você parece ter vindo da Alemanha espacial.
+trait-italian-name = Sotaque italiano
+trait-italian-desc = Mamma mia! Parece que você morou na Itália espacial!
+trait-newyork-name = Sotaque nova-iorquino (em inglês)
+trait-newyork-desc = Você fala com um sotaque carregado de Nova York. Tô passando aqui, porra!
+trait-southern-name = Sotaque sulista (em inglês)
+trait-southern-desc = Você tem um jeito diferente de falá.
+trait-spanish-name = Sotaque espanhol
+trait-spanish-desc = Hola señor, donde esta la biblioteca.
