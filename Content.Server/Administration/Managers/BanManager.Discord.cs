@@ -134,7 +134,7 @@ public sealed partial class BanManager
                             IconUrl = "https://cdn.discordapp.com/emojis/1129749368199712829.webp?size=40&quality=lossless",
                         },
                         Description = $"{message}",
-                        Color = 0x007a33,
+                        Color = 0x0D6CFF,
                         Footer = new EmbedFooter
                         {
                             Text =  $"{footer}",
