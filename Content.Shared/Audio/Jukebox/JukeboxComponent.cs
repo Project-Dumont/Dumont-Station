@@ -10,6 +10,7 @@ using Content.Shared._Gabystation.Jukebox;
 using Robust.Shared.GameStates;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization;
+using Robust.Shared.Timing;
 
 namespace Content.Shared.Audio.Jukebox;
 
@@ -67,6 +68,11 @@ public sealed partial class JukeboxComponent : Component
     public float MaxSlider = 100f;
     // /Estação Pirata
 
+    /// <summary>
+    /// A Cancellation token used to cancel the timer that times the song being finished.
+    /// </summary>
+    [ViewVariables]
+    public CancellationTokenSource? SongTimerCancellationToken = null;
 
     // Note: Both of these are technically mutually exclusive, since Loop just loops one song instead of the playlist.
     // However, i chose to do it this way in case playlist loop is needed/wanted.

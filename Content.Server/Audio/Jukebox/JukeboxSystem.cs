@@ -45,7 +45,10 @@
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+using System.ComponentModel;
+using System.Net.Security;
 using System.Reflection.Metadata;
+using System.Runtime.CompilerServices;
 using Content.Server._Gabystation.Jukebox;
 using Content.Server.Power.Components;
 using Content.Server.Power.EntitySystems;
@@ -54,11 +57,14 @@ using Content.Shared.Audio.Jukebox;
 using Content.Shared.Item.ItemToggle;
 using Content.Shared.Item.ItemToggle.Components;
 using Content.Shared.Power;
+using Microsoft.VisualBasic.FileIO;
 using Robust.Server.GameObjects;
 using Robust.Shared.Audio;
 using Robust.Shared.Audio.Components;
 using Robust.Shared.Player;
 using Robust.Shared.Prototypes;
+using Robust.Shared.Random;
+using Robust.Shared.Spawners;
 using JukeboxComponent = Content.Shared.Audio.Jukebox.JukeboxComponent;
 
 namespace Content.Server.Audio.Jukebox;
@@ -66,10 +72,14 @@ namespace Content.Server.Audio.Jukebox;
 
 public sealed class JukeboxSystem : SharedJukeboxSystem
 {
-    [Dependency] private readonly IPrototypeManager _protoManager = default!;
-    [Dependency] private readonly AppearanceSystem _appearanceSystem = default!;
-    [Dependency] private readonly PowerCellSystem _powerCell = default!;
-    [Dependency] private readonly ItemToggleSystem _toggle = default!;
+    [Dependency] private IPrototypeManager _protoManager = default!;
+    [Dependency] private AppearanceSystem _appearanceSystem = default!;
+    [Dependency] private PowerCellSystem _powerCell = default!;
+    [Dependency] private ItemToggleSystem _toggle = default!;
+
+    [Dependency] private IRobustRandom _random = default!;
+
+    [Dependency] private ITimerManager _timerManager = default!;
 
     public override void Initialize()
     {
@@ -91,13 +101,33 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
 
     private void OnJukeboxToggleLoop(Entity<JukeboxComponent> ent, ref JukeboxToggleLoopMessage msg)
     {
-        if (!TryComp<AudioComponent>(ent.Owner, out var audioComp))
-            return;
-            
         ent.Comp.DoLoop = !ent.Comp.DoLoop;
-        audioComp.Looping = ent.Comp.DoLoop;
 
         Dirty(ent);
+        UpdateLoopingBehaviour(ent);
+    }
+
+    private void UpdateLoopingBehaviour(Entity<JukeboxComponent> ent)
+    {
+        if (!Exists(ent.Comp.AudioStream))
+            return;
+
+        var stream = ent.Comp.AudioStream.Value;
+        if (!TryComp<AudioComponent>(stream, out var audioComp))
+            return;
+
+        audioComp.Looping = ent.Comp.DoLoop;
+        audioComp.Params = audioComp.Params.WithLoop(ent.Comp.DoLoop);
+        DirtyField(stream, audioComp, nameof(AudioComponent.Params));
+
+        if (ent.Comp.DoLoop)
+        {
+            RemComp<TimedDespawnComponent>(stream);
+        }
+        else if (audioComp.State == AudioState.Playing)
+        {
+            Audio.SetState(stream, AudioState.Playing, force: true, component: audioComp);
+        }
     }
 
     private void OnJukeboxToggleShuffle(Entity<JukeboxComponent> ent, ref JukeboxToggleShuffleMessage msg)
@@ -106,9 +136,24 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
         Dirty(ent);
     }
 
-    private void OnSongFinished()
+    private void OnSongFinished(EntityUid uid, JukeboxComponent component)
     {
-        
+        if (component.DoLoop)
+            return;
+
+        if (!component.DoShuffle)
+            return;
+
+        component.SelectedSongId = SelectRandomSong();
+
+        component.AudioStream = Audio.Stop(component.AudioStream);
+        JukeboxPlay(uid, component);
+    }
+
+    private ProtoId<JukeboxPrototype> SelectRandomSong()
+    {
+        var protos = EnumeratePrototypes<JukeboxPrototype>();
+        return _random.Pick(protos.ToList());
     }
 
     private void OnComponentInit(EntityUid uid, JukeboxComponent component, ComponentInit args)
@@ -124,6 +169,11 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
         if (!CanPlay(uid, component))
             return;
 
+        JukeboxPlay(uid, component);
+    }
+
+    private void JukeboxPlay(EntityUid uid, JukeboxComponent component)
+    {
         if (Exists(component.AudioStream))
         {
             Audio.SetState(component.AudioStream, AudioState.Playing);
@@ -141,24 +191,53 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
             // Gabystation - begin jukebox fix
             var music = Audio.PlayPvs(jukeboxProto.Path, uid, AudioParams.Default.WithMaxDistance(component.Range).WithVolume(MapToRange(component.Volume, component.MinSlider, component.MaxSlider, component.MinVolume, component.MaxVolume)))?.Entity; // Estação Pirata
 
-            if (!TryComp<AudioComponent>(music, out var audioComp))
-                return;
+            
 
             component.AudioStream = music;
             if (music is not null)
                 EnsureComp<JukeboxMusicComponent>(music.Value).Jukebox = uid;
             // Gabystation - end jukebox fix
 
-            var timer = new System.Timers.Timer(TimeSpan.FromSeconds(audioComp.PlaybackPosition).Milliseconds);
-            timer.Elapsed += OnFinishSong();
 
             Dirty(uid, component);
         }
+
+        CreateFinishTimer(uid, component);
+        UpdateLoopingBehaviour(Entity(uid, component));
+    }
+
+    private void CreateFinishTimer(EntityUid uid, JukeboxComponent comp)
+    {
+        if (comp.SongTimerCancellationToken is not null)
+        {
+            comp.SongTimerCancellationToken.Cancel();
+            comp.SongTimerCancellationToken.Dispose();
+        }
+
+        if (!Exists(comp.AudioStream))
+            return;
+
+        if (!TryComp<AudioComponent>(comp.AudioStream!, out var audioComp))
+            return;
+
+        var total = Audio.GetAudioLength(new ResolvedPathSpecifier(audioComp.FileName)).TotalMilliseconds;
+        var elapsed = TimeSpan.FromSeconds(audioComp.PlaybackPosition).TotalMilliseconds;
+
+        comp.SongTimerCancellationToken = new CancellationTokenSource();
+
+        var timer = new Timer(
+            (int)(total - elapsed),
+            false,
+            () => OnSongFinished(uid, comp)
+        );
+        _timerManager.AddTimer(timer, comp.SongTimerCancellationToken.Token);        
     }
 
     private void OnJukeboxPause(Entity<JukeboxComponent> ent, ref JukeboxPauseMessage args)
     {
         Audio.SetState(ent.Comp.AudioStream, AudioState.Paused);
+        ent.Comp.SongTimerCancellationToken?.Cancel();
+        ent.Comp.SongTimerCancellationToken?.Dispose();
     }
 
     private void OnJukeboxSetTime(EntityUid uid, JukeboxComponent component, JukeboxSetTimeMessage args)
@@ -200,6 +279,10 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
     private void Stop(Entity<JukeboxComponent> entity)
     {
         Audio.SetState(entity.Comp.AudioStream, AudioState.Stopped);
+
+        entity.Comp.SongTimerCancellationToken?.Cancel();
+        entity.Comp.SongTimerCancellationToken?.Dispose();
+
         Dirty(entity);
     }
 
