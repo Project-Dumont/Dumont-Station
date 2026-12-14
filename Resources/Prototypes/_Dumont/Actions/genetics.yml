@@ -12,22 +12,6 @@
     event: !type:CloakOfDarknessActionEvent
 
 - type: entity
-  id: ActionGenLaserEyes
-  parent: BaseAction
-  name: laser eyes
-  description: Fire a laser beam at the selected location.
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: Action
-    icon: { sprite: Mobs/Aliens/laser_raptor.rsi, state: laser_raptor }
-    itemIconStyle: BigAction
-    useDelay: 2.5
-  - type: TargetAction
-    range: 12
-  - type: WorldTargetAction
-    event: !type:ActionGunShootEvent
-
-- type: entity
   id: ActionGenAcidSpit
   parent: BaseAction
   name: acid spit

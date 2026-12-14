@@ -1,26 +1,23 @@
 # Private gun entities keep the two genetic abilities from sharing ammo
-# providers when both genes are active on the same character.
+# providers when both genes are active on the same character. The laser eyes
+# gun mirrors the laser raptor's eye organ (same fire rate and beam), but uses
+# an infinite hitscan provider instead of a battery, so it never depends on
+# energy and only the fire rate limits how often it can shoot.
 - type: entity
   id: GeneticLaserEyesGun
   save: false
   categories: [ HideSpawnMenu ]
   components:
   - type: Gun
-    fireRate: 0.4
+    fireRate: 1
     useKey: false
     clumsyProof: true
     selectedMode: SemiAuto
     availableModes:
     - SemiAuto
-  - type: HitscanBatteryAmmoProvider
+    soundGunshot: /Audio/Weapons/Guns/Gunshots/laser_cannon.ogg
+  - type: BasicHitscanAmmoProvider
     proto: RedLightLaser
-    fireCost: 50
-  - type: Battery
-    maxCharge: 100
-    startingCharge: 100
-  - type: BatterySelfRecharger
-    autoRecharge: true
-    autoRechargeRate: 50
 
 - type: entity
   id: GeneticAcidSpitGun
