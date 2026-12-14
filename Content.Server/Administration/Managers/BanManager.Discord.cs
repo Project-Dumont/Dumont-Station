@@ -14,8 +14,6 @@ namespace Content.Server.Administration.Managers;
 // Gabystation - Serverban & Roleban webhook
 public sealed partial class BanManager
 {
-    [Dependency] private DiscordWebhook _discord = default!;
-
     [GeneratedRegex(@"^https://discord\.com/api/webhooks/(\d+)/((?!.*/).*)$")]
     private static partial Regex DiscordRegex();
 
