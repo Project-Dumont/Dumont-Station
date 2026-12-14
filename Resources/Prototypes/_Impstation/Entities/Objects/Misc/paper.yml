@@ -2,7 +2,7 @@
   name: ticket
   parent: Paper
   id: FineTicket
-  description: 'A space-glue backed fining ticket. Once its stuck, it wont come off without being destroyed.'
+  description: A sticky-backed security ticket.
   components:
   - type: Sprite
     layers:
