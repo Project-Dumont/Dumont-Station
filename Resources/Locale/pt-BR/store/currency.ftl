@@ -9,3 +9,7 @@ store-currency-display-debugdollar = {$amount ->
 }
 store-currency-display-telecrystal = TC
 store-currency-display-stolen-essence = Essência Roubada
+
+store-currency-display-silicon-memory = Memória
+store-currency-display-wizcoin = Wiz€oin™
+store-currency-display-cpu = CPU
