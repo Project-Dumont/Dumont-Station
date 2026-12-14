@@ -1,0 +1,94 @@
+surgery-popup-step-SurgeryStepOpenIncisionScalpel = {$user} está fazendo uma incisão em {$target} ({$part}).
+surgery-popup-step-SurgeryStepClampBleeders = {$user} está pinçando os sangramentos em {$target} ({$part}).
+surgery-popup-step-SurgeryStepRetractSkin = {$user} está afastando a pele em {$target} ({$part}).
+surgery-popup-step-SurgeryStepSawBones = {$user} está serrando os ossos em {$target} ({$part}).
+surgery-popup-step-SurgeryStepPriseOpenBones = {$user} está abrindo os ossos com alavanca em {$target} ({$part}).
+surgery-popup-step-SurgeryStepCloseBones = {$user} está fechando os ossos em {$target} ({$part}).
+surgery-popup-step-SurgeryStepSealBones = {$user} está selando os ossos em {$target} ({$part}).
+surgery-popup-step-SurgeryStepSealSkull = {$user} está selando o crânio em {$target} ({$part}).
+surgery-popup-step-SurgeryStepSealRibcage = {$user} está selando a caixa torácica em {$target} ({$part}).
+surgery-popup-step-SurgeryStepCloseIncision = {$user} está fechando a incisão em {$target} ({$part}).
+
+surgery-popup-step-SurgeryStepInsertFeature = {$user} está colocando algo em {$target} ({$part})!
+surgery-popup-procedure-SurgeryAttachHead-step-SurgeryStepInsertFeature = {$user} está encaixando uma cabeça em {$target} ({$part})!
+surgery-popup-procedure-SurgeryAttachLeftArm-step-SurgeryStepInsertFeature = {$user} está encaixando um braço esquerdo em {$target} ({$part})!
+surgery-popup-procedure-SurgeryAttachRightArm-step-SurgeryStepInsertFeature = {$user} está encaixando um braço direito em {$target} ({$part})!
+surgery-popup-procedure-SurgeryAttachLeftLeg-step-SurgeryStepInsertFeature = {$user} está encaixando uma perna esquerda em {$target} ({$part})!
+surgery-popup-procedure-SurgeryAttachRightLeg-step-SurgeryStepInsertFeature = {$user} está encaixando uma perna direita em {$target} ({$part})!
+surgery-popup-procedure-SurgeryAttachLeftHand-step-SurgeryStepInsertFeature = {$user} está encaixando uma mão esquerda em {$target} ({$part})!
+surgery-popup-procedure-SurgeryAttachRightHand-step-SurgeryStepInsertFeature = {$user} está encaixando uma mão direita em {$target} ({$part})!
+surgery-popup-procedure-SurgeryAttachLeftFoot-step-SurgeryStepInsertFeature = {$user} está encaixando um pé esquerdo em {$target} ({$part})!
+surgery-popup-procedure-SurgeryAttachRightFoot-step-SurgeryStepInsertFeature = {$user} está encaixando um pé direito em {$target} ({$part})!
+surgery-popup-procedure-SurgeryAttachLegs-step-SurgeryStepInsertFeature = {$user} está encaixando pernas em {$target} ({$part})!
+surgery-popup-procedure-SurgeryAttachHands-step-SurgeryStepInsertFeature = {$user} está encaixando mãos em {$target} ({$part})!
+surgery-popup-procedure-SurgeryAttachFeet-step-SurgeryStepInsertFeature = {$user} está encaixando pés em {$target} ({$part})!
+
+surgery-popup-step-SurgeryStepSealWounds = {$user} está selando os ferimentos em {$target} ({$part}).
+surgery-popup-step-SurgeryStepSawFeature = {$user} está serrando os ossos em {$target} ({$part}).
+surgery-popup-step-SurgeryStepClampInternalBleeders = {$user} está pinçando os sangramentos internos em {$target} ({$part}).
+surgery-popup-step-SurgeryStepRemoveFeature = {$user} está amputando uma parte de {$target} ({$part})!
+surgery-popup-step-SurgeryStepCarefulIncisionScalpel = {$user} está fazendo uma incisão com cuidado em {$target} ({$part}).
+surgery-popup-step-SurgeryStepRepairBruteTissue = {$user} está reparando os tecidos danificados em {$target} ({$part})!
+surgery-popup-step-SurgeryStepRepairBurnTissue = {$user} está reparando os tecidos queimados em {$target} ({$part})!
+surgery-popup-step-SurgeryStepSealTendWound = {$user} está selando os ferimentos em {$target} ({$part}).
+surgery-popup-step-SurgeryStepInsertItem = {$user} está colocando algo dentro em {$target} ({$part})!
+surgery-popup-step-SurgeryStepRemoveItem = {$user} está tirando algo de dentro de {$target} ({$part})!
+surgery-popup-step-SurgeryStepSealDismembermentWound = {$user} está costurando o ponto de desmembramento em {$target} ({$part}).
+surgery-popup-step-SurgeryStepCloseBloodOutputs = {$user} está costurando a saída de sangue em {$target} ({$part}).
+surgery-popup-step-SurgeryStepRemoveSeveredSkin = {$user} está removendo a pele morta de {$target} ({$part}).
+surgery-popup-step-SurgeryStepRemoveLeftoverBones = {$user} está removendo restos de osso do desmembramento de {$target} ({$part}).
+surgery-popup-step-SurgeryStepHealOrgans = {$user} está consertando os tecidos dos órgãos em {$target} ({$part}).
+surgery-popup-step-SurgeryStepMendBones = {$user} está reparando o tecido ósseo em {$target} ({$part}).
+surgery-popup-step-SurgeryStepRemoveOrgan = {$user} está removendo um órgão de {$target} ({$part})!
+surgery-popup-step-SurgeryStepInsertOrgan = {$user} está colocando um órgão em {$target} ({$part})!
+
+surgery-popup-step-SurgeryStepOpenOrganSlot = {$user} está abrindo uma cavidade em {$target} ({$part})!
+
+surgery-popup-procedure-SurgeryRemoveBrain-step-SurgeryStepRemoveOrgan = {$user} está removendo o cérebro de {$target} ({$part})!
+surgery-popup-procedure-SurgeryRemoveHeart-step-SurgeryStepRemoveOrgan = {$user} está removendo o coração de {$target} ({$part})!
+surgery-popup-procedure-SurgeryRemovePump-step-SurgeryStepRemoveOrgan = {$user} está removendo a bomba de {$target} ({$part})!
+surgery-popup-procedure-SurgeryRemoveLiver-step-SurgeryStepRemoveOrgan = {$user} está removendo o fígado de {$target} ({$part})!
+surgery-popup-procedure-SurgeryRemoveLungs-step-SurgeryStepRemoveOrgan = {$user} está removendo os pulmões de {$target} ({$part})!
+surgery-popup-procedure-SurgeryRemoveEyes-step-SurgeryStepRemoveOrgan = {$user} está removendo os olhos de {$target} ({$part})!
+surgery-popup-procedure-SurgeryRemoveStomach-step-SurgeryStepRemoveOrgan = {$user} está removendo o estômago de {$target} ({$part})!
+
+surgery-popup-procedure-SurgeryInsertBrain-step-SurgeryStepInsertOrgan = {$user} está colocando um cérebro em {$target} ({$part})!
+surgery-popup-step-SurgeryStepInsertLungs = {$user} está colocando pulmões em {$target} ({$part})!
+surgery-popup-step-SurgeryStepInsertLiver = {$user} está colocando um fígado em {$target} ({$part})!
+surgery-popup-step-SurgeryStepInsertEyes = {$user} está colocando olhos em {$target} ({$part})!
+surgery-popup-step-SurgeryStepInsertHeart = {$user} está colocando um coração em {$target} ({$part})!
+surgery-popup-step-SurgeryStepInsertPump = {$user} está colocando uma bomba em {$target} ({$part})!
+surgery-popup-step-SurgeryStepInsertStomach = {$user} está colocando um estômago em {$target} ({$part})!
+
+surgery-popup-step-SurgeryStepSealOrganWound = {$user} está selando os ferimentos em {$target} ({$part}).
+surgery-popup-step-SurgeryStepPacify = {$user} está pacificando {$target}!
+surgery-popup-step-SurgeryStepLobotomize = {$user} está lobotomizando {$target}!
+surgery-popup-step-SurgeryStepMendBrainTissue = {$user} está reparando o tecido cerebral em {$target} ({$part}).
+
+surgery-popup-step-SurgeryStepRemoveOrgan-failed = Por algum motivo, você não conseguiu remover o órgão...
+
+surgery-step-acid-popup = Sangue ácido espirra de {$target} ({$part})!
+surgery-popup-step-SurgeryStepXenoCutExoskeleton = {$user} está riscando o exoesqueleto em {$target} ({$part}).
+surgery-popup-step-SurgeryStepXenoClampBleeders = {$user} está pinçando os vasos de ácido em {$target} ({$part}).
+surgery-popup-step-SurgeryStepXenoSeverPlasma = {$user} está cortando as conexões de plasma em {$target} ({$part}).
+surgery-popup-step-SurgeryStepXenoRetractExoskeleton = {$user} está afastando o exoesqueleto em {$target} ({$part}).
+surgery-popup-step-SurgeryStepXenoSawExoskeleton = {$user} está serrando o exoesqueleto em {$target} ({$part}).
+surgery-popup-step-SurgeryStepXenoMendExoskeleton = {$user} está unindo de novo o exoesqueleto em {$target} ({$part}).
+surgery-popup-step-SurgeryStepXenoCloseExoskeleton = {$user} está fechando o exoesqueleto em {$target} ({$part}).
+surgery-popup-step-SurgeryStepXenoRetractEndoskeleton = {$user} está afastando o endoesqueleto em {$target} ({$part}).
+surgery-popup-step-SurgeryStepXenoSawEndoskeleton = {$user} está serrando o endoesqueleto em {$target} ({$part}).
+surgery-popup-step-SurgeryStepXenoMendEndoskeleton = {$user} está unindo de novo o endoesqueleto em {$target} ({$part}).
+surgery-popup-step-SurgeryStepXenoCloseEndoskeleton = {$user} está fechando o endoesqueleto em {$target} ({$part}).
+surgery-popup-step-SurgeryStepXenoCloseIncision = {$user} está fechando a incisão em {$target} ({$part}).
+surgery-popup-step-SurgeryStepXenoSealOrganWound = {$user} está selando os ferimentos em {$target} ({$part}).
+surgery-popup-step-SurgeryStepXenoNeutralizeAcid = {$user} está neutralizando o ácido em {$target} ({$part}).
+surgery-popup-step-SurgeryStepXenoRemoveFeature = {$user} está amputando uma parte de {$target} ({$part})!
+surgery-popup-step-SurgeryStepXenoRemoveOrgan = {$user} está removendo um órgão de {$target} ({$part})!
+surgery-popup-step-SurgeryStepInsertHiveNode = {$user} está colocando um nó da colmeia em {$target} ({$part})!
+surgery-popup-step-SurgeryStepInsertResinSpinner = {$user} está colocando uma fiandeira de resina em {$target} ({$part})!
+surgery-popup-step-SurgeryStepInsertNeurotoxinGland = {$user} está colocando uma glândula de neurotoxina em {$target} ({$part})!
+surgery-popup-step-SurgeryStepInsertAcidGland = {$user} está colocando uma glândula de ácido em {$target} ({$part})!
+surgery-popup-step-SurgeryStepInsertPlasmaVessel = {$user} está colocando um vaso de plasma em {$target} ({$part})!
+surgery-popup-step-SurgeryStepInsertEggSack = {$user} está colocando um saco de ovos em {$target} ({$part})!
+surgery-popup-step-SurgeryStepXenoTakeSample = {$user} está retirando com cuidado um pedaço de {$target} ({$part}).
+surgery-popup-step-SurgeryStepGraftXenoSample = {$user} está enxertando tecido xeno em {$target} ({$part})!
