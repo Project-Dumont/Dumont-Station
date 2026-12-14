@@ -97,6 +97,11 @@ public sealed class JukeboxSetVolumeMessage(float volume) : BoundUserInterfaceMe
 }
 // </Estação Pirata>
 
+public sealed class JukeboxToggleLoopMessage : BoundUserInterfaceMessage;
+
+public sealed class JukeboxToggleShuffleMessage : BoundUserInterfaceMessage;
+
+
 [Serializable, NetSerializable]
 public enum JukeboxVisuals : byte
 {

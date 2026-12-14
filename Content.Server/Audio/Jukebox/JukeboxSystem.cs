@@ -45,6 +45,7 @@
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+using System.Reflection.Metadata;
 using Content.Server._Gabystation.Jukebox;
 using Content.Server.Power.Components;
 using Content.Server.Power.EntitySystems;
@@ -83,6 +84,19 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
         SubscribeLocalEvent<JukeboxComponent, ComponentShutdown>(OnComponentShutdown);
         SubscribeLocalEvent<JukeboxComponent, PowerChangedEvent>(OnPowerChanged);
         SubscribeLocalEvent<JukeboxComponent, ItemToggledEvent>(OnToggled);
+
+        SubscribeLocalEvent<JukeboxComponent, JukeboxToggleLoopMessage>(OnJukeboxToggleLoop);
+        SubscribeLocalEvent<JukeboxComponent, JukeboxToggleShuffleMessage>(OnJukeboxToggleShuffle);
+    }
+
+    private void OnJukeboxToggleLoop(Entity<JukeboxComponent> ent, ref JukeboxToggleLoopMessage msg)
+    {
+        
+    }
+
+    private void OnJukeboxToggleShuffle(Entity<JukeboxComponent> ent, ref JukeboxToggleShuffleMessage msg)
+    {
+        
     }
 
     private void OnComponentInit(EntityUid uid, JukeboxComponent component, ComponentInit args)
