@@ -8,5 +8,5 @@ advertisement-smite-7 = SMITE! Não vai te deixar de porre.
 advertisement-smite-8 = É hora do limão com lima!
 thankyou-smite-1 = Smite é que manda!
 thankyou-smite-2 = Você COM CERTEZA queria limão com lima!
-thankyou-smite-3 = O escritório não vai saber o que os atingiu.
+thankyou-smite-3 = O escritório não vai saber o que o atingiu.
 thankyou-smite-4 = Expulse a sua sede.
