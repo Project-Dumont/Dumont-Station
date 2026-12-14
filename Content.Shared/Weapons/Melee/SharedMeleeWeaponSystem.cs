@@ -274,6 +274,15 @@ public abstract class SharedMeleeWeaponSystem : EntitySystem
 
     private void OnMeleeShotAttempted(EntityUid uid, MeleeWeaponComponent comp, ref ShotAttemptedEvent args)
     {
+        // This handler is also installed on the user's unarmed melee
+        // component. Only block a shot when the gun being fired is the melee
+        // weapon itself (e.g. a bayonet shot); a separate gun must not inherit
+        // the punch/shove cooldown. Without this check, genetics that fire a
+        // private gun during a shove would always be cancelled, since the
+        // melee cooldown starts before the combo event is raised.
+        if (args.Used.Owner != uid)
+            return;
+
         if (comp.NextAttack > Timing.CurTime)
             args.Cancel();
     }

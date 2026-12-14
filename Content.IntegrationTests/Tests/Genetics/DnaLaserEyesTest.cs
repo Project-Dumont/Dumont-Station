@@ -4,12 +4,15 @@
 #nullable enable
 using System.Linq;
 using System.Numerics;
-using Content.Goobstation.Common.MartialArts;
 using Content.Server.Genetics.System;
+using Content.Server.CombatMode;
 using Content.Server.Power.Components;
+using Content.Server.Weapons.Melee;
 using Content.Shared.Actions.Components;
+using Content.Shared.Damage;
 using Content.Shared.Genetics;
 using Content.Shared.Weapons.Ranged.Components;
+using Content.Shared.Weapons.Ranged.Events;
 using Robust.Shared.GameObjects;
 using Robust.Shared.Timing;
 
@@ -25,6 +28,8 @@ public sealed class DnaLaserEyesTest
         var server = pair.Server;
         var entMan = server.EntMan;
         var dna = server.System<DnaModifierSystem>();
+        var melee = server.System<MeleeWeaponSystem>();
+        var combat = server.System<CombatModeSystem>();
         var timing = server.ResolveDependency<IGameTiming>();
         var map = await pair.CreateTestMap();
 
@@ -73,16 +78,34 @@ public sealed class DnaLaserEyesTest
             var gunComp = entMan.GetComponent<GunComponent>(gun);
 
             // The laser runs on an infinite hitscan provider: no battery means
-            // no energy dependency at all.
+            // no energy dependency at all, and the provider must actually
+            // supply ammo for every shot.
             Assert.That(entMan.HasComponent<BatteryComponent>(gun), Is.False,
                 "laser eyes must not depend on battery energy");
 
-            // Shoving raises a disarm combo event on the performer.
-            entMan.EventBus.RaiseLocalEvent(human,
-                new ComboAttackPerformedEvent(human, target, human, ComboAttackType.Disarm));
+            var ammo = new GetAmmoCountEvent();
+            entMan.EventBus.RaiseLocalEvent(gun, ref ammo);
+            Assert.That(ammo.Count, Is.GreaterThan(1000),
+                "laser eyes must have effectively infinite hitscan ammo");
 
-            Assert.That(gunComp.NextFire, Is.GreaterThan(timing.CurTime),
-                "shoving must trigger a laser shot");
+            Assert.That(melee.TryGetWeapon(human, out var weaponUid, out var weapon), Is.True,
+                "the human needs an unarmed melee weapon to shove");
+            combat.SetInCombatMode(human, true);
+
+            var damageable = entMan.GetComponent<DamageableComponent>(target);
+            var damageBefore = damageable.TotalDamage;
+
+            // Reproduce the right-click shove exactly as the client sends it.
+            Assert.That(melee.AttemptDisarmAttack(human, weaponUid, weapon!, target), Is.True,
+                "the shove attack must be accepted");
+
+            Assert.Multiple(() =>
+            {
+                Assert.That(gunComp.NextFire, Is.GreaterThan(timing.CurTime),
+                    "shoving must trigger a laser shot");
+                Assert.That(damageable.TotalDamage, Is.GreaterThan(damageBefore),
+                    "the laser beam must actually hit the shoved target");
+            });
         });
 
         await pair.CleanReturnAsync();
