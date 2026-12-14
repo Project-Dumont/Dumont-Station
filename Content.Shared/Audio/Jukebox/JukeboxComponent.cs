@@ -66,6 +66,23 @@ public sealed partial class JukeboxComponent : Component
     public float MinSlider = 0f;
     public float MaxSlider = 100f;
     // /Estação Pirata
+
+
+    // Note: Both of these are technically mutually exclusive, since Loop just loops one song instead of the playlist.
+    // However, i chose to do it this way in case playlist loop is needed/wanted.
+    /// <summary>
+    /// Whether to shuffle, AKA, play a random song as soon as the current one finishes.
+    /// </summary>
+    [ViewVariables, AutoNetworkedField]
+    public bool DoShuffle = false;
+
+
+    /// <summary>
+    /// Whether to loop the current song.
+    /// </summary>
+    [ViewVariables, AutoNetworkedField]
+    public bool DoLoop = false;
+
 }
 
 [Serializable, NetSerializable]

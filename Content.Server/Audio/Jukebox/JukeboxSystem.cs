@@ -91,10 +91,22 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
 
     private void OnJukeboxToggleLoop(Entity<JukeboxComponent> ent, ref JukeboxToggleLoopMessage msg)
     {
-        
+        if (!TryComp<AudioComponent>(ent.Owner, out var audioComp))
+            return;
+            
+        ent.Comp.DoLoop = !ent.Comp.DoLoop;
+        audioComp.Looping = ent.Comp.DoLoop;
+
+        Dirty(ent);
     }
 
     private void OnJukeboxToggleShuffle(Entity<JukeboxComponent> ent, ref JukeboxToggleShuffleMessage msg)
+    {
+        ent.Comp.DoShuffle = !ent.Comp.DoShuffle;
+        Dirty(ent);
+    }
+
+    private void OnSongFinished()
     {
         
     }
@@ -129,10 +141,16 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
             // Gabystation - begin jukebox fix
             var music = Audio.PlayPvs(jukeboxProto.Path, uid, AudioParams.Default.WithMaxDistance(component.Range).WithVolume(MapToRange(component.Volume, component.MinSlider, component.MaxSlider, component.MinVolume, component.MaxVolume)))?.Entity; // Estação Pirata
 
+            if (!TryComp<AudioComponent>(music, out var audioComp))
+                return;
+
             component.AudioStream = music;
             if (music is not null)
                 EnsureComp<JukeboxMusicComponent>(music.Value).Jukebox = uid;
             // Gabystation - end jukebox fix
+
+            var timer = new System.Timers.Timer(TimeSpan.FromSeconds(audioComp.PlaybackPosition).Milliseconds);
+            timer.Elapsed += OnFinishSong();
 
             Dirty(uid, component);
         }
