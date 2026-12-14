@@ -117,3 +117,6 @@ ent-ArtifactFragmentOreUnprocessed = minério de fragmento de artefato não proc
 ent-ArtifactFragmentOre1Unprocessed = minério de fragmento de artefato não processado
     .desc = Um pedaço de um minério não refinado.
     .suffix = Single
+
+ent-ArtifactFragmentOre1 = minério de fragmento de artefato
+    .desc = Um pedaço de um minério não refinado.

@@ -14,3 +14,5 @@ ent-InflatableDoorStack1 = porta inflável
      .desc = Uma membrana dobrada que se expande rapidamente em uma grande forma cúbica na ativação.
      .sufixo = 1
 
+ent-InflatableWallStack5 = barricada inflável
+    .desc = Uma membrana dobrada que se expande rapidamente em uma grande forma cúbica na ativação.

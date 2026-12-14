@@ -26,3 +26,11 @@ ent-CableApcStack1 = cabos de BT
     .desc = Bobina de cabos de Baixa Tensão para conectar APCs a máquinas, luzes, portas, e outras finalidades.
     .suffix = 1
 
+ent-CableHVStack10 = cabos de AT
+    .desc = Bobina de cabos de Alta Tensão para conexão de fontes de energia a SMES e Subestações.
+
+ent-CableMVStack10 = cabos de MT
+    .desc = Bobina de cabos de Média Tensão para conexão de Subestações a APCs
+
+ent-CableApcStack10 = cabos de BT
+    .desc = Bobina de cabos de Baixa Tensão para conectar APCs a máquinas, luzes, portas, e outras finalidades.

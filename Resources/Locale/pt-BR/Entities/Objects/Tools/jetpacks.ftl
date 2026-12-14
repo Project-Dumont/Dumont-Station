@@ -53,5 +53,5 @@ ent-ActionToggleJetpack = Ligar/desligar jetpack
     .desc = Liga ou desliga o jetpack, permitindo se mover fora da estação.
 
 ent-JetpackXenoborg = jetpack de xenoborg
-    .desc = É um jetpack.
+    .desc = É um jetpack. Comporta 5 L de gás.
     .suffix = Infinito

@@ -59,3 +59,6 @@ ent-RCDRecharging = RCD experimental
 ent-RCDExperimental = RCD experimental
     .desc = Um dispositivo de construção rápida aprimorado com bluespace que gera sua própria matéria comprimida.
     .suffix = Admeme
+
+ent-RCDEmpty = RCD
+    .desc = Um dispositivo de construção avançado que pode colocar/remover paredes, pisos e eclusas de ar rapidamente.

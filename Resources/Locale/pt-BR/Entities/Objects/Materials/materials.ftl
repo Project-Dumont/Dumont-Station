@@ -87,3 +87,39 @@ ent-MaterialGunpowder = pólvora
 ent-MaterialGoliathHide = placas de couro de golias
     .desc = Pedaços do couro rochoso de um golias. Talvez deixem seu traje um pouco mais resistente aos ataques da fauna local.
     .suffix = Full
+
+ent-MaterialCardboard10 = papelão
+    .desc = Uma matéria-prima.
+
+ent-MaterialCardboard1 = papelão
+    .desc = Uma matéria-prima.
+
+ent-MaterialCloth10 = pano
+    .desc = Uma matéria-prima.
+
+ent-MaterialWoodPlank10 = madeira
+    .desc = Uma matéria-prima.
+
+ent-MaterialPyrotton1 = piroalgodão
+    .desc = Uma matéria-prima.
+
+ent-MaterialBananium1 = bananium
+    .desc = Uma matéria-prima.
+
+ent-MaterialWebSilk25 = seda
+    .desc = Um material feito de teia.
+
+ent-MaterialWebSilk1 = seda
+    .desc = Um material feito de teia.
+
+ent-MaterialToothSpaceCarp1 = dente de carpa espacial
+    .desc = Bem pequeno, mas bem maldoso. Você gosta mais deles quando não estão cravados em você.
+
+ent-MaterialToothSharkminnow1 = dente de tubarãozinho
+    .desc = Parece afiado. Afiado o bastante para furar o olho de alguém. Puta merda, que coisa grande.
+
+ent-MaterialBones1 = ossos
+    .desc = Uma matéria-prima.
+
+ent-MaterialGoliathHide1 = placas de couro de golias
+    .desc = Pedaços do couro rochoso de um golias. Talvez deixem seu traje um pouco mais resistente aos ataques da fauna local.

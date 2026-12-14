@@ -9,3 +9,6 @@ ent-GorlexMatchbox = caixa de fósforos Gorlex
 
 ent-GorlexMatchstick = palito de fósforo
     .desc = Um palito de fósforo de grau militar, usado para acender tanto fumo fino quanto civis.
+
+ent-MatchstickSpent = palito de fósforo
+    .desc = Um palito de fósforo simples, usado para acender cigarros finos para fumar.
