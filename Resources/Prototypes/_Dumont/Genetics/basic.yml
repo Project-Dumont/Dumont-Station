@@ -18,6 +18,8 @@
     soundGunshot: /Audio/Weapons/Guns/Gunshots/laser_cannon.ogg
   - type: BasicHitscanAmmoProvider
     proto: RedLightLaser
+  # Recharge chirp played shortly after the beam leaves the eyes.
+  - type: LaserEyesReloadSound
 
 - type: entity
   id: GeneticAcidSpitGun

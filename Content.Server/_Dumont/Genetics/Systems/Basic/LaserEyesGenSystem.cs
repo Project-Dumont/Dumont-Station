@@ -1,7 +1,12 @@
-using Content.Goobstation.Common.MartialArts;
 using Content.Server.Weapons.Ranged.Systems;
+using Content.Shared.CombatMode;
 using Content.Shared.Genetics;
+using Content.Shared.Weapons.Melee.Events;
 using Content.Shared.Weapons.Ranged.Components;
+using Content.Shared.Weapons.Ranged.Systems;
+using Robust.Shared.Audio.Systems;
+using Robust.Shared.Map;
+using Robust.Shared.Timing;
 
 namespace Content.Server.Genetics.System;
 
@@ -9,13 +14,16 @@ public sealed class LaserEyesGenSystem : EntitySystem
 {
     [Dependency] private readonly GunSystem _gun = default!;
     [Dependency] private readonly SharedTransformSystem _transform = default!;
+    [Dependency] private readonly SharedCombatModeSystem _combatMode = default!;
+    [Dependency] private readonly SharedAudioSystem _audio = default!;
 
     public override void Initialize()
     {
         base.Initialize();
         SubscribeLocalEvent<LaserEyesGenComponent, ComponentInit>(OnInit);
         SubscribeLocalEvent<LaserEyesGenComponent, ComponentShutdown>(OnShutdown);
-        SubscribeLocalEvent<LaserEyesGenComponent, ComboAttackPerformedEvent>(OnComboAttack);
+        SubscribeLocalEvent<LaserEyesReloadSoundComponent, GunShotEvent>(OnGunShot);
+        SubscribeAllEvent<DisarmAttackEvent>(OnDisarmAttack);
     }
 
     private void OnInit(Entity<LaserEyesGenComponent> ent, ref ComponentInit args)
@@ -32,18 +40,55 @@ public sealed class LaserEyesGenSystem : EntitySystem
             QueueDel(gun);
     }
 
-    private void OnComboAttack(Entity<LaserEyesGenComponent> ent, ref ComboAttackPerformedEvent args)
+    private void OnDisarmAttack(DisarmAttackEvent msg, EntitySessionEventArgs args)
     {
-        // The gene has no action bar button. Like the raptor's laser eyes, it
-        // fires as part of an attack: a shove (disarm) sends the beam toward
-        // the pushed target.
-        if (args.Type != ComboAttackType.Disarm || args.Target == ent.Owner)
+        // The client sends this whenever the user right-clicks with an empty
+        // hand in combat mode, even when there is no valid shove target in
+        // range. That is what lets the beam fire at any distance instead of
+        // only when a shove connects.
+        if (args.SenderSession.AttachedEntity is not { } user || TerminatingOrDeleted(user))
             return;
 
-        if (ent.Comp.GunEntity is not { } gunEntity ||
-            !TryComp<GunComponent>(gunEntity, out var gun))
+        if (!TryComp<LaserEyesGenComponent>(user, out var gene))
             return;
 
-        _gun.AttemptShoot(ent, gunEntity, gun, Transform(args.Target).Coordinates, args.Target);
+        if (!_combatMode.IsInCombatMode(user))
+            return;
+
+        TryShootLaser(user, gene, GetCoordinates(msg.Coordinates));
+    }
+
+    /// <summary>
+    /// Fires the private laser gun toward the given coordinates. This does not
+    /// need a target and is not limited by the shove range.
+    /// </summary>
+    public bool TryShootLaser(EntityUid user, LaserEyesGenComponent gene, EntityCoordinates toCoordinates)
+    {
+        if (gene.GunEntity is not { } gunEntity || TerminatingOrDeleted(gunEntity))
+            return false;
+
+        if (!TryComp<GunComponent>(gunEntity, out var gun))
+            return false;
+
+        _gun.AttemptShoot(user, gunEntity, gun, toCoordinates);
+        return true;
+    }
+
+    private void OnGunShot(EntityUid uid, LaserEyesReloadSoundComponent component, ref GunShotEvent args)
+    {
+        if (component.Sound is not { } reloadSound)
+            return;
+
+        var user = args.User;
+
+        // Delay the chirp a little so it is not buried under the beam sound
+        // and reads as the mutation cycling back to a ready state.
+        Timer.Spawn(TimeSpan.FromSeconds(component.Delay), () =>
+        {
+            if (!Exists(user))
+                return;
+
+            _audio.PlayPvs(reloadSound, user);
+        });
     }
 }

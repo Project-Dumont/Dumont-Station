@@ -2,10 +2,11 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 #nullable enable
+using System;
 using System.Linq;
 using System.Numerics;
-using Content.Server.Genetics.System;
 using Content.Server.CombatMode;
+using Content.Server.Genetics.System;
 using Content.Server.Power.Components;
 using Content.Server.Weapons.Melee;
 using Content.Shared.Actions.Components;
@@ -22,12 +23,13 @@ namespace Content.IntegrationTests.Tests.Genetics;
 public sealed class DnaLaserEyesTest
 {
     [Test]
-    public async Task LaserEyesFiresOnShoveWithoutActionButton()
+    public async Task LaserEyesFiresAtRangeWithoutTarget()
     {
         await using var pair = await PoolManager.GetServerClient(new PoolSettings { Connected = true });
         var server = pair.Server;
         var entMan = server.EntMan;
         var dna = server.System<DnaModifierSystem>();
+        var laser = server.System<LaserEyesGenSystem>();
         var melee = server.System<MeleeWeaponSystem>();
         var combat = server.System<CombatModeSystem>();
         var timing = server.ResolveDependency<IGameTiming>();
@@ -53,7 +55,7 @@ public sealed class DnaLaserEyesTest
                 Assert.That(entMan.HasComponent<LaserEyesGenComponent>(human), Is.True,
                     "the gene must install the laser eyes component");
                 // The gene now behaves like the laser raptor: no action bar
-                // button, the beam is fired as part of the shove.
+                // button, the beam is fired from combat actions.
                 if (entMan.TryGetComponent<ActionsComponent>(human, out var actions))
                 {
                     var actionIds = actions.Actions
@@ -88,6 +90,11 @@ public sealed class DnaLaserEyesTest
             Assert.That(ammo.Count, Is.GreaterThan(1000),
                 "laser eyes must have effectively infinite hitscan ammo");
 
+            Assert.That(entMan.TryGetComponent<LaserEyesReloadSoundComponent>(gun, out var reloadSound), Is.True,
+                "laser eyes must define a recharge sound");
+            Assert.That(reloadSound!.Sound, Is.Not.Null,
+                "the recharge component must have an actual sound");
+
             Assert.That(melee.TryGetWeapon(human, out var weaponUid, out var weapon), Is.True,
                 "the human needs an unarmed melee weapon to shove");
             combat.SetInCombatMode(human, true);
@@ -96,8 +103,12 @@ public sealed class DnaLaserEyesTest
             var damageBefore = damageable.TotalDamage;
 
             // Reproduce the right-click shove exactly as the client sends it.
+            // This starts the melee cooldown, which used to silently cancel the
+            // beam before the fix in OnMeleeShotAttempted.
             Assert.That(melee.AttemptDisarmAttack(human, weaponUid, weapon!, target), Is.True,
                 "the shove attack must be accepted");
+
+            laser.TryShootLaser(human, geneComp, entMan.GetComponent<TransformComponent>(target).Coordinates);
 
             Assert.Multiple(() =>
             {
@@ -106,6 +117,16 @@ public sealed class DnaLaserEyesTest
                 Assert.That(damageable.TotalDamage, Is.GreaterThan(damageBefore),
                     "the laser beam must actually hit the shoved target");
             });
+
+            // Now fire at empty space far away: there is no target and no
+            // possible shove, but the beam must still come out.
+            gunComp.NextFire = TimeSpan.Zero;
+            var farAway = entMan.GetComponent<TransformComponent>(human).Coordinates
+                .Offset(new Vector2(8f, 0f));
+            laser.TryShootLaser(human, geneComp, farAway);
+
+            Assert.That(gunComp.NextFire, Is.GreaterThan(timing.CurTime),
+                "the laser must fire at any distance without a shove target");
         });
 
         await pair.CleanReturnAsync();
