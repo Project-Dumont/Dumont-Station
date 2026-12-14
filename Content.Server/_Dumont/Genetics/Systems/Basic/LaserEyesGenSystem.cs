@@ -24,6 +24,7 @@ public sealed class LaserEyesGenSystem : EntitySystem
         SubscribeLocalEvent<LaserEyesGenComponent, ComponentShutdown>(OnShutdown);
         SubscribeLocalEvent<LaserEyesReloadSoundComponent, GunShotEvent>(OnGunShot);
         SubscribeAllEvent<DisarmAttackEvent>(OnDisarmAttack);
+        SubscribeAllEvent<HeavyAttackEvent>(OnHeavyAttack);
     }
 
     private void OnInit(Entity<LaserEyesGenComponent> ent, ref ComponentInit args)
@@ -42,10 +43,21 @@ public sealed class LaserEyesGenSystem : EntitySystem
 
     private void OnDisarmAttack(DisarmAttackEvent msg, EntitySessionEventArgs args)
     {
-        // The client sends this whenever the user right-clicks with an empty
-        // hand in combat mode, even when there is no valid shove target in
-        // range. That is what lets the beam fire at any distance instead of
-        // only when a shove connects.
+        // Empty-handed right-click. The client sends this even when there is
+        // no valid shove target in range, which is what lets the beam fire at
+        // any distance instead of only when a shove connects.
+        TryFireFromAttack(args, msg.Coordinates);
+    }
+
+    private void OnHeavyAttack(HeavyAttackEvent msg, EntitySessionEventArgs args)
+    {
+        // Right-click while holding an item. Without this the beam would only
+        // work with empty hands.
+        TryFireFromAttack(args, msg.Coordinates);
+    }
+
+    private void TryFireFromAttack(EntitySessionEventArgs args, NetCoordinates coordinates)
+    {
         if (args.SenderSession.AttachedEntity is not { } user || TerminatingOrDeleted(user))
             return;
 
@@ -55,7 +67,7 @@ public sealed class LaserEyesGenSystem : EntitySystem
         if (!_combatMode.IsInCombatMode(user))
             return;
 
-        TryShootLaser(user, gene, GetCoordinates(msg.Coordinates));
+        TryShootLaser(user, gene, GetCoordinates(coordinates));
     }
 
     /// <summary>
