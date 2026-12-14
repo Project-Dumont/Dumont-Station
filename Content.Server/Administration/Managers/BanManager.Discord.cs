@@ -82,7 +82,7 @@ public sealed partial class BanManager
                 },
             };
 
-            SendWebhook(payload);
+            await SendWebhook(payload);
         }
         catch (Exception e)
         {
@@ -143,7 +143,7 @@ public sealed partial class BanManager
                 },
             };
 
-            SendWebhook(payload);
+            await SendWebhook(payload);
         }
         catch (Exception e)
         {
@@ -167,7 +167,7 @@ public sealed partial class BanManager
         return Loc.GetString("ban-manager-notify-discord-formart-days", ("days", minutes / 1440));
     }
 
-    private async void SendWebhook(WebhookPayload payload)
+    private async Task SendWebhook(WebhookPayload payload)
     {
         if (_webhookUrl == string.Empty) return;
 
