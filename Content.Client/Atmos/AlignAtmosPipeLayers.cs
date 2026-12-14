@@ -48,11 +48,11 @@ public sealed partial class AlignAtmosPipeLayers : SnapgridCenter // Dumont
 
     private const float SearchBoxSize = 2f;
     private EntityCoordinates _unalignedMouseCoords = default;
-    private const float MouseDeadzoneRadius = 0.25f;
+    private const float MouseDeadzoneRadius = 0.38f; // Dumont - was 0.25f
 
     private Color _guideColor = new Color(0, 0, 0.5785f);
     private const float GuideRadius = 0.05f;
-    private const float GuideOffset = 0.125f;
+    private const float GuideOffset = 0.1875f; // Dumont - was 0.125f
 
     public AlignAtmosPipeLayers(PlacementManager pMan) : base(pMan)
     {
