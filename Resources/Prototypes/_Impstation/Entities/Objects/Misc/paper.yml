@@ -4,6 +4,8 @@
   id: FineTicket
   description: A sticky-backed security ticket.
   components:
+  - type: Paper
+    content: fine-ticket-template
   - type: Sprite
     layers:
     - state: paper
