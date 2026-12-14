@@ -32,3 +32,7 @@ markings-category-Tail = Cauda
 markings-category-Overlay = Sobreposição
 markings-category-Undershirt = Roupa Íntima (Cima)
 markings-category-Underwear = Roupa Íntima (Baixo)
+
+marking-slot = Espaço {$number}
+markings-category-Chest = Peito
+markings-category-Snout = Focinho

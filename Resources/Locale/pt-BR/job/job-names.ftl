@@ -100,3 +100,25 @@ JobVisitor = visitor
 JobWarden = carcereiro
 JobBoxer = boxeador
 JobZookeeper = funcionário do zoológico
+
+job-name-command-maid = empregada do comando
+job-name-party-maker = festeiro
+job-name-security-clown = palhaço da segurança
+job-name-roboticist = roboticista
+job-name-virologist = virologista
+job-name-prisoner = prisioneiro
+job-name-zombie = zumbi
+job-name-cluwne = cluwne
+job-name-syndicate = Sindicato
+job-name-unknown = desconhecido
+job-name-no-id = Sem ID
+
+JobCommandMaid = empregada do comando
+JobPartyMaker = festeiro
+JobSecurityClown = palhaço da segurança
+JobERTChaplain = capelão da ERT
+JobStationAi = IA da estação
+
+job-title-visitor = visitante
+job-title-cluwne = cluwne
+job-title-universal = universal
