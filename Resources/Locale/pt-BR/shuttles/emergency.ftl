@@ -33,3 +33,8 @@ emergency-shuttle-ui-authorize = AUTORIZAR
 emergency-shuttle-ui-repeal = REVOGAR
 emergency-shuttle-ui-authorizations = Autorizações
 emergency-shuttle-ui-remaining = Faltando: {$remaining}
+
+emergency-shuttle-extended = {" "}O horário de partida foi adiado devido a circunstâncias inconvenientes.
+
+map-name-centcomm = Central de Comando
+map-name-terminal = Terminal de Chegadas
