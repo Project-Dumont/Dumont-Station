@@ -10,3 +10,7 @@ wires-component-ui-on-receive-message-cannot-mend-uncut-wire = Você não pode r
 
 wires-menu-name-label = Fios
 wires-menu-dead-beef-text = DEAD-BEEF
+
+wires-menu-help-popup =
+    Clique nos contatos dourados com uma multiferramenta na mão para pulsar o fio.
+    Clique nos fios com um cortador de fios na mão para cortá-los ou consertá-los.
