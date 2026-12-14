@@ -17,3 +17,15 @@ ent-HoloprojectorField = projetor de campo de força
 
 ent-HoloprojectorSecurity = projetor de holobarreiras
     .desc = Cria uma barreira holográfica sólida, mas frágil.
+
+ent-HoloprojectorEmpty = projetor holográfico
+    .desc = Um projetor holográfico prático que exibe uma placa de zeladoria.
+
+ent-HolofanProjectorEmpty = projetor holo-ventilador
+    .desc = Impedir que passageiros suicidas matem todos durante emergências atmosféricas.
+
+ent-HoloprojectorFieldEmpty = projetor de campo de força
+    .desc = Cria um campo de força intransponível que não deixa nada passar. Ficar muito perto pode ou não causar câncer.
+
+ent-HoloprojectorSecurityEmpty = projetor de holobarreiras
+    .desc = Cria uma barreira holográfica sólida, mas frágil.

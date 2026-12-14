@@ -13,5 +13,5 @@ ent-CargoCommsComputerCircuitboard = placa de computador de comunicação da log
 ent-EngiCommsComputerCircuitboard = placa de computador de comunicação da engenharia
     .desc = Uma placa de circuito impresso para o console de comunicação da engenharia.
 
-ent-MedicalCommsComputerCircuitboard = placa de computador de comunicação médico
-    .desc = Uma placa de circuito impresso para o console de comunicação médico.
+ent-MedicalCommsComputerCircuitboard = placa de computador de comunicação médica
+    .desc = Uma placa de circuito impresso para o console de comunicação médica.

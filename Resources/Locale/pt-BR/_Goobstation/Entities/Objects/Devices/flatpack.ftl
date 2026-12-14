@@ -1,5 +1,5 @@
 ent-TimelineDisruptorFlatpack = flatpack de perturbador da linha do tempo
-    .desc = Um flatpack usado para montar um conjunto solar.
+    .desc = Um flatpack usado para montar um perturbador da linha do tempo.
 
 ent-ContrabandDetectorFlatpack = flatpack de detector de contrabando
     .desc = Um flatpack usado para montar um detector de contrabando.

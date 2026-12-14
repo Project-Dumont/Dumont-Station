@@ -152,8 +152,8 @@ ent-HellfireHeaterMachineCircuitBoard = placa de aquecedor infernal
 ent-CondenserMachineCircuitBoard = placa de condensador
     .desc = Uma placa de circuito impresso para um condensador.
 
-ent-SpaceHeaterMachineCircuitBoard = placa de aquecedor
-    .desc = Uma placa de circuito impresso para um aquecedor.
+ent-SpaceHeaterMachineCircuitBoard = placa de aquecedor espacial
+    .desc = Uma placa de circuito impresso para um aquecedor espacial.
 
 ent-CrewMonitoringServerMachineCircuitboard = placa de servidor de monitoramento de tripulação
     .desc = Uma placa de circuito impresso para um servidor de monitoramento de tripulação.

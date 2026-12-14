@@ -17,3 +17,6 @@ ent-ReinforcementRadioSyndicateSyndiCat = rádio de reforço sindigato
 ent-ReinforcementRadioSyndicateCyborgAssault = rádio de reforço de ciborgue de assalto do Sindicato
     .desc = Chame um ciborgue de assalto bem armado, na hora!
     .suffix = NukeOps
+
+ent-ReinforcementRadioSyndicateAncestorNukeops = rádio de reforço ancestral genético do Sindicato
+    .desc = Chama um ancestral especialmente treinado, à sua escolha, para te ajudar.

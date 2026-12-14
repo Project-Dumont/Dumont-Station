@@ -1,3 +1,3 @@
-ent-DoorElectronics = door electronics
-    .desc = An electronics board used in doors and airlocks
+ent-DoorElectronics = eletrônica de porta
+    .desc = Uma placa eletrônica usada em portas e eclusas de ar.
 

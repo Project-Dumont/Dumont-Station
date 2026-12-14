@@ -191,3 +191,24 @@ ent-ScurretPDA = PDA de substituto
 
 ent-TramDriverPDA = PDA de condutor de bonde
     .desc = Um condutor sério sempre chega na hora.
+
+ent-VisitorClownPDA = PDA de palhaço
+    .desc = As aparências enganam.
+
+ent-VisitorChaplainPDA = PDA de padre
+    .desc = PDA escolhido por Deus.
+
+ent-VisitorLibrarianPDA = PDA de bibliotecário
+    .desc = Cheira a livro.
+
+ent-VisitorLawyerPDA = PDA de advogado
+    .desc = Para advogados roubarem clientes duvidosos.
+
+ent-VisitorMedicalPDA = PDA de médico
+    .desc = Brilhante e estéril. Possui um analisador de saúde integrado.
+
+ent-VisitorMusicianPDA = PDA de músico
+    .desc = Isso te enche de inspiração.
+
+ent-VisitorPDA = PDA de substituto
+    .desc = 99 e 44/100 por cento de plástico puro.

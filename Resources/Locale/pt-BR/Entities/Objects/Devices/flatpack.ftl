@@ -37,8 +37,8 @@ ent-GyroscopeFlatpack = flatpack de giroscópio
 ent-ThrusterFlatpack = flatpack de propulsor
     .desc = Um flatpack usado para montar um propulsor.
 
-ent-SpaceHeaterFlatpack = flatpack de aquecedor
-    .desc = Um flatpack usado para montar um aquecedor.
+ent-SpaceHeaterFlatpack = flatpack de aquecedor espacial
+    .desc = Um flatpack usado para montar um aquecedor espacial.
 
 ent-FaxMachineFlatpack = flatpack de máquina de fax
     .desc = Um flatpack usado para montar uma máquina de fax.

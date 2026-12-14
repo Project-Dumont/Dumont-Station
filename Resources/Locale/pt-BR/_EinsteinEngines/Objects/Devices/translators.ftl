@@ -57,3 +57,9 @@ ent-SchechiTranslator = tradutor de Schechi
 
 ent-GruntishTranslator = tradutor de Grunhido
     .desc = Interpreta a bagunça conhecida como Grunhido e a traduz para Galáctico Comum. Falado principalmente pelos oni.
+
+ent-TranslatorPoweredBase = tradutor
+    .desc = Traduz a fala.
+
+ent-Translator = tradutor
+    .desc = Traduz a fala.
