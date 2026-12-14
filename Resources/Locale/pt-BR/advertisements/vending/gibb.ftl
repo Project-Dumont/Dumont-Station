@@ -1,0 +1,12 @@
+advertisement-gibb-1 = Delicioso!
+advertisement-gibb-2 = Recomendado por pelo menos um médico!
+advertisement-gibb-3 = Mais de 1 milhão de bebidas vendidas!
+advertisement-gibb-4 = Dr. Gibb, o que de pior pode acontecer?
+advertisement-gibb-5 = Dr. Gibb, a explosão de sabor!
+advertisement-gibb-6 = Confie em mim, eu sou médico!
+advertisement-gibb-7 = A melhor infusão de açúcar da galáxia!
+advertisement-gibb-8 = Até a Space Cola pode ser gibada!
+thankyou-gibb-1 = O Dr. está no... seu estômago!
+thankyou-gibb-2 = Prognóstico: sabor!
+thankyou-gibb-3 = Aproveite os 42 sabores!
+thankyou-gibb-4 = Aproveite essa delícia xaroposa!
