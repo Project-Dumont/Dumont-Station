@@ -117,7 +117,7 @@ public sealed partial class SharedStripStorageAccessSystem : EntitySystem
 
         _audio.PlayPredicted(new SoundCollectionSpecifier("storageRustle"), storageUid, user);
 
-        if (_admin.IsAdmin(user))
+        if (_admin.IsAdmin(user) && Prototype(user)?.ID == "AdminObserver")
             return;
 
         _popup.PopupEntity(

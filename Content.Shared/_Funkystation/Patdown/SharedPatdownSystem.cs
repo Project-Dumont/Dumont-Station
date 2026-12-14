@@ -72,7 +72,7 @@ public sealed partial class SharedPatdownSystem : EntitySystem
 
         // red alert popup
         // Dumont, only show the popup to the target if the user isn't an admin.
-        if (!_admin.IsAdmin(user))
+        if (!_admin.IsAdmin(user) && Prototype(user)?.ID != "AdminObserver")
             _popup.PopupEntity(
                 Loc.GetString("patdown-alert-target", ("user", Identity.Entity(user, EntityManager))),
                 target,
