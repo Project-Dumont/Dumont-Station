@@ -1,20 +1,20 @@
 ban-manager-notify-discord = 
     | **Alvo:** {$player}
-    | **Admininistrador:** {$admin}
+    | **Administrador:** {$admin}
     | **Duração:** {$time}
 
     | **Motivo:** {$reason}
 
 ban-manager-notify-discord-perma = 
     | **Alvo:** {$player}
-    | **Admininistrador:** {$admin}
+    | **Administrador:** {$admin}
     | **Duração:** Permanente
 
     | **Motivo:** {$reason}
 
 ban-manager-notify-discord-role = 
     | **Alvo:** {$player}
-    | **Admininistrador:** {$admin}
+    | **Administrador:** {$admin}
     | **Duração:** {$time}
 
     | **Funções** {$role}
@@ -22,7 +22,7 @@ ban-manager-notify-discord-role =
 
 ban-manager-notify-discord-role-perma = 
     | **Alvo:** {$player}
-    | **Admininistrador:** {$admin}
+    | **Administrador:** {$admin}
     | **Duração:** Permanente
 
     | **Funções** {$role}
