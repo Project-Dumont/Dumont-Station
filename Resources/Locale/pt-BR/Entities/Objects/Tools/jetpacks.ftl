@@ -48,3 +48,6 @@ ent-JetpackVoid = vazio jetpack
 ent-JetpackVoidFilled = vazio jetpack
      .desc = É um jetpack.
      .suffix = Preenchido
+
+ent-ActionToggleJetpack = Ligar/desligar jetpack
+    .desc = Liga e desliga o jetpack, permitindo se mover fora da estação.

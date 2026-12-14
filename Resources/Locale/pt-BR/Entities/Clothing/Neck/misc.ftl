@@ -10,3 +10,4 @@ ent-ClothingNeckBling = cordão de ouro
 ent-ClothingNeckLawyerbadge = distintivo de advogado
     .desc = Saul Goodman, a seu dispor.
 
+ent-ActionStethoscope = Ouvir com estetoscópio

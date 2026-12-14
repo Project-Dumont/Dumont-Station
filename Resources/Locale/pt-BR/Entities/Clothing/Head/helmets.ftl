@@ -90,3 +90,6 @@ ent-ClothingHeadHelmetJustice = capacete de justiça
 
 ent-ClothingHeadHelmetJusticeEmpty = capacete de justiça
     .desc = Weewoo weewoo weewoo!
+
+ent-ActionToggleJusticeHelm = Ligar/desligar capacete de justiça
+    .desc = Liga e desliga o capacete de justiça.

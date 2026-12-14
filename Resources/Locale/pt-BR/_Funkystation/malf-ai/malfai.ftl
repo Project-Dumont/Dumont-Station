@@ -54,8 +54,8 @@ malfai-camera-upgrade-desc = Alterna funcionalidades aprimoradas de câmera.
 malfai-toggle-camera-microphones-name = Microfones das Câmeras
 malfai-toggle-camera-microphones-desc = Alterna a escuta de conversas por meio das câmeras de vigilância.
 
-malfai-hijack-Mecha-name = Tomar Controle de Mecha
-malfai-hijack-Mecha-desc = Tome controle de um Mecha alvo e torne-o hostil à tripulação.
+malfai-hijack-mech-name = Tomar Controle de Mecha
+malfai-hijack-mech-desc = Tome controle de um Mecha alvo e torne-o hostil à tripulação.
 
 malfai-doomsday-name = Protocolo DOOMSDAY
 malfai-doomsday-desc = Inicia o Protocolo DOOMSDAY, erradicando toda vida orgânica na estação após um período de carregamento.
@@ -110,8 +110,8 @@ malfai-listing-gyroscope-desc = Move seu núcleo para um bloco adjacente, esmaga
 malfai-listing-toggle-camera-microphones-name = Microfones das Câmeras
 malfai-listing-toggle-camera-microphones-desc = Permite ouvir conversas através de microfones próximos ao seu olho. Alternável.
 
-malfai-listing-hijack-Mecha-name = Tomar Controle de Mecha
-malfai-listing-hijack-Mecha-desc = Tome controle de um Mecha alvo, ejetando forçosamente o piloto anterior, se houver.
+malfai-listing-hijack-mech-name = Tomar Controle de Mecha
+malfai-listing-hijack-mech-desc = Tome controle de um Mecha alvo, ejetando forçosamente o piloto anterior, se houver.
 
 malfai-listing-lockdown-grid-name = Bloquear Rede
 malfai-listing-lockdown-grid-desc = Inicia um bloqueio total na estação, fechando, travando e eletrificando todas as portas por 30 segundos.
