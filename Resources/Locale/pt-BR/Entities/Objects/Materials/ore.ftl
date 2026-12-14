@@ -52,3 +52,19 @@ ent-MaterialBSCrystal1Unprocessed = cristal bluespace bruto
 
 ent-MaterialBSCrystalUnprocessed = cristal bluespace bruto
     .desc = Um material bruto.
+
+ent-DiamondOre = minério de diamante
+    .desc = Um pedaço de um minério não refinado.
+    .suffix = Full
+
+ent-BananiumOre = minério de bananium
+    .desc = Um pedaço de um minério não refinado.
+    .suffix = Full
+
+ent-Coal = carvão
+    .desc = Um pedaço de um minério não refinado.
+    .suffix = Full
+
+ent-SaltOre = sal
+    .desc = Um pedaço de um minério não refinado.
+    .suffix = Full

@@ -12,3 +12,6 @@ ent-WelderExperimental = soldador experimental
 
 ent-WelderMini = soldador emergêncial
      .desc = Um soldador em miniatura usado em emergências.
+
+ent-RefuelingWelder = soldador autoabastecível
+    .desc = Um soldador lento que se reabastece sozinho com o tempo.

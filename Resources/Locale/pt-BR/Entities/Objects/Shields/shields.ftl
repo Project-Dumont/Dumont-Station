@@ -24,3 +24,15 @@ ent-MirrorShield = Escudo Espelhado
 
 ent-CardShield = escudo de papelão
      .desc = Um escudo que não vai te proteger de nada, mas é divertido de segurar.
+
+ent-WebShield = escudo de teia
+    .desc = Um escudo fibroso. É fraco e não parece aguentar bem o calor.
+
+ent-EnergyShield = escudo de energia
+    .desc = Um escudo de energia exótico. Dobrado, cabe até no bolso.
+
+ent-BrokenEnergyShield = escudo de energia quebrado
+    .desc = Algo dentro dele queimou. Não funciona mais.
+
+ent-TelescopicShield = escudo telescópico
+    .desc = Um escudo anti-motim avançado feito de materiais leves, que se retrai para ser guardado com facilidade.
