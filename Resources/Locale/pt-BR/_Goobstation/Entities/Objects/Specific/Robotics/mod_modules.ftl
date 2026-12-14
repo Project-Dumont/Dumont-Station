@@ -286,3 +286,80 @@ ent-ModsuitModuleProjectileDampener = módulo amortecedor de projéteis
 
 ent-ModsuitModuleShootingAssistant = módulo de assistência de tiro
  .desc = Um protótipo defeituoso criado para melhorar a habilidade com armas das forças militares de Solgov. Só oferece dois modos de configuração: “Rajada rápida de stormtrooper” e “Atirador lento de ricochete”.
+
+ent-ModsuitDeviceHealthAnalyzer = analisador de saúde do MOD
+    .desc = Um scanner corporal de mão capaz de identificar os sinais vitais do paciente.
+
+ent-ModsuitDeviceGps = GPS do MOD
+    .desc = Ajudando astronautas perdidos a encontrar seu caminho pelos planetas desde 2016.
+
+ent-ModsuitDeviceInjector = injetor do MOD
+    .desc = Uma seringa de alta capacidade que sai do pulso do traje.
+
+ent-ModsuitDeviceDefibrillator = pás de desfibrilador do MOD
+    .desc = Pás de choque que saem das manoplas do traje, alimentadas pelo próprio traje.
+
+ent-ModsuitDevicePatientTransport = projetor de bolsa de luz sólida do MOD
+    .desc = Use em um paciente para envolvê-lo numa bolsa de estase de luz sólida. A bolsa só se mantém enquanto você a arrasta.
+
+ent-ModsuitHardlightBag = bolsa de transporte de luz sólida
+    .desc = Uma bolsa sem peso feita de luz sólida que mantém o conteúdo em estase. Ela se desfaz no momento em que é solta.
+
+ent-ModsuitDeviceTether = cabo de emergência do MOD
+    .desc = Um guincho com gancho que sai das manoplas do traje.
+
+ent-ModsuitDeviceMister = borrifador de água do MOD
+    .desc = Um bocal borrifador que sai do traje, abastecido pelo reservatório interno.
+
+ent-ModsuitDeviceJanitorMister = borrifador de limpeza do MOD
+    .desc = Um borrifador de limpador espacial que sai do traje, abastecido pelo reservatório interno.
+
+ent-ModsuitDeviceResinMister = lançador de resina do MOD
+    .desc = Dispara bolotas de resina atmosférica. Recarrega pelo reservatório interno do traje.
+
+ent-ModsuitResinGlob = bolota de resina
+    .desc = Se você está vendo isto, provavelmente está morto!
+
+ent-ModsuitDeviceClamp = garra hidráulica do MOD
+    .desc = Atuadores hidráulicos para transportar caixas. Use numa caixa para pegá-la e no chão para colocá-la.
+
+ent-ModsuitDeviceDrill = broca do MOD
+    .desc = Uma broca que se estende sobre a mão do traje.
+
+ent-ModsuitDeviceMedbeam = arma de feixe médico do MOD
+    .desc = Uma arma de feixe médico que sai do pulso do traje.
+
+ent-BulletModMiningMissile = micromíssil de mineração
+    .desc = Um míssil. Por que você está examinando isto?
+
+ent-ModsuitDeviceLoaderClamp = garra hidráulica de carregador do MOD
+    .desc = Atuadores hidráulicos para transportar caixas. Use numa caixa para pegá-la e no chão para colocá-la.
+
+ent-ModsuitDeviceStampApproved = carimbador do MOD (aprovado)
+    .desc = Um carimbo de borracha para carimbar documentos importantes.
+
+ent-ModsuitDeviceStampDenied = carimbador do MOD (negado)
+    .desc = Um carimbo de borracha para carimbar documentos importantes.
+
+ent-ModsuitDeviceFishingRod = vara de pescar do MOD
+    .desc = Hora de ir pescar!
+
+ent-ModsuitDeviceCriminalCapture = projetor de captura de luz sólida do MOD
+    .desc = Use em um suspeito para prendê-lo numa bolsa de contenção de luz sólida. A bolsa só se mantém enquanto você a arrasta.
+
+ent-ModsuitCaptureBag = bolsa de contenção de luz sólida
+    .desc = Uma bolsa vedada de luz sólida para transportar suspeitos. Não pode ser aberta de nenhum dos lados e se desfaz no momento em que é solta.
+
+ent-ModsuitPepperSmokeEffect = efeito instantâneo
+
+ent-ModsuitModuleBuiltinSphereTransformCorporate = módulo de transformação esférica
+    .desc = Uma tecnologia experimental da NanoTrasen para operações de mineração, comprime e modifica as partes do traje para transformar tanto ele quanto o usuário em uma esfera. A esfera se desloca rapidamente e lança micromísseis de mineração que apenas funcionam em pressões baixas para devastar terrenos e fauna. Incrivelmente doloroso de usar, mas os sistemas de suporte à vida altamente viciantes cuidam disso.
+
+ent-ModsuitBalloonRed = balão vermelho
+    .desc = O balão mais fraco.
+
+ent-ModsuitBalloonBlue = balão azul
+    .desc = Um balão bem tranquilo.
+
+ent-ModsuitBalloonGreen = balão verde
+    .desc = O balão mais estrategista do grupo. Seria capaz de planejar ondas avançadas, se ao menos tivesse um trilho para seguir.

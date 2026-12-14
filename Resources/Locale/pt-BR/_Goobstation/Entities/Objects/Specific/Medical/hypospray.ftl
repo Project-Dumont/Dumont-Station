@@ -31,3 +31,29 @@ ent-CartridgeTirizene = cartucho de autoinjetor sedativo
 
 ent-CartridgeToxin = cartucho de autoinjetor de toxina
  .desc = Contém 7 unidades de dylovene e 3 unidades de stelibinina. Cura toxina. Usado em um autoinjetor.
+
+ent-AmnestizineHypospray = spray amnésico
+    .desc = Um injetor de cartucho especializado para o pessoal do Comando Central. Usado principalmente para injetar amnésicos.
+    .suffix = NÃO MAPEAR
+
+ent-CartridgeAmnestic = cartucho de autoinjetor amnésico
+    .desc = Contém 10u de ácido dimtremético-neuraminil, usado em um autoinjetor de cartucho.
+
+ent-StasiziumAutoInjector = medipen futurista
+    .desc = Uma dose de substâncias medicinais do futuro capaz de colocar até os mortos de pé.
+    .suffix = NÃO MAPEAR
+
+ent-CentcommStimpack = estimulante avançado do CentComm
+    .desc = Segundo um estudo financiado pela Nanotrasen, ele tem zero propriedades viciantes.
+    .suffix = NÃO MAPEAR
+
+ent-AmbuzolMedipen = medipen de risco biológico
+    .desc = Um jeito seguro e eficaz de tratar infecções. Não evita uma nova infecção.
+    .suffix = NÃO MAPEAR
+
+ent-AmbuzolPlusMedipen = medipen de risco biológico avançada
+    .desc = Um jeito mais seguro e extremamente eficaz de tratar qualquer infecção. Evita uma nova infecção.
+    .suffix = NÃO MAPEAR
+
+ent-CentCommHypo = hipospray do CentComm
+    .desc = Reservado aos melhores médicos da Nanotrasen. Usa tecnologia bluespace experimental.
