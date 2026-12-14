@@ -11,3 +11,8 @@ paper-component-action-stamp-paper-other = {CAPITALIZE(ARTIGO-O($user))} {$user}
 paper-component-action-stamp-paper-self = Você carimbou {ARTIGO-O($target)} {$target} com {ARTIGO-O($stamp)} {$stamp}.
 
 paper-ui-save-button = Salvar ({$keybind})
+
+paper-component-illiterate = Você não consegue escrever.
+paper-component-illiterate-mime = Seu voto te proíbe de escrever.
+paper-tamper-proof-modified-message = Esta página foi escrita com tinta à prova de adulteração.
+paper-ui-fill-level = {$currentLength}/{$maxLength}

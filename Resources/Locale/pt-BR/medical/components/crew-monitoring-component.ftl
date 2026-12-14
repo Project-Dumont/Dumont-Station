@@ -17,3 +17,5 @@ crew-monitoring-user-interface-no-department = Desconhecido
 
 crew-monitoring-user-interface-flavor-left = Em caso de emergência, entre em contato imediatamente com a equipe médica da estação
 crew-monitoring-user-interface-flavor-right = v1.7
+
+crew-monitor-filter-line-placeholder = Filtrar

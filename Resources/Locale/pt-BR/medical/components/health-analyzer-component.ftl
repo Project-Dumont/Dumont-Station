@@ -35,3 +35,13 @@ health-analyzer-window-damage-type-Radiation = Radiação
 health-analyzer-window-damage-group-Genetic = Genético
 health-analyzer-window-damage-type-Cellular = Celular
 health-analyzer-window-malnutrition = Gravemente desnutrido
+
+health-analyzer-popup-scan-target = {CAPITALIZE($user)} está tentando te escanear!
+health-analyzer-window-entity-status-text = Estado:
+health-analyzer-window-entity-alive-text = Vivo
+health-analyzer-window-entity-critical-text = Crítico
+health-analyzer-window-entity-dead-text = Morto
+health-analyzer-window-entity-unknown-species-text = Não humanoide
+health-analyzer-window-entity-unknown-value-text = N/D
+health-analyzer-window-entity-unrevivable-text = [color=yellow]Composição corporal única detectada! O paciente não pode ser ressuscitado por meios normais![/color]
+health-analyzer-window-return-button-text = < Voltar
