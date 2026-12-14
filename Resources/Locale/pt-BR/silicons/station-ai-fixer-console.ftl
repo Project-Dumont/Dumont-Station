@@ -23,7 +23,13 @@ station-ai-fixer-console-window-station-ai-purge = Iniciar expurgo da IA
 
 station-ai-fixer-console-window-action-progress-repair = Reparo em andamento...
 station-ai-fixer-console-window-action-progress-purge = Expurgo em andamento...
-station-ai-fixer-console-window-action-progress-eta = Tempo restante: {$time} {$units}
+station-ai-fixer-console-window-action-progress-eta = Tempo restante: {$time} {$time ->
+    [1] {$units ->
+        [minutos] minuto
+       *[other] segundo
+    }
+   *[other] {$units}
+}
 
 station-ai-fixer-console-window-flavor-left = Bloqueie este console quando não estiver em uso
 station-ai-fixer-console-window-flavor-right = v4.0.4
