@@ -16,3 +16,11 @@ ent-MachineParticleAcceleratorEmitterCenterCircuitboard = PA emitter center boar
 ent-MachineParticleAcceleratorEmitterRightCircuitboard = PA emitter right board
     .desc = A machine board for a particle accelerator right emitter
 
+ent-MachineParticleAcceleratorEmitterStarboardCircuitboard = placa do emissor de estibordo do AP
+    .desc = Uma placa de máquina para o emissor esquerdo de um acelerador de partículas.
+
+ent-MachineParticleAcceleratorEmitterForeCircuitboard = placa do emissor de proa do AP
+    .desc = Uma placa de máquina para o emissor central de um acelerador de partículas.
+
+ent-MachineParticleAcceleratorEmitterPortCircuitboard = placa do emissor de bombordo do AP
+    .desc = Uma placa de máquina para o emissor direito de um acelerador de partículas.

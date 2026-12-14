@@ -81,3 +81,69 @@ ent-CloningConsoleComputerCircuitboard = placa de console de clonagem
 
 ent-SalvageShuttleConsoleCircuitboard = placa de console da nave de salvatagem.
     .desc = Uma placa de circuito impresso para um console da nave de salvatagem.
+
+ent-SupermatterComputerCircuitboard = placa de console de monitoramento da supermatéria
+    .desc = Uma placa de circuito impresso para um console de monitoramento da supermatéria.
+
+ent-StationRecordsComputerCircuitboard = placa de computador de registros da estação
+    .desc = Uma placa de circuito impresso para um computador de registros da estação.
+
+ent-CargoRequestEngineeringComputerCircuitboard = placa de computador de requisições de engenharia
+    .desc = Uma placa de circuito impresso para um computador de requisições de engenharia.
+
+ent-CargoRequestMedicalComputerCircuitboard = placa de computador de requisições médicas
+    .desc = Uma placa de circuito impresso para um computador de requisições médicas.
+
+ent-CargoRequestScienceComputerCircuitboard = placa de computador de requisições de ciência
+    .desc = Uma placa de circuito impresso para um computador de requisições de ciência.
+
+ent-CargoRequestSecurityComputerCircuitboard = placa de computador de requisições de segurança
+    .desc = Uma placa de circuito impresso para um computador de requisições de segurança.
+
+ent-CargoRequestServiceComputerCircuitboard = placa de computador de requisições de serviço
+    .desc = Uma placa de circuito impresso para um computador de requisições de serviço.
+
+ent-FundingAllocationComputerCircuitboard = placa de computador de alocação de verbas
+    .desc = Uma placa de circuito impresso para um console de alocação de verbas.
+
+ent-CargoSaleComputerCircuitboard = placa de computador de vendas da logística
+    .desc = Uma placa de circuito impresso para um computador de vendas da logística.
+
+ent-CargoBountyComputerCircuitboard = placa de computador de recompensas de logística
+    .desc = Uma placa de circuito impresso para um computador de recompensas de logística.
+
+ent-SalvageJobBoardComputerCircuitboard = placa de computador de quadro de serviços de salvatagem
+    .desc = Uma placa de circuito impresso para um computador de quadro de serviços de salvatagem.
+
+ent-SalvageExpeditionsComputerCircuitboard = placa de computador de expedições de salvatagem
+    .desc = Uma placa de circuito impresso para um computador de expedições de salvatagem.
+
+ent-CargoShuttleConsoleCircuitboard = placa de console da nave de carga
+    .desc = Uma placa de circuito impresso para um console da nave de carga.
+
+ent-AnalysisComputerCircuitboard = placa de computador de análise
+    .desc = Uma placa de circuito impresso para um console de análise.
+
+ent-TechDiskComputerCircuitboard = placa de terminal de discos de tecnologia
+    .desc = Uma placa de circuito impresso para um terminal de discos de tecnologia.
+
+ent-CentcommCommsComputerCircuitboard = placa de computador de comunicação do Comando Central
+    .desc = Uma placa de circuito impresso para um console de comunicação do Comando Central.
+
+ent-ComputerIFFCircuitboard = placa de console IAI
+    .desc = Permite controlar as características de IAI desta nave.
+
+ent-ComputerIFFSyndicateCircuitboard = placa de console IAI do Sindicato
+    .desc = Permite controlar as características de IAI e de furtividade desta nave.
+
+ent-ComputerMassMediaCircuitboard = placa de console de gerenciamento de notícias
+    .desc = Escreva sua mensagem para o mundo!
+
+ent-RoboticsConsoleCircuitboard = placa de console de controle de robótica
+    .desc = Uma placa de circuito impresso para um console de controle de robótica.
+
+ent-StationAiUploadCircuitboard = placa de console de upload da IA
+    .desc = Uma placa de circuito impresso para um console de upload da IA.
+
+ent-StationAiFixerCircuitboard = placa de console de restauração da IA
+    .desc = Uma placa de circuito impresso para um console de restauração da IA.

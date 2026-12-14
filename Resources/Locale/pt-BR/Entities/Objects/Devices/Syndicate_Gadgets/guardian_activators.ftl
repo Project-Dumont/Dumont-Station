@@ -6,3 +6,9 @@ ent-MagicalLamp = lâmpada mágica
 
 ent-BoxHoloparasite = caixa holoparasita
     .desc = Uma caixa contendo um injetor holoparasita
+
+ent-HoloClownInjector = injetor de holopalhaço
+    .desc = Uma complexa obra de arte em maquinário portátil que permite ao usuário hospedar um guardião holopalhaço.
+
+ent-BoxHoloclown = caixa de holopalhaço
+    .desc = Uma caixa contendo um injetor de holopalhaço.

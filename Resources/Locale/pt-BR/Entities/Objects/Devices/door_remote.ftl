@@ -21,3 +21,16 @@ ent-DoorRemoteMedical = controle remoto de médica
 
 ent-DoorRemoteEngineering = controle remoto de engenharia
     .desc = Um gadget que pode abrir e trancar portas remotamente.
+
+ent-DoorRemoteCustom = controle remoto de portas personalizado
+    .desc = Um gadget que pode abrir e trancar portas remotamente. Esta versão avançada não tem acesso embutido; em vez disso, usa o acesso do crachá do usuário.
+
+ent-DoorRemoteArmory = controle remoto do arsenal
+    .desc = Um gadget que pode abrir e trancar portas remotamente.
+
+ent-DoorRemoteAll = super controle remoto de portas
+    .desc = Um gadget que pode abrir e trancar portas remotamente.
+    .suffix = Admeme
+
+ent-DoorRemoteXenoborg = controle remoto de portas de xenoborg
+    .desc = Um gadget que pode abrir e trancar portas remotamente.

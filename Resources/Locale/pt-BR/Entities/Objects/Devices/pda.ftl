@@ -120,3 +120,74 @@ ent-BoxerPDA = PDA de boxer
 
 ent-DetectivePDA = PDA de detetive
     .desc = Cheira a chuva... caindo nos telhados...
+
+ent-ResearchAssistantPDA = PDA de assistente de pesquisa
+    .desc = Por que não é roxo?
+
+ent-ParamedicPDA = PDA de paramédico
+    .desc = Brilhante e esterilizado.
+
+ent-AdminPDA = PDA de Admin
+    .desc = Se você não é um admin, devolva este PDA ao admin mais próximo.
+    .suffix = Admin
+
+ent-ERTChaplainPDA = PDA da ERT de capelão
+    .desc = Vermelho para mais poder de fogo, é abençoado.
+    .suffix = Capelão
+
+ent-ERTEngineerPDA = PDA da ERT de engenheiro
+    .desc = Vermelho para mais poder de fogo, é bem gasto.
+    .suffix = Engenheiro
+
+ent-ERTJanitorPDA = PDA da ERT de zelador
+    .desc = Vermelho para mais poder de fogo, é impecavelmente limpo.
+    .suffix = Zelador
+
+ent-ERTMedicPDA = PDA da ERT de médico
+    .desc = Vermelho para mais poder de fogo, é brilhante e esterilizado.
+    .suffix = Médico
+
+ent-ERTSecurityPDA = PDA da ERT de segurança
+    .desc = Vermelho para mais poder de fogo, tem marcas de contagem riscadas na lateral.
+    .suffix = Segurança
+
+ent-ZookeeperPDA = PDA de tratador do zoológico
+    .desc = Feito de couro sintético legítimo. Caramba!
+
+ent-BrigmedicPDA = PDA de médico da prisão
+    .desc = De quem será o pulso na tela? Espero que não pare...
+
+ent-CluwnePDA = PDA de cluwne
+    .desc = PDA amaldiçoado de cluwne.
+    .suffix = Irremovível
+
+ent-SeniorEngineerPDA = PDA de engenheiro sênior
+    .desc = Parece ter sido desmontado e montado de novo várias vezes.
+
+ent-SeniorResearcherPDA = PDA de pesquisador sênior
+    .desc = Parece ter passado por anos de queimaduras químicas e explosões.
+
+ent-SeniorPhysicianPDA = PDA de médico sênior
+    .desc = Tem um leve cheiro de ferro e produtos químicos.
+
+ent-SeniorOfficerPDA = PDA de oficial sênior
+    .desc = Surrado, amassado e quebrado, mas ainda dá para usar. Por pouco.
+
+ent-PiratePDA = PDA de pirata
+    .desc = Yarrr!
+
+ent-SyndiAgentPDA = PDA de médico de combate do Sindicato
+    .desc = Para os dias em que curar sindicalistas comuns não basta, tente curar operativos nucleares!
+
+ent-ChameleonPDA = PDA do passageiro
+    .desc = Por que não é cinza?
+    .suffix = Camaleão
+
+ent-WizardPDA = PDA de mago
+    .desc = Você ouve sussurros baixinhos vindo dele.
+
+ent-ScurretPDA = PDA de substituto
+    .desc = Um PDA temporário dado aos scurrets temporários. Não faz muita coisa. Wawa!
+
+ent-TramDriverPDA = PDA de condutor de bonde
+    .desc = Um condutor sério sempre chega na hora.
