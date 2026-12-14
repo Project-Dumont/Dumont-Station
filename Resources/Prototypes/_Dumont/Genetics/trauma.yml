@@ -129,8 +129,6 @@
   difficulty: 12
   typeDeviation: Aptidao
   costInstability: 10
-  actions:
-  - ActionScentTracker
   addComponent:
   - type: ScentTracker
 - type: structuralEnzymes
