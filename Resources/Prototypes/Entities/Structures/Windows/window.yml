@@ -308,6 +308,12 @@
     state: frosted_window
   - type: StaticPrice
     price: 35
+  - type: Occluder
+    polygon:
+    - "-0.5,-0.28125"
+    - "0.5,-0.28125"
+    - "0.5,-0.5"
+    - "-0.5,-0.5"
 
 - type: entity
   parent: Window
