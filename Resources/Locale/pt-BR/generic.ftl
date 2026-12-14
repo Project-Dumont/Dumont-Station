@@ -11,6 +11,7 @@ generic-invalid = invalido
 
 generic-hours = horas
 generic-minutes = minutos
+generic-seconds = segundos
 
 generic-playtime-title = Tempo de jogo
 
