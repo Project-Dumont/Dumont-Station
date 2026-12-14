@@ -704,6 +704,14 @@ namespace Content.Server.Genetics.System
             if (targetBlock == null || _timing.CurTime < console.LastInjectorTime + console.InjectorCooldown)
                 return;
 
+            // Crafted genes stay locked behind the combine tab. Every saved
+            // buffer contains the full block list, so without this guard the
+            // block injector would let a player force a recipe result active
+            // without ever combining its ingredients.
+            if (IsRecipeResult(targetBlock.EnzymesPrototypeId) &&
+                !IsDiscovered(targetBlock.EnzymesPrototypeId))
+                return;
+
             // A block injector is an explicit request to apply that gene. Some
             // saved buffers contain the gene as discovered but inactive, so
             // copying the entry verbatim would inject an inert component.

@@ -259,14 +259,15 @@ public sealed partial class DnaModifierSystem : SharedDnaModifierSystem
 
         var beneficialEnzymes = DormantBeneficialGenes
             .Select(id => dnaModifier.EnzymesPrototypes.FirstOrDefault(enzyme => enzyme.EnzymesPrototypeId == id))
-            .Where(enzyme => enzyme is { Active: false, Dormant: false })
+            .Where(enzyme => enzyme is { Active: false, Dormant: false } &&
+                !IsRecipeResult(enzyme.EnzymesPrototypeId))
             .Cast<EnzymesPrototypeInfo>()
             .ToList();
 
         var diseaseEnzymes = dnaModifier.EnzymesPrototypes
             .Where(enzyme =>
             {
-                if (enzyme.Active || enzyme.Dormant ||
+                if (enzyme.Active || enzyme.Dormant || IsRecipeResult(enzyme.EnzymesPrototypeId) ||
                     !_prototype.TryIndex<StructuralEnzymesPrototype>(enzyme.EnzymesPrototypeId, out var enzymePrototype))
                     return false;
 
@@ -1362,13 +1363,16 @@ public sealed partial class DnaModifierSystem : SharedDnaModifierSystem
 
         foreach (var enzyme in component.EnzymesPrototypes)
         {
+            // Recipe results are only unlocked by the combination tab. A
+            // generic mutation must never activate a crafted gene.
             if (enzyme.EnzymesPrototypeId == StructuralEnzymesIndexerSystem.SpeciesGene)
             {
                 enzyme.Active = true;
                 continue;
             }
 
-            if (!_prototype.TryIndex<StructuralEnzymesPrototype>(enzyme.EnzymesPrototypeId, out var enzymePrototype))
+            if (IsRecipeResult(enzyme.EnzymesPrototypeId) ||
+                !_prototype.TryIndex<StructuralEnzymesPrototype>(enzyme.EnzymesPrototypeId, out var enzymePrototype))
                 continue;
 
             if (enzymePrototype.Category == GeneticCategoryPrototype.Disease)
@@ -1405,7 +1409,10 @@ public sealed partial class DnaModifierSystem : SharedDnaModifierSystem
             var diseaseEnzymes = component.EnzymesPrototypes
                 .Where(enzyme =>
                 {
-                    if (!_prototype.TryIndex<StructuralEnzymesPrototype>(enzyme.EnzymesPrototypeId, out var enzymePrototype))
+                    // Recipe results are excluded: a random radiation mutation
+                    // must not hand out a crafted gene without the recipe.
+                    if (IsRecipeResult(enzyme.EnzymesPrototypeId) ||
+                        !_prototype.TryIndex<StructuralEnzymesPrototype>(enzyme.EnzymesPrototypeId, out var enzymePrototype))
                         return false;
 
                     return enzymePrototype.Category == GeneticCategoryPrototype.Disease;

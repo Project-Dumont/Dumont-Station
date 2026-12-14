@@ -165,6 +165,11 @@ public sealed partial class DnaModifierConsoleSystem
 
         // Portable analysis may discover a gene, but it must not mutate the
         // scanned entity. Activation remains an explicit console operation.
+        // Recipe results are never discoverable through sequencing, even if a
+        // malformed client manages to open a puzzle for one.
+        if (IsRecipeResult(id))
+            return false;
+
         _discoveredGenes.Add(id);
         return true;
     }
@@ -218,7 +223,12 @@ public sealed partial class DnaModifierConsoleSystem
         foreach (var gene in genes)
         {
             // Crafted genes stay hidden until their recipe is completed, then
-            // appear in the same grid as ordinary discovered genes.
+            // appear in the same grid as ordinary discovered genes. Showing
+            // them as "???" before the combination would advertise a block
+            // that the sequencing menu refuses to open.
+            if (IsRecipeResult(gene.EnzymesPrototypeId) && !IsDiscovered(gene.EnzymesPrototypeId))
+                continue;
+
             var known = IsDiscovered(gene.EnzymesPrototypeId);
             state.Genes.Add(new GeneticGeneState
             {
@@ -405,7 +415,7 @@ public sealed partial class DnaModifierConsoleSystem
             }, ignoreResistances: true, canBeCancelled: false, ignoreBlockers: true, canMiss: false);
             Dirty(subject);
         }
-        else if (pending.Gene is { } id && _discoveredGenes.Add(id))
+        else if (pending.Gene is { } id && !IsRecipeResult(id) && _discoveredGenes.Add(id))
         {
             if (TryComp<ResearchClientComponent>(uid, out var client) && client.Server is { } server)
             {
