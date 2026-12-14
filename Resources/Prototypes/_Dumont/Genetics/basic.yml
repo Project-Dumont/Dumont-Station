@@ -1,24 +1,29 @@
 # Private gun entities keep the two genetic abilities from sharing ammo
 # providers when both genes are active on the same character. The laser eyes
-# gun mirrors the laser raptor's eye organ (same fire rate and beam), but uses
-# an infinite hitscan provider instead of a battery, so it never depends on
-# energy and only the fire rate limits how often it can shoot.
+# gun mirrors the laser raptor's eye organ (same beam), but uses an infinite
+# hitscan provider instead of a battery, so it never depends on energy and only
+# the fire rate limits how often it can shoot.
 - type: entity
   id: GeneticLaserEyesGun
   save: false
   categories: [ HideSpawnMenu ]
   components:
   - type: Gun
-    fireRate: 1
+    # Slower than the raptor so the beam sound can finish before the recharge
+    # chirp starts and the next shot (1 / fireRate = 2s cooldown).
+    fireRate: 0.5
     useKey: false
     clumsyProof: true
     selectedMode: SemiAuto
     availableModes:
     - SemiAuto
-    soundGunshot: /Audio/Weapons/Guns/Gunshots/laser_cannon.ogg
+    # The shot sound is played by LaserEyesReloadSound instead: this gun is
+    # hidden and not predicted, so its own predicted sound never reaches the
+    # shooter. Leaving this null avoids the generic SMG sound.
+    soundGunshot: null
   - type: BasicHitscanAmmoProvider
     proto: RedLightLaser
-  # Recharge chirp played shortly after the beam leaves the eyes.
+  # Beam sound plus the recharge chirp played once the beam is over.
   - type: LaserEyesReloadSound
 
 - type: entity

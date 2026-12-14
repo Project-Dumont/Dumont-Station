@@ -92,8 +92,12 @@ public sealed class DnaLaserEyesTest
 
             Assert.That(entMan.TryGetComponent<LaserEyesReloadSoundComponent>(gun, out var reloadSound), Is.True,
                 "laser eyes must define a recharge sound");
-            Assert.That(reloadSound!.Sound, Is.Not.Null,
+            Assert.That(reloadSound!.ShotSound, Is.Not.Null,
+                "the component must play the beam sound for the shooter");
+            Assert.That(reloadSound.Sound, Is.Not.Null,
                 "the recharge component must have an actual sound");
+            Assert.That(gunComp.SoundGunshot, Is.Null,
+                "the generic gun sound must stay off to avoid a duplicate SMG shot");
 
             Assert.That(melee.TryGetWeapon(human, out var weaponUid, out var weapon), Is.True,
                 "the human needs an unarmed melee weapon to shove");

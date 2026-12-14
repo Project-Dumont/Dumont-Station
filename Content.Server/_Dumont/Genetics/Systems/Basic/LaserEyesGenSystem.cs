@@ -88,13 +88,19 @@ public sealed class LaserEyesGenSystem : EntitySystem
 
     private void OnGunShot(EntityUid uid, LaserEyesReloadSoundComponent component, ref GunShotEvent args)
     {
+        // The private gun is not predicted by the shooter's client, so the
+        // gun's own predicted shot sound never reaches the shooter. Play the
+        // beam sound here instead, for everyone in view.
+        if (component.ShotSound is { } shotSound)
+            _audio.PlayPvs(shotSound, uid);
+
         if (component.Sound is not { } reloadSound)
             return;
 
         var user = args.User;
 
-        // Delay the chirp a little so it is not buried under the beam sound
-        // and reads as the mutation cycling back to a ready state.
+        // Delay the chirp until the beam sound is over so the shot reads as
+        // "fire, then cycle back to a ready state".
         Timer.Spawn(TimeSpan.FromSeconds(component.Delay), () =>
         {
             if (!Exists(user))
