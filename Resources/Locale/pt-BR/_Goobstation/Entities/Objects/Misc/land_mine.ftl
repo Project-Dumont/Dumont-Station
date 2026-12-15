@@ -1,0 +1,1 @@
+ent-LandMineRedialTest = mina beta

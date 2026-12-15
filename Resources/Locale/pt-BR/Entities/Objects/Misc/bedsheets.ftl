@@ -88,3 +88,5 @@ ent-BedsheetWiz = lençol do assistente
 ent-BedsheetYellow = lençol amarelo
      .desc = Um lençol de linho surpreendentemente macio.
 
+ent-BedsheetBrigmedic = lençol do médico da prisão
+    .desc = Não é pior que algodão.
