@@ -1,4 +1,5 @@
 ent-WeaponMechDebugBallistic = debug bang
+    .desc = { "" }
     .suffix = Arma de mech, DEBUG, Balística
 
 ent-WeaponMechDebugLaser = debug pow
