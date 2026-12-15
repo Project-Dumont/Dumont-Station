@@ -2,4 +2,4 @@ ent-BaseWeaponLightMachineGun = BaseWeaponLightMachineGun
      .desc = Um ponto enraizado e atirado.
 
 ent-WeaponLightMachineGunL6 = L6 SAW
-     .desc = Desenvolvida pela Waffle Corporation, a L6 Squad Automatic Weapon é uma metralhadora leve mortal, muito usada pelos grupos de abordagem da Gorlex. Apesar de volumosa e desajeitada, o cano pesado e a alta capacidade de munição a tornam perfeita para suprimir combatentes com uma chuva de balas. Usa carregadores em caixa .30 rifle.
+     .desc = Um LMG de fabricação bastante tradicional com um cabo de pistola de madeira agradavelmente lacado. Usa munição de rifle .30.
