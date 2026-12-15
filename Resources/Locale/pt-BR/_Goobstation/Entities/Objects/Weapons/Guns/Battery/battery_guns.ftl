@@ -1,5 +1,5 @@
 ent-WeaponEnergyGunLawbringer = DT-12 "Lawbringer"
-    .desc = Uma arma energética versátil, com diversos modos de fogo. O dono dessa arma é a própria lei em pessoa.
+    .desc = Às vezes, a patente é uma questão de poder de fogo. Uma arma de energia versátil com vários modos de disparo, feita para o chefe de segurança. Recarrega sozinha depois de 40 segundos.
 
 ent-MiniatureEnergyCrossbow = besta de energia em miniatura
     .desc = Um design característico da Donk Co.: esta besta dispara um dardo fino carregado de sedativos e depressores, feito para atravessar até a armadura mais pesada.
