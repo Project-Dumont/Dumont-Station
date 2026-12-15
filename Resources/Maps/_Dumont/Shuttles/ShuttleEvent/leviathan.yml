@@ -9,7 +9,7 @@ meta:
   forkId: ""
   forkVersion: ""
   time: 09/21/2026 15:11:26
-  entityCount: 3128
+  entityCount: 3129
 maps: []
 grids:
   - 1
@@ -20771,4 +20771,11 @@ entities:
             pos: 1.5,33.5
             parent: 1
             anchored: true
+  - proto: BoxFolderNuclearCodes
+    entities:
+      - uid: 3157
+        components:
+          - type: Transform
+            pos: 2.5,32.5
+            parent: 1
 ...

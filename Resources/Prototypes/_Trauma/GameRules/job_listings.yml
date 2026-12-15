@@ -7,6 +7,8 @@
   - type: BattlecruiserArrival
     announcements:
     - offset: 0
+      message: battlecruiser-announcement-nuclear
+      sender: battlecruiser-announcement-saae-sender
       sound:
         path: /Audio/_Dumont/Battlecruiser/saae_nuclear.ogg
     - offset: 120
@@ -19,12 +21,12 @@
           volume: -7
     - offset: 180
       message: battlecruiser-announcement-ship
-      sender: battlecruiser-announcement-saae-sender
+      sender: battlecruiser-announcement-saae-corrupted-sender
       sound:
         path: /Audio/_Dumont/Battlecruiser/saae_ship.ogg
     - offset: 240
       message: battlecruiser-announcement-team
-      sender: battlecruiser-announcement-saae-sender
+      sender: battlecruiser-announcement-saae-corrupted-sender
       sound:
         path: /Audio/_Dumont/Battlecruiser/saae_team.ogg
   - type: StationEvent
