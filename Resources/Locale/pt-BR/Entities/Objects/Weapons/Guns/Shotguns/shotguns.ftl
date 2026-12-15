@@ -24,3 +24,22 @@ ent-WeaponShotgunImprovised = espingarda improvisada
 
 ent-WeaponShotgunImprovisedLoaded = espingarda improvisada
      .desc = Uma espingarda horrível artesanal que utiliza cartuchos .50. Apenas consegue segurar um tiro.
+
+ent-WeaponShotgunDoubleBarreledRubber = espingarda de cano duplo
+    .desc = Um clássico imortal. Usa cartuchos de espingarda calibre 12.
+    .suffix = Não letal
+
+ent-WeaponShotgunEnforcerRubber = Executor
+    .desc = Uma plataforma de espingarda semiautomática premium, feita para policiamento e contraterrorismo. Tão confiável quanto uma de ação por bomba, mesmo em condições extremas. Carrega 7 cartuchos calibre 12.
+    .suffix = Não letal
+
+ent-WeaponShotgunSawnEmpty = espingarda serrada
+    .desc = Que maneiro! Usa cartuchos de espingarda calibre 12.
+    .suffix = Vazia
+
+ent-WeaponShotgunHandmade = pistola artesanal
+    .desc = Não parece confiável. Usa cartuchos de espingarda calibre 12.
+
+ent-WeaponShotgunBlunderbuss = bacamarte
+    .desc = Mortal a curta distância.
+    .suffix = Pirata

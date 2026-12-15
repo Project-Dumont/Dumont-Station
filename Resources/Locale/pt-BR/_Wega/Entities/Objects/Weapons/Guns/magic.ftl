@@ -1,0 +1,1 @@
+ent-HandTelekinesisGun = mão
