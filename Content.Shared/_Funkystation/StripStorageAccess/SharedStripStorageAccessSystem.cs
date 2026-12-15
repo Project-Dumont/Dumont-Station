@@ -15,6 +15,7 @@ using Robust.Shared.Utility;
 using Content.Shared.Storage;
 using Content.Shared.Storage.EntitySystems;
 using Content.Shared.Strip.Components;
+using Content.Shared.Administration.Managers;
 
 namespace Content.Shared._Funkystation.StripStorageAccess;
 
@@ -31,6 +32,7 @@ public sealed partial class SharedStripStorageAccessSystem : EntitySystem
     [Dependency] private SharedAudioSystem _audio = null!;
     [Dependency] private SharedContainerSystem _container = null!;
     [Dependency] private SharedInteractionSystem _interaction = null!;
+    [Dependency] private ISharedAdminManager _admin = null!;
 
     public override void Initialize()
     {
@@ -114,6 +116,9 @@ public sealed partial class SharedStripStorageAccessSystem : EntitySystem
             return;
 
         _audio.PlayPredicted(new SoundCollectionSpecifier("storageRustle"), storageUid, user);
+
+        if (_admin.IsAdmin(user) && Prototype(user)?.ID == "AdminObserver")
+            return;
 
         _popup.PopupEntity(
             Loc.GetString("strip-storage-access-alert-target",
