@@ -93,9 +93,9 @@ public sealed partial class BanManager
             if (_webhookData is null)
                 return;
 
-            var rId = ban.RoundId?.ToString() ?? "?";
-
             var hook = _webhookData.Value.ToIdentifier();
+
+            var rId = ban.RoundId?.ToString() ?? "?";
 
             var footer = Loc.GetString("ban-manager-notify-discord-footer",
                 ("round", rId),
