@@ -219,8 +219,8 @@
     - MobMouse2
     rareChance: 0.06
     offset: 0
-    rarePrototypes:
-    - MobMousePlague
+    # rarePrototypes: # Dumont change
+    # - MobMousePlague # Dumont change
 
 - type: entity
   parent: MarkerBase
