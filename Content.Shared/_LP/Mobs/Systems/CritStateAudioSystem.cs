@@ -10,6 +10,9 @@ using Robust.Shared.Network;
 
 namespace Content.Shared._LP.Mobs.Systems;
 
+/// <summary>
+/// Plays sounds for the current mob state.
+/// </summary>
 public sealed partial class CritStateAudioSystem : EntitySystem
 {
     [Dependency] private SharedAudioSystem _audio = default!;
@@ -18,6 +21,7 @@ public sealed partial class CritStateAudioSystem : EntitySystem
 
     private readonly Dictionary<EntityUid, EntityUid> _stateAudio = new();
 
+    // Sounds played for each mob state.
     private static readonly Dictionary<MobState, (string sound, bool loop, float volume)> StateAudio = new()
     {
         { MobState.Alive, ("/Audio/_LP/Effects/backtolife.ogg", false, -4f) },

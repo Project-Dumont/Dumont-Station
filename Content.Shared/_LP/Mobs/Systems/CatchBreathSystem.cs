@@ -16,6 +16,9 @@ using Content.Shared._LP.CCVar;
 
 namespace Content.Shared._LP.Mobs.Systems;
 
+/// <summary>
+/// Handles the catch-breath action.
+/// </summary>
 public sealed partial class CatchBreathSystem : EntitySystem
 {
     [Dependency] private SharedDoAfterSystem _doAfter = default!;
@@ -29,11 +32,15 @@ public sealed partial class CatchBreathSystem : EntitySystem
 
     private readonly Dictionary<EntityUid, EntityUid> _tryAudio = new();
 
+    // Duration of the action.
     private static readonly TimeSpan DoAfterTime = TimeSpan.FromSeconds(6);
+
+    // Cumulative roll thresholds.
     private const float BluntSuccessChance = 0.03f;
     private const float AsphyxiaSuccessChance = 0.63f;
     private const float FailureChance = 0.78f;
 
+    // Sounds played during the action and for the result.
     private static readonly SoundPathSpecifier TrySound = new("/Audio/_LP/Alerts/Event/CatchBreath/catch-breath-try.ogg");
     private static readonly SoundPathSpecifier BluntSuccessSound = new("/Audio/_LP/Alerts/Event/CatchBreath/catch-breath-bluntsuccess.ogg");
     private static readonly SoundPathSpecifier AsphyxiaSuccessSound = new("/Audio/_LP/Alerts/Event/CatchBreath/catch-breath-success.ogg");
@@ -113,6 +120,7 @@ public sealed partial class CatchBreathSystem : EntitySystem
 
         SoundPathSpecifier audio;
 
+        // TODO - Im sure theres a way to improve this, but im tired...
         if (roll < BluntSuccessChance)
         {
             damage.DamageDict.Add("Blunt", -2);
