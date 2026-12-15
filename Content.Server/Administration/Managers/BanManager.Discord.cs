@@ -13,7 +13,6 @@ public sealed partial class BanManager
     [GeneratedRegex(@"^https://discord\.com/api/webhooks/(\d+)/((?!.*/).*)$")]
     private static partial Regex DiscordRegex();
 
-    private string _webhookUrl = string.Empty;
     private WebhookData? _webhookData;
 
     private void InitializeDiscord()
@@ -165,8 +164,6 @@ public sealed partial class BanManager
 
     private async void OnWebhookChanged(string url)
     {
-        _webhookUrl = url;
-
         if (url == string.Empty)
             return;
 
@@ -186,7 +183,7 @@ public sealed partial class BanManager
             return;
         }
 
-        _discord.TryGetWebhook(_webhookUrl, val => _webhookData = val);
+        _discord.TryGetWebhook(url, val => _webhookData = val);
     }
 }
 
