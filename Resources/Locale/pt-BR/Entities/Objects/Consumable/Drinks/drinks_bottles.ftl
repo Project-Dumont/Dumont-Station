@@ -99,3 +99,69 @@ ent-DrinkSugarJug = açúcar
 
 ent-DrinkChampagneBottleFull = garrafa de champagne
      .desc = Somente pessoas sem imaginação não conseguem encontrar uma desculpa para o champagne.
+
+ent-DrinkGildlagerBottleFull = garrafa de Gildlager
+    .desc = Schnapps de canela com 50% de álcool, feito para garotas adolescentes alcoólatras nas férias de primavera.
+
+ent-DrinkCoffeeLiqueurBottleFull = garrafa de licor de café
+    .desc = O ótimo sabor do café, sem nenhum dos benefícios.
+
+ent-DrinkBeerGrowler = growler de cerveja
+    .desc = Uma bebida alcoólica feita de grãos maltados, lúpulo, levedura e água. Garrafa growler GG.
+
+ent-DrinkAleBottleFullGrowler = growler de magm-ale
+    .desc = A bebida preferida de um verdadeiro dorf. Garrafa growler GG.
+
+ent-DrinkTonicWaterBottleFull = garrafa de água tônica
+    .desc = Tipo água com gás, só que mais brava, talvez? Geralmente mais doce.
+
+ent-DrinkBeerBottleFull = garrafa de cerveja
+    .desc = Uma bebida alcoólica feita de grãos maltados, lúpulo, levedura e água.
+
+ent-DrinkSakeBottleFull = garrafinha de saquê
+    .desc = O arrependimento da manhã seguinte parece estar bebericando a garrafa também.
+
+ent-DrinkJuiceLimeCartonXL = suco de limão-lima GG
+    .desc = Uma delícia agridoce.
+
+ent-DrinkJuiceOrangeCartonXL = suco de laranja GG
+    .desc = Cheio de vitaminas e delícia!
+
+ent-DrinkLemonLimeJug = galão de Smite
+    .desc = Uma sensação cítrica dupla.
+
+ent-DrinkMeadJug = galão de hidromel
+    .desc = Guardar hidromel num galão de plástico devia ser crime.
+
+ent-DrinkIceJug = galão de gelo
+    .desc = Água teimosa. Bem gelada.
+
+ent-DrinkCoconutWaterJug = galão de água de coco
+    .desc = O que importa é o interior do coco.
+
+ent-DrinkCoffeeJug = galão de café
+    .desc = Suco de acordar, da versão quente.
+
+ent-DrinkTeaJug = galão de chá
+    .desc = A bebida preferida dos britânicos e dos hipsters.
+
+ent-DrinkGreenTeaJug = galão de chá verde
+    .desc = É tipo chá... só que verde! Ótimo para acalmar o estômago.
+
+ent-DrinkIcedTeaJug = galão de chá gelado
+    .desc = Para quando o chá normal é quente demais para você. Buá.
+
+ent-DrinkDrGibbJug = galão de Dr. Gibb
+    .desc = 42 sabores diferentes... num galão!
+
+ent-DrinkRootBeerJug = galão de root beer
+    .desc = Esta bebida faz os australianos darem risadinhas.
+
+ent-DrinkWaterMelonJuiceJug = galão de suco de melancia
+    .desc = Pode conter sementes que sobraram.
+
+ent-DrinkEnergyDrinkJug = galão de Red Bool
+    .desc = Um galão de Red Bool, com cafeína suficiente para matar uma estação inteira.
+
+ent-CustomDrinkJug = galão de bebida
+    .desc = Um galão para guardar bebidas feitas sob medida.

@@ -96,3 +96,45 @@ ent-FoodDoughTortillaSlice = fatia de massa de tortilha
 
 ent-FoodChevre = tronco de chèvre
     .desc = Um tronco macio e cremoso de queijo de cabra.
+
+ent-ReagentContainerCornmeal = saco de fubá
+    .desc = Um saco grande de fubá. Bom para cozinhar!
+
+ent-ReagentContainerCornmealSmall = pacote de fubá
+    .desc = Um pacote de fubá. Bom para cozinhar!
+
+ent-ReagentContainerMayo = maionese
+    .desc = Pote de maionese.
+
+ent-FoodDoughRope = cordão de massa
+    .desc = Um fio fino de massa. Pode ser assado e virar um bagel.
+
+ent-FoodDoughCotton = massa de algodão
+    .desc = Um pedaço de massa de tecido.
+
+ent-FoodDoughCottonSlice = fatia de massa de algodão
+    .desc = Uma fatia de massa de algodão.
+
+ent-FoodDoughCottonRope = cordão de massa de algodão
+    .desc = Um fio fino de massa de algodão. Pode ser assado e virar um bagel de algodão.
+
+ent-FoodDoughCottonFlat = massa de algodão plana
+    .desc = Uma massa de algodão achatada.
+
+ent-FoodButterSlice = fatia de manteiga
+    .desc = Uma porção de delícia dourada, gordurosa e deliciosa.
+
+ent-FoodCannabisButter = tablete de manteiga de cannabis
+    .desc = Adicione isto aos seus assados favoritos para um momento irie.
+
+ent-FoodTofu = tofu
+    .desc = Bloco branco e sólido, de sabor sutil.
+
+ent-FoodTofuSlice = fatia de tofu
+    .desc = Uma fatia de tofu. Ingrediente de vários pratos vegetarianos.
+
+ent-FoodCroissantRaw = croissant cru
+    .desc = Uma delícia amanteigada e folhada prestes a acontecer.
+
+ent-FoodCroissantRawCotton = croissant de algodão cru
+    .desc = Uma delícia amanteigada, folhada e fibrosa prestes a acontecer.

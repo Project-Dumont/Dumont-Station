@@ -18,3 +18,6 @@ ent-FoodPlateSmallPlastic = prato de plástico
 
 ent-FoodPlateTin = forma de torta
      .desc = Uma lata barata para tortas.
+
+ent-FoodPlateMuffinTin = forma de bolinho
+    .desc = Uma forma barata de alumínio para bolinhos.

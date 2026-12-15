@@ -111,3 +111,18 @@ ent-FoodCakeLemoon = bolo de limoon
 
 ent-FoodCakeLemoonSlice = fatia de bolo de limoon
     .desc = Um fragmento da Lua, tem cheiro de leite.
+
+ent-MobCatCake = gatolo
+    .desc = É um bolo. É um gato. É um gatolo.
+
+ent-FoodCakeCotton = bolo de algodão
+    .desc = Um bolo com cobertura de fibra e um chumaço de algodão por cima.
+
+ent-FoodCakeCottonSlice = fatia de bolo de algodão
+    .desc = Uma fatia de bolo de algodão. Pode lamber só a cobertura, tudo bem.
+
+ent-FoodCakeBerryDelight = delícia de frutas vermelhas
+    .desc = Este é um bolo que está se aproximando.
+
+ent-FoodCakeBerryDelightSlice = fatia de delícia de frutas vermelhas
+    .desc = Enfie um garfo, sua fome em isolamento.

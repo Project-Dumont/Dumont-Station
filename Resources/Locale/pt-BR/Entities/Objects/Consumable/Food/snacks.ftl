@@ -99,3 +99,21 @@ ent-FoodCookieFortune = biscoito da sorte
 
 ent-FoodPacketMRETrash = embalagem de MRE
      .desc = Uma embalagem de uso geral para uma variedade de produtos alimentícios militares.
+
+ent-FoodSnackCnDs = C&Ds
+    .desc = Legalmente, não podemos dizer que eles não derretem na sua mão.
+
+ent-FoodSnackPistachios = pistaches da Sweetie
+    .desc = Pistaches da marca Sweetie. Provavelmente não vão te passar doenças. Provavelmente.
+
+ent-FoodSnackSemki = sementes de girassol semki do Bob
+    .desc = Produzidas com orgulho pela corporação nutricional Bob Bobson. Perfeitas para cuspir nas pessoas.
+
+ent-FoodSnackSwirlLollipop = pirulito espiral
+    .desc = Um círculo em espiral de açúcar puro e concentrado. Quem é o garotão do parquinho agora?
+
+ent-FoodPacketCnDsTrash = saquinho de C&Ds
+    .desc = Isso é lixo.
+
+ent-FoodPacketCupRamenTrash = copo de lámen vazio
+    .desc = Isso é lixo.

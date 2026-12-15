@@ -55,3 +55,20 @@ ent-FoodPizzaArnoldSlice = fatia de pizza do arnold
 ent-FoodPizzaMoldySlice = fatia de pizza mofada
     .desc = Algum dia isto já foi uma fatia perfeitamente boa de pizza. Agora ela tá aqui, rançosa e cheia de esporos.
 
+ent-FoodPizzaUranium = pizza de rocha picante
+    .desc = Pizza picante coberta de pimentas e urânio.
+
+ent-FoodPizzaUraniumSlice = fatia de pizza de rocha picante
+    .desc = Uma fatia brilhante de pizza de rocha picante.
+
+ent-FoodPizzaCotton = pizza de algodão
+    .desc = Massa achatada de tecido de algodão com cobertura de algodão. Incrível.
+
+ent-FoodPizzaCottonSlice = fatia de pizza de algodão
+    .desc = Uma fatia de pizza de algodão. Algodão incluso.
+
+ent-FoodPizzaWorldpeas = pizza da paz mundial
+    .desc = Diplomacia moderna em forma de disco.
+
+ent-FoodPizzaWorldpeasSlice = fatia de pizza da paz mundial
+    .desc = Dividir o mundo é um preço pequeno a pagar pela harmonia.

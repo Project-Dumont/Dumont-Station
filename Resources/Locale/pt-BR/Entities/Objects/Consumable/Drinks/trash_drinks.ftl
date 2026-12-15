@@ -52,3 +52,29 @@ ent-DrinkBottleWhiskey = garrafa de whiskey
 ent-DrinkBottleWine = garrafa de vinho
      .desc = Uma garrafa vazia.
 
+ent-DrinkBottleGildlager = garrafa de gildlager
+    .desc = Uma garrafa vazia.
+
+ent-DrinkBottleCoffeeLiqueur = garrafa de licor de café
+    .desc = Uma garrafa vazia.
+
+ent-DrinkCartonLime = caixinha de suco de limão-lima
+    .desc = Uma caixinha vazia.
+
+ent-DrinkCartonOrange = caixinha de suco de laranja
+    .desc = Uma caixinha vazia.
+
+ent-DrinkCartonTomato = caixinha de suco de tomate
+    .desc = Uma caixinha vazia.
+
+ent-DrinkCartonCream = caixinha de creme de leite
+    .desc = Uma caixinha vazia.
+
+ent-DrinkCartonMilk = caixinha de leite
+    .desc = Uma caixinha vazia.
+
+ent-DrinkCartonSoyMilk = caixinha de leite de soja
+    .desc = Uma caixinha vazia.
+
+ent-DrinkCartonOatMilk = caixinha de leite de aveia
+    .desc = Uma caixinha vazia.

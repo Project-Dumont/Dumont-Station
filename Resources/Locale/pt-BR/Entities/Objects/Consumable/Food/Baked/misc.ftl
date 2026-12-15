@@ -69,3 +69,43 @@ ent-FoodBakedChevreChaud = crostini e chèvre
 
 ent-FoodChevreSlice = disco de chèvre
     .desc = Um pequeno disco de queijo de cabra cremoso. Um adorno para acompanhamentos franceses.
+
+ent-FoodBakedMuffinChocolate = bolinho de chocolate
+    .desc = Um bolinho de chocolate delicioso e fofinho.
+
+ent-FoodBakedMuffinBanana = bolinho de banana
+    .desc = Um bolinho de banana delicioso e fofinho.
+
+ent-FoodBakedDumplings = bolinhos de massa
+    .desc = Uma receita comum de carne envolta em massa.
+
+ent-FoodBakedChevreChaudCotton = chèvre chaud de algodão
+    .desc = Um disco de chèvre levemente derretido, jogado em cima de um... crostini de algodão, e tostado por inteiro.
+
+ent-FoodBakedBrownieBatch = brownies
+    .desc = Uma forma de brownies.
+
+ent-FoodBakedBrownie = brownie
+    .desc = Um brownie recém-assado.
+    .suffix = Fresco
+
+ent-FoodBakedCannabisBrownieBatch = brownies especiais
+    .desc = Uma forma de brownies "especiais".
+
+ent-FoodBakedCannabisBrownie = brownie especial
+    .desc = Um brownie "especial".
+
+ent-FoodOnionRings = anéis de cebola
+    .desc = Dá para comer ou pedir alguém em casamento.
+
+ent-FoodBakedCroissant = croissant
+    .desc = Uma delícia amanteigada e folhada.
+
+ent-FoodBakedCroissantCotton = croissant de algodão
+    .desc = Uma delícia amanteigada, folhada e fibrosa.
+
+ent-FoodBakedGrilledCheeseSandwich = misto quente de queijo
+    .desc = Pão e queijo tostados na manteiga, perfeito para um dia frio no espaço.
+
+ent-FoodBakedGrilledCheeseSandwichCotton = misto quente de queijo de algodão
+    .desc = Pão de algodão levemente queimado na manteiga, com queijo derretido. Mariposas têm dificuldade de resistir a essa combinação.

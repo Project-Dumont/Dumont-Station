@@ -61,3 +61,14 @@ ent-FoodTartGapple = tarte de maçã dourada
 ent-FoodTartCoco = tarte de chocolate derretido
     .desc = Uma sobremesa saborosa feita de chocolate, com o núcleo derretido.
 
+ent-FoodPieBananaCreamSlice = fatia de torta de creme com banana
+    .desc = Igualzinho a lá em casa, no planeta dos palhaços! HONK!
+
+ent-FoodPiePumpkin = torta de abóbora
+    .desc = Alguém devia transformar isso num latte!
+
+ent-FoodPiePumpkinSlice = fatia de torta de abóbora
+    .desc = Uma fatia de torta. Gostosa!
+
+ent-FoodTartMimeSlice = fatia de tarte do mímico
+    .desc = Uma fatia de torta. Gostosa!

@@ -87,3 +87,24 @@ ent-FoodBreadSausage = pão de salsicha
 
 ent-FoodBreadSausageSlice = fatia de pão de salsicha
     .desc = Uma fatia deliciosa de pão de salsicha.
+
+ent-FoodBreadCotton = pão de algodão
+    .desc = Pão, mas para mariposas.
+
+ent-FoodBreadCottonSlice = fatia de pão de algodão
+    .desc = Uma fatia de pão de algodão (talvez) delicioso.
+
+ent-FoodBreadBaguetteCotton = baguete de algodão
+    .desc = Bon azzétit!
+
+ent-FoodBreadBaguetteSlice = crostini
+    .desc = Bon ap-petite!
+
+ent-FoodBreadBaguetteCottonSlice = crostini de algodão
+    .desc = Bon az-zetite!
+
+ent-FoodBreadTwoSlice = duas fatias
+    .desc = Elegante.
+
+ent-MobBreadDog = cão-pão
+    .desc = É um pão. É um cachorro. É um... cãopão?
