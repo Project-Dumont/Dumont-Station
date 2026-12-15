@@ -13,11 +13,11 @@ ent-DefibrillatorCompact = Desfibrilador Compacto
 ent-OreBagMagnetic = Bolsa de Minérios de Alta Capacidade
     .desc = Uma bolsa robusta para especialistas em sucata e mineradores carregarem grandes quantidades de minério. Magnetiza quaisquer minérios próximos quando presa a um cinto.
 
-ent-MagazinePistolSubMachineGunImprovised = Carregador de 9mm Improvisado (SMG)
+ent-MagazinePistolSubMachineGunImprovised = magazine de SMG (.35 auto)
     .desc = Um carregador feito de pedaços de metal e fita adesiva, projetado para comportar munição de 9mm. É um verdadeiro milagre que isso funcione sem travar a arma.
 
-ent-MagazineBoxImprovisedPistol = Caixa de Munição 9mm Improvisada
-    .desc = Uma caixa de papelão mal feita, contendo munições de 9mm de fabricação caseira. Cheira a pólvora barata e improviso.
+ent-MagazineBoxImprovisedPistol = caixa de munição improvisada (.qualquer)
+    .desc = Parece suspeitamente uma caixa de carregador .20 com um desenho tosco de bala por cima. Misturar munição não é recomendado.
 
 ent-MagazineShotgunEmpty = Tambor de Munição (calibre 12)
     .desc = Um tambor de munição de alta capacidade, projetado para comportar qualquer tipo de cartucho calibre 12. Atualmente vazio.

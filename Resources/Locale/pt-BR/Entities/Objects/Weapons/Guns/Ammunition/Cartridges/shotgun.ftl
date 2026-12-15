@@ -1,27 +1,29 @@
-ent-BaseShellShotgun = cartucho  (.50)
+ent-BaseShellShotgun = cartucho (calibre 12)
     .desc = { "" }
 
-ent-ShellShotgunBeanbag = cartucho  (.50 beanbag)
+ent-ShellShotgunBeanbag = cartucho (calibre 12 beanbag)
     .desc = { "" }
 
-ent-ShellShotgunSlug = cartucho  (.50 slug)
+ent-ShellShotgunSlug = cartucho (calibre 12 slug)
     .desc = { "" }
 
-ent-ShellShotgunFlare = cartucho  (.50 flare)
+ent-ShellShotgunFlare = cartucho (calibre 12 sinalizador)
     .desc = { "" }
 
-ent-ShellShotgun = cartucho  (.50)
+ent-ShellShotgun = cartucho (calibre 12)
     .desc = { "" }
 
-ent-ShellShotgunIncendiary = cartucho  (.50 incendiário)
+ent-ShellShotgunIncendiary = cartucho (calibre 12 incendiário)
     .desc = { "" }
 
-ent-ShellShotgunPractice = cartucho  (.50 prática)
+ent-ShellShotgunPractice = cartucho (calibre 12 prática)
     .desc = { "" }
 
-ent-ShellTranquilizer = cartucho  (.50 tranquilizante)
+ent-ShellTranquilizer = cartucho (calibre 12 tranquilizante)
     .desc = { "" }
 
 
 ent-ShellShotgunImprovised = cartucho improvisado (.50)
     .desc = Um cartucho artesanal que atira pedaços de vidro. É tão impreciso que poderia errar a um metro de distância.
+
+ent-ShellShotgunUranium = cartucho de espingarda de urânio
