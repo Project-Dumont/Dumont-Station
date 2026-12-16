@@ -32,8 +32,8 @@ public abstract class SharedSpiderSystem : EntitySystem
 
     private void OnShutdown(EntityUid uid, SpiderComponent component, ComponentShutdown args)
     {
-        // Genes and other runtime sources can add and later remove this
-        // component; without this the web action would linger forever.
+        // Runtime genes can add and later remove this component; clean up the
+        // action so it does not linger forever.
         _action.RemoveAction(uid, component.Action);
     }
 }

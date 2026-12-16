@@ -123,20 +123,13 @@ public sealed partial class DnaModifierSystem
         {
             foreach (var incoming in ent.Comp.EnzymesPrototypes)
             {
-                // The synthetic species gene is special: it is active on every
-                // humanoid donor, so copying it with a normal gene sample would
-                // humanize any animal that has an upper form configured. Only a
-                // complete sample with an active Species block or an injector
-                // explicitly made for the Species block may transfer it (see
-                // OnInjectorPressed/OnInjectBlockPressed).
+                // Ordinary samples must never drag the donor's Species block
+                // along; only complete samples or an explicit Species injector
+                // may transfer it (see OnInjectorPressed/OnInjectBlockPressed).
                 if (incoming.EnzymesPrototypeId == StructuralEnzymesIndexerSystem.SpeciesGene &&
                     !ent.Comp.TransferSpecies)
                     continue;
 
-                // Crafted genes (Hulk, Ork, thermal adaptation, super soldier,
-                // super telekinesis...) are meant to be injected once the
-                // combination system unlocks them. They must not be filtered
-                // out here, otherwise the injector silently does nothing.
                 var existing = dnaModifier.EnzymesPrototypes?.FirstOrDefault(g => g.EnzymesPrototypeId == incoming.EnzymesPrototypeId);
                 if (existing == null)
                     continue;
@@ -150,33 +143,26 @@ public sealed partial class DnaModifierSystem
 
         Dirty(target, dnaModifier);
 
-        // Applying every active structural gene can add a large number of
-        // components. Defer that work until the next tick so PVS does not
-        // attempt to serialize newly-created components as delta state in
-        // the same tick they were created.
+        // Defer the component work to the next tick so PVS does not serialize
+        // newly-created components as delta state in the same tick.
         Timer.Spawn(0, () =>
         {
             if (!Exists(target))
                 return;
 
-            // The Species gene is not an ordinary trait: its active flag picks
-            // between the upper and lowest forms. Route it through the explicit
-            // sample path so both promotion and demotion actually swap the
-            // entity. Without this the generic refresh only restores animals
-            // that this gene created in the first place.
-            if (transferredSpecies != null)
+            // Species is not an ordinary trait: route it through the sample
+            // path so both promotion and demotion actually swap the entity.
+            if (transferredSpecies == null)
             {
-                if (!TryComp<DnaModifierComponent>(target, out var currentDna))
-                    return;
+                ChangeDna(target);
+                return;
+            }
 
+            if (TryComp<DnaModifierComponent>(target, out var currentDna))
                 ChangeDna((target, currentDna), new EnzymeInfo
                 {
                     Info = new List<EnzymesPrototypeInfo> { transferredSpecies }
                 });
-                return;
-            }
-
-            ChangeDna(target);
         });
 
         _audio.PlayPvs(ent.Comp.InjectSound, target);

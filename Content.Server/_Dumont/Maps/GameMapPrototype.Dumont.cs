@@ -5,10 +5,7 @@ namespace Content.Server.Maps;
 
 public sealed partial class GameMapPrototype
 {
-    /// <summary>
-    /// If true, role timers are disabled while this map is the active station map.
-    /// Used by the Dev map so anyone can pick any job while testing.
-    /// </summary>
+    /// <summary>Disables role timers while this map is the active station map (Dev map testing).</summary>
     [DataField]
     public bool IgnoreRoleTimers;
 }

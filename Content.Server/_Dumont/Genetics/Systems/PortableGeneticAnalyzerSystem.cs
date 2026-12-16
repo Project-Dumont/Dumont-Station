@@ -554,16 +554,11 @@ public sealed class PortableGeneticAnalyzerSystem : EntitySystem
         }
 
         var genes = new List<GeneticGeneState>();
-        // Crafted genes are hidden until their recipe is completed, matching
-        // the console grid. The handheld must not advertise a block that the
-        // sequencing menu refuses to open.
-        var recipeResults = _prototypes.EnumeratePrototypes<GeneticRecipePrototype>()
-            .Select(recipe => recipe.Result)
-            .ToHashSet(StringComparer.Ordinal);
         foreach (var gene in enzymes?.OrderBy(g => g.EnzymesPrototypeId == "Species") ?? Enumerable.Empty<EnzymesPrototypeInfo>())
         {
             var discovered = _sequencing.IsGeneDiscovered(gene.EnzymesPrototypeId);
-            if (recipeResults.Contains(gene.EnzymesPrototypeId) && !discovered)
+            // Match the console grid: recipe results stay hidden until combined.
+            if (_sequencing.IsRecipeResult(gene.EnzymesPrototypeId) && !discovered)
                 continue;
 
             var label = discovered ? gene.EnzymesPrototypeId : "???";

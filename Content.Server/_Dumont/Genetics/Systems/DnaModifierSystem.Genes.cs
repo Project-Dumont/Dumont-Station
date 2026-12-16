@@ -58,9 +58,9 @@ public sealed partial class DnaModifierSystem
 
     }
 
-    private bool IsRecipeResult(string id)
-        => _prototype.EnumeratePrototypes<GeneticRecipePrototype>()
-            .Any(recipe => recipe.Result == id);
+    private HashSet<string>? _recipeResults;
+    private bool IsRecipeResult(string id) => (_recipeResults ??= _prototype
+        .EnumeratePrototypes<GeneticRecipePrototype>().Select(r => r.Result).ToHashSet()).Contains(id);
 
     public void SetGeneActive(Entity<DnaModifierComponent> subject, EnzymesPrototypeInfo gene, bool active,
         bool removeReplaced = true)

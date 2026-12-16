@@ -164,19 +164,14 @@ public sealed partial class DnaModifierConsoleSystem
             return false;
 
         // Portable analysis may discover a gene, but it must not mutate the
-        // scanned entity. Activation remains an explicit console operation.
-        // Recipe results are never discoverable through sequencing, even if a
-        // malformed client manages to open a puzzle for one.
-        if (IsRecipeResult(id))
-            return false;
-
+        // scanned entity; activation stays a console operation.
         _discoveredGenes.Add(id);
         return true;
     }
 
-    private bool IsRecipeResult(string id)
-        => _prototypeManager.EnumeratePrototypes<GeneticRecipePrototype>()
-            .Any(recipe => recipe.Result == id);
+    private HashSet<string>? _recipeResults;
+    public bool IsRecipeResult(string id) => (_recipeResults ??= _prototypeManager
+        .EnumeratePrototypes<GeneticRecipePrototype>().Select(r => r.Result).ToHashSet()).Contains(id);
     // Structural enzyme prototypes use Trauma's original hidden-position
     // difficulty. Active genes get the facilitated three-to-four-gap puzzle.
     private int Difficulty(string id) => _prototypeManager.TryIndex<StructuralEnzymesPrototype>(id, out var proto)
@@ -222,10 +217,8 @@ public sealed partial class DnaModifierConsoleSystem
             .ThenBy(g => g.Order);
         foreach (var gene in genes)
         {
-            // Crafted genes stay hidden until their recipe is completed, then
-            // appear in the same grid as ordinary discovered genes. Showing
-            // them as "???" before the combination would advertise a block
-            // that the sequencing menu refuses to open.
+            // Unknown until the recipe is combined: sending a "???" block would
+            // advertise a gene the sequencing menu refuses to open.
             if (IsRecipeResult(gene.EnzymesPrototypeId) && !IsDiscovered(gene.EnzymesPrototypeId))
                 continue;
 
@@ -344,16 +337,13 @@ public sealed partial class DnaModifierConsoleSystem
         if (!TrySubject(uid, component, out var subject))
             return;
 
-        // Temporary testing control: reveal and activate ordinary genes only.
-        // Recipe results must remain hidden until their ingredients are
-        // combined, even when this testing control is used.
+        // Testing control: ordinary genes only. Species and recipe results stay
+        // out, the latter until their ingredients are combined.
         foreach (var gene in subject.Comp.EnzymesPrototypes ?? new())
         {
-            if (gene.EnzymesPrototypeId == StructuralEnzymesIndexerSystem.SpeciesGene ||
-                IsRecipeResult(gene.EnzymesPrototypeId))
-                continue;
-
-            _discoveredGenes.Add(gene.EnzymesPrototypeId);
+            if (gene.EnzymesPrototypeId != StructuralEnzymesIndexerSystem.SpeciesGene &&
+                !IsRecipeResult(gene.EnzymesPrototypeId))
+                _discoveredGenes.Add(gene.EnzymesPrototypeId);
         }
 
         UpdateUserInterface(uid, component);

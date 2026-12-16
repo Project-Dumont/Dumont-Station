@@ -259,8 +259,7 @@ public sealed partial class DnaModifierSystem : SharedDnaModifierSystem
 
         var beneficialEnzymes = DormantBeneficialGenes
             .Select(id => dnaModifier.EnzymesPrototypes.FirstOrDefault(enzyme => enzyme.EnzymesPrototypeId == id))
-            .Where(enzyme => enzyme is { Active: false, Dormant: false } &&
-                !IsRecipeResult(enzyme.EnzymesPrototypeId))
+            .Where(enzyme => enzyme is { Active: false, Dormant: false } && !IsRecipeResult(enzyme.EnzymesPrototypeId))
             .Cast<EnzymesPrototypeInfo>()
             .ToList();
 
@@ -1363,8 +1362,7 @@ public sealed partial class DnaModifierSystem : SharedDnaModifierSystem
 
         foreach (var enzyme in component.EnzymesPrototypes)
         {
-            // Recipe results are only unlocked by the combination tab. A
-            // generic mutation must never activate a crafted gene.
+            // Recipe results only unlock through the combine tab.
             if (enzyme.EnzymesPrototypeId == StructuralEnzymesIndexerSystem.SpeciesGene)
             {
                 enzyme.Active = true;
@@ -1409,8 +1407,7 @@ public sealed partial class DnaModifierSystem : SharedDnaModifierSystem
             var diseaseEnzymes = component.EnzymesPrototypes
                 .Where(enzyme =>
                 {
-                    // Recipe results are excluded: a random radiation mutation
-                    // must not hand out a crafted gene without the recipe.
+                    // Recipe results must never come from a random mutation.
                     if (IsRecipeResult(enzyme.EnzymesPrototypeId) ||
                         !_prototype.TryIndex<StructuralEnzymesPrototype>(enzyme.EnzymesPrototypeId, out var enzymePrototype))
                         return false;

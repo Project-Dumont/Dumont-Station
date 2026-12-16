@@ -24,6 +24,48 @@ public sealed class DnaSpeciesGeneTest
     private static EnzymesPrototypeInfo Species(DnaModifierComponent comp)
         => comp.EnzymesPrototypes!.Single(g => g.EnzymesPrototypeId == StructuralEnzymesIndexerSystem.SpeciesGene);
 
+    private static void StartInjection(IEntityManager entMan, SharedDoAfterSystem doAfter,
+        EntityUid injector, EntityUid user, EntityUid target)
+    {
+        var args = new DoAfterArgs(entMan, user, TimeSpan.Zero, new DnaInjectorDoAfterEvent(), injector,
+            target: target, used: injector)
+        {
+            // The test simulates the completed interaction directly.
+            DistanceThreshold = null
+        };
+        Assert.That(doAfter.TryStartDoAfter(args), Is.True, "the injection do-after should start");
+    }
+
+    private static int CountPrototype(IEntityManager entMan, string prototypeId)
+    {
+        var count = 0;
+        var query = entMan.EntityQueryEnumerator<MetaDataComponent>();
+        while (query.MoveNext(out _, out var meta))
+        {
+            if (meta.EntityPrototype?.ID == prototypeId)
+                count++;
+        }
+
+        return count;
+    }
+
+    private static EntityUid FindSingleInjector(IEntityManager entMan)
+    {
+        var query = entMan.EntityQueryEnumerator<DnaModifierInjectorComponent>();
+        EntityUid found = default;
+        var count = 0;
+        while (query.MoveNext(out var uid, out var injector))
+        {
+            found = uid;
+            count++;
+            Assert.That(injector.TransferSpecies, Is.True,
+                "the injector must be allowed to transfer the Species gene");
+        }
+
+        Assert.That(count, Is.EqualTo(1), "the console must create exactly one injector per press");
+        return found;
+    }
+
     [Test]
     public async Task SpawnedFormsHaveCorrectSpeciesGeneAndToggleSwaps()
     {
@@ -163,31 +205,6 @@ public sealed class DnaSpeciesGeneTest
         EntityUid untouchedMonkey = default;
         var humansBefore = 0;
 
-        void StartInjection(EntityUid injector, EntityUid user, EntityUid target)
-        {
-            var ev = new DnaInjectorDoAfterEvent();
-            var args = new DoAfterArgs(entMan, user, TimeSpan.Zero, ev, injector, target: target, used: injector)
-            {
-                // The test simulates the completed interaction directly, so the
-                // user is not standing next to the target like a real injector.
-                DistanceThreshold = null
-            };
-            Assert.That(doAfter.TryStartDoAfter(args), Is.True, "the injection do-after should start");
-        }
-
-        static int CountPrototype(IEntityManager entityManager, string prototypeId)
-        {
-            var count = 0;
-            var query = entityManager.EntityQueryEnumerator<MetaDataComponent>();
-            while (query.MoveNext(out _, out var meta))
-            {
-                if (meta.EntityPrototype?.ID == prototypeId)
-                    count++;
-            }
-
-            return count;
-        }
-
         await server.WaitAssertion(() =>
         {
             var donor = entMan.Spawn("MobHuman", map.MapCoords.Offset(new Vector2(-2f, 0f)));
@@ -212,20 +229,10 @@ public sealed class DnaSpeciesGeneTest
             entMan.EventBus.RaiseLocalEvent(console,
                 new DnaModifierConsoleInjectorEvent(entMan.GetNetEntity(console), 1));
 
-            var injectorQuery = entMan.EntityQueryEnumerator<DnaModifierInjectorComponent>();
-            var injectorCount = 0;
-            while (injectorQuery.MoveNext(out var uid, out var injectorComp))
-            {
-                injectorCount++;
-                fullSampleInjector = uid;
-                Assert.That(injectorComp.TransferSpecies, Is.True,
-                    "a complete humanoid sample must be allowed to transfer the Species block");
-            }
-
-            Assert.That(injectorCount, Is.EqualTo(1), "the console must create exactly one injector");
+            fullSampleInjector = FindSingleInjector(entMan);
 
             promotedMonkey = entMan.Spawn("MobMonkey", map.MapCoords.Offset(new Vector2(2f, 0f)));
-            StartInjection(fullSampleInjector, donor, promotedMonkey);
+            StartInjection(entMan, doAfter, fullSampleInjector, donor, promotedMonkey);
 
             // A block/common-gene injector must still leave the animal alone.
             untouchedMonkey = entMan.Spawn("MobMonkey", map.MapCoords.Offset(new Vector2(4f, 0f)));
@@ -238,7 +245,7 @@ public sealed class DnaSpeciesGeneTest
                     Active = true
                 }
             });
-            StartInjection(commonGeneInjector, donor, untouchedMonkey);
+            StartInjection(entMan, doAfter, commonGeneInjector, donor, untouchedMonkey);
 
             humansBefore = CountPrototype(entMan, "MobHuman");
         });
@@ -282,46 +289,6 @@ public sealed class DnaSpeciesGeneTest
         var monkeysBefore = 0;
         var speciesOrder = 0;
 
-        void StartInjection(EntityUid injector, EntityUid user, EntityUid target)
-        {
-            var ev = new DnaInjectorDoAfterEvent();
-            var args = new DoAfterArgs(entMan, user, TimeSpan.Zero, ev, injector, target: target, used: injector)
-            {
-                DistanceThreshold = null
-            };
-            Assert.That(doAfter.TryStartDoAfter(args), Is.True, "the injection do-after should start");
-        }
-
-        static int CountPrototype(IEntityManager entityManager, string prototypeId)
-        {
-            var count = 0;
-            var query = entityManager.EntityQueryEnumerator<MetaDataComponent>();
-            while (query.MoveNext(out _, out var meta))
-            {
-                if (meta.EntityPrototype?.ID == prototypeId)
-                    count++;
-            }
-
-            return count;
-        }
-
-        EntityUid FindSingleInjector(IEntityManager entityManager)
-        {
-            var query = entityManager.EntityQueryEnumerator<DnaModifierInjectorComponent>();
-            EntityUid found = default;
-            var count = 0;
-            while (query.MoveNext(out var uid, out var injector))
-            {
-                found = uid;
-                count++;
-                Assert.That(injector.TransferSpecies, Is.True,
-                    "a Species block injector must be allowed to transfer the Species gene");
-            }
-
-            Assert.That(count, Is.EqualTo(1), "the console must create exactly one injector per press");
-            return found;
-        }
-
         await server.WaitAssertion(() =>
         {
             humanDonor = entMan.Spawn("MobHuman", map.MapCoords.Offset(new Vector2(-4f, 0f)));
@@ -355,7 +322,7 @@ public sealed class DnaSpeciesGeneTest
                 new DnaModifierInjectBlockEvent(entMan.GetNetEntity(console), 1, speciesOrder));
             blockInjector = FindSingleInjector(entMan);
             promotedMonkey = entMan.Spawn("MobMonkey", map.MapCoords.Offset(new Vector2(2f, 0f)));
-            StartInjection(blockInjector, humanDonor, promotedMonkey);
+            StartInjection(entMan, doAfter, blockInjector, humanDonor, promotedMonkey);
             humansBefore = CountPrototype(entMan, "MobHuman");
         });
 
@@ -377,7 +344,7 @@ public sealed class DnaSpeciesGeneTest
             blockInjector = FindSingleInjector(entMan);
 
             demotedHuman = entMan.Spawn("MobHuman", map.MapCoords.Offset(new Vector2(4f, 0f)));
-            StartInjection(blockInjector, humanDonor, demotedHuman);
+            StartInjection(entMan, doAfter, blockInjector, humanDonor, demotedHuman);
 
             monkeysBefore = CountPrototype(entMan, "MobMonkey");
         });
@@ -414,29 +381,6 @@ public sealed class DnaSpeciesGeneTest
         EntityUid subjectTarget = default;
         var monkeysBeforeSubject = 0;
 
-        void StartInjection(EntityUid injector, EntityUid user, EntityUid target)
-        {
-            var ev = new DnaInjectorDoAfterEvent();
-            var args = new DoAfterArgs(entMan, user, TimeSpan.Zero, ev, injector, target: target, used: injector)
-            {
-                DistanceThreshold = null
-            };
-            Assert.That(doAfter.TryStartDoAfter(args), Is.True, "the injection do-after should start");
-        }
-
-        static int CountPrototype(IEntityManager entityManager, string prototypeId)
-        {
-            var count = 0;
-            var query = entityManager.EntityQueryEnumerator<MetaDataComponent>();
-            while (query.MoveNext(out _, out var meta))
-            {
-                if (meta.EntityPrototype?.ID == prototypeId)
-                    count++;
-            }
-
-            return count;
-        }
-
         await server.WaitAssertion(() =>
         {
             monkeyDonor = entMan.Spawn("MobMonkey", map.MapCoords.Offset(new Vector2(-3f, 0f)));
@@ -458,20 +402,9 @@ public sealed class DnaSpeciesGeneTest
             entMan.EventBus.RaiseLocalEvent(console,
                 new DnaModifierConsoleInjectorEvent(entMan.GetNetEntity(console), 1));
 
-            var query = entMan.EntityQueryEnumerator<DnaModifierInjectorComponent>();
-            EntityUid injector = default;
-            var injectorCount = 0;
-            while (query.MoveNext(out var uid, out var injectorComp))
-            {
-                injector = uid;
-                injectorCount++;
-                Assert.That(injectorComp.TransferSpecies, Is.True,
-                    "a whole animal sample must be allowed to transfer the Species block");
-            }
-
-            Assert.That(injectorCount, Is.EqualTo(1));
+            var injector = FindSingleInjector(entMan);
             injectorTarget = entMan.Spawn("MobOni", map.MapCoords.Offset(new Vector2(2f, 0f)));
-            StartInjection(injector, monkeyDonor, injectorTarget);
+            StartInjection(entMan, doAfter, injector, monkeyDonor, injectorTarget);
         });
 
         await server.WaitRunTicks(5);

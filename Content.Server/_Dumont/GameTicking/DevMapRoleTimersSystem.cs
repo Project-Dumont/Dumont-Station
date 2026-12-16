@@ -36,8 +36,7 @@ public sealed class DevMapRoleTimersSystem : EntitySystem
             _overridden = true;
         }
 
-        if (_cfg.GetCVar(CCVars.GameRoleTimers))
-            _cfg.SetCVar(CCVars.GameRoleTimers, false);
+        _cfg.SetCVar(CCVars.GameRoleTimers, false);
     }
 
     private void OnRunLevelChanged(GameRunLevelChangedEvent ev)

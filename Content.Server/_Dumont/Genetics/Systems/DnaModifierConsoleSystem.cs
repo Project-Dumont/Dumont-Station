@@ -647,12 +647,9 @@ namespace Content.Server.Genetics.System
             if (data.Identifier == null && data.Info is not { Count: > 0 })
                 return;
 
-            // A saved buffer is a whole genetic profile, not a single block.
-            // Its Species block records the donor's form: active for a
-            // humanoid, inactive for an animal. Transfer it in both directions
-            // so injecting a complete sample can promote an animal or demote a
-            // humanoid. Ordinary block injectors keep the flag disabled, so a
-            // common gene still cannot change a body's form as a side effect.
+            // A saved buffer records the donor's form through its Species
+            // block (active for humanoids, inactive for animals), so transfer
+            // it both ways. Ordinary block injectors keep the flag disabled.
             var transferSpecies = data.Info?.Any(g =>
                 g.EnzymesPrototypeId == StructuralEnzymesIndexerSystem.SpeciesGene) == true;
 
@@ -704,30 +701,20 @@ namespace Content.Server.Genetics.System
             if (targetBlock == null || _timing.CurTime < console.LastInjectorTime + console.InjectorCooldown)
                 return;
 
-            // Crafted genes stay locked behind the combine tab. Every saved
-            // buffer contains the full block list, so without this guard the
-            // block injector would let a player force a recipe result active
-            // without ever combining its ingredients.
+            // Recipe results stay locked behind the combine tab; a saved
+            // buffer must not force one active without its ingredients.
             if (IsRecipeResult(targetBlock.EnzymesPrototypeId) &&
                 !IsDiscovered(targetBlock.EnzymesPrototypeId))
                 return;
 
-            // A block injector is an explicit request to apply that gene. Some
-            // saved buffers contain the gene as discovered but inactive, so
-            // copying the entry verbatim would inject an inert component.
-            // Species is the exception: its active flag selects the form
-            // (upper/humanoid versus lowest/animal), so it must be preserved
-            // instead of forced on, otherwise the block could only ever
-            // promote and injecting an animal's block would do nothing.
+            // Block injectors apply the gene even when saved as inactive, but
+            // Species keeps its flag because it selects the form (upper/lower).
             var singleBlock = (EnzymesPrototypeInfo) targetBlock.Clone();
             var transferSpecies = targetBlock.EnzymesPrototypeId == StructuralEnzymesIndexerSystem.SpeciesGene;
             if (!transferSpecies)
                 singleBlock.Active = true;
 
             var singleBlockInfo = new List<EnzymesPrototypeInfo> { singleBlock };
-            // Species is the only block allowed to change the subject's form.
-            // Filling any other block (Poder, disease, recipe...) must not drag
-            // the donor's active Species gene along.
             _dnaModifier.OnFillingInjector(_entManager.SpawnEntity(Injector, Transform(clientEntity).Coordinates),
                 null, singleBlockInfo, transferSpecies: transferSpecies);
 
@@ -753,11 +740,8 @@ namespace Content.Server.Genetics.System
             if (sample.Identifier == null && sample.Info is not { Count: > 0 })
                 return;
 
-            // A whole sample describes the donor's complete form, including
-            // whether it is the upper (humanoid) or lowest (animal) form. Keep
-            // the Species block so the sample can both promote an animal and
-            // demote a humanoid, instead of only ever moving one way.
-
+            // A whole sample records the donor's form through its Species
+            // block, so it can promote an animal or demote a humanoid.
             _dnaModifier.ChangeDna(subject, sample);
             console.LastSubjectInjectTime = _timing.CurTime;
             PlayClickSound((uid, console));
