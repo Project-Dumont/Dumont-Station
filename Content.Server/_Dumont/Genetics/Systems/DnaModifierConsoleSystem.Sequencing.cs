@@ -24,9 +24,9 @@ public sealed partial class DnaModifierConsoleSystem
     [Dependency] private readonly ResearchSystem _research = default!;
     [Dependency] private readonly RadioSystem _radio = default!;
 
-    // Answers and undiscovered identities stay on the server.
+    // Answers and undiscovered identities stay on the server. The discovery
+    // set itself lives in DnaModifierSystem so activation can enforce it.
     private readonly Dictionary<string, string> _geneAnswers = new();
-    private readonly HashSet<string> _discoveredGenes = new();
     private readonly Dictionary<(EntityUid, string), string> _geneClues = new();
     private readonly Dictionary<EntityUid, PendingSequence> _pendingSequences = new();
     private readonly Dictionary<EntityUid, string> _geneticStatus = new();
@@ -80,7 +80,7 @@ public sealed partial class DnaModifierConsoleSystem
         {
             _geneAnswers.Clear();
             _geneClues.Clear();
-            _discoveredGenes.Clear();
+            _dnaModifier.ClearDiscoveredGenes();
             _pendingSequences.Clear();
             _geneticStatus.Clear();
             _combineStatus.Clear();
@@ -108,7 +108,7 @@ public sealed partial class DnaModifierConsoleSystem
     private EnzymesPrototypeInfo? FindGene(Entity<DnaModifierComponent> subject, int number)
         => subject.Comp.EnzymesPrototypes?.FirstOrDefault(g => g.Order == number);
 
-    private bool IsDiscovered(string id) => _discoveredGenes.Contains(id);
+    private bool IsDiscovered(string id) => _dnaModifier.IsGeneDiscovered(id);
 
     public bool IsGeneDiscovered(string id) => IsDiscovered(id);
 
@@ -164,9 +164,9 @@ public sealed partial class DnaModifierConsoleSystem
             return false;
 
         // Portable analysis may discover a gene, but it must not mutate the
-        // scanned entity; activation stays a console operation.
-        _discoveredGenes.Add(id);
-        return true;
+        // scanned entity; activation stays a console operation. DiscoverGene
+        // still refuses recipe results.
+        return _dnaModifier.DiscoverGene(id);
     }
 
     private HashSet<string>? _recipeResults;
@@ -338,12 +338,11 @@ public sealed partial class DnaModifierConsoleSystem
             return;
 
         // Testing control: ordinary genes only. Species and recipe results stay
-        // out, the latter until their ingredients are combined.
+        // out, and DiscoverGene refuses the latter even if this loop changes.
         foreach (var gene in subject.Comp.EnzymesPrototypes ?? new())
         {
-            if (gene.EnzymesPrototypeId != StructuralEnzymesIndexerSystem.SpeciesGene &&
-                !IsRecipeResult(gene.EnzymesPrototypeId))
-                _discoveredGenes.Add(gene.EnzymesPrototypeId);
+            if (gene.EnzymesPrototypeId != StructuralEnzymesIndexerSystem.SpeciesGene)
+                _dnaModifier.DiscoverGene(gene.EnzymesPrototypeId);
         }
 
         UpdateUserInterface(uid, component);
@@ -405,7 +404,7 @@ public sealed partial class DnaModifierConsoleSystem
             }, ignoreResistances: true, canBeCancelled: false, ignoreBlockers: true, canMiss: false);
             Dirty(subject);
         }
-        else if (pending.Gene is { } id && !IsRecipeResult(id) && _discoveredGenes.Add(id))
+        else if (pending.Gene is { } id && _dnaModifier.DiscoverGene(id))
         {
             if (TryComp<ResearchClientComponent>(uid, out var client) && client.Server is { } server)
             {
@@ -689,7 +688,7 @@ public sealed partial class DnaModifierConsoleSystem
 
         // Recipe results cannot be sequenced directly. Combining the ingredients
         // is the only way to reveal and activate the crafted gene.
-        var newlyDiscovered = _discoveredGenes.Add(result.EnzymesPrototypeId);
+        var newlyDiscovered = _dnaModifier.DiscoverGene(result.EnzymesPrototypeId, allowRecipe: true);
 
         // A crafted gene is still a scientific discovery. Reward it through
         // the same research path used by ordinary sequencing, but only once.

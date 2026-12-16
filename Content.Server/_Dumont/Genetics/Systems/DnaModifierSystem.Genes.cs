@@ -59,15 +59,32 @@ public sealed partial class DnaModifierSystem
     }
 
     private HashSet<string>? _recipeResults;
+    private readonly HashSet<string> _discoveredGenes = new();
+
     private bool IsRecipeResult(string id) => (_recipeResults ??= _prototype
         .EnumeratePrototypes<GeneticRecipePrototype>().Select(r => r.Result).ToHashSet()).Contains(id);
+
+    /// <summary>Whether this gene was unlocked this round by sequencing or combining.</summary>
+    public bool IsGeneDiscovered(string id) => _discoveredGenes.Contains(id);
+
+    /// <summary>
+    /// Records a solved sequencing puzzle. Recipe results are refused unless the
+    /// caller is the combination tab: crafted genes must never be reachable
+    /// through sequencing, the test controls or a malformed client message.
+    /// </summary>
+    public bool DiscoverGene(string id, bool allowRecipe = false)
+        => (allowRecipe || !IsRecipeResult(id)) && _discoveredGenes.Add(id);
+
+    public void ClearDiscoveredGenes() => _discoveredGenes.Clear();
 
     public void SetGeneActive(Entity<DnaModifierComponent> subject, EnzymesPrototypeInfo gene, bool active,
         bool removeReplaced = true)
     {
         // Dormant genes cannot be toggled manually; only their trigger can
-        // wake them up.
-        if (gene.Dormant)
+        // wake them up. Crafted genes stay locked until the combination tab
+        // unlocks them, whichever control asks for the activation.
+        if (gene.Dormant ||
+            active && IsRecipeResult(gene.EnzymesPrototypeId) && !IsGeneDiscovered(gene.EnzymesPrototypeId))
             return;
 
         if (active && _prototype.TryIndex<StructuralEnzymesPrototype>(gene.EnzymesPrototypeId, out var prototype))
