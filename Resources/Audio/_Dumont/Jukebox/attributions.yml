@@ -552,6 +552,11 @@
   license: "Custom"
   source: "https://youtu.be/fsLPj_BG3fg?si=H1-wEYWtWvN_0-Fi"
 
+- files: ["me_a_god.ogg"]
+  copyright: "Me, A God. Exported with y2mate and converted to ogg in Audacity."
+  license: "Custom"
+  source: "https://youtu.be/UGnoFqjaeMg?is=uU7irHvqiJIlLCWs"
+
 - files: ["menina_veneno.ogg"]
   copyright: "Menina Veneno. Exported with cobalt.tools"
   license: "Custom"
