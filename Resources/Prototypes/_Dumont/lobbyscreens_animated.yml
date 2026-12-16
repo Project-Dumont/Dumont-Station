@@ -9,3 +9,9 @@
   background: /Textures/_Dumont/LobbyScreens/AnimatedScreens/Maintenance.rsi
   name: Manutenções
   artist: Lorathor6
+
+- type: animatedLobbyScreen
+  id: WalterChristmas
+  background: /Textures/_Dumont/LobbyScreens/AnimatedScreens/WalterChristmas.rsi
+  name: Walter White vê Pai Natal
+  artist: Desconhecido
