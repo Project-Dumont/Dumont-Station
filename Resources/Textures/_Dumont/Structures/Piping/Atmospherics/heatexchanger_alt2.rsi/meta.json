@@ -5,7 +5,7 @@
         "y": 32
     },
     "license": "CC-BY-SA-3.0",
-    "copyright": "Taken from https://github.com/tgstation/tgstation at commit 57cd1d59ca019dd0e7811ac451f295f818e573da and modified by BasedUser. Modifed by Atakku (github) for 5 layer piping. Inline sprites by Ilya246. Offset for pipe layers by Struater (github).",
+    "copyright": "Taken from https://github.com/tgstation/tgstation at commit 57cd1d59ca019dd0e7811ac451f295f818e573da and modified by BasedUser. Modifed by Atakku (github) for 5 layer piping. Inline sprites by Ilya246. Offset for pipe layers by Struater (github). 5 layer modified by CRISOOOOO (github) using impstation sprites.",
     "states": [
         {
             "name": "heStraight",
@@ -22,6 +22,10 @@
         {
             "name": "heInlineBend",
             "directions": 4
+        },
+        {
+         "name":"pipeConnector",
+         "directions":4
         }
     ]
 }
