@@ -66,4 +66,17 @@ SPDX-License-Identifier: AGPL-3.0-or-later
     [color=red]NUNCA ELETROCUTE UM IPC com um desfibrilador ou qualquer outra forma quando ele estiver morto, já que isso fará a bateria soltar raios de energia![/color]
   </Box>
 
+  # Nomenclatura da espécie
+
+  IPCs devem usar nomes conforme o modelo: 2-4 letras + Hífen + 3-4 Números
+
+  Exemplos
+  - [color=#449944]Bom:[/color] GRIN-467
+  - [color=#449944]Bom:[/color] CDB-357
+  - [color=#449944]Bom:[/color] JRD-073
+  - [color=#994444]Ruim:[/color] CU-6767
+  - [color=#994444]Ruim:[/color] AB3LH4
+  - [color=#994444]Ruim:[/color] NUKIE-324
+  - [color=#994444]Ruim:[/color] A.P.O.L.O
+
 </Document>
