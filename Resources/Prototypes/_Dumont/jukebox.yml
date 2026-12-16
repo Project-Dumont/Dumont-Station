@@ -663,6 +663,12 @@
     path: /Audio/_Dumont/Jukebox/maybe.ogg
 
 - type: jukebox
+  id: MeAGod
+  name: Seb Lowe - Me, a God
+  path:
+    path: /Audio/_Dumont/Jukebox/me_a_god.ogg
+
+- type: jukebox
   id: MeninaVeneno
   name: Ritchie - Menina Veneno
   path:
