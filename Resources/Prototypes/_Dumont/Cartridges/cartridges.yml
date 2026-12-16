@@ -16,3 +16,26 @@
         sprite: _Dumont/Interface/Misc/program_icons.rsi
         state: jani
     - type: JaniCartridge
+
+
+- type: entity
+  parent: BaseItem
+  id: JukeboxRemoteCartridge
+  name: Jukefy cartridge
+  description: Control the vibes.
+  components:
+    - type: Sprite
+      sprite: _Dumont/Objects/Devices/Cartridges/cartridge.rsi
+      state: cart-jukefy
+    - type: Icon
+      sprite: _Dumont/Objects/Devices/Cartridges/cartridge.rsi
+      state: cart-jukefy
+    - type: UIFragment
+      ui: !type:JukeboxRemoteUi
+    - type: Cartridge
+      programName: jukebox-remote-program-name
+      icon:
+        sprite: _Dumont/Interface/Misc/program_icons.rsi
+        state: jukefy
+    - type: JukeboxRemoteCartridge
+      range: 20

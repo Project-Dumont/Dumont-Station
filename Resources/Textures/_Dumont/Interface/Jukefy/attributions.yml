@@ -1,0 +1,9 @@
+- files: ["volume.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Made by OnFeKion (on github)"
+  source: "https://github.com/Project-Dumont/Dumont-Station"
+
+- files: ["play-centered.png", "pause-centered.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Cropped, resized and centered by OnFeKion (on github) from Interface/AdminActions/play.png and pause.png"
+  source: "https://github.com/Project-Dumont/Dumont-Station"

@@ -1,0 +1,110 @@
+<cartridges:JukeboxRemoteUiFragment xmlns="https://spacestation14.io"
+                                    xmlns:cartridges="clr-namespace:Content.Client._Dumont.CartridgeLoader.Cartridges"
+                                    xmlns:gfx="clr-namespace:Robust.Client.Graphics;assembly=Robust.Client"
+                                    Orientation="Vertical"
+                                    VerticalExpand="True"
+                                    HorizontalExpand="True">
+    <BoxContainer Name="UnlinkedView" Orientation="Vertical" VerticalExpand="True" Margin="16">
+        <Label Text="{Loc 'jukebox-remote-name'}"
+               StyleClasses="LabelHeading"
+               HorizontalAlignment="Center"
+               Margin="0 24 0 4"/>
+        <Label Text="{Loc 'jukebox-remote-unlinked-title'}"
+               HorizontalAlignment="Center"
+               Margin="0 0 0 12"/>
+        <Label Text="{Loc 'jukebox-remote-unlinked-step-1'}" HorizontalAlignment="Center"/>
+        <Label Text="{Loc 'jukebox-remote-unlinked-step-2'}" HorizontalAlignment="Center"/>
+    </BoxContainer>
+
+    <BoxContainer Name="LinkedView" Orientation="Vertical" VerticalExpand="True" Visible="False">
+        <PanelContainer>
+            <PanelContainer.PanelOverride>
+                <gfx:StyleBoxFlat BackgroundColor="#000000FF"
+                                  BorderColor="#5a5a5a"
+                                  BorderThickness="0 0 0 1"/>
+            </PanelContainer.PanelOverride>
+            <BoxContainer Orientation="Vertical" Margin="4 6">
+                <BoxContainer Orientation="Horizontal">
+                    <Label Name="StatusLabel" HorizontalExpand="True" ClipText="True" VerticalAlignment="Center"/>
+                    <Button Name="UnlinkButton"
+                            StyleClasses="OpenBoth"
+                            MinSize="36 32"
+                            ToolTip="{Loc 'jukebox-remote-unlink'}">
+                        <TextureRect TexturePath="/Textures/Interface/VerbIcons/close.svg.192dpi.png"
+                                     Stretch="KeepAspectCentered"
+                                     SetSize="22 22"
+                                     HorizontalAlignment="Center"
+                                     VerticalAlignment="Center"/>
+                    </Button>
+                </BoxContainer>
+
+                <BoxContainer Orientation="Horizontal">
+                    <Label Name="NowPlayingLabel" ClipText="True" HorizontalExpand="True"/>
+                    <Label Name="DurationLabel" Text="00:00 / 00:00" HorizontalAlignment="Right"/>
+                </BoxContainer>
+                <Slider Name="TimeSlider" MinValue="0" MaxValue="1" Value="0" HorizontalExpand="True"/>
+            </BoxContainer>
+        </PanelContainer>
+
+        <LineEdit Name="SearchBar" PlaceHolder="{Loc 'jukebox-remote-search'}" Margin="4 4 4 0" Visible="False"/>
+
+        <ItemList Name="MusicList" SelectMode="Button" Margin="4" VerticalExpand="True" HorizontalExpand="True"/>
+
+        <BoxContainer Name="VolumeRow" Orientation="Horizontal" Margin="4 0" Visible="False">
+            <Label Text="{Loc 'jukebox-remote-volume'}"/>
+            <Slider Name="VolumeSlider" HorizontalExpand="True"/>
+            <Label Name="VolumeValueLabel" SetWidth="56" Align="Right"/>
+        </BoxContainer>
+
+        <BoxContainer Orientation="Horizontal" Margin="4" HorizontalAlignment="Center">
+            <Button Name="PlayPauseButton" StyleClasses="OpenBoth" MinSize="44 38">
+                <TextureRect Name="PlayPauseIcon"
+                             TexturePath="/Textures/_Dumont/Interface/Jukefy/play-centered.png"
+                             Stretch="KeepAspectCentered"
+                             SetSize="32 32"
+                             HorizontalAlignment="Center"
+                             VerticalAlignment="Center"/>
+            </Button>
+            <Button Name="StopButton"
+                    StyleClasses="OpenBoth"
+                    MinSize="44 38"
+                    ToolTip="{Loc 'jukebox-menu-buttonstop'}">
+                <TextureRect TexturePath="/Textures/Interface/Nano/square.png"
+                             Stretch="KeepAspectCentered"
+                             SetSize="18 18"
+                             HorizontalAlignment="Center"
+                             VerticalAlignment="Center"/>
+            </Button>
+            <Button Name="SearchToggle"
+                    StyleClasses="OpenBoth"
+                    ToggleMode="True"
+                    MinSize="44 38"
+                    ToolTip="{Loc 'jukebox-remote-search-toggle'}">
+                <TextureRect TexturePath="/Textures/Interface/VerbIcons/examine.svg.192dpi.png"
+                             Stretch="KeepAspectCentered"
+                             SetSize="26 26"
+                             HorizontalAlignment="Center"
+                             VerticalAlignment="Center"/>
+            </Button>
+            <Button Name="VolumeToggle"
+                    StyleClasses="OpenBoth"
+                    ToggleMode="True"
+                    MinSize="44 38"
+                    ToolTip="{Loc 'jukebox-remote-volume-toggle'}">
+                <TextureRect TexturePath="/Textures/_Dumont/Interface/Jukefy/volume.png"
+                             Stretch="KeepAspectCentered"
+                             SetSize="32 32"
+                             HorizontalAlignment="Center"
+                             VerticalAlignment="Center"/>
+            </Button>
+            <Button Name="LockButton" StyleClasses="OpenBoth" MinSize="44 38">
+                <TextureRect Name="LockIcon"
+                             TexturePath="/Textures/Interface/VerbIcons/unlock.svg.192dpi.png"
+                             Stretch="KeepAspectCentered"
+                             SetSize="20 20"
+                             HorizontalAlignment="Center"
+                             VerticalAlignment="Center"/>
+            </Button>
+        </BoxContainer>
+    </BoxContainer>
+</cartridges:JukeboxRemoteUiFragment>
