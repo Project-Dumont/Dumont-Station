@@ -1,103 +1,103 @@
 ent-IDCardStandard = ID
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
-ent-PassengerIDCard = ID do passageiro
+ent-PassengerIDCard = ID do Passageiro
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
-ent-TechnicalAssistantIDCard = ID do assistente técnico
+ent-TechnicalAssistantIDCard = ID do Assistente técnico
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
-ent-MedicalInternIDCard = ID de estagiário médico
+ent-MedicalInternIDCard = ID de Estagiário médico
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
-ent-SecurityCadetIDCard = ID de cadete de segurança
+ent-SecurityCadetIDCard = ID de Cadete de segurança
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
-ent-ServiceWorkerIDCard = ID do faz-tudo
+ent-ServiceWorkerIDCard = ID do Faz-tudo
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
 ent-CaptainIDCard = ID do Capitão
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
-ent-SecurityIDCard = ID de segurança
+ent-SecurityIDCard = ID de Segurança
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
-ent-WardenIDCard = ID do diretor
+ent-WardenIDCard = ID do Carcereiro
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
-ent-EngineeringIDCard = ID do engenheiro
+ent-EngineeringIDCard = ID do Engenheiro
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
-ent-MedicalIDCard = ID médica
+ent-MedicalIDCard = ID de Médico
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
-ent-ChemistIDCard = ID de químico
+ent-ChemistIDCard = ID de Químico
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
-ent-CargoIDCard = ID de carga
+ent-CargoIDCard = ID de Carga
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
-ent-SalvageIDCard = ID de salvamento
+ent-SalvageIDCard = ID de Salvamento
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
-ent-QuartermasterIDCard = ID do intendente logístico
+ent-QuartermasterIDCard = ID do Intendente logístico
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
-ent-ResearchIDCard = ID de pesquisa
+ent-ResearchIDCard = ID de Pesquisa
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
-ent-ClownIDCard = ID de palhaço
+ent-ClownIDCard = ID de Palhaço
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
-ent-MimeIDCard = ID mime
+ent-MimeIDCard = ID do Mímico
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
-ent-ChaplainIDCard = ID do padre
+ent-ChaplainIDCard = ID do Padre
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
-ent-JanitorIDCard = ID do zelador
+ent-JanitorIDCard = ID do Zelador
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
-ent-BartenderIDCard = ID do bartender
+ent-BartenderIDCard = ID do Bartender
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
-ent-ChefIDCard = ID do chef
+ent-ChefIDCard = ID do Chef
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
-ent-BotanistIDCard = ID de botânico
+ent-BotanistIDCard = ID de Botânico
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
-ent-LibrarianIDCard = ID do bibliotecário
+ent-LibrarianIDCard = ID do Bibliotecário
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
-ent-LawyerIDCard = ID de advogado
+ent-LawyerIDCard = ID de Advogado
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
-ent-HoPIDCard = ID do chefe de funcionários
+ent-HoPIDCard = ID do Chefe de funcionários
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
-ent-CEIDCard = ID do engenheiro chefe
+ent-CEIDCard = ID do Engenheiro chefe
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
-ent-CMOIDCard = ID do médico chefe
+ent-CMOIDCard = ID do Médico chefe
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
-ent-RDIDCard = ID do diretor de pesquisa
+ent-RDIDCard = ID do Diretor de pesquisa
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
-ent-HoSIDCard = chefe do ID de segurança
+ent-HoSIDCard = ID do Chefe da segurança
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
 ent-CentcomIDCard = ID da Central de Comando
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
-ent-ERTLeaderIDCard = ID do da ERT
+ent-ERTLeaderIDCard = ID de Líder da ERT
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
 ent-CentcomIDCardSyndie = ID da Central de Comando
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
-ent-MusicianIDCard = ID do músico
+ent-MusicianIDCard = ID do Músico
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
 ent-CentcomIDCardDeathsquad = ID do Death Squad
@@ -106,24 +106,92 @@ ent-CentcomIDCardDeathsquad = ID do Death Squad
 ent-AgentIDCard = ID do Death Squad
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
-ent-AtmosIDCard = ID de técnico atmosférico
+ent-AtmosIDCard = ID de Técnico atmosférico
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
 ent-SyndicateIDCard = ID do Sindicato
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
-ent-PsychologistIDCard = ID de psicólogo
+ent-PsychologistIDCard = ID de Psicólogo
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
-ent-ReporterIDCard = ID de repórter
+ent-ReporterIDCard = ID de Repórter
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
-ent-BoxerIDCard = ID de boxeador
+ent-BoxerIDCard = ID de Boxeador
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
-ent-DetectiveIDCard = ID de detetive
+ent-DetectiveIDCard = ID de Detetive
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
 ent-CBURNIDcard = ID da CBURN
      .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
 
+ent-PrisonerIDCardJob = ID de Prisioneiro
+    .desc = Um cartão de identificação genérico para prisioneiros escrotos.
+
+ent-ResearchAssistantIDCard = ID de Assistente de pesquisa
+    .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
+
+ent-ParamedicIDCard = ID de Paramédico
+    .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
+
+ent-PunPunIDCard = ID do Pun Pun
+    .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
+
+ent-VisitorIDCard = ID de Visitante
+    .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
+
+ent-BrigmedicIDCard = ID de Médico da prisão
+    .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
+
+ent-ERTChaplainIDCard = ID de Capelão da ERT
+    .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
+
+ent-ERTEngineerIDCard = ID de Engenheiro da ERT
+    .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
+
+ent-ERTJanitorIDCard = ID de Zelador da ERT
+    .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
+
+ent-ERTMedicIDCard = ID de Médico da ERT
+    .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
+
+ent-ERTSecurityIDCard = ID de Segurança da ERT
+    .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
+
+ent-NukieAgentIDCard = ID do Passageiro
+    .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
+    .suffix = Nukie
+
+ent-PirateIDCard = ID de Pirata
+    .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
+
+ent-ZookeeperIDCard = ID de Zelador do zoológico
+    .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
+
+ent-PrisonerIDCard = ID de Prisioneiro
+    .desc = Um cartão de identificação genérico para prisioneiros escrotos.
+
+ent-CluwneIDCard = ID de Cluwne
+    .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
+    .suffix = Irremovível
+
+ent-SeniorEngineerIDCard = ID de Engenheiro sênior
+    .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
+
+ent-SeniorResearcherIDCard = ID de Pesquisador sênior
+    .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
+
+ent-SeniorPhysicianIDCard = ID de Médico sênior
+    .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
+
+ent-SeniorOfficerIDCard = ID de Oficial sênior
+    .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
+
+ent-UniversalIDCard = ID universal
+    .desc = Um cartão de identificação que dá acesso além dos seus sonhos mais loucos.
+    .suffix = Admin
+
+ent-TramDriverIDCard = ID de Condutor de bonde
+    .desc = Um cartão necessário para acessar diversas áreas a bordo da estação.
