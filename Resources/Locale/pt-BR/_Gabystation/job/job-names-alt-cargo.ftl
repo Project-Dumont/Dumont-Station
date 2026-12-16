@@ -1,13 +1,13 @@
-job-name-alt-qm-chief = guarda-mor
-job-name-alt-qm-accountant = contador-chefe
-job-name-alt-qm-supervisor = supervisor logístico
-job-name-alt-qm-manager = gerente de suprimentos
+job-name-alt-qm-chief = Guarda-mor
+job-name-alt-qm-accountant = Contador-chefe
+job-name-alt-qm-supervisor = Supervisor logístico
+job-name-alt-qm-manager = Gerente de suprimentos
 
-job-name-alt-cargotech-mail = entregador
-job-name-alt-cargotech-pilot = piloto de carga
-job-name-alt-cargotech-storage = almoxarife
-job-name-alt-cargotech-ressuplier = repositor
+job-name-alt-cargotech-mail = Entregador
+job-name-alt-cargotech-pilot = Piloto de carga
+job-name-alt-cargotech-storage = Almoxarife
+job-name-alt-cargotech-ressuplier = Repositor
 
-job-name-alt-salv-miner = minerador
-job-name-alt-salv-tech = técnico de reciclagem espacial
-job-name-alt-salv-expedition = expedicionário
+job-name-alt-salv-miner = Minerador
+job-name-alt-salv-tech = Técnico de reciclagem espacial
+job-name-alt-salv-expedition = Expedicionário
