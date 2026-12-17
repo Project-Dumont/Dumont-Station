@@ -6,3 +6,6 @@ guidebook-filter-placeholder-text = Filtrar itens
 
 guidebook-monkey-unspin = Unspin Monkey
 guidebook-monkey-disco = Disco Monkey
+
+guidebook-parser-error = Erro de análise
+guidebook-error-message = Mensagem de erro

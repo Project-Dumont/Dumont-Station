@@ -1,0 +1,10 @@
+plant-attribute-growth = a idade
+plant-attribute-water = o nível de água
+plant-attribute-potency = a potência
+plant-attribute-weeds = o nível de ervas daninhas
+plant-attribute-toxins = o nível de toxinas
+plant-attribute-nutrition = o nível de nutrientes
+plant-attribute-mutation-level = o nível de mutação
+plant-attribute-pests = o nível de pragas
+plant-attribute-mutation-mod = o modificador de mutação
+plant-attribute-health = a saúde

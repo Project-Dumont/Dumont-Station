@@ -1,0 +1,22 @@
+guidebook-food-name = [bold][color={$color}]{CAPITALIZE($name)}[/color][/bold]
+guidebook-food-unknown-proto = Protótipo desconhecido
+guidebook-food-recipes-header = Receitas
+guidebook-food-recipes-ent-wrapper = [bold]{$name}[/bold] \[{$amount}\]
+guidebook-food-sources-header = Fontes
+guidebook-food-sources-ent-wrapper = [bold]{$name}[/bold] \[1\]
+guidebook-food-reagents-header = Valor nutricional
+guidebook-food-processing-butchering = Abater
+guidebook-food-processing-slicing = Fatiar
+guidebook-food-processing-cooking = {CAPITALIZE($processingTypes)} por {$time}s
+guidebook-food-processing-deep-fry = {CAPITALIZE($processingTypes)} por {$time} ciclos
+guidebook-food-processing-reaction = Misturar
+guidebook-food-processing-recipe = {$ingredients}
+guidebook-food-ingredient-solid = [bold]{$name}[/bold] \[{$amount}\]
+guidebook-food-ingredient-liquid = [bold]{$name}[/bold] \[{$amount}u\]
+guidebook-food-output = [bold]{$name}[/bold] \[{$number}\]
+guidebook-food-processing-type-microwave = micro-ondas
+guidebook-food-processing-type-oven = assar
+guidebook-food-processing-type-assembler = montar
+guidebook-food-processing-type-medical-assembler = montar
+guidebook-food-processing-type-medical-generic = cozinhar
+guidebook-food-processing-type-deep-fryer = fritadeira
