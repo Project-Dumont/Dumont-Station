@@ -17,9 +17,7 @@ cryokinesis-target-immune = {$target} não tem temperatura para manipular.
 super-telekinesis-psy-resist = A mente de {THE($target)} resiste à sua telecinese!
 
 # Messages
-genetics-chameleon-message = Você se sente unificado com o mundo ao seu redor.
 genetics-cloak-of-darkness-message = Você começa a desaparecer nas sombras.
-genetics-cold-resistance-message = Calor emana da sua pele.
 genetics-flash-immunity-message = Flashbangs não afetam mais você.
 genetics-night-vision-message = A luz sempre foi tão brilhante?
 genetics-polymorphism-message = Por alguma razão, você não se sente exatamente como você mesmo.

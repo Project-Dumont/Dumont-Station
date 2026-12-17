@@ -119,6 +119,37 @@ public sealed class DnaRecipeLockTest
     }
 
     [Test]
+    public async Task UndiscoveredRecipeGenesCannotBeActivatedDirectly()
+    {
+        await using var pair = await PoolManager.GetServerClient(new PoolSettings { Connected = true });
+        var server = pair.Server;
+        var entMan = server.EntMan;
+        var dna = server.System<DnaModifierSystem>();
+        var prototypes = server.ResolveDependency<IPrototypeManager>();
+        var map = await pair.CreateTestMap();
+
+        await server.WaitAssertion(() =>
+        {
+            var recipeIds = RecipeIds(prototypes);
+            var body = entMan.Spawn("MobHuman", map.MapCoords);
+            var comp = entMan.GetComponent<DnaModifierComponent>(body);
+            var recipe = comp.EnzymesPrototypes!.First(g => recipeIds.Contains(g.EnzymesPrototypeId));
+
+            // Simulate a stale sample, injector or malformed message forcing
+            // the flag. The DNA refresh must reconcile it back to inactive.
+            recipe.Active = true;
+            dna.ChangeDna((body, comp), showMessages: false);
+
+            Assert.That(recipe.Active, Is.False,
+                $"{recipe.EnzymesPrototypeId} must be deactivated when it was never unlocked");
+            Assert.That(comp.AppliedGenes.Contains(recipe.EnzymesPrototypeId), Is.False,
+                $"{recipe.EnzymesPrototypeId} must not be applied while locked");
+        });
+
+        await pair.CleanReturnAsync();
+    }
+
+    [Test]
     public async Task SequencingRefusesRecipeGenes()
     {
         await using var pair = await PoolManager.GetServerClient(new PoolSettings { Connected = true });

@@ -1,3 +1,4 @@
+using Content.Goobstation.Common.Temperature.Components;
 using Content.Server.Temperature.Components;
 using Content.Server.Temperature.Systems;
 using Content.Shared.Actions;
@@ -42,7 +43,7 @@ public sealed class CryokinesisGenSystem : EntitySystem
 
         var target = args.Target;
 
-        if (HasComp<ColdResistanceGenComponent>(target) || HasComp<PsyResistGenComponent>(target))
+        if (HasComp<SpecialLowTempImmunityComponent>(target) || HasComp<PsyResistGenComponent>(target))
         {
             _popup.PopupEntity(Loc.GetString("cryokinesis-target-resistant", ("target", target)), ent, ent);
             return;

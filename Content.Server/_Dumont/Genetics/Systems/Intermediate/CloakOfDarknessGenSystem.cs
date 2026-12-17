@@ -24,17 +24,6 @@ public sealed class CloakOfDarknessGenSystem : EntitySystem
     {
         ent.Comp.CloakOfDarknessActionEntity = _action.AddAction(ent, ent.Comp.CloakOfDarknessAction);
 
-        if (HasComp<ChameleonGenComponent>(ent))
-        {
-            RemComp<StealthOnMoveComponent>(ent);
-            if (TryComp<StealthComponent>(ent, out var oldStealth))
-            {
-                _stealth.SetVisibility(ent, 0.3f, oldStealth);
-                _stealth.SetEnabled(ent, false, oldStealth);
-                return;
-            }
-        }
-
         if (!HasComp<StealthComponent>(ent))
         {
             var stealth = EnsureComp<StealthComponent>(ent);

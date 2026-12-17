@@ -6,9 +6,7 @@ using Content.Shared.Atmos;
 using Content.Shared.Damage;
 using Content.Shared.Database;
 using Content.Shared.Genetics;
-using Content.Shared.Popups;
 using Robust.Shared.Light;
-using Robust.Shared.Localization;
 
 namespace Content.Server.Genetics.System;
 
@@ -135,15 +133,6 @@ public sealed partial class DnaModifierSystem
 
         TryChangeStructuralEnzymes(ent);
         Dirty(ent, ent.Comp);
-
-        if (prototype == null)
-            return;
-
-        // A dormant gene waking up is just a normal gene activation. Reuse the
-        // gene's own activation message instead of announcing that it was
-        // dormant, so the player sees the same text as any other activation.
-        if (!string.IsNullOrWhiteSpace(prototype.Message))
-            _popup.PopupEntity(Loc.GetString(prototype.Message), ent.Owner, ent.Owner, PopupType.Medium);
 
         _admin.Add(LogType.Action, LogImpact.Medium,
             $"{ToPrettyString(ent.Owner):user} dormant gene '{gene.EnzymesPrototypeId}' awakened.");

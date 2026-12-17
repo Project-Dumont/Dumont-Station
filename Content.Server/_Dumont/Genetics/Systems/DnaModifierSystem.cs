@@ -35,6 +35,7 @@ using Robust.Shared.Player;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Random;
 using Robust.Shared.Containers;
+using Robust.Shared.Timing;
 
 namespace Content.Server.Genetics.System;
 
@@ -776,13 +777,13 @@ public sealed partial class DnaModifierSystem : SharedDnaModifierSystem
         }
     }
 
-    public void ChangeDna(Entity<DnaModifierComponent?> uid)
+    public void ChangeDna(Entity<DnaModifierComponent?> uid, bool showMessages = true)
     {
         if (!Resolve(uid, ref uid.Comp))
             return;
 
         TryChangeUniqueIdentifiers((uid, uid.Comp));
-        TryChangeStructuralEnzymes((uid, uid.Comp));
+        TryChangeStructuralEnzymes((uid, uid.Comp), showMessages);
     }
 
     #region Modify U.I.
@@ -969,12 +970,23 @@ public sealed partial class DnaModifierSystem : SharedDnaModifierSystem
     #endregion Modify U.I.
 
     #region Modify S.E.
-    private void TryChangeStructuralEnzymes(Entity<DnaModifierComponent> ent)
+    private void TryChangeStructuralEnzymes(Entity<DnaModifierComponent> ent, bool showMessages = true)
     {
         if (ent.Comp.EnzymesPrototypes == null)
             return;
 
         var genes = ent.Comp.EnzymesPrototypes;
+        var messagesToShow = new List<string>();
+        // Recipe results only activate after the combine tab unlocks them.
+        // Reconcile the flag here too so no path (saved samples, injectors,
+        // prototypes or a malformed client request) can leave one active.
+        foreach (var gene in genes)
+        {
+            if (gene.Active &&
+                IsRecipeResult(gene.EnzymesPrototypeId) &&
+                !IsGeneDiscovered(gene.EnzymesPrototypeId))
+                gene.Active = false;
+        }
         // Reconcile exclusions for the injector path. The injector sets
         // `Active` directly without consulting Conflicts/Removes (unlike
         // SetGeneActive), so here:
@@ -1056,8 +1068,12 @@ public sealed partial class DnaModifierSystem : SharedDnaModifierSystem
             ent.Comp.GeneComponents[id] = owned;
             ent.Comp.AppliedGenes.Add(id);
             ApplyGeneTraits(ent, prototype, true);
+            if (showMessages && !string.IsNullOrWhiteSpace(prototype.Message))
+                messagesToShow.Add(prototype.Message);
             _admin.Add(LogType.Action, LogImpact.Medium, $"{ToPrettyString(ent):user} acquires gene '{id}'.");
         }
+        if (showMessages && messagesToShow.Count > 0)
+            ShowMessagesWithDelay(ent.Owner, messagesToShow);
         var instability = ent.Comp.AppliedGenes
             .Where(id => genes.All(g => g.EnzymesPrototypeId != id || !g.Dormant))
             .Sum(id => _prototype.Index<StructuralEnzymesPrototype>(id).CostInstability);
@@ -1165,7 +1181,7 @@ public sealed partial class DnaModifierSystem : SharedDnaModifierSystem
             childDnaModifier.Lowest = component.Lowest;
 
             Dirty(child, childDnaModifier);
-            ChangeDna(child);
+            ChangeDna(child, showMessages: false);
 
             _admin.Add(LogType.Action, LogImpact.High, $"{ToPrettyString(target):user} gene down up a step.");
 
@@ -1241,7 +1257,7 @@ public sealed partial class DnaModifierSystem : SharedDnaModifierSystem
                     dnaModifier.Lowest = component.Lowest;
 
                     Dirty(parent, dnaModifier);
-                    ChangeDna(parent);
+                    ChangeDna(parent, showMessages: false);
                 }
 
                 var parentXform = Transform(parent);
@@ -1302,7 +1318,7 @@ public sealed partial class DnaModifierSystem : SharedDnaModifierSystem
             childDnaModifier.Lowest = component.Lowest;
 
             Dirty(child, childDnaModifier);
-            ChangeDna(child);
+            ChangeDna(child, showMessages: false);
 
             _admin.Add(LogType.Action, LogImpact.High, $"{ToPrettyString(target):user} gene went up a step.");
 
@@ -1319,15 +1335,23 @@ public sealed partial class DnaModifierSystem : SharedDnaModifierSystem
         }
     }
 
-    private async Task ShowMessagesWithDelay(EntityUid target, List<string> messages)
+    private void ShowMessagesWithDelay(EntityUid target, List<string> messages)
     {
-        if (!TryComp<ActorComponent>(target, out var actor))
+        if (!TryComp<ActorComponent>(target, out _))
             return;
 
+        var delay = TimeSpan.Zero;
         foreach (var message in messages)
         {
-            _prayerSystem.SendSubtleMessage(actor.PlayerSession, actor.PlayerSession, string.Empty, Loc.GetString(message));
-            await Task.Delay(2000);
+            var text = Loc.GetString(message);
+            Timer.Spawn(delay, () =>
+            {
+                if (TerminatingOrDeleted(target) || !TryComp<ActorComponent>(target, out var actor))
+                    return;
+
+                _prayerSystem.SendSubtleMessage(actor.PlayerSession, actor.PlayerSession, string.Empty, text);
+            });
+            delay += TimeSpan.FromSeconds(2);
         }
     }
 
