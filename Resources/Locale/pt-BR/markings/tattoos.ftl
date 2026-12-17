@@ -30,3 +30,26 @@ marking-TattooEyeRight = Right Eye
 
 marking-TattooEyeLeft-tattoo_eye_l = Left Eye
 marking-TattooEyeLeft = Left Eye
+
+marking-TattooEyeMothRight-tattoo_eye_moth_r = Olho Direito
+marking-TattooEyeMothRight = Olho Direito
+marking-TattooEyeMothLeft-tattoo_eye_moth_l = Olho Esquerdo
+marking-TattooEyeMothLeft = Olho Esquerdo
+marking-TattooEyeVoxRight-tattoo_eye_vox_r = Olho Direito
+marking-TattooEyeVoxRight = Olho Direito
+marking-TattooEyeVoxLeft-tattoo_eye_vox_l = Olho Esquerdo
+marking-TattooEyeVoxLeft = Olho Esquerdo
+marking-TattooEyeshadowUpper-tattoo_eyeshadow_upper = Sombra (Superior)
+marking-TattooEyeshadowUpper = Sombra (Superior)
+marking-TattooEyeshadowLower-tattoo_eyeshadow_lower = Sombra (Inferior)
+marking-TattooEyeshadowLower = Sombra (Inferior)
+marking-TattooEyeshadowLowerReptilian-tattoo_eyeshadow_lower_reptilian = Sombra (Inferior)
+marking-TattooEyeshadowLowerReptilian = Sombra (Inferior)
+marking-TattooEyeshadowVoxSmall-tattoo_eyeshadow_small = Sombra (Pequena)
+marking-TattooEyeshadowVoxSmall = Sombra (Pequena)
+marking-TattooEyeshadowVoxMedium-tattoo_eyeshadow_medium = Sombra (Média)
+marking-TattooEyeshadowVoxMedium = Sombra (Média)
+marking-TattooEyeshadowVoxLarge-tattoo_eyeshadow_Large = Sombra (Grande)
+marking-TattooEyeshadowVoxLarge = Sombra (Grande)
+marking-TattooVoxTailRing-tattoo_vox_tail_ring = Anel na Cauda
+marking-TattooVoxTailRing = Anel na Cauda

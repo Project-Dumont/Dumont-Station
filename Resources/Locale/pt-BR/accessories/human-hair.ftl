@@ -190,3 +190,13 @@ marking-HumanHairVlongfringe = Muito Longo Com Franja
 marking-HumanHairVolaju = Desarrumado
 marking-HumanHairWisp = Ariana Grande
 marking-HumanHairUneven = Desigual
+
+marking-HumanHairClassicLong2 = Cabelo Longo Clássico 2
+marking-HumanHairClassicLong3 = Cabelo Longo Clássico 3
+marking-HumanHairNiko = Niko
+marking-HumanHairLongBow = Laço Longo
+marking-HumanHairPulato = Pulato
+marking-HumanHairShaped = Modelado
+marking-HumanHairBAlt = Cabelo na Altura dos Ombros (Sobre o olho)
+marking-HumanHairSpookyLong = Longo Assustador
+marking-HumanHairLongWithBangs = Longo com Franja

@@ -92,3 +92,8 @@ marking-ArachnidLLegStripes = Malhas de Arachnid (Left)
 marking-ArachnidLLegStripes-stripes_left = Desenho
 
 marking-ArachnidOverlayFuzzy = Fuzzy
+
+marking-ArachnidAppendagesHarvest-harvest_primary = Apêndice
+marking-ArachnidAppendagesHarvest-harvest_secondary = Listras
+marking-ArachnidAppendagesShort-short_primary = Apêndice
+marking-ArachnidAppendagesShort-short_secondary = Listras

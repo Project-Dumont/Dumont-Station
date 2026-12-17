@@ -12,3 +12,14 @@ marking-ScarTopSurgeryLong = Cicatriz de Cirurgia (Longa)
 
 marking-ScarChest-scar_chest = Cicatriz no Peito
 marking-ScarChest = Cicatriz no Peito
+
+marking-ScarNeck-scar_neck = Cicatriz no Pescoço
+marking-ScarNeck = Cicatriz no Pescoço
+marking-ScarChestBullets-scar_chest_bullets = Cicatriz de Tiros
+marking-ScarChestBullets = Cicatriz no Peito (Tiros)
+marking-ScarStomachBullets-scar_stomach_bullets = Cicatriz de Tiros
+marking-ScarStomachBullets = Cicatriz na Barriga (Tiros)
+marking-ScarFace1-scar_face_1 = Cicatriz no Rosto
+marking-ScarFace1 = Cicatriz no Rosto (Grande)
+marking-ScarFace2-scar_face_2 = Cicatriz no Rosto
+marking-ScarFace2 = Cicatriz no Rosto (Pequena)
