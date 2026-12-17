@@ -1,3 +1,5 @@
+id-card-access-level-basic-xenoborg = Xenoborg
+
 id-card-access-level-command = Comando
 id-card-access-level-captain = Capitão
 id-card-access-level-head-of-personnel = Chefe dos Funcionarios
