@@ -36,7 +36,7 @@ ent-AirlockBitrunner = porta
 
 ent-AirlockBrigMedic = porta
     .desc = Ela abre, ela fecha, talvez ela te esmague.
-    .suffix = Clínico Brigadista
+    .suffix = Clínico brigadista
 
 ent-AirlockLibrary = porta
     .desc = Ela abre, ela fecha, talvez ela te esmague.
@@ -76,7 +76,7 @@ ent-AirlockBitrunnerGlass = porta com janela
 
 ent-AirlockBrigMedicGlass = porta com janela
     .desc = Ela abre, ela fecha, talvez ela te esmague.
-    .suffix = Clínico Brigadista
+    .suffix = Clínico brigadista
 
 ent-AirlockLibraryGlass = porta com janela
     .desc = Ela abre, ela fecha, talvez ela te esmague.

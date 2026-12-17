@@ -28,7 +28,7 @@ ent-AirlockGeneticsLocked = porta
 
 ent-AirlockBrigMedicLocked = porta
     .desc = Ela abre, ela fecha, talvez ela te esmague.
-    .suffix = Clínico Brigadista, Trancado
+    .suffix = Clínico brigadista, Trancado
 
 ent-AirlockExternalSecurityLocked = porta
     .desc = Abre, fecha, pode te esmagar, e talvez só tenha o espaço atrás dela.
@@ -76,7 +76,7 @@ ent-AirlockRoboticsGlassLocked = porta com janela
 
 ent-AirlockBrigMedicGlassLocked = porta com janela
     .desc = Ela abre, ela fecha, talvez ela te esmague.
-    .suffix = Clínico Brigadista, Trancado
+    .suffix = Clínico brigadista, Trancado
 
 ent-AirlockExternalGlassSecurityLocked = porta
     .desc = Abre, fecha, pode te esmagar, e talvez só tenha o espaço atrás dela.

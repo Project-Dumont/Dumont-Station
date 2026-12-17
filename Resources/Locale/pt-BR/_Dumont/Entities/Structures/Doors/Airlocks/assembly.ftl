@@ -28,7 +28,7 @@ ent-AirlockAssemblyBitrunner = porta inacabada
 
 ent-AirlockAssemblyBrigMedic = porta inacabada
     .desc = Uma porta que está sendo montada.
-    .suffix = Clínico Brigadista
+    .suffix = Clínico brigadista
 
 ent-AirlockAssemblyRobotics = porta inacabada
     .desc = Uma porta que está sendo montada.
@@ -72,7 +72,7 @@ ent-AirlockAssemblyBitrunnerGlass = porta inacabada
 
 ent-AirlockAssemblyBrigMedicGlass = porta inacabada
     .desc = Uma porta que está sendo montada.
-    .suffix = Clínico Brigadista, Vidro
+    .suffix = Clínico brigadista, Vidro
 
 ent-AirlockAssemblyRoboticsGlass = porta inacabada
     .desc = Uma porta que está sendo montada.
