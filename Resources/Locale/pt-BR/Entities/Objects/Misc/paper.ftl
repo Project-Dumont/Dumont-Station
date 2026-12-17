@@ -105,7 +105,7 @@ ent-PaperOffice = papel de escritório
 ent-PaperArtifactAnalyzer = impressão do analisador de artefatos
     .desc = A leitura de um aparelho esquecido pelo tempo.
 
-ent-PaperCaptainsThoughts = pensamentos do capitão
+ent-PaperCaptainsThoughts = pensamentos do Capitão
     .desc = Uma página do diário do capitão. Em lavanda luxuosa.
 
 ent-PaperCargoInvoice = fatura de carga

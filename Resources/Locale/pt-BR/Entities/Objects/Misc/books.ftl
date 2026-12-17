@@ -11,7 +11,7 @@ ent-BookSpaceEncyclopedia = enciclopédia espacial
 ent-BookTheBookOfControl = o livro do controle
     .desc = Essencial para se tornar robusto.
 
-ent-BookBartendersManual = manual do bartender
+ent-BookBartendersManual = manual do Bartender
     .desc = Este manual está manchado de cerveja.
 
 ent-BookHowToCookForFortySpaceman = Como Cozinhar para Quarenta Astronautas
@@ -23,7 +23,7 @@ ent-BookLeafLoversSecret = o segredo do amante das folhas
 ent-BookEngineersHandbook = manual do engenheiro
     .desc = Um manual de engenharia escrito pela Nanotrasen.
 
-ent-BookScientistsGuidebook = guia do cientista
+ent-BookScientistsGuidebook = guia do Cientista
     .desc = Um guia de ciência escrito pela Nanotrasen.
 
 ent-BookSecurity = segurança 101
