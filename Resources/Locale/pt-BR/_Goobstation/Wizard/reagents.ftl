@@ -1,7 +1,7 @@
 reagent-effect-condition-guidebook-has-component =
     o alvo { $invert ->
-                 [true] não tem
-                 *[false] tem
+                 [true] não é
+                 *[false] é
                 } {$comp}
 
 reagent-effect-guidebook-drop-items =

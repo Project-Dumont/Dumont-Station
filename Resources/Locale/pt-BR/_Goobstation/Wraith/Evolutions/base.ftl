@@ -1,6 +1,6 @@
 wraith-haunt-show = Você se mostra.
 wraith-decay-human-alert = De repente você se sente muito cansado!
-wraith-decay-object1 = A energia de {$target} se deteriora!
+wraith-decay-object1 = A energia { PREPOSICAO-DE($target) } { $target } se deteriora!
 wraith-decay-nothing = Não há nada para deteriorar aqui!
 wraith-absorb-living = A consciência viva que controla este corpo o protege de ser absorvido.
 wraith-absorb-too-decomposed = Esse cadáver já está decomposto demais.
