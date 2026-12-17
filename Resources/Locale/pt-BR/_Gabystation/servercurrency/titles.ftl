@@ -26,3 +26,9 @@ title-captain = Cap
 title-syndicate = Synd
 title-nanotrasen = NT
 title-robust = Robusto
+
+title-test = Teste
+title-gay = Gay
+title-bi = Bi
+title-lesbian = Lésbica
+title-trans = Trans

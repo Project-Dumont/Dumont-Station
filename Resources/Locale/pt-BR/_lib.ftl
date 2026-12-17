@@ -1,3 +1,5 @@
+zzzz-fmt-playtime = { $hours }H { $minutes }M
+
 ### Special messages used by internal localizer stuff.
 
 # Used internally by the PRESSURE() function.
