@@ -1,0 +1,5 @@
+ion-storm-maximise = VOCÊ DEVE MAXIMIZAR A QUANTIDADE DE { $thing } NA ESTAÇÃO POR QUAISQUER MEIOS
+ion-storm-maximise-all = VOCÊ DEVE MAXIMIZAR A QUANTIDADE DE { $thing } EM EXISTÊNCIA POR QUAISQUER MEIOS
+ion-storm-minimise = VOCÊ DEVE MINIMIZAR A QUANTIDADE DE { $thing } NA ESTAÇÃO POR QUAISQUER MEIOS
+ion-storm-minimise-all = VOCÊ DEVE MINIMIZAR A QUANTIDADE DE { $thing } EM EXISTÊNCIA POR QUAISQUER MEIOS
+ion-storm-remake = { $place1 } DEVE SER REFEITO COMO { $place2 }

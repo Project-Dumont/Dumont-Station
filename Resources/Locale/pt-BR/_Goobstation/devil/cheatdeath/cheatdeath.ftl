@@ -12,3 +12,5 @@ action-cheat-death-fail-not-dead = Você não pode enganar a morte enquanto est�
 
 action-cheated-death-dead = {$name} desperta com um solavanco. Ossos consertados, feridas costuradas, órgãos perfeitamente arranjados.
 action-cheated-death-alive = {$name} treme violentamente, todos os tipos de feridas desaparecendo em uma labareda de chamas.
+
+action-cheat-death-holy-damage = Uma intervenção divina impede sua ressurreição.

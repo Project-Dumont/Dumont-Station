@@ -1,0 +1,9 @@
+server-currency-command-desc-add-title = Adiciona um título a um usuário ou a você mesmo.
+server-currency-command-desc-add-ghost-skin = Adiciona uma skin de fantasma a um usuário ou a você mesmo.
+server-currency-command-desc-remove-title = Remove um título de um usuário ou de você mesmo.
+server-currency-command-desc-remove-skin = Remove uma skin de fantasma de um usuário ou de você mesmo.
+server-currency-command-desc-store-rotation = Faz a rotação da loja.
+server-currency-command-open-balanceui = Abrir a interface de moeda
+server-currency-command-error-unknow-prototype = Protótipo desconhecido.
+server-currency-command-error-has-item = O usuário já tem isso!
+server-currency-command-error-does-not-have-item = O usuário não possui este item.

@@ -54,3 +54,17 @@ loadout-group-brigmedic-backpack = Mochila do Médico da Prisão
 loadout-group-security-melee = Arma corpo a corpo da Segurança
 
 loadout-group-animals = Animais
+
+loadout-group-roboticist-head = Cabeça do Roboticista
+loadout-group-roboticist-jumpsuit = Macacão do Roboticista
+loadout-group-roboticist-backpack = Mochila do Roboticista
+loadout-group-roboticist-outerclothing = Roupa externa do Roboticista
+loadout-group-roboticist-gloves = Luvas do Roboticista
+loadout-group-roboticist-shoes = Sapatos do Roboticista
+loadout-group-roboticist-id = ID do Roboticista
+loadout-group-virologist-jumpsuit = Macacão do Virologista
+loadout-group-virologist-backpack = Mochila do Virologista
+loadout-group-virologist-outerclothing = Roupa externa do Virologista
+loadout-group-virologist-id = ID do Virologista
+loadout-group-radiohost-jumpsuit = Camisa
+loadout-group-radiohost-shoes = Sapatos
