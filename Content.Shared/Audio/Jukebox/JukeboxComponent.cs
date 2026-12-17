@@ -43,6 +43,13 @@ public sealed partial class JukeboxComponent : Component
 
     [DataField]
     public bool NeedsBattery = false;
+
+    // Dumont 
+    /// <summary>
+    /// Locked by someone using the Jukefy cartridge(the jukebox menu can't be opened and only Jukefy can change songs)
+    /// </summary>
+    [DataField, AutoNetworkedField]
+    public bool Locked;
     
     /// Gabystation
     /// <summary>

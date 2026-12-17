@@ -498,6 +498,16 @@
     state: pda-cook
   - type: ReplacementAccent # for random sentience event
     accent: italian
+  - type: CartridgeLoader
+    preinstalled:
+      - CrewManifestCartridge
+      - NotekeeperCartridge
+      - NanoTaskCartridge
+      - NewsReaderCartridge
+      - NanoChatCartridge
+      - NanoBankCartridge
+      - JaniCallerCartridge
+      - JukeboxRemoteCartridge # Dumont
 
 - type: entity
   parent: BasePDA
@@ -764,6 +774,16 @@
     borderColor: "#333333"
   - type: Icon
     state: pda-bartender
+  - type: CartridgeLoader 
+    preinstalled:
+      - CrewManifestCartridge
+      - NotekeeperCartridge
+      - NanoTaskCartridge
+      - NewsReaderCartridge
+      - NanoChatCartridge
+      - NanoBankCartridge
+      - JaniCallerCartridge
+      - JukeboxRemoteCartridge # Dumont
 
 - type: entity
   parent: BaseWidePDA

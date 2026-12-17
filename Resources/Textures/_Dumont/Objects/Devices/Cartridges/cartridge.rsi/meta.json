@@ -48,6 +48,9 @@
         },
         {
             "name": "cart-bank"
+        },
+        {
+            "name": "cart-jukefy"
         }
     ]
 }

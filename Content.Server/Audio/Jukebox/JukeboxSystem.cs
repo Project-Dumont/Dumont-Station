@@ -63,12 +63,13 @@ using JukeboxComponent = Content.Shared.Audio.Jukebox.JukeboxComponent;
 namespace Content.Server.Audio.Jukebox;
 
 
-public sealed class JukeboxSystem : SharedJukeboxSystem
+public sealed partial class JukeboxSystem : SharedJukeboxSystem
 {
     [Dependency] private readonly IPrototypeManager _protoManager = default!;
     [Dependency] private readonly AppearanceSystem _appearanceSystem = default!;
     [Dependency] private readonly PowerCellSystem _powerCell = default!;
     [Dependency] private readonly ItemToggleSystem _toggle = default!;
+    [Dependency] private SharedUserInterfaceSystem _ui = default!; // Dumont Jukefy
 
     public override void Initialize()
     {
@@ -94,6 +95,54 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
     }
 
     private void OnJukeboxPlay(EntityUid uid, JukeboxComponent component, ref JukeboxPlayingMessage args)
+    {
+        if (component.Locked) // Dumont Jukefy
+            return;
+
+        Play(uid, component);
+    }
+
+    // Dumont Jukefy
+    // Public so the Jukefy cartridge can reuse the jukebox's own code paths.
+
+    /// <summary>
+    /// Whether the jukebox currently has an audio stream playing.
+    /// </summary>
+    public bool IsPlaying(JukeboxComponent component)
+    {
+        return Audio.IsPlaying(component.AudioStream);
+    }
+
+    /// <summary>
+    /// Jumps to a point of the current song, in seconds. Does nothing if nothing is playing or paused.
+    /// </summary>
+    public void SetTime(JukeboxComponent component, float seconds)
+    {
+        if (component.AudioStream == null)
+            return;
+
+        Audio.SetPlaybackPosition(component.AudioStream, seconds);
+    }
+
+    /// <summary>
+    /// Locks or unlocks the jukebox. While locked, its own menu can't be opened and its menu messages are ignored,
+    /// so the songs can only be changed through the cartridge.
+    /// </summary>
+    public void SetLocked(EntityUid uid, JukeboxComponent component, bool locked)
+    {
+        if (component.Locked == locked)
+            return;
+
+        component.Locked = locked;
+        Dirty(uid, component);
+
+        // Whoever has the menu open when it gets locked is kicked out of it.
+        if (locked)
+            _ui.CloseUi(uid, JukeboxUiKey.Key);
+    }
+    // Dumont Jukefy
+
+    public void Play(EntityUid uid, JukeboxComponent component)
     {
         if (!CanPlay(uid, component))
             return;
@@ -126,11 +175,22 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
 
     private void OnJukeboxPause(Entity<JukeboxComponent> ent, ref JukeboxPauseMessage args)
     {
+        if (ent.Comp.Locked) // Dumont Jukefy
+            return;
+
+        Pause(ent);
+    }
+
+    public void Pause(Entity<JukeboxComponent> ent)
+    {
         Audio.SetState(ent.Comp.AudioStream, AudioState.Paused);
     }
 
     private void OnJukeboxSetTime(EntityUid uid, JukeboxComponent component, JukeboxSetTimeMessage args)
     {
+        if (component.Locked) // Dumont Jukefy
+            return;
+
         if (TryComp(args.Actor, out ActorComponent? actorComp))
         {
             var offset = actorComp.PlayerSession.Channel.Ping * 1.5f / 1000f;
@@ -141,12 +201,25 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
     // <Estação Pirata volume slider>
     private void OnJukeboxSetVolume(EntityUid uid, JukeboxComponent component, JukeboxSetVolumeMessage args)
     {
-        SetJukeboxVolume(uid, component, args.Volume);
+        if (component.Locked) // Dumont Jukefy
+            return;
+
+        SetVolume(uid, component, args.Volume);
+    }
+
+    public void SetVolume(EntityUid uid, JukeboxComponent component, float volume)
+    {
+        if (!float.IsFinite(volume))
+            return;
+
+        volume = Math.Clamp(volume, component.MinSlider, component.MaxSlider);
+
+        SetJukeboxVolume(uid, component, volume);
 
         if (!TryComp<AudioComponent>(component.AudioStream, out var audioComponent))
             return;
 
-        Audio.SetVolume(component.AudioStream, MapToRange(args.Volume, component.MinSlider, component.MaxSlider, component.MinVolume, component.MaxVolume));
+        Audio.SetVolume(component.AudioStream, MapToRange(volume, component.MinSlider, component.MaxSlider, component.MinVolume, component.MaxVolume));
     }
     // </Estação Pirata volume slider>
 
@@ -162,10 +235,13 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
 
     private void OnJukeboxStop(Entity<JukeboxComponent> entity, ref JukeboxStopMessage args)
     {
+        if (entity.Comp.Locked) // Dumont Jukefy
+            return;
+
         Stop(entity);
     }
 
-    private void Stop(Entity<JukeboxComponent> entity)
+    public void Stop(Entity<JukeboxComponent> entity)
     {
         Audio.SetState(entity.Comp.AudioStream, AudioState.Stopped);
         Dirty(entity);
@@ -173,9 +249,17 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
 
     private void OnJukeboxSelected(EntityUid uid, JukeboxComponent component, JukeboxSelectedMessage args)
     {
+        if (component.Locked) // Dumont Jukefy
+            return;
+
+        SelectSong(uid, component, args.SongId);
+    }
+
+    public void SelectSong(EntityUid uid, JukeboxComponent component, ProtoId<JukeboxPrototype> songId)
+    {
         if (!Audio.IsPlaying(component.AudioStream))
         {
-            component.SelectedSongId = args.SongId;
+            component.SelectedSongId = songId;
             DirectSetVisualState(uid, JukeboxVisualState.Select);
             component.Selecting = true;
             component.AudioStream = Audio.Stop(component.AudioStream);
