@@ -10,3 +10,10 @@ damage-force-say-6 = URGH!
 damage-force-say-7 = HRNK!
 
 damage-force-say-sleep = zzz...
+
+damage-force-say-sleep-1 = zzz...
+damage-force-say-numb-1 = ai-
+damage-force-say-numb-2 = ui-
+damage-force-say-numb-3 = uf-
+damage-force-say-numb-4 = ah-
+damage-force-say-numb-5 = argh-

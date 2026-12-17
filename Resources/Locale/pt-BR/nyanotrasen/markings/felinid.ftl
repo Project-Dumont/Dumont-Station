@@ -54,3 +54,7 @@ marking-FelinidTailBasicWithBowAndBell-basic_tail_stripes_even = Listras da caud
 marking-FelinidTailBasicWithBowAndBell-basic_tail_stripes_odd = Listras da cauda, ímpares
 marking-FelinidTailBasicWithBowAndBell-basic_bow = Laço
 marking-FelinidTailBasicWithBowAndBell-basic_bell = Sininho
+
+marking-FelinidTailFoxtail = Cauda de raposa
+marking-FelinidTailFoxtail-base_fox_tail = Cauda
+marking-FelinidTailFoxtail-base_fox_tail_tip = Ponta da cauda

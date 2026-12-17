@@ -1,3 +1,8 @@
+comms-console-menu-broadcast-button-tooltip = Transmita sua mensagem para as telas de parede da estação. Atenção: elas só cabem dez caracteres!
+comms-console-menu-alert-level-button-tooltip = Muda o nível de alerta da estação. Aplica assim que for selecionado.
+comns-console-announcement-content-maint = O acesso às portas da manutenção foi alternado.
+comms-console-announcement-title-station-ai = IA da estação
+
 # User interface
 comms-console-menu-title = Console de Comunicações
 comms-console-menu-announcement-placeholder = Digite o texto do aviso...

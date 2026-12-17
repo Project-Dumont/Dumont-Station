@@ -8,3 +8,5 @@ ui-escape-wiki = Wiki
 ui-escape-discord = Discord
 ui-escape-disconnect = Desconectar
 ui-escape-quit = Sair
+
+ui-escape-character = Editor de personagem

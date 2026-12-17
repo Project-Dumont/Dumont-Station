@@ -32,3 +32,6 @@ cmd-panicbunker_min_overall_hours-desc = Obtém ou define o tempo de jogo geral 
 cmd-panicbunker_min_overall_hours-help = Uso: panicbunker_min_overall_hours <hours>
 panicbunker-command-min-overall-hours-is = O tempo total mínimo de jogo para o panic bunker é de {$hours} horas.
 panicbunker-command-min-overall-hours-set = Defina o tempo de jogo mínimo geral para o panic bunker em {$hours} horas.
+
+panicbunker-command-min-overall-minutes-is = O tempo de jogo total mínimo do panic bunker é { $minutes } minutos.
+panicbunker-command-min-overall-minutes-set = Tempo de jogo total mínimo do panic bunker definido para { $minutes } minutos.

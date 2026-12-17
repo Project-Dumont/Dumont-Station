@@ -6,3 +6,6 @@ mopping-system-no-water = { ARTIGO-O($used) } { $used } não tem água!
 
 mopping-system-full = { ARTIGO-O($used) } { $used } está cheio!
 mopping-system-empty = { ARTIGO-O($used) } { $used } está vazio!
+
+mopping-system-puddle-already-mopped = { CAPITALIZE(ARTIGO-O($target)) } { $target } já foi limpo.
+mopping-system-no-hands = Você não tem mãos!

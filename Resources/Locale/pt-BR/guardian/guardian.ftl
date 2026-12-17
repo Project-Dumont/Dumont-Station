@@ -22,3 +22,4 @@ guardian-host-death-warn = SEU CORPO SUCUMBE À INEXISTÊNCIA!
 guardian-death-warn = SEU CORPO É PERFURADO POR UMA DOR SUBATÔMICA ENQUANTO SE DESINTEGRA!
 guardian-attack-host = Você não pode atacar o seu corpo hóspede.
 
+guardian-inside-container = Não há espaço para liberar seu guardião!

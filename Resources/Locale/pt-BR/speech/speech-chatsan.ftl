@@ -331,3 +331,8 @@ chatsan-replacement-118 = Chefe da Segurança
 
 chatsan-word-119 = hop
 chatsan-replacement-119 = Chefe dos Funcionários
+
+chatsan-replacement-53 = cadê você
+chatsan-replacement-54 = com certeza
+chatsan-replacement-58 = e aí
+chatsan-replacement-59 = foi mal

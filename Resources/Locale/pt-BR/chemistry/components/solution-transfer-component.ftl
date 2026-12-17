@@ -15,3 +15,6 @@ comp-solution-transfer-verb-toggle = Alterado para {$amount}u
 
 ## Displayed after you successfully change a solution's amount using the BUI
 comp-solution-transfer-set-amount = Valor para transferência definido para {$amount}u.
+
+comp-solution-transfer-set-amount-max = Máx: { $amount }u
+comp-solution-transfer-set-amount-min = Mín: { $amount }u

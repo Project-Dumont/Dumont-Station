@@ -67,3 +67,5 @@ rcd-component-window-lv-cable = cabo BT
 rcd-component-window-mv-cable = cabo MT
 rcd-component-window-hv-cable = cabo AT
 rcd-component-window-cable-terminal = terminal de cabo
+
+rcd-component-pumps = Bombas e válvulas

@@ -4,6 +4,16 @@ prayer-verbs-call = Chamar
 prayer-chat-notify-pray = ORAÇÃO
 prayer-chat-notify-honkmother = HONKMOTHER
 prayer-chat-notify-centcom = CENTCOM
+prayer-verbs-rub = Esfregar
+prayer-verbs-worship = Adorar
+prayer-chat-notify-lamp = LÂMPADA
+prayer-chat-notify-monolith = MONÓLITO
+prayer-popup-notify-lamp-sent = Seus pensamentos parecem ecoar...
+prayer-popup-notify-monolith-sent = Nada acontece. Estrondosamente...
+prayer-popup-notify-pray-sent = Sua mensagem foi enviada aos deuses...
+prayer-popup-notify-pray-locked = Você não se sente digno o bastante...
+prayer-popup-notify-pray-ui-message = Mensagem
+
 prayer-chat-notify-syndicate = SINDICATO
 
 prayer-popup-subtle-default = Você escuta uma voz na sua cabeça...

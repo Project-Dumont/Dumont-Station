@@ -7,3 +7,5 @@ tech-disk-ui-name = terminal de disco de tecnologia
 tech-disk-ui-total-label = Há {$amount} pontos no servidor selecionado
 tech-disk-ui-cost-label = Cada disco custa {$amount} pontos para imprimir
 tech-disk-ui-print-button = Imprimir disco
+
+tech-disk-name-format = { $baseName } ({ $technology })

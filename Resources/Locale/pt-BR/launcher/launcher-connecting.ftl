@@ -18,3 +18,5 @@ connecting-state-ResolvingHost = Resolvendo host
 connecting-state-EstablishingConnection = Efetuando conexão
 connecting-state-Handshake = Saudações
 connecting-state-Connected = Conectado
+
+connecting-copy = Copiar mensagem

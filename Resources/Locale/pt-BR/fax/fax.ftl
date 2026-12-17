@@ -24,3 +24,6 @@ fax-machine-ui-paper-not-inserted = Não há papel
 fax-machine-chat-notify = Nova mensagem de fax recebida do fax "{$fax}"
 
 fax-machine-printed-paper-name = printed paper
+
+fax-machine-popup-error = ERRO - papel atolado no alimentador
+fax-machine-popup-copy-error = ERRO - não foi possível copiar!
