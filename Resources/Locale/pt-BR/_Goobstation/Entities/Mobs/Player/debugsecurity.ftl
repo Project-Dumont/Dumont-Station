@@ -1,10 +1,10 @@
-ent-MobHumanSecurityOfficerSuit = Traje do Oficial de Segurança
+ent-MobHumanSecurityOfficerSuit = Traje do Oficial de segurança
 
-ent-MobHumanHoSSuit = Traje do Segurança Chefe
+ent-MobHumanHoSSuit = Traje do Segurança chefe
 
 ent-MobHumanWardenSuit = Traje do Carcereiro
 
-ent-MobHumanBrigmedicSuit = Traje do Clínico Brigadista
+ent-MobHumanBrigmedicSuit = Traje do Clínico brigadista
 
 ent-MobHumanSecurityOfficerBulletproofArmorHelmet = Oficial de Segurança com Armadura à Prova de Balas
 

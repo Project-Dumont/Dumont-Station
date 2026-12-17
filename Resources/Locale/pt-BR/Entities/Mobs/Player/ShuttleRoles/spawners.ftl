@@ -1,102 +1,102 @@
-ent-CommandVisitorSpawner = gerador de visitante do comando
+ent-CommandVisitorSpawner = gerador de Visitante do comando
 
-ent-VisitorCaptainSpawner = gerador de capitão visitante
+ent-VisitorCaptainSpawner = gerador de Capitão visitante
 
-ent-VisitorCESpawner = gerador de engenheiro chefe visitante
+ent-VisitorCESpawner = gerador de Engenheiro chefe visitante
 
-ent-VisitorCMOSpawner = gerador de médico chefe visitante
+ent-VisitorCMOSpawner = gerador de Médico chefe visitante
 
-ent-VisitorHOPSpawner = gerador de chefe dos funcionários visitante
+ent-VisitorHOPSpawner = gerador de Chefe dos funcionários visitante
 
-ent-VisitorHOSSpawner = gerador de segurança chefe visitante
+ent-VisitorHOSSpawner = gerador de Segurança chefe visitante
 
-ent-VisitorRDSpawner = gerador de diretor de pesquisa visitante
+ent-VisitorRDSpawner = gerador de Diretor de pesquisa visitante
 
-ent-VisitorQMSpawner = gerador de intendente logístico visitante
+ent-VisitorQMSpawner = gerador de Intendente logístico visitante
 
-ent-SecurityVisitorSpawner = gerador de visitante da segurança
+ent-SecurityVisitorSpawner = gerador de Visitante da segurança
 
-ent-VisitorSecurityCadetSpawner = gerador de segurança cadete visitante
+ent-VisitorSecurityCadetSpawner = gerador de Segurança cadete visitante
 
-ent-VisitorSecurityOfficerSpawner = gerador de oficial de segurança visitante
+ent-VisitorSecurityOfficerSpawner = gerador de Oficial de segurança visitante
 
-ent-VisitorDetective = gerador de detetive visitante
+ent-VisitorDetective = gerador de Detetive visitante
 
-ent-VisitorWarden = gerador de carcereiro visitante
+ent-VisitorWarden = gerador de Carcereiro visitante
 
-ent-VisitingCargonianSpawner = gerador de visitante cargoniano
+ent-VisitingCargonianSpawner = gerador de Visitante cargoniano
 
 ent-VisitorCargoTechnicianSpawner = gerador de técnico de logística visitante
 
-ent-VisitorSalvageSpecialistSpawner = gerador de especialista de exploração visitante
+ent-VisitorSalvageSpecialistSpawner = gerador de Especialista de exploração visitante
 
-ent-EngineeringVisitorSpawner = gerador de visitante da engenharia
+ent-EngineeringVisitorSpawner = gerador de Visitante da engenharia
 
-ent-VisitorAtmosTechSpawner = gerador de técnico atmosférico visitante
+ent-VisitorAtmosTechSpawner = gerador de Técnico atmosférico visitante
 
-ent-VisitorTechnicalAssistantSpawner = gerador de assistente técnico visitante
+ent-VisitorTechnicalAssistantSpawner = gerador de Assistente técnico visitante
 
 ent-VisitorEngineerSpawner = gerador de engenheiro visitante
 
-ent-VisitingMedicalSpawner = gerador de visitante médico
+ent-VisitingMedicalSpawner = gerador de Visitante médico
 
-ent-VisitorChemistSpawner = gerador de químico visitante
+ent-VisitorChemistSpawner = gerador de Químico visitante
 
-ent-VisitorMedicalInternSpawner = gerador de médico em treinamento visitante
+ent-VisitorMedicalInternSpawner = gerador de Médico em treinamento visitante
 
-ent-VisitorMedicalDoctorSpawner = gerador de médico visitante
+ent-VisitorMedicalDoctorSpawner = gerador de Médico visitante
 
-ent-VisitorParamedicSpawner = gerador de paramédico visitante
+ent-VisitorParamedicSpawner = gerador de Paramédico visitante
 
-ent-VisitorVirologistSpawner = gerador de virologista visitante
+ent-VisitorVirologistSpawner = gerador de Virologista visitante
 
-ent-VisitorGeneticistSpawner = gerador de geneticista visitante
+ent-VisitorGeneticistSpawner = gerador de Geneticista visitante
 
-ent-VisitorPsychologistSpawner = gerador de psicólogo visitante
+ent-VisitorPsychologistSpawner = gerador de Psicólogo visitante
 
 ent-VisitorDentistSpawner = gerador de dentista visitante
 
-ent-VisitingScientistSpawner = gerador de visitante científico
+ent-VisitingScientistSpawner = gerador de Visitante científico
 
-ent-VisitorScientistSpawner = gerador de cientista visitante
+ent-VisitorScientistSpawner = gerador de Cientista visitante
 
 ent-VisitorResearchAssistantSpawner = gerador de assistente de pesquisa visitante
 
-ent-VisitingCivilianSpawner = gerador de visitante civil
+ent-VisitingCivilianSpawner = gerador de Visitante civil
 
-ent-VisitorBartenderSpawner = gerador de bartender visitante
+ent-VisitorBartenderSpawner = gerador de Bartender visitante
 
-ent-VisitorBotanistSpawner = gerador de botanista visitante
+ent-VisitorBotanistSpawner = gerador de Botanista visitante
 
-ent-VisitorBoxerSpawner = gerador de boxeador visitante
+ent-VisitorBoxerSpawner = gerador de Boxeador visitante
 
-ent-VisitorChaplainSpawner = gerador de capelão visitante
+ent-VisitorChaplainSpawner = gerador de Capelão visitante
 
-ent-VisitorChefSpawner = gerador de chefe de cozinha visitante
+ent-VisitorChefSpawner = gerador de Chefe de cozinha visitante
 
-ent-VisitorClownSpawner = gerador de palhaço visitante
+ent-VisitorClownSpawner = gerador de Palhaço visitante
 
-ent-VisitorJanitorSpawner = gerador de zelador visitante
+ent-VisitorJanitorSpawner = gerador de Zelador visitante
 
-ent-VisitorLawyerSpawner = gerador de advogado visitante
+ent-VisitorLawyerSpawner = gerador de Advogado visitante
 
-ent-VisitorLawyerCentcomSpawner = gerador de advogado do Comando Central visitante
+ent-VisitorLawyerCentcomSpawner = gerador de Advogado do Comando Central visitante
 
-ent-VisitorLibrarianSpawner = gerador de bibliotecário visitante
+ent-VisitorLibrarianSpawner = gerador de Bibliotecário visitante
 
-ent-VisitorMusicianSpawner = gerador de músico visitante
+ent-VisitorMusicianSpawner = gerador de Músico visitante
 
-ent-VisitorMusicianFancySpawner = gerador de músico chique visitante
+ent-VisitorMusicianFancySpawner = gerador de Músico chique visitante
 
-ent-VisitorMusicianRelaxedSpawner = gerador de músico relaxado visitante
+ent-VisitorMusicianRelaxedSpawner = gerador de Músico relaxado visitante
 
-ent-VisitorMimeSpawner = gerador de mímico visitante
+ent-VisitorMimeSpawner = gerador de Mímico visitante
 
-ent-VisitorReporterSpawner = gerador de repórter visitante
+ent-VisitorReporterSpawner = gerador de Repórter visitante
 
-ent-VisitorServiceWorkerSpawner = gerador de diarista visitante
+ent-VisitorServiceWorkerSpawner = gerador de Diarista visitante
 
-ent-VisitorZookeeperSpawner = gerador de funcionário de zoológico visitante
+ent-VisitorZookeeperSpawner = gerador de Funcionário de zoológico visitante
 
 ent-ChallengeVictimSpawner = gerador de vítima do desastre
     .desc = { "" }
@@ -106,25 +106,25 @@ ent-ChallengeCargoTechnicianSpawner = gerador de técnico de logística do desaf
     .desc = { "" }
     .suffix = CHALLENGE
 
-ent-NTVisitorSpawner = gerador de visitante da NanoTrasen
+ent-NTVisitorSpawner = gerador de Visitante da NanoTrasen
 
-ent-NTVisitorSpawner50 = gerador de visitante da NanoTrasen
+ent-NTVisitorSpawner50 = gerador de Visitante da NanoTrasen
     .desc = { "" }
     .suffix = 50
 
-ent-NTVisitorSpawner33 = gerador de visitante da NanoTrasen
+ent-NTVisitorSpawner33 = gerador de Visitante da NanoTrasen
     .desc = { "" }
     .suffix = 33
 
-ent-NTVisitorSpawner25 = gerador de visitante da NanoTrasen
+ent-NTVisitorSpawner25 = gerador de Visitante da NanoTrasen
     .desc = { "" }
     .suffix = 25
 
-ent-NTVisitorSpawner20 = gerador de visitante da NanoTrasen
+ent-NTVisitorSpawner20 = gerador de Visitante da NanoTrasen
     .desc = { "" }
     .suffix = 20
 
-ent-NTVisitorSpawner10 = gerador de visitante da NanoTrasen
+ent-NTVisitorSpawner10 = gerador de Visitante da NanoTrasen
     .desc = { "" }
     .suffix = 10
 
