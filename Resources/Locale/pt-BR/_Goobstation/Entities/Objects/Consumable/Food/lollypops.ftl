@@ -22,10 +22,10 @@ ent-FoodSnackLollypopWrappedBlueshield = pirulito Blueshield embrulhado
 ent-FoodSnackLollypopBlueshield = pirulito Blueshield
     .desc = Um pirulito azul-escuro que te enche de determinação. Vai lá, soldado!
 
-ent-FoodSnackLollypopWrappedCaptain = pirulito do capitão embrulhado
+ent-FoodSnackLollypopWrappedCaptain = pirulito do Capitão embrulhado
     .desc = Um pirulito extravagante. Ainda está na embalagem.
 
-ent-FoodSnackLollypopCaptain = pirulito do capitão
+ent-FoodSnackLollypopCaptain = pirulito do Capitão
     .desc = Um pirulito azulado com uma quantidade possivelmente nada saudável de folha de ouro. Só para os capitães mais bonzinhos.
 
 ent-FoodSnackLollypopWrappedCentComm = pirulito do CentComm embrulhado

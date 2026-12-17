@@ -70,5 +70,5 @@ ent-FoodPiePumpkin = torta de abóbora
 ent-FoodPiePumpkinSlice = fatia de torta de abóbora
     .desc = Uma fatia de torta. Gostosa!
 
-ent-FoodTartMimeSlice = fatia de tarte do mímico
+ent-FoodTartMimeSlice = fatia de tarte do Mímico
     .desc = Uma fatia de torta. Gostosa!
