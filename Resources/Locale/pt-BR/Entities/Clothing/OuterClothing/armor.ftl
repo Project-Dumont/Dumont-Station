@@ -45,3 +45,15 @@ ent-ClothingOuterArmorBone = armadura de osso
 
 ent-CardArmour = armadura de papelão
     .desc = Um peitoral medieval feito de papelão.
+
+ent-ClothingOuterArmorRaid = traje de ataque do Sindicato
+    .desc = Um traje um pouco flexível e bem blindado, com uma lanterna potente no ombro, fabricado no icônico vermelho-sangue dos Saqueadores Gorlex. Não protege quem usa contra o espaço.
+
+ent-ClothingOuterRobesBloodCult = manto do culto de sangue
+    .desc = Um manto de tecido de aparência maligna, pingando sangue e reforçado com placas de armadura, com um capuz preso.
+
+ent-ClothingOuterArmorCentcommCarapace = carapaça do Comando Central
+    .desc = Uma peça peitoral blindada que protege sem tirar a mobilidade e a flexibilidade. Fornecida só a oficiais e agentes do Comando Central.
+
+ent-ClothingOuterArmorPodWars = armadura ironclad II
+    .desc = Uma armadura ironclad II reaproveitada, relíquia das guerras de cápsulas.

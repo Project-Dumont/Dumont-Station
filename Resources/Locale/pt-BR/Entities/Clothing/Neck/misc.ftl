@@ -1,3 +1,6 @@
+ent-Dinkystar = adesivo de estrela
+    .desc = Uma estrelinha só para os oficiais de segurança mais esforçados! Nem cola mais.
+
 ent-ClothingNeckHeadphones = fones de ouvido
     .desc = Áudio de qualidade, é com a UBL.
 

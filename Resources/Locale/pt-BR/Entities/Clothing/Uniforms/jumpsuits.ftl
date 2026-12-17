@@ -228,3 +228,165 @@ ent-ClothingUniformJumpsuitMusician = smoking do músico
 
 ent-ClothingUniformJumpsuitClownBanana = roupa de bananium
  .desc = HONK!
+
+ent-ClothingUniformJumpsuitDeathSquad = uniforme do esquadrão da morte
+    .desc = Macacão blindado avançado usado pelas forças especiais em operações especiais.
+
+ent-ClothingUniformJumpsuitJacketMonkey = jaqueta de bartender para macaco
+    .desc = Uma jaqueta decente, para um macaco decente.
+
+ent-ClothingUniformJumpsuitChiefEngineerTurtle = gola alta do engenheiro chefe
+    .desc = Uma gola alta amarela feita especialmente para trabalhar nas condições do departamento de engenharia.
+
+ent-ClothingUniformJumpsuitCentcomAgent = macacão de agente do Comando Central
+    .desc = Um terno usado pela equipe jurídica do Comando Central. Tem cheiro de café queimado.
+
+ent-ClothingUniformJumpsuitVirology = macacão de virologia
+    .desc = É feito de uma fibra especial que dá proteção extra contra riscos biológicos. Tem uma faixa de patente de virologista.
+
+ent-ClothingUniformJumpsuitGenetics = macacão de genética
+    .desc = É feito de uma fibra especial que dá proteção extra contra riscos biológicos. Tem uma faixa de patente de geneticista.
+
+ent-ClothingUniformJumpsuitJester = traje de bobo da corte
+    .desc = Uma roupa alegre, ótima para entreter seu mestre, titio.
+
+ent-ClothingUniformJumpsuitJesterAlt = traje de bobo da corte
+    .desc = Uma roupa alegre, ótima para entreter seu mestre, titio.
+
+ent-ClothingUniformJumpsuitCMOTurtle = macacão de gola alta do médico chefe
+    .desc = É uma gola alta usada por quem tem experiência para ser Médico Chefe. Dá uma pequena proteção biológica.
+
+ent-ClothingUniformJumpsuitCommandGeneric = macacão do comando
+    .desc = Um macacão genérico nas cores do Comando, sem ligação com nenhum departamento específico.
+
+ent-ClothingUniformJumpsuitKimono = quimono
+    .desc = Roupa tradicional chinesa.
+
+ent-ClothingUniformJumpsuitBrigmedic = macacão do clínico brigadista
+    .desc = Este uniforme é fornecido a pessoal qualificado e treinado. Ninguém liga que o treinamento durou meio dia.
+
+ent-ClothingUniformJumpsuitQMTurtleneck = gola alta do intendente logístico
+    .desc = Uma gola alta elegante, feita para o ambiente de trabalho pesado da logística.
+
+ent-ClothingUniformJumpsuitQMFormal = terno formal do intendente logístico
+    .desc = Inspirado nos intendentes militares do passado, o traje perfeito para abastecer uma ocasião formal.
+
+ent-ClothingUniformJumpsuitScientistFormal = macacão formal de cientista
+    .desc = Um uniforme para cientistas sofisticados; fica melhor com a gravata que combina.
+
+ent-ClothingUniformJumpsuitRoboticist = macacão de roboticista
+    .desc = É um preto que afina, com costuras reforçadas; ótimo para trabalho industrial.
+
+ent-ClothingUniformSecurityTrooper = uniforme de trooper
+    .desc = Um uniforme formal fornecido aos Troopers da Nanotrasen; normalmente vem com um carro.
+
+ent-ClothingUniformJumpsuitCurator = terno sensato
+    .desc = É sensato. Sensato até demais...
+
+ent-ClothingUniformJumpsuitTacticool = macacão taticool
+    .desc = Uniforme para LARPers de operativo de segunda que praticam roubo tático de luvas isolantes no espaço profundo.
+
+ent-ClothingUniformJumpsuitMercenary = macacão de mercenário
+    .desc = Roupa para mercenários de verdade, que passaram por fogo, água e selvas de planetas infestados de monstros perigosos ou de alvos com recompensa pela cabeça.
+
+ent-ClothingUniformJumpsuitNinja = macacão ninja
+    .desc = Um traje ninja confortável, prático para relaxar e para quando precisar treinar.
+
+ent-ClothingUniformJumpsuitAtmosCasual = macacão casual de técnico atmosférico
+    .desc = Já que o seu trabalho é tão fácil, pode muito bem relaxar.
+
+ent-ClothingUniformJumpsuitSafari = traje de safári
+    .desc = Perfeito para uma excursão na selva.
+
+ent-ClothingUniformJumpsuitERTChaplain = uniforme de capelão da ERT
+    .desc = Um traje especial feito para o corpo de elite de capelães do Comando Central.
+
+ent-ClothingUniformJumpsuitERTEngineer = uniforme de engenharia da ERT
+    .desc = Um traje especial feito para os engenheiros de elite do Comando Central.
+
+ent-ClothingUniformJumpsuitERTJanitor = uniforme de zeladoria da ERT
+    .desc = Um traje especial feito para os zeladores de elite do Comando Central.
+
+ent-ClothingUniformJumpsuitERTLeader = uniforme de líder da ERT
+    .desc = Um traje especial feito para a elite da elite do Comando Central.
+
+ent-ClothingUniformJumpsuitERTMedic = uniforme médico da ERT
+    .desc = Um traje especial feito para os médicos de elite do Comando Central.
+
+ent-ClothingUniformJumpsuitERTSecurity = uniforme de segurança da ERT
+    .desc = Um traje especial feito para a segurança de elite do Comando Central.
+
+ent-ClothingUniformJumpsuitCluwne = traje de cluwne
+    .desc = Traje amaldiçoado de cluwne.
+    .suffix = Irremovível
+
+ent-ClothingUniformJumpsuitDameDane = roupa da yakuza
+    .desc = Baka mitai...
+
+ent-ClothingUniformJumpsuitPirate = trapos de pirata
+    .desc = Uma versão pirata do macacão de marinheiro espacial.
+
+ent-ClothingUniformJumpsuitCossack = traje cossaco
+    .desc = As boas e velhas calças e brigantina.
+
+ent-ClothingUniformJumpsuitHawaiBlack = camisa havaiana preta
+    .desc = Preta como uma noite estrelada.
+
+ent-ClothingUniformJumpsuitHawaiBlue = camisa havaiana azul
+    .desc = Azul como um oceano imenso.
+
+ent-ClothingUniformJumpsuitHawaiRed = camisa havaiana vermelha
+    .desc = Vermelha como uma melancia suculenta.
+
+ent-ClothingUniformJumpsuitHawaiYellow = camisa havaiana amarela
+    .desc = Amarela como um sol brilhante.
+
+ent-ClothingUniformJumpsuitSyndieFormal = terno formal do Sindicato
+    .desc = O uniforme do Sindicato tem um estilo elegante; dá até pena fazer trapaça com ele.
+
+ent-ClothingUniformJumpsuitFlannel = macacão de flanela
+    .desc = Tem cheiro de que alguém estava fazendo churrasco.
+
+ent-ClothingUniformJumpsuitSeniorEngineer = macacão de engenheiro sênior
+    .desc = Um sinal de habilidade e prestígio no departamento de engenharia.
+
+ent-ClothingUniformJumpsuitSeniorResearcher = macacão de pesquisador sênior
+    .desc = Um sinal de habilidade e prestígio no departamento de ciência.
+
+ent-ClothingUniformJumpsuitSeniorPhysician = macacão de médico sênior
+    .desc = Um sinal de habilidade e prestígio no departamento médico.
+
+ent-ClothingUniformJumpsuitSeniorOfficer = macacão de oficial sênior
+    .desc = Um sinal de habilidade e prestígio no departamento de segurança.
+
+ent-ClothingUniformJumpsuitWeb = macacão de teia
+    .desc = Deixa claro que você é um só com as teias.
+
+ent-ClothingUniformJumpsuitLoungewear = roupa de ficar em casa
+    .desc = Um longo pedaço de tecido que envolve o corpo para dar conforto.
+
+ent-ClothingUniformJumpsuitGladiator = uniforme de gladiador
+    .desc = Feito para verdadeiros gladiadores (ou Andarilhos das Cinzas).
+
+ent-ClothingUniformJumpsuitCasualBlue = macacão casual azul
+    .desc = Uma camisa azul folgada com calça cinza, perfeita para quem quer relaxar.
+
+ent-ClothingUniformJumpsuitCasualPurple = macacão casual roxo
+    .desc = Uma camisa roxa folgada com calça cinza, perfeita para quem quer relaxar.
+
+ent-ClothingUniformJumpsuitCasualRed = macacão casual vermelho
+    .desc = Uma camisa vermelha folgada com calça cinza, perfeita para quem quer relaxar.
+
+ent-ClothingUniformJumpsuitCasualGreen = macacão casual verde
+    .desc = Uma camisa verde folgada com calça cinza, perfeita para quem quer relaxar.
+
+ent-ClothingUniformJumpsuitFamilyGuy = roupas familiares
+    .desc = Faz você lembrar daquela vez em que fez algo engraçado.
+
+ent-ClothingUniformJumpsuitCasualWhite = macacão casual branco
+    .desc = Uma camisa branca folgada com calça cinza, perfeita para quem quer relaxar.
+
+ent-ClothingUniformJumpsuitFormalSuit = terno formal
+
+ent-ClothingUniformJumpsuitTramDriver = macacão de motorneiro
+    .desc = Perfeitamente passado, para profissionais bem preparados.

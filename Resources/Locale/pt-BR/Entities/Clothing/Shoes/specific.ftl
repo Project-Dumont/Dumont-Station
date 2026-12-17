@@ -32,3 +32,16 @@ ent-ClothingShoesChameleonNoSlips = sapatos pretos
 
 ent-ClothingShoesClownBanana = sapatos de bananium
  .desc = Quando comédia e sapatos chegam em um novo nível de absurdez.
+
+ent-ClothingShoesJester = sapatos de bobo da corte
+    .desc = Os sapatos de um bobo da corte, atualizados com a moderna tecnologia de rangido.
+
+ent-ClothingShoesCluwne = sapatos de cluwne
+    .desc = Um par amaldiçoado de sapatos de cluwne.
+    .suffix = Irremovível
+
+ent-ClothingShoesClownLarge = sapatos de palhaço grandes
+    .desc = Para quando você precisa se destacar numa sala cheia de palhaços!
+
+ent-ClothingShoesSkates = patins
+    .desc = Bota os patins!

@@ -1,3 +1,6 @@
+ent-ClothingShoesBootsMagSci = botas magnéticas
+    .desc = Botas magnéticas, muito usadas em atividades extraveiculares para manter quem usa bem preso à nave.
+
 ent-ClothingShoesBootsMag = botas magnéticas
      .desc = Botas magnéticas, frequentemente usadas durante atividades extraveiculares para garantir que o usuário permaneça preso com segurança ao veículo.
 

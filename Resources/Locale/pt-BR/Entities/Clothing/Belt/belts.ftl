@@ -90,3 +90,15 @@ ent-ClothingBeltMercWebbing = colete tático mercenário
 
 ent-ClothingBeltSalvageWebbing = colete de explorador
     .desc = Sistema perfeito para guardar os essenciais para trabalho no espaço.
+
+ent-ClothingBeltMedicalEMT = cinto de socorrista
+    .desc = Perfeito para carregar equipamentos para emergências médicas.
+
+ent-ClothingBeltChef = cinto de chef
+    .desc = Um cinto para deixar facas de cozinha e condimentos sempre à mão.
+
+ent-ClothingBeltSuspendersRed = suspensórios vermelhos
+    .desc = Para segurar suas calças.
+
+ent-ClothingBeltSuspendersBlack = suspensórios pretos
+    .desc = Para segurar suas calças.

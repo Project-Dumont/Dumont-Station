@@ -39,3 +39,42 @@ ent-ClothingShoesHighheelBootsCombatFilled = botas de salto-alto de combate
 
 ent-SecurityMagboots = botas magnéticas de segurança
     .desc = Botas magnéticas padrão para oficiais de segurança.
+
+ent-ClothingShoesBootsMerc = botas de mercenário
+    .desc = Botas que passaram por muitos conflitos e provaram sua confiabilidade em combate.
+
+ent-ClothingShoesBootsWinter = botas de inverno
+    .desc = Botas fofinhas para sobreviver até ao inverno mais frio.
+
+ent-ClothingShoesBootsWinterCargo = botas de inverno da logística
+    .desc = Botas fofinhas para sobreviver até ao inverno mais frio.
+
+ent-ClothingShoesBootsWinterEngi = botas de inverno da engenharia
+    .desc = Botas fofinhas para sobreviver até ao inverno mais frio.
+
+ent-ClothingShoesBootsWinterMed = botas de inverno médicas
+    .desc = Botas fofinhas para sobreviver até ao inverno mais frio.
+
+ent-ClothingShoesBootsWinterSci = botas de inverno da ciência
+    .desc = Botas fofinhas para sobreviver até ao inverno mais frio.
+
+ent-ClothingShoesBootsWinterSec = botas de inverno da segurança
+    .desc = Botas fofinhas para sobreviver até ao inverno mais frio.
+
+ent-ClothingShoesBootsWinterSyndicate = botas de inverno do Sindicato
+    .desc = Botas pesadas e duráveis; parecem produto oficial do "Sindilândia".
+
+ent-ClothingShoesBootsWinterWeb = botas de inverno de teia
+    .desc = Botas feitas de teia densa para sobreviver até ao inverno mais frio.
+
+ent-ClothingShoesBootsCowboyBrown = botas de caubói marrons
+    .desc = Têm esporas que tilintam e/ou retinem.
+
+ent-ClothingShoesBootsCowboyBlack = botas de caubói pretas
+    .desc = Têm esporas que tilintam e/ou retinem.
+
+ent-ClothingShoesBootsCowboyWhite = botas de caubói brancas
+    .desc = Têm esporas que tilintam e/ou retinem.
+
+ent-ClothingShoesBootsCowboyFancy = botas de caubói chiques
+    .desc = Têm esporas que tilintam e/ou retinem.
