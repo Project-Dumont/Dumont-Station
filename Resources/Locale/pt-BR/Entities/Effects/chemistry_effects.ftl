@@ -18,3 +18,13 @@ ent-FoamedIronMetal = metal de ferro espumado
 
 ent-FoamedAluminiumMetal = espuma de alumínio metálico
      .desc = Para vedar brechas no casco.
+
+ent-TearGasSmoke = gás lacrimogêneo
+
+ent-TearGasSmokeWhite = gás lacrimogêneo
+
+ent-WizardSmoke = fumaça
+
+ent-MetalFoam = espuma metálica
+
+ent-Resin = resina

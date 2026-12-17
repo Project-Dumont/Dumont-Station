@@ -22,3 +22,15 @@ ent-PuddleVomitToxin = vômito de toxinas
 ent-PuddleWriting = escrita
     .desc = Um pouco de líquido.
 
+ent-PuddleBloodSmall = poça
+    .desc = Uma poça de líquido.
+    .suffix = Sangue (5u)
+
+ent-PuddleWatermelon = poça
+    .desc = Uma poça de líquido.
+    .suffix = Melancia
+
+ent-PuddleSparkle = brilho
+
+ent-Puddle = poça
+    .desc = Uma poça de líquido.
