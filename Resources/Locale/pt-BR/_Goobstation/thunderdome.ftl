@@ -40,14 +40,14 @@ thunderdome-desc-esword = Espada de energia + 2 injetores de hyperzine
 thunderdome-desc-capo = Manual de Capoeira + 2 canetas injetoras
 thunderdome-desc-mosin = Kardashev-Mosin + 2 carregadores extras + ushanka + uma vodca
 # Anúncios de sequência de abates
-thunderdome-streak-3 = { $player } está numa Matança!
-thunderdome-streak-4 = { $player } está Dominando!
-thunderdome-streak-5 = { $player } fez um Mega Abate!
-thunderdome-streak-6 = { $player } está Imparável!
-thunderdome-streak-7 = { $player } está Doentio!
-thunderdome-streak-8 = { $player } fez um Abate Monstruoso!
-thunderdome-streak-9 = { $player } está DIVINO!
-thunderdome-streak-12 = { $player } está ALÉM DO DIVINO!
+thunderdome-streak-3 = { $player } está numa Killing Spree!
+thunderdome-streak-4 = { $player } está Dominating!
+thunderdome-streak-5 = { $player } fez um Mega Kill!
+thunderdome-streak-6 = { $player } está Unstoppable!
+thunderdome-streak-7 = { $player } está Wicked Sick!
+thunderdome-streak-8 = { $player } fez um Monster Kill!
+thunderdome-streak-9 = { $player } está GODLIKE!
+thunderdome-streak-12 = { $player } está BEYOND GODLIKE!
 # Ressurreição
 thunderdome-revival-title = Corpo Revivido
 thunderdome-revival-offer = Seu corpo original foi revivido! Voltar para ele?
