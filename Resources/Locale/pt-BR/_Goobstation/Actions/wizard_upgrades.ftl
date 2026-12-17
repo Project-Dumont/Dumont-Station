@@ -1,13 +1,13 @@
-ent-ActionMimeMalaiseII = Mal-estar do mímico II
+ent-ActionMimeMalaiseII = Mal-estar do Mímico II
     .desc = ...
 
-ent-ActionMimeMalaiseIII = Mal-estar do mímico III
+ent-ActionMimeMalaiseIII = Mal-estar do Mímico III
     .desc = ...
 
-ent-ActionMimeMalaiseIV = Mal-estar do mímico IV
+ent-ActionMimeMalaiseIV = Mal-estar do Mímico IV
     .desc = ...
 
-ent-ActionMimeMalaiseV = Mal-estar do mímico V
+ent-ActionMimeMalaiseV = Mal-estar do Mímico V
     .desc = ...
 
 ent-ActionCluwneCurseII = Maldição do cluwne II

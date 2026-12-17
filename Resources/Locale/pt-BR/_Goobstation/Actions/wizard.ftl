@@ -1,4 +1,4 @@
-ent-ActionMimeMalaise = Mal-estar do mímico
+ent-ActionMimeMalaise = Mal-estar do Mímico
     .desc = ...
 
 ent-ActionCluwneCurse = Maldição do cluwne
