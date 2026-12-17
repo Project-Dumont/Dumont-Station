@@ -4,27 +4,27 @@ ent-DresserCaptainFilled = cômoda
 
 ent-DresserChiefEngineerFilled = cômoda
     .desc = Cheia de roupas que tu não sabe o dono.
-    .suffix = Preenchido, Engenheiro Chefe
+    .suffix = Preenchido, Engenheiro chefe
 
 ent-DresserChiefMedicalOfficerFilled = cômoda
     .desc = Cheia de roupas que tu não sabe o dono.
-    .suffix = Preenchido, Médico Chefe
+    .suffix = Preenchido, Médico chefe
 
 ent-DresserHeadOfPersonnelFilled = cômoda
     .desc = Cheia de roupas que tu não sabe o dono.
-    .suffix = Preenchido, Chefe dos Funcionários
+    .suffix = Preenchido, Chefe dos funcionários
 
 ent-DresserHeadOfSecurityFilled = cômoda
     .desc = Cheia de roupas que tu não sabe o dono.
-    .suffix = Preenchido, Segurança Chefe
+    .suffix = Preenchido, Segurança chefe
 
 ent-DresserQuarterMasterFilled = cômoda
     .desc = Cheia de roupas que tu não sabe o dono.
-    .suffix = Preenchido, Intendente Logístico
+    .suffix = Preenchido, Intendente logístico
 
 ent-DresserResearchDirectorFilled = cômoda
     .desc = Cheia de roupas que tu não sabe o dono.
-    .suffix = Preenchido, Diretor de Pesquisa
+    .suffix = Preenchido, Diretor de pesquisa
 
 ent-DresserWardenFilled = cômoda
     .desc = Cheia de roupas que tu não sabe o dono.

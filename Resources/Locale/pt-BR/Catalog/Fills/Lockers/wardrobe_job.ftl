@@ -30,11 +30,11 @@ ent-WardrobeBotanistFilled = guarda-roupa botânico
     .desc = Se enraíze entre os homens-planta com estas roupas 100% naturais derivadas de plantas.
     .suffix = Preenchido
 
-ent-WardrobeMedicalDoctorFilled = guarda-roupa do médico
+ent-WardrobeMedicalDoctorFilled = guarda-roupa do Médico
     .desc = Todos nós já brincamos de médico; agora pratique medicina.
     .suffix = Preenchido
 
-ent-WardrobeChapelFilled = guarda-roupa do capelão
+ent-WardrobeChapelFilled = guarda-roupa do Capelão
     .desc = Você precisa estar apresentável para o seu rebanho.
     .suffix = Preenchido
 

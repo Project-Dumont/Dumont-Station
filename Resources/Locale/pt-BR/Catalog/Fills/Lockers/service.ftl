@@ -10,6 +10,6 @@ ent-ClosetLegalFilled = armário jurídico
     .desc = É uma unidade de armazenamento para roupas e itens do tribunal.
     .suffix = Preenchido
 
-ent-LockerBotanistLoot = armário de botanista
+ent-LockerBotanistLoot = armário de Botanista
     .desc = Uma unidade de armazenamento de nanotrasen em edição padrão.
     .suffix = Saque

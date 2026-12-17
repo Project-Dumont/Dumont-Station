@@ -28,7 +28,7 @@ ent-ClothingBackpackDuffelSyndicateFilledCarbine = conjunto M-90gl
 ent-ClothingBackpackDuffelSyndicateAmmoFilled = conjunto de munição
     .desc = Recarregando! Contém 4 carregadores para a C-20r, 5 tambores para a Bulldog, 3 carregadores para a DMR Estoc, 2 caixas de munição para a L6 SAW e 3 carregadores para a Burner.
 
-ent-ClothingBackpackDuffelSyndicateCostumeClown = mala de palhaço
+ent-ClothingBackpackDuffelSyndicateCostumeClown = mala de Palhaço
     .desc = Uma grande mala que consegue carregar mais buzinas do que qualquer outra
     .suffix = sindicato
 

@@ -1,4 +1,4 @@
-ent-LockerSalvageSpecialistFilledHardsuit = equipamento de especialista de exploração
+ent-LockerSalvageSpecialistFilledHardsuit = equipamento de Especialista de exploração
     .desc = Pra os coletadores de lixo com permissão a carregar armas.
     .suffix = Preenchido, Traje hermético
 

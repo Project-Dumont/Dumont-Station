@@ -28,11 +28,11 @@ ent-SuitStorageNTSRA = unidade de armazenamento de traje
 
 ent-SuitStorageEngi = unidade de armazenamento de traje
     .desc = Um armazenamento de alta-tecnologia para segurar trajes espaciais.
-    .suffix = Engenheiro da Estação
+    .suffix = Engenheiro da estação
 
 ent-SuitStorageAtmos = unidade de armazenamento de traje
     .desc = Um armazenamento de alta-tecnologia para segurar trajes espaciais.
-    .suffix = Técnico Atmosférico
+    .suffix = Técnico atmosférico
 
 ent-SuitStorageSec = unidade de armazenamento de traje
     .desc = Um armazenamento de alta-tecnologia para segurar trajes espaciais.
@@ -40,19 +40,19 @@ ent-SuitStorageSec = unidade de armazenamento de traje
 
 ent-SuitStorageCE = unidade de armazenamento de traje
     .desc = Um armazenamento de alta-tecnologia para segurar trajes espaciais.
-    .suffix = Engenheiro Chefe
+    .suffix = Engenheiro chefe
 
 ent-SuitStorageCMO = unidade de armazenamento de traje
     .desc = Um armazenamento de alta-tecnologia para segurar trajes espaciais.
-    .suffix = Médico Chefe
+    .suffix = Médico chefe
 
 ent-SuitStorageRD = unidade de armazenamento de traje
     .desc = Um armazenamento de alta-tecnologia para segurar trajes espaciais.
-    .suffix = Diretor de Pesquisa
+    .suffix = Diretor de pesquisa
 
 ent-SuitStorageHOS = unidade de armazenamento de traje
     .desc = Um armazenamento de alta-tecnologia para segurar trajes espaciais.
-    .suffix = Segurança Chefe
+    .suffix = Segurança chefe
 
 ent-SuitStorageWarden = unidade de armazenamento de traje
     .desc = Um armazenamento de alta-tecnologia para segurar trajes espaciais.
