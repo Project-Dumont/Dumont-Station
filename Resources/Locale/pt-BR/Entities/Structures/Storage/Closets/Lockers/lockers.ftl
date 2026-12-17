@@ -126,3 +126,21 @@ ent-LockerPrisoner7 = armário de prisoneiro
 ent-LockerPrisoner8 = armário de prisoneiro
  .desc = Um armário para segurar os pertences de um prisoneiro quando eles estão na prisão.
 
+ent-LockerShaftMiner = armário do minerador
+    .desc = Contém equipamentos úteis para explorar planetas.
+
+ent-LockerEvacRepair = armário de emergência da nave de evacuação
+    .desc = É emergência até lá embaixo.
+
+ent-LockerBluespaceStation = armário bluespace
+    .desc = Tecnologia de armário avançada.
+    .suffix = uma vez para a estação
+
+ent-LockerClown = armário do palhaço
+    .desc = Uma unidade de armazenamento de nanotrasen em edição padrão.
+
+ent-LockerMime = armário do mímico
+    .desc = Uma unidade de armazenamento de nanotrasen em edição padrão.
+
+ent-LockerRepresentative = armário do representante
+    .desc = Uma unidade de armazenamento de nanotrasen em edição padrão.

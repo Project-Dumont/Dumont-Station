@@ -4,3 +4,6 @@ ent-PlasmaWindow = janela de plasma
 ent-PlasmaWindowDirectional = janela de plasma direcional
     .desc = Não mancha o vidro lá embaixo.
 
+ent-PlasmaWindowDiagonal = janela de plasma
+    .desc = Não mancha o vidro lá embaixo.
+    .suffix = diagonal

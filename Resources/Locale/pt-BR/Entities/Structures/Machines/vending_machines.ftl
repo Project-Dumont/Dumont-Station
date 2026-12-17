@@ -154,3 +154,81 @@ ent-VendingMachineChemicals = Vende-Químicos
 
 ent-VendingMachineChemicalsSyndicate = SyndiSucos
     .desc = Espero que não seja feito com syndies recém-espremidos.
+
+ent-VendingMachineCondiments = estação de condimentos
+    .desc = Passe essas substâncias grossas e gosmentas na comida para um efeito de sabor completo.
+
+ent-VendingMachineBoozeSyndicate = Bruise-O-Mat
+    .desc = Uma Booze-O-Mat reformada para levantar o moral dos operativos. Dá para ver a marca de um hardsuit vermelho-sangue de um lado, e a tinta parece ter queimado do outro.
+
+ent-VendingMachineChefvend = ChefVend
+    .desc = Uma máquina de ingredientes para todas as suas necessidades culinárias.
+
+ent-VendingMachineWinter = WinterDrobe
+    .desc = O melhor lugar para curtir o frio!
+
+ent-VendingMachineColaBlack = Refrescos Robustos
+    .desc = Uma máquina de refrigerante da Robust Industries, LLC.
+    .suffix = Preto
+
+ent-VendingMachineColaRed = Máquina de Space Cola
+    .desc = Vende refrigerante de cola, no espaço.
+
+ent-VendingMachineSpaceUp = Máquina de Space-Up!
+    .desc = Delicie-se com uma explosão de sabor.
+
+ent-VendingMachineSoda = Refrescos Robustos
+    .desc = Uma máquina de refrigerante da Robust Industries, LLC.
+    .suffix = Refrigerante
+
+ent-VendingMachineStarkist = Máquina de Star-kist
+    .desc = O sabor de uma estrela em forma líquida.
+
+ent-VendingMachineShamblersJuice = Máquina de Suco Shambler's
+    .desc = ~Me prepara um pouco daquele Shambler's Juice!~
+
+ent-VendingMachinePwrGame = Máquina de Pwr Game
+    .desc = Você quer, nós temos. Em parceria com Vlad's Salads.
+
+ent-VendingMachineDrGibb = Máquina de Dr. Gibb
+    .desc = Uma explosão enlatada de sabores diferentes nesta máquina!
+
+ent-VendingMachineSmite = Máquina de Smite
+    .desc = Popular com a administração.
+
+ent-VendingMachineSustenance = Máquina de Sustento
+    .desc = Uma máquina de venda que fornece comida, conforme exigido pela seção 47-C do Acordo de Tratamento Ético de Prisioneiros da NT.
+
+ent-VendingMachineSnackBlue = ComaComa Choco Co.
+    .desc = Uma máquina de salgadinhos. Cortesia da compania chocolateira ComaComa Choco, baseada em Marte.
+    .suffix = Azul
+
+ent-VendingMachineSnackOrange = ComaComa Choco Co.
+    .desc = Uma máquina de salgadinhos. Cortesia da compania chocolateira ComaComa Choco, baseada em Marte.
+    .suffix = Laranja
+
+ent-VendingMachineSnackGreen = ComaComa Choco Co.
+    .desc = Uma máquina de salgadinhos. Cortesia da compania chocolateira ComaComa Choco, baseada em Marte.
+    .suffix = Verde
+
+ent-VendingMachineSnackTeal = ComaComa Choco Co.
+    .desc = Uma máquina de salgadinhos. Cortesia da compania chocolateira ComaComa Choco, baseada em Marte.
+    .suffix = Verde-azulado
+
+ent-VendingMachineRobotics = Robotech Deluxe
+    .desc = Todas as ferramentas que você precisa para criar seu próprio exército de robôs.
+
+ent-VendingMachineCuraDrobe = CuraDrobe
+    .desc = Uma máquina de estoque baixo, que só vende roupas para curadores e bibliotecários.
+
+ent-VendingMachineSyndieDrobe = SyndieDrobe
+    .desc = Máquina de guarda-roupa codificada pelo Sindicato; tem roupas de elite para várias operações.
+
+ent-VendingMachineCentDrobe = CentDrobe
+    .desc = Uma máquina de venda única para todas as suas necessidades estéticas do Comando Central!
+
+ent-VendingMachineHappyHonk = Dispensador Happy Honk
+    .desc = Um dispensador de caixas de lanche happy honk feito pela Honk! Co.
+
+ent-VendingMachinePride = Pride-O-Mat
+    .desc = Uma máquina de venda cheia de orgulho.

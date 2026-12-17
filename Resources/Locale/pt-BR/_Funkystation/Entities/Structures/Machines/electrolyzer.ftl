@@ -1,0 +1,1 @@
+ent-Electrolyzer = eletrolisador

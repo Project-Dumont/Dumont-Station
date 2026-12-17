@@ -25,3 +25,57 @@ ent-GasMinerMiasma = minerador de miasma
 ent-GasMinerNitrousOxide = minerador de óxido nitroso
     .desc = gases extraidos do gigante gasoso abaixo (ou acima?) são expelidos por essa máquina enorme.
 
+ent-GasMinerOxygenStation = minerador de o2
+    .desc = gases extraidos do gigante gasoso abaixo (ou acima?) são expelidos por essa máquina enorme.
+    .suffix = Estação, 1000kPa
+
+ent-GasMinerOxygenStationLarge = minerador de o2
+    .desc = gases extraidos do gigante gasoso abaixo (ou acima?) são expelidos por essa máquina enorme.
+    .suffix = Estação Grande, 4500kPa
+
+ent-GasMinerNitrogenStation = minerador de n2
+    .desc = gases extraidos do gigante gasoso abaixo (ou acima?) são expelidos por essa máquina enorme.
+    .suffix = Estação, 1000kPa
+
+ent-GasMinerNitrogenStationLarge = minerador de n2
+    .desc = gases extraidos do gigante gasoso abaixo (ou acima?) são expelidos por essa máquina enorme.
+    .suffix = Estação Grande, 4500kPa
+
+ent-GasMinerFrezon = minerador de frezon
+    .desc = gases extraidos do gigante gasoso abaixo (ou acima?) são expelidos por essa máquina enorme.
+
+ent-GasMinerAmmonia = minerador de amônia
+    .desc = gases extraidos do gigante gasoso abaixo (ou acima?) são expelidos por essa máquina enorme.
+
+ent-GasMinerBZ = minerador de BZ
+    .desc = gases extraidos do gigante gasoso abaixo (ou acima?) são expelidos por essa máquina enorme.
+
+ent-GasMinerHealium = minerador de healium
+    .desc = gases extraidos do gigante gasoso abaixo (ou acima?) são expelidos por essa máquina enorme.
+
+ent-GasMinerNitrium = minerador de nitrium
+    .desc = gases extraidos do gigante gasoso abaixo (ou acima?) são expelidos por essa máquina enorme.
+
+ent-GasMinerPluoxium = minerador de pluoxium
+    .desc = gases extraidos do gigante gasoso abaixo (ou acima?) são expelidos por essa máquina enorme.
+
+ent-GasMinerHydrogen = minerador de hidrogênio
+    .desc = gases extraidos do gigante gasoso abaixo (ou acima?) são expelidos por essa máquina enorme.
+
+ent-GasMinerHyperNoblium = minerador de hyper-noblium
+    .desc = gases extraidos do gigante gasoso abaixo (ou acima?) são expelidos por essa máquina enorme.
+
+ent-GasMinerProtoNitrate = minerador de proto-nitrato
+    .desc = gases extraidos do gigante gasoso abaixo (ou acima?) são expelidos por essa máquina enorme.
+
+ent-GasMinerZauker = minerador de zauker
+    .desc = gases extraidos do gigante gasoso abaixo (ou acima?) são expelidos por essa máquina enorme.
+
+ent-GasMinerHalon = minerador de halon
+    .desc = gases extraidos do gigante gasoso abaixo (ou acima?) são expelidos por essa máquina enorme.
+
+ent-GasMinerHelium = minerador de hélio
+    .desc = gases extraidos do gigante gasoso abaixo (ou acima?) são expelidos por essa máquina enorme.
+
+ent-GasMinerAntiNoblium = minerador de anti-noblium
+    .desc = gases extraidos do gigante gasoso abaixo (ou acima?) são expelidos por essa máquina enorme.

@@ -513,3 +513,18 @@ ent-HighSecArmoryLocked = { ent-AirlockMaint }
 
 ent-AirlockMaintJournalismLocked = { ent-AirlockMaint }
  .desc = { ent-Airlock.desc }
+
+ent-AirlockCentralCommandLocked = porta
+    .desc = Ela abre, ela fecha, talvez ela te esmague.
+    .suffix = Comando Central, Trancado
+
+ent-AirlockEVALocked = porta
+    .desc = Ela abre, ela fecha, talvez ela te esmague.
+    .suffix = EVA, Trancado
+
+ent-AirlockMaintServiceLocked = porta
+    .desc = Ela abre, ela fecha, talvez ela te esmague.
+
+ent-AirlockHatchSyndicate = escotilha hermética
+    .desc = Ela abre, ela fecha, talvez ela te esmague.
+    .suffix = Sindicato, Trancado

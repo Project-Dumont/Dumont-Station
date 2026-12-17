@@ -7,3 +7,6 @@ ent-TintedWindow = janela colorida
 ent-WindowReinforcedDirectional = janela reforçada direcional
     .desc = Não mancha o vidro lá embaixo.
 
+ent-ReinforcedWindowDiagonal = janela reforçada
+    .desc = Não mancha o vidro lá embaixo.
+    .suffix = diagonal

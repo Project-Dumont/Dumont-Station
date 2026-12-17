@@ -66,3 +66,44 @@ ent-CrateLivestock = caixa de gado
 
 ent-CrateCoffin = caixão
     .desc = Um caixão confortável, perfeito para corpos e vampiros.
+
+ent-CrateWeb = caixa de teia
+    .desc = Um grande recipiente para itens.
+
+ent-CrateChemistrySecure = caixa segura de química
+    .desc = Um grande recipiente para itens.
+
+ent-CrateContrabandStorageSecure = caixa de armazenamento de contrabando
+    .desc = Uma caixa trancada com acesso do arsenal, para guardar contrabando confiscado de suspeitos ou prisioneiros.
+    .suffix = Arsenal, Seguro
+
+ent-CrateRodentCage = gaiola de hamster
+    .desc = Um grande recipiente para itens.
+
+ent-CratePirate = baú pirata
+    .desc = Um baú de pirata espacial, não é para marinheiro de água doce da estação.
+
+ent-CrateToyBox = caixa de brinquedos
+    .desc = Uma caixa transbordando de diversão.
+    .suffix = Vazio
+
+ent-CrateWoodenGrave = túmulo
+    .desc = Alguém morreu aqui...
+    .suffix = madeira
+
+ent-CrateStoneGrave = túmulo
+    .desc = Alguém morreu aqui...
+    .suffix = pedra
+
+ent-CrateSyndicate = caixa do Sindicato
+    .desc = Uma caixa de aço escuro com faixas vermelhas e uma letra S em relevo na frente.
+
+ent-CrateTrashCart = carrinho de lixo
+    .desc = Um grande recipiente para itens.
+
+ent-CrateTrashCartJani = carrinho de lixo da zeladoria
+    .desc = Um grande recipiente para itens.
+
+ent-InvisibleCrate = caixa
+    .desc = Um grande recipiente para itens.
+    .suffix = Furtivo
