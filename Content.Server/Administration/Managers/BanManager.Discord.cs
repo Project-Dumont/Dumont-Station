@@ -93,7 +93,7 @@ public sealed partial class BanManager
     { //roleban is SHIT, it send a message to every role
         try
         {
-            await Task.Delay(200); // Bandaid 
+            await Task.Delay(2000); // Bandaid 
             if (_webhookData is null || string.IsNullOrEmpty(_rolebans))
                 return;
 
