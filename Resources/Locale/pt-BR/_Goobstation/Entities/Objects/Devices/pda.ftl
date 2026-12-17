@@ -22,7 +22,7 @@ ent-NanotrasenRepresentativePDA = PDA do representante da Nanotrasen
 ent-TrainerPDA = PDA do instrutor de carreira
     .desc = Um PDA padrão de instrutor de carreira da Nanotrasen.
 
-ent-NavyCaptainPDA = PDA do capitão da marinha
+ent-NavyCaptainPDA = PDA do Capitão da marinha
     .desc = O diabo mora nos detalhes.
 
 ent-NavyOfficerPDA = PDA do oficial da marinha
@@ -46,16 +46,16 @@ ent-HighCommandPDA = PDA do alto comandante
 ent-VirologistPDA = PDA de virologia
     .desc = Você não tem certeza se é seguro tocar nele.
 
-ent-SecurityClownPDA = PDA de palhaço da segurança
+ent-SecurityClownPDA = PDA de Palhaço da segurança
     .desc = Quem tem um PDA rosa na segurança?
 
-ent-CommandMaidPDA = PDA de empregada do comando
+ent-CommandMaidPDA = PDA de Empregada do comando
     .desc = Cheira a alvejante.
 
 ent-PartyMakerPDA = PDA de animador de festas
     .desc = O melhor ajudante para fazer uma festa.
 
-ent-RoboticistPDA = PDA de roboticista
+ent-RoboticistPDA = PDA de Roboticista
     .desc = Está coberto de ambições fracassadas.
 
 ent-RadioHostPDA = PDA de locutor de rádio
