@@ -1,3 +1,6 @@
+ent-MobHoloClownGuardian = HoloPalhaço
+    .desc = Um redemoinho hipnotizante de padrões de luz sólida tece um palhaço azul de origem duvidosa.
+
 ent-MobGuardianBase = Base do Guardião
      .desc = Guardião
 

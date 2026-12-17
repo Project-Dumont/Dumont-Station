@@ -1,0 +1,6 @@
+ent-MobHastur = ????
+    .desc = Aquele-que-não-deve-ser-nomeado...
+
+ent-MobHasturClone = ????
+    .desc = Aquele-que-não-deve-ser-nomeado...
+    .suffix = DO NOT MAP
