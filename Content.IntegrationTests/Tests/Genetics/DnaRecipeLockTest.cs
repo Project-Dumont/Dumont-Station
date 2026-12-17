@@ -104,6 +104,14 @@ public sealed class DnaRecipeLockTest
             var present = RecipeGenes(comp, recipeIds);
             Assert.That(present, Is.Not.Empty);
 
+            // The control must actually run: an ordinary gene has to become
+            // active and applied, otherwise the recipe assertions below would
+            // pass vacuously when the event is ignored.
+            var ordinary = comp.EnzymesPrototypes!.Single(g => g.EnzymesPrototypeId == "GeneticsLaserEyesBasic");
+            Assert.That(ordinary.Active, Is.True, "the test control must activate ordinary genes");
+            Assert.That(comp.AppliedGenes.Contains(ordinary.EnzymesPrototypeId), Is.True,
+                "the activated ordinary gene must be applied to the body");
+
             foreach (var gene in present)
             {
                 Assert.That(sequencing.IsGeneDiscovered(gene.EnzymesPrototypeId), Is.False,
@@ -113,6 +121,64 @@ public sealed class DnaRecipeLockTest
                 Assert.That(comp.AppliedGenes.Contains(gene.EnzymesPrototypeId), Is.False,
                     $"{gene.EnzymesPrototypeId} must not be applied by the test control");
             }
+        });
+
+        await pair.CleanReturnAsync();
+    }
+
+    [Test]
+    public async Task TestControlsNeverActivateUnlockedRecipeGenes()
+    {
+        await using var pair = await PoolManager.GetServerClient(new PoolSettings { Connected = true });
+        var server = pair.Server;
+        var entMan = server.EntMan;
+        var dna = server.System<DnaModifierSystem>();
+        var containers = server.System<SharedContainerSystem>();
+        var prototypes = server.ResolveDependency<IPrototypeManager>();
+        var map = await pair.CreateTestMap();
+
+        EntityUid console = default;
+        EntityUid subject = default;
+        string recipeId = string.Empty;
+
+        await server.WaitAssertion(() =>
+        {
+            console = entMan.Spawn("DnaModifierConsole", map.MapCoords);
+            entMan.GetComponent<ApcPowerReceiverComponent>(console).Powered = true;
+            subject = SpawnScannedBody(console, entMan, containers,
+                map.MapCoords.Offset(new Vector2(2f, 0f)));
+
+            var comp = entMan.GetComponent<DnaModifierComponent>(subject);
+            var recipe = RecipeGenes(comp, RecipeIds(prototypes)).FirstOrDefault();
+            Assert.That(recipe, Is.Not.Null, "the subject needs a recipe block for this test");
+            recipeId = recipe!.EnzymesPrototypeId;
+
+            // Simulate a recipe unlocked earlier by the combine tab. The
+            // result is discovered but still inactive on this subject.
+            Assert.That(dna.DiscoverGene(recipeId, allowRecipe: true), Is.True);
+            Assert.That(recipe.Active, Is.False);
+        });
+
+        await server.WaitAssertion(() =>
+        {
+            entMan.EventBus.RaiseLocalEvent(console, new GeneticRevealAllMessage());
+        });
+
+        await server.WaitRunTicks(5);
+
+        await server.WaitAssertion(() =>
+        {
+            var comp = entMan.GetComponent<DnaModifierComponent>(subject);
+            var recipe = comp.EnzymesPrototypes!.Single(g => g.EnzymesPrototypeId == recipeId);
+            var ordinary = comp.EnzymesPrototypes!.Single(g => g.EnzymesPrototypeId == "GeneticsLaserEyesBasic");
+
+            Assert.That(ordinary.Active, Is.True, "the test control must still activate ordinary genes");
+            Assert.That(recipe.Active, Is.False,
+                "the test control must never activate a recipe gene, even after it is unlocked");
+            Assert.That(comp.AppliedGenes.Contains(recipeId), Is.False,
+                "the recipe gene must not be applied by the test control");
+            Assert.That(dna.IsGeneDiscovered(recipeId), Is.True,
+                "the test control must not undo a recipe unlocked by combining");
         });
 
         await pair.CleanReturnAsync();
@@ -144,6 +210,14 @@ public sealed class DnaRecipeLockTest
                 $"{recipe.EnzymesPrototypeId} must be deactivated when it was never unlocked");
             Assert.That(comp.AppliedGenes.Contains(recipe.EnzymesPrototypeId), Is.False,
                 $"{recipe.EnzymesPrototypeId} must not be applied while locked");
+
+            // Even an explicit activation request is refused while the recipe
+            // has not been unlocked by combining its ingredients.
+            dna.SetGeneActive((body, comp), recipe, true);
+            Assert.That(recipe.Active, Is.False,
+                $"{recipe.EnzymesPrototypeId} must refuse activation before the recipe is unlocked");
+            Assert.That(comp.AppliedGenes.Contains(recipe.EnzymesPrototypeId), Is.False,
+                $"{recipe.EnzymesPrototypeId} must not be applied by a refused activation");
         });
 
         await pair.CleanReturnAsync();

@@ -21,11 +21,11 @@ public sealed partial class AntiGlowAuraComponent : Component
     ///     Opacidade máxima no centro da aura.
     /// </summary>
     [DataField, AutoNetworkedField]
-    public float Strength = 0.65f;
+    public float Strength = 0.9f;
 
     /// <summary>
     ///     Cor da aura; o alpha é multiplicado por <see cref="Strength"/>.
     /// </summary>
     [DataField, AutoNetworkedField]
-    public Color Color = Color.FromHex("#04070D");
+    public Color Color = Color.FromHex("#01030A");
 }

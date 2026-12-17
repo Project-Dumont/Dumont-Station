@@ -11,9 +11,9 @@ void fragment() {
     if (dist >= 1.0)
         discard;
 
-    // Queda suave, com derivada zero na borda, para nao aparecer o contorno do quad.
-    highp float falloff = 1.0 - dist;
-    falloff = falloff * falloff * (3.0 - 2.0 * falloff);
+    // Nucleo escuro mais fechado ate ~35% do raio e queda suave ate sumir na
+    // borda, sem derivada descontinua para nao marcar o contorno do quad.
+    highp float falloff = 1.0 - smoothstep(0.35, 1.0, dist);
 
     COLOR = vec4(auraColor.rgb, auraColor.a * auraStrength * falloff);
 }
