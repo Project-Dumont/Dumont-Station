@@ -50,6 +50,13 @@
 
         <ItemList Name="MusicList" SelectMode="Button" Margin="4" VerticalExpand="True" HorizontalExpand="True"/>
 
+        <Label
+            Name="StopHintLabel"
+            Text="{Loc 'jukebox-remote-stop-to-change'}"
+            FontColorOverride="#e0a030"
+            HorizontalAlignment="Center"
+            Visible="False"/>
+
         <BoxContainer Name="VolumeRow" Orientation="Horizontal" Margin="4 0" Visible="False">
             <Label Text="{Loc 'jukebox-remote-volume'}"/>
             <Slider Name="VolumeSlider" HorizontalExpand="True"/>

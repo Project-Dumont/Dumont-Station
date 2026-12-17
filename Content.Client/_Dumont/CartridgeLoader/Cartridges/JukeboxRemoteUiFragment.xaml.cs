@@ -7,6 +7,7 @@ using Robust.Client.UserInterface.Controls;
 using Robust.Client.UserInterface.XAML;
 using Robust.Shared.Maths;
 using Robust.Shared.Prototypes;
+using Robust.Shared.Timing;
 
 namespace Content.Client._Dumont.CartridgeLoader.Cartridges;
 
@@ -22,6 +23,9 @@ public sealed partial class JukeboxRemoteUiFragment : BoxContainer
 
     private const string LockedIcon = "/Textures/Interface/VerbIcons/lock.svg.192dpi.png";
     private const string UnlockedIcon = "/Textures/Interface/VerbIcons/unlock.svg.192dpi.png";
+
+    private const float StopHintSeconds = 3f;
+    private float _hintTimeLeft;
 
     private bool _playing;
     private bool _locked;
@@ -50,8 +54,18 @@ public sealed partial class JukeboxRemoteUiFragment : BoxContainer
 
         MusicList.OnItemSelected += args =>
         {
-            if (MusicList[args.ItemIndex].Metadata is string songId)
-                Send(JukeboxRemoteAction.SelectSong, songId: songId);
+            if (MusicList[args.ItemIndex].Metadata is not string songId)
+                return;
+
+            if (_playing)
+            {
+                HighlightSelected();
+                StopHintLabel.Visible = true;
+                _hintTimeLeft = StopHintSeconds;
+                return;
+            }
+
+            Send(JukeboxRemoteAction.SelectSong, songId: songId);
         };
 
         SearchToggle.OnToggled += args =>
@@ -91,7 +105,7 @@ public sealed partial class JukeboxRemoteUiFragment : BoxContainer
         var connected = state.Status == JukeboxRemoteStatus.Connected;
         PlayPauseButton.Disabled = !connected;
         StopButton.Disabled = !connected;
-        TimeSlider.Disabled = !connected || state.Length <= 0f;
+        TimeSlider.Disabled = !connected || !state.Seekable;
         LockButton.Disabled = state.Status is not (JukeboxRemoteStatus.Connected or JukeboxRemoteStatus.NoPower);
 
         _locked = state.Locked;
@@ -116,6 +130,9 @@ public sealed partial class JukeboxRemoteUiFragment : BoxContainer
         _playing = state.Playing;
         UpdatePlayPauseButton();
 
+        if (!_playing)
+            StopHintLabel.Visible = false;
+
         _selectedSongId = state.SongId?.Id;
         NowPlayingLabel.Text = state.SongId != null && _proto.TryIndex(state.SongId, out var song)
             ? Loc.GetString("jukebox-remote-now-playing", ("song", song.Name))
@@ -128,6 +145,18 @@ public sealed partial class JukeboxRemoteUiFragment : BoxContainer
             VolumeSlider.SetValueWithoutEvent(state.Volume);
             UpdateVolumeLabel();
         }
+    }
+
+    protected override void FrameUpdate(FrameEventArgs args)
+    {
+        base.FrameUpdate(args);
+
+        if (_hintTimeLeft <= 0f)
+            return;
+
+        _hintTimeLeft -= args.DeltaSeconds;
+        if (_hintTimeLeft <= 0f)
+            StopHintLabel.Visible = false;
     }
 
     private void UpdatePlayPauseButton()

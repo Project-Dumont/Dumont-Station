@@ -31,9 +31,11 @@ jukebox-remote-status-no-power = Jukebox has no power
 
 jukebox-remote-now-playing = Selected: {$song}
 jukebox-remote-no-song = No song selected
+jukebox-remote-stop-to-change = Stop the song to choose another one.
 
 jukebox-locked-message = The chef or the bartender locked the jukebox. Ask them to unlock it.
 jukebox-remote-lock = Lock the jukebox
 jukebox-remote-unlock = Unlock the jukebox
 jukebox-remote-locked = Jukebox locked.
 jukebox-remote-unlocked = Jukebox unlocked.
+

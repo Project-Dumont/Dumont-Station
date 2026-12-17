@@ -125,7 +125,7 @@ public sealed partial class JukeboxRemoteCartridgeSystem : EntitySystem
                 break;
             case JukeboxRemoteAction.Seek:
                 var length = GetSongLength(ent, jukeboxComp.SelectedSongId);
-                if (float.IsFinite(msg.Time) && length > 0f)
+                if (float.IsFinite(msg.Time) && length > 0f && GetActiveAudio(jukeboxComp) != null)
                     _jukebox.SetTime(jukeboxComp, Math.Clamp(msg.Time, 0f, length));
                 break;
         }
@@ -218,7 +218,8 @@ public sealed partial class JukeboxRemoteCartridgeSystem : EntitySystem
             jukeboxComp.Volume,
             GetPosition(jukeboxComp, length),
             length,
-            jukeboxComp.Locked);
+            jukeboxComp.Locked,
+            length > 0f && GetActiveAudio(jukeboxComp) != null);
     }
 
     private float GetSongLength(Entity<JukeboxRemoteCartridgeComponent> ent, ProtoId<JukeboxPrototype>? song)
@@ -240,7 +241,7 @@ public sealed partial class JukeboxRemoteCartridgeSystem : EntitySystem
     /// </summary>
     private float GetPosition(JukeboxComponent jukebox, float length)
     {
-        if (!TryComp(jukebox.AudioStream, out AudioComponent? audio) || audio.State == AudioState.Stopped)
+        if (GetActiveAudio(jukebox) is not { } audio)
             return 0f;
 
         var now = audio.PauseTime ?? _timing.CurTime;
@@ -252,5 +253,12 @@ public sealed partial class JukeboxRemoteCartridgeSystem : EntitySystem
         var state = BuildState(ent, loader);
         ent.Comp.LastState = state;
         _cartridge.UpdateCartridgeUiState(loader, state);
+    }
+
+    private AudioComponent? GetActiveAudio(JukeboxComponent jukebox)
+    {
+        return TryComp(jukebox.AudioStream, out AudioComponent? audio) && audio.State != AudioState.Stopped
+            ? audio
+            : null;
     }
 }

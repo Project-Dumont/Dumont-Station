@@ -30,6 +30,8 @@ public sealed class JukeboxRemoteUiState : BoundUserInterfaceState
 
     public readonly bool Locked;
 
+    public readonly bool Seekable;
+
     public JukeboxRemoteUiState(
         JukeboxRemoteStatus status,
         ProtoId<JukeboxPrototype>? songId,
@@ -37,7 +39,8 @@ public sealed class JukeboxRemoteUiState : BoundUserInterfaceState
         float volume,
         float position = 0f,
         float length = 0f,
-        bool locked = false)
+        bool locked = false,
+        bool seekable = false)
     {
         Status = status;
         SongId = songId;
@@ -46,6 +49,7 @@ public sealed class JukeboxRemoteUiState : BoundUserInterfaceState
         Position = position;
         Length = length;
         Locked = locked;
+        Seekable = seekable;
     }
 
     /// <summary>
@@ -60,6 +64,7 @@ public sealed class JukeboxRemoteUiState : BoundUserInterfaceState
                // The time is shown in whole seconds, only a new second needs a new state.
                && (int) Position == (int) other.Position
                && MathF.Abs(Length - other.Length) < 0.01f
-               && Locked == other.Locked;
+               && Locked == other.Locked
+               && Seekable == other.Seekable;
     }
 }

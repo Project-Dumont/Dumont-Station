@@ -8,6 +8,7 @@ namespace Content.Client._Dumont.CartridgeLoader.Cartridges;
 public sealed partial class JukeboxRemoteUi : UIFragment
 {
     private JukeboxRemoteUiFragment? _fragment;
+    private BoundUserInterface? _owner;
 
     public override Control GetUIFragmentRoot()
     {
@@ -16,12 +17,12 @@ public sealed partial class JukeboxRemoteUi : UIFragment
 
     public override void Setup(BoundUserInterface ui, EntityUid? fragmentOwner)
     {
-        _fragment = new JukeboxRemoteUiFragment();
+        if (_fragment is { Disposed: false } && _owner == ui)
+            return;
 
-        _fragment.OnMessage += message =>
-        {
-            ui.SendMessage(new CartridgeUiMessage(message));
-        };
+        _owner = ui;
+        _fragment = new JukeboxRemoteUiFragment();
+        _fragment.OnMessage += message => ui.SendMessage(new CartridgeUiMessage(message));
     }
 
     public override void UpdateState(BoundUserInterfaceState state)
