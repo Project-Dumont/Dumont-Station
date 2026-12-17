@@ -4,7 +4,7 @@ ent-TargetHuman = alvo humano
 ent-TargetSyndicate = alvo do Sindicato
     .desc = Um alvo de tiro. Este é um agente do Sindicato.
 
-ent-TargetClown = alvo de palhaço
+ent-TargetClown = alvo de Palhaço
     .desc = Um alvo de tiro. Este é um palhaço.
 
 ent-TargetStrange = alvo estranho

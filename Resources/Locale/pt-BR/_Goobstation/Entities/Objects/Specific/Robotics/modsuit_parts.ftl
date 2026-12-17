@@ -16,7 +16,7 @@ ent-ModsuitShell = casco do MOD
 ent-ModsuitPlatingExternal = revestimento externo padrão do MOD
     .desc = Uma peça usada na construção de MODs.
 
-ent-ModsuitPlatingParamedic = revestimento padrão de paramédico 'sanitater' do MOD
+ent-ModsuitPlatingParamedic = revestimento padrão de Paramédico 'sanitater' do MOD
     .desc = Uma peça usada na construção de MODs.
 
 ent-ModsuitPlatingEngineer = revestimento padrão de engenheiro 'sapper' do MOD
@@ -34,13 +34,13 @@ ent-ModsuitPlatingSecurity = revestimento padrão da segurança 'soldat' do MOD
 ent-ModsuitPlatingHeadOfSecurity = revestimento padrão do chefe de segurança 'bulwark' do MOD
     .desc = Uma peça usada na construção de MODs.
 
-ent-ModsuitPlatingCaptain = revestimento padrão 'magnate' do capitão do MOD
+ent-ModsuitPlatingCaptain = revestimento padrão 'magnate' do Capitão do MOD
     .desc = Uma peça usada na construção de MODs.
 
-ent-ModsuitPlatingRD = revestimento padrão 'minerva' do diretor de pesquisa do MOD
+ent-ModsuitPlatingRD = revestimento padrão 'minerva' do Diretor de pesquisa do MOD
     .desc = Uma peça usada na construção de MODs.
 
-ent-ModsuitPlatingAtmostech = revestimento padrão 'aeolus' do técnico atmosférico do MOD
+ent-ModsuitPlatingAtmostech = revestimento padrão 'aeolus' do Técnico atmosférico do MOD
     .desc = Uma peça usada na construção de MODs.
 
 ent-ModsuitPlatingBrigMed = revestimento padrão de trauma da segurança do MOD

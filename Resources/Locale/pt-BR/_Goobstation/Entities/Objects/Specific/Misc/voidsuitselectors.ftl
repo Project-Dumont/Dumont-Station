@@ -1,4 +1,4 @@
-ent-UndeterminedVoidsuitParamedic = seletor de hardsuit de paramédico
+ent-UndeterminedVoidsuitParamedic = seletor de hardsuit de Paramédico
     .desc = Um pequeno controle remoto que usa tecnologia bluespace para entregar um hardsuit ou modsuit à sua escolha.
 
 ent-UndeterminedVoidsuitSecurity = seletor de hardsuit da segurança
@@ -10,8 +10,8 @@ ent-UndeterminedVoidsuitHeadOfSecurity = seletor de hardsuit do chefe de seguran
 ent-UndeterminedVoidsuitEngineer = seletor de hardsuit de engenheiro
     .desc = Um pequeno controle remoto que usa tecnologia bluespace para entregar um hardsuit ou modsuit à sua escolha.
 
-ent-UndeterminedVoidsuitCaptain = seletor de hardsuit do capitão
+ent-UndeterminedVoidsuitCaptain = seletor de hardsuit do Capitão
     .desc = Um pequeno controle remoto que usa tecnologia bluespace para entregar um hardsuit ou modsuit à sua escolha.
 
-ent-UndeterminedVoidsuitRD = seletor de hardsuit do diretor de pesquisa
+ent-UndeterminedVoidsuitRD = seletor de hardsuit do Diretor de pesquisa
     .desc = Um pequeno controle remoto que usa tecnologia bluespace para entregar um hardsuit ou modsuit à sua escolha.

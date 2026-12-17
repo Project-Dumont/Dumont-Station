@@ -1,2 +1,2 @@
-ent-KeyRingJanitor = chaveiro do zelador
+ent-KeyRingJanitor = chaveiro do Zelador
     .desc = O melhor amigo do zelador: seu velho e fiel chaveiro. Você nunca lembra direito qual chave é de qual porta.
