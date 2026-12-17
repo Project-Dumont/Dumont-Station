@@ -146,7 +146,7 @@ ent-BoxFlare = caixa de sinalizador
 ent-BoxTrashbag = caixa de sacolas de lixo
     .desc = Uma caixa de sacolas de lixo. Sons de felicidade dos zeladores.
 
-ent-BoxEncryptionKeyPassenger = caixa de chaves de criptografia de passageiro
+ent-BoxEncryptionKeyPassenger = caixa de chaves de criptografia de Passageiro
     .desc = Uma caixa de chaves de criptografia sobressalentes.
 
 ent-BoxEncryptionKeyCargo = caixa de chaves de criptografia de carga
@@ -161,7 +161,7 @@ ent-BoxEncryptionKeyMedicalScience = caixa de chaves de criptografia de med-sci
 ent-BoxEncryptionKeyMedical = caixa de chaves de criptografia de medicina
     .desc = Uma caixa de chaves de criptografia sobressalentes.
 
-ent-BoxEncryptionKeyRobo = caixa de chaves de criptografia de roboticista
+ent-BoxEncryptionKeyRobo = caixa de chaves de criptografia de Roboticista
     .desc = Uma caixa de chaves de criptografia sobressalentes.
 
 ent-BoxEncryptionKeyScience = caixa de chaves de criptografia de ciência

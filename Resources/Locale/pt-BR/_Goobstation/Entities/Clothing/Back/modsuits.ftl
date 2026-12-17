@@ -1,7 +1,7 @@
-ent-ClothingModsuitCaptain = controle de modsuit "magnata" do capitão
+ent-ClothingModsuitCaptain = controle de modsuit "magnata" do Capitão
     .desc = Uma unidade de controle brilhante cravejada com diamantes, ametistas e outras pedras preciosas. Custou uma fortuna para ser criada e outra fortuna para manter ela no estado limpo que ela atualmente está. Essa porra é nada pra tu, cara.
 
-ent-ClothingModsuitCaptainPowerCell = controle de modsuit "magnata" do capitão
+ent-ClothingModsuitCaptainPowerCell = controle de modsuit "magnata" do Capitão
     .desc = Uma unidade de controle brilhante cravejada com diamantes, ametistas e outras pedras preciosas. Custou uma fortuna para ser criada e outra fortuna para manter ela no estado limpo que ela atualmente está. Essa porra é nada pra tu, cara.
 
 ent-ClothingModsuitHeadOfSecurity = controle de modsuit "bulwark" do chefe de segurança
@@ -22,10 +22,10 @@ ent-ClothingModsuitPraetorian = controle de modsuit "pretoriano"
 ent-ClothingModsuitPraetorianPowerCell = controle de modsuit "pretoriano"
     .desc = Uma unidade de controle para uma modsuit altamente resistente, especializada para os oficiais Blueshield.
 
-ent-ClothingModsuitResearchDirector = controle de modsuit "minerva" do diretor de pesquisa
+ent-ClothingModsuitResearchDirector = controle de modsuit "minerva" do Diretor de pesquisa
     .desc = Uma unidade de controle para uma modsuit capaz de aguentar uma explosão de artilharia, feita para o diretor de pesquisa.
 
-ent-ClothingModsuitResearchDirectorPowerCell = controle de modsuit "minerva" do diretor de pesquisa
+ent-ClothingModsuitResearchDirectorPowerCell = controle de modsuit "minerva" do Diretor de pesquisa
     .desc = Uma unidade de controle para uma modsuit capaz de aguentar uma explosão de artilharia, feita para o diretor de pesquisa.
 
 ent-ClothingModsuitAtmostech = controle de modsuit "Éolo"

@@ -40,7 +40,7 @@ ent-WardrobeFormal = armário formal
 ent-ClosetChef = armário do chef
     .desc = É uma unidade de armazenamento para roupas de alimentação e ratoeiras.
 
-ent-WardrobeChapel = guarda-roupa do capelão
+ent-WardrobeChapel = guarda-roupa do Capelão
     .desc = É uma unidade de armazenamento para trajes religiosos aprovados pela Nanotrasen.
 
 ent-ClosetLegal = armário jurídico
@@ -55,7 +55,7 @@ ent-WardrobeSalvage = guarda-roupa de salvamento
 ent-WardrobeEngineering = guarda-roupa de engenharia
     .desc = { "" }
 
-ent-WardrobeMedicalDoctor = guarda-roupa do médico
+ent-WardrobeMedicalDoctor = guarda-roupa do Médico
     .desc = { "" }
 
 ent-WardrobeRobotics = guarda-roupa robótico

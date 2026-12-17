@@ -28,52 +28,52 @@ ent-ClothingOuterEnvirosuitGSO = Traje hermético do Oficial Greenshield
 ent-ClothingOuterEnvirosuitNTR = Traje hermético do Representante da Nanotrasen
     .desc = Um traje de contenção especial que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Foi modificado para atender os padrões de beleza do Representante.
 
-ent-ClothingOuterEnvirosuitAtmosV1 = Traje hermético de Técnico Atmosférico
+ent-ClothingOuterEnvirosuitAtmosV1 = Traje hermético de Técnico atmosférico
     .desc = Um traje de contenção especial que protege contra ambientes perigosos de baixa pressão. Possui blindagem térmica.
 
-ent-ClothingOuterEnvirosuitAtmosV2 = Traje hermético de Técnico Atmosférico
+ent-ClothingOuterEnvirosuitAtmosV2 = Traje hermético de Técnico atmosférico
     .desc = Um traje de contenção especial que protege contra ambientes perigosos de baixa pressão. Possui blindagem térmica.
 
-ent-ClothingOuterEnvirosuitEngineerV1 = Traje hermético de Engenheiro da Estação
+ent-ClothingOuterEnvirosuitEngineerV1 = Traje hermético de Engenheiro da estação
     .desc = Um traje de contenção especial que protege contra ambientes perigosos de baixa pressão. Possui blindagem contra radiação.
 
-ent-ClothingOuterEnvirosuitEngineerV2 = Traje hermético de Engenheiro da Estação
+ent-ClothingOuterEnvirosuitEngineerV2 = Traje hermético de Engenheiro da estação
     .desc = Um traje de contenção especial que protege contra ambientes perigosos de baixa pressão. Possui blindagem contra radiação.
 
-ent-ClothingOuterEnvirosuitEngineerV3 = Traje hermético de Engenheiro da Estação
+ent-ClothingOuterEnvirosuitEngineerV3 = Traje hermético de Engenheiro da estação
     .desc = Um traje de contenção especial que protege contra ambientes perigosos de baixa pressão. Possui blindagem contra radiação.
 
-ent-ClothingOuterEnvirosuitEngineerV4 = Traje hermético de Engenheiro da Estação
+ent-ClothingOuterEnvirosuitEngineerV4 = Traje hermético de Engenheiro da estação
     .desc = Um traje de contenção especial que protege contra ambientes perigosos de baixa pressão. Possui blindagem contra radiação.
 
-ent-ClothingOuterEnvirosuitTechAssistant = Traje hermético de Assistente Técnico
+ent-ClothingOuterEnvirosuitTechAssistant = Traje hermético de Assistente técnico
     .desc = Um traje de contenção especial que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Ele não protege o usuário contra a pressão. Projetado para assistentes técnicos.
 
 ent-ClothingOuterEnvirosuitCap = Traje hermético do Capitão
     .desc = Um traje de contenção especial que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Inclui proteção contra pressão. Projetado para o capitão da estação.
 
-ent-ClothingOuterEnvirosuitCE = Traje hermético do Engenheiro Chefe
+ent-ClothingOuterEnvirosuitCE = Traje hermético do Engenheiro chefe
     .desc = Um traje de contenção de engenharia especial, projetado para operações em ambientes de baixa pressão e alta radioatividade. Conta com um gerador de mini singularidade que alimenta o traje. Desenvolvido para o engenheiro-chefe da estação.
 
 ent-ClothingOuterEnvirosuitCMO = Traje hermético do Chefe Médico
     .desc = Um traje de contenção especial que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Projetado para o médico chefe da estação.
 
-ent-ClothingOuterEnvirosuitHOP = Traje hermético do Chefe dos Funcionários
+ent-ClothingOuterEnvirosuitHOP = Traje hermético do Chefe dos funcionários
     .desc = Um traje de contenção especial que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Projetado para o chefe dos funcionários da estação
 
-ent-ClothingOuterEnvirosuitHOS = Traje hermético do Segurança Chefe
+ent-ClothingOuterEnvirosuitHOS = Traje hermético do Segurança chefe
     .desc = Um traje de contenção e segurança blindado, projetado para lidar com ameaças à estação. Projetado para o Pessoa Plasma mais osso duro de roer da estação.
 
 ent-ClothingOuterEnvirosuitQM = Traje hermético do Almoxarife
     .desc = Um traje de contenção projetado para a pessoa, provavelmente, mais rica da estação
 
-ent-ClothingOuterEnvirosuitRD = Traje hermético do Diretor de Pesquisa
+ent-ClothingOuterEnvirosuitRD = Traje hermético do Diretor de pesquisa
     .desc = Um traje de contenção especial que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Projetado para lidar com anomalias e experimentos perigosos.
 
 ent-ClothingOuterEnvirosuitChemist = Traje hermético de Químico
     .desc = Um traje de contenção especial que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Possui um revestimento adicional para resistir a danos causados ​​por substâncias cáusticas.
 
-ent-ClothingOuterEnvirosuitMedicalIntern = Traje hermético do Médico em Treinamento
+ent-ClothingOuterEnvirosuitMedicalIntern = Traje hermético do Médico em treinamento
     .desc = Um traje de contenção especial que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Projetado para médicos em treinamento.
 
 ent-ClothingOuterEnvirosuitMedic = Traje hermético do Médico
@@ -100,7 +100,7 @@ ent-ClothingOuterEnvirosuitRoboticist = Traje hermético do Roboticista
 ent-ClothingOuterEnvirosuitScientist = Traje hermético do Cientista
     .desc = Um traje de contenção especial que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Projetado para cientistas.
 
-ent-ClothingOuterEnvirosuitBrigmedic = Traje hermético do Clínico Brigadista
+ent-ClothingOuterEnvirosuitBrigmedic = Traje hermético do Clínico brigadista
     .desc = Um traje de contenção e segurança blindado, projetado para lidar com ameaças à estação. Projetado para o clínico brigadista.
 
 ent-ClothingOuterEnvirosuitCadet = Traje hermético do Cadete de Segurança
@@ -115,13 +115,13 @@ ent-ClothingOuterEnvirosuitPrisonGuard = Traje hermético do Guarda Prisional
 ent-ClothingOuterEnvirosuitPrisoner = Traje hermético do Prisioneiro
     .desc = Um traje de contenção especial que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Foi modificado para conter prisioneiros que são Pessoa Plasma. Não pode ser removido por conta própria, é necessária assistência externa.
 
-ent-ClothingOuterEnvirosuitSecurityV1 = Traje hermético do Oficial de Segurança
+ent-ClothingOuterEnvirosuitSecurityV1 = Traje hermético do Oficial de segurança
     .desc = Um traje de contenção e segurança blindado, projetado para lidar com ameaças à estação.
 
-ent-ClothingOuterEnvirosuitSecurityV2 = Traje hermético do Oficial de Segurança
+ent-ClothingOuterEnvirosuitSecurityV2 = Traje hermético do Oficial de segurança
     .desc = Um traje de contenção e segurança blindado, projetado para lidar com ameaças à estação.
 
-ent-ClothingOuterEnvirosuitSecurityV3 = Traje hermético do Oficial de Segurança
+ent-ClothingOuterEnvirosuitSecurityV3 = Traje hermético do Oficial de segurança
     .desc = Um traje de contenção e segurança blindado, projetado para lidar com ameaças à estação.
 
 ent-ClothingOuterEnvirosuitWarden = Traje hermético do Carcereiro
@@ -142,7 +142,7 @@ ent-ClothingOuterEnvirosuitBoxer = Traje hermético do Boxeador
 ent-ClothingOuterEnvirosuitChaplain = Traje hermético do Capelão
     .desc = Um traje de contenção especial que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Foi abençoado para afastar as forças do mal.
 
-ent-ClothingOuterEnvirosuitChef = Traje hermético do Chefe de Cozinha
+ent-ClothingOuterEnvirosuitChef = Traje hermético do Chefe de cozinha
     .desc = Um traje de contenção especial que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Possui um revestimento externo para evitar que o molho de tomate suje o traje.
 
 ent-ClothingOuterEnvirosuitClown = Traje hermético do Palhaço
@@ -169,7 +169,7 @@ ent-ClothingOuterEnvirosuitReporter = Traje hermético do Repórter
 ent-ClothingOuterEnvirosuitServiceWorker = Traje hermético do Diarista
     .desc = Um traje de contenção especial que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado.
 
-ent-ClothingOuterEnvirosuitZookeeper = Traje hermético do Funcionário de Zoológico
+ent-ClothingOuterEnvirosuitZookeeper = Traje hermético do Funcionário de zoológico
     .desc = Um traje de contenção especial que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Com uma vedação extra para impedir a entrada de abelhas indesejadas no traje.
 
 ent-ClothingOuterEnvirosuitTacticool = Traje hermético Tacticool
