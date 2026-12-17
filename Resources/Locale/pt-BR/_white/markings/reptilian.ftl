@@ -18,7 +18,7 @@ marking-LizardShoutEasternDragonUsiki-eastern_dragon = Outer
 marking-LizardShoutEasternDragonUsiki-eastern_dragon_overlay = Inner
 marking-LizardShoutEasternDragonUsiki-eastern_dragon_usiki = Mustache
 
-marking-LizardHeadCobraHood = Lizard, hood with ears (Cobra)
+marking-LizardHeadCobraHood = Lagarto, capuz com orelhas (Cobra)
 marking-LizardHeadCobraHood-cobra_hood_with_ears = Outer
 marking-LizardHeadCobraHood-cobra_hood_with_ears_overlay = Inner
 

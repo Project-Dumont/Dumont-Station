@@ -3,7 +3,7 @@
 damage-command-description = Adicionar ou remover danos a uma entidade.
 damage-command-help = Uso: {$command} <type/group> <amount> [ignoreResistances] [uid]
 
-damage-command-arg-type = <damage type or group>
+damage-command-arg-type = <tipo ou grupo de dano>
 damage-command-arg-quantity = [quantity]
 damage-command-arg-target = [target euid]
 

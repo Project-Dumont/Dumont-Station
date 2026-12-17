@@ -9,13 +9,13 @@ shadowling-enthrall-dead = Você preciso disso vivo!
 
 shadowling-target-being-thralled = Uma presença da escuridão aperta sua mente...!
 
-shadowling-glare-target = Your body seizes as an otherworldly glare bears down on you.
+shadowling-glare-target = Seu corpo paralisa quando um olhar de outro mundo recai sobre você.
 
 shadowling-shadow-walk-activate = Eu desapareço entre os raios de luz.
 
-shadowling-icy-veins-activated = An unnatural chill grips your limbs...
+shadowling-icy-veins-activated = Um frio sobrenatural toma conta dos seus membros...
 
-shadowling-rapid-rehatch-complete = The husk shudders, and from it, you are reborn unscathed.
+shadowling-rapid-rehatch-complete = A casca estremece e, dela, você renasce ileso.
 
 shadowling-destroy-engines-used = A evacuação já foi atrasada por outro motivo.
 shadowling-destroy-engines-arrived = Seus poderem te desabilitam de destruir os motores!

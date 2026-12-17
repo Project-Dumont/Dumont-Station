@@ -1,155 +1,156 @@
-book-cnc-sheet = C&C 5e Character Sheet
+book-cnc-sheet =
+    Ficha de Personagem C&C 5e
     --------------------------------------------------------------------------------------
-    SECTION 1:  THE BASICS
+    SEÇÃO 1:  O BÁSICO
     --------------------------------------------------------------------------------------
-    Character Name  :
-    Race / Class    :
-    Level / Exp Pts :
-    Background      :
-
+    Nome do personagem :
+    Raça / Classe      :
+    Nível / Pontos XP  :
+    Antecedente        :
+    
     --------------------------------------------------------------------------------------
-    SECTION 2: ABILITIES
+    SEÇÃO 2: ATRIBUTOS
     --------------------------------------------------------------------------------------
-    Strength     =     10   (+0) 10 Base
-    Dexterity    =     10   (+0) 10 Base
-    Constitution =     10   (+0) 10 Base
-    Intelligence =     10   (+0) 10 Base
-    Wisdom       =     10   (+0) 10 Base
-    Charisma     =     10   (+0) 10 Base
-
-    Proficiency Bonus =
-    Perception (passive wisdom) =
-
-    Racial (Race)
-
-    Class (Class)
-
-
+    Força        =     10   (+0) 10 Base
+    Destreza     =     10   (+0) 10 Base
+    Constituição =     10   (+0) 10 Base
+    Inteligência =     10   (+0) 10 Base
+    Sabedoria    =     10   (+0) 10 Base
+    Carisma      =     10   (+0) 10 Base
+    
+    Bônus de proficiência =
+    Percepção (sabedoria passiva) =
+    
+    Racial (Raça)
+    
+    Classe (Classe)
+    
+    
     --------------------------------------------------------------------------------------
-    SECTION 3:  SAVING THROWS
+    SEÇÃO 3:  TESTES DE RESISTÊNCIA
     --------------------------------------------------------------------------------------
-
-    ( )Strength     =      +0
-    ( )Dexterity    =      +0
-    ( )Constitution =      +0
-    ( )Intelligence =      +0
-    ( )Wisdom       =      +0
-    ( )Charisma     =      +0
-
-
+    
+    ( )Força        =      +0
+    ( )Destreza     =      +0
+    ( )Constituição =      +0
+    ( )Inteligência =      +0
+    ( )Sabedoria    =      +0
+    ( )Carisma      =      +0
+    
+    
     --------------------------------------------------------------------------------------
-    SECTION 4:  SKILLS
+    SEÇÃO 4:  PERÍCIAS
     --------------------------------------------------------------------------------------
-
-    ( )  Acrobatics (Dex)      +0       ( )  Medicine (Wis)        +0
-    ( )  Animal Handling (Wis) +0       ( )  Nature (Int)          +0
-    ( )  Arcana (Int)          +0       ( )  Perception (Wis)      +0
-    ( )  Athletics  (Str)      +0       ( )  Performance (Cha)     +0
-    ( )  Deception (Cha)       +0       ( )  Persuasion (Cha)      +0
-    ( )  History (Int)         +0       ( )  Religion (Int)        +0
-    ( )  Insight (Wis)         +0       ( )  Sleight of Hand (Dex) +0
-    ( )  Intimidation (Cha)    +0       ( )  Stealth (Dex)         +0
-    ( )  Investigation (Int)   +0       ( )  Survival (Wis)        +0
-
-
+    
+    ( )  Acrobacia (Des)        +0       ( )  Medicina (Sab)          +0
+    ( )  Adestrar Animais (Sab) +0       ( )  Natureza (Int)          +0
+    ( )  Arcanismo (Int)        +0       ( )  Percepção (Sab)         +0
+    ( )  Atletismo (For)        +0       ( )  Atuação (Car)           +0
+    ( )  Enganação (Car)        +0       ( )  Persuasão (Car)         +0
+    ( )  História (Int)         +0       ( )  Religião (Int)          +0
+    ( )  Intuição (Sab)         +0       ( )  Prestidigitação (Des)   +0
+    ( )  Intimidação (Car)      +0       ( )  Furtividade (Des)       +0
+    ( )  Investigação (Int)     +0       ( )  Sobrevivência (Sab)     +0
+    
+    
     --------------------------------------------------------------------------------------
-    SECTION 5:  COMBAT & HEALTH
+    SEÇÃO 5:  COMBATE E VIDA
     --------------------------------------------------------------------------------------
-
-
-    Armor Class          :
-    Initiative (passive) :
-    Speed                :
-
-    Hit Dice             :
-    Max Hit Points       :
-    Current Hit Points   :
-    Temporary Hit Points :
-
-    ATTACKS
-    Weapon type(Melee or Ranged)   /   Bonus   /   Damage (Type)
-
+    
+    
+    Classe de Armadura     :
+    Iniciativa (passiva)   :
+    Deslocamento           :
+    
+    Dados de Vida          :
+    Pontos de Vida máximos :
+    Pontos de Vida atuais  :
+    Pontos de Vida temporários :
+    
+    ATAQUES
+    Tipo de arma (corpo a corpo ou à distância)   /   Bônus   /   Dano (Tipo)
+    
     --------------------------------------------------------------------------------------
-    SECTION 6:  BACKGROUND
+    SEÇÃO 6:  ANTECEDENTE
     --------------------------------------------------------------------------------------
-
-    Age / Gender         :
-    Height / Weight      :
-    Eyes / Skin / Hair   :
-    Description          :
-
-    Background           :
-    Skill Proficiencies  :
-    Tool Proficiencies   :
-    Languages            :
-
-    Features             :
-    Con of Choice        :
-    Traits               :
-    Ideal                :
-    Bonds                :
-    Flaws                :
-
+    
+    Idade / Gênero         :
+    Altura / Peso          :
+    Olhos / Pele / Cabelo  :
+    Descrição              :
+    
+    Antecedente            :
+    Proficiência em perícias  :
+    Proficiência em ferramentas :
+    Idiomas                :
+    
+    Características        :
+    Contra à escolha       :
+    Traços                 :
+    Ideal                  :
+    Vínculos               :
+    Defeitos               :
+    
     --------------------------------------------------------------------------------------
-    SECTION 7: EXTRAS
+    SEÇÃO 7: EXTRAS
     --------------------------------------------------------------------------------------
-    Equipment List
-    Description                 Cost       Weight
-
-
+    Lista de equipamento
+    Descrição                   Custo      Peso
+    
+    
     lbs
-
-    Wealth
+    
+    Riqueza
+    PL         :
+    PE         :
+    PO         :
     PP         :
-    EP         :
-    GP         :
-    SP         :
-    CP         :
-
-    Gems         :
-    Jewelry      :
-    Other        :
-    Magic Items  :
-
-
+    PC         :
+    
+    Gemas         :
+    Joias         :
+    Outros        :
+    Itens mágicos :
+    
+    
     --------------------------------------------------------------------------------------
-    SECTION 8: SPELLCASTING
+    SEÇÃO 8: CONJURAÇÃO
     --------------------------------------------------------------------------------------
-
-    Spell Level:
-    Spell Save DC:
-    Spell Attack Mod:
-    Spell Slots:
-      1: (MAX) (USED)
-      2: (MAX) (USED)
-      3: (MAX) (USED)
-      4: (MAX) (USED)
-      5: (MAX) (USED)
-      6: (MAX) (USED)
-      7: (MAX) (USED)
-      8: (MAX) (USED)
-      9: (MAX) (USED)
-
-    Cantrips
-    Name  Casting Time  Range  Duration  Components
-
-    1: Name  Casting Time  Range  Duration  Components  Ritual?
-
-    2: Name  Casting Time  Range  Duration  Components  Ritual?
-
-    3: Name  Casting Time  Range  Duration  Components  Ritual?
-
-    4: Name  Casting Time  Range  Duration  Components  Ritual?
-
-    5: Name  Casting Time  Range  Duration  Components  Ritual?
-
-    6: Name  Casting Time  Range  Duration  Components  Ritual?
-
-    7: Name  Casting Time  Range  Duration  Components  Ritual?
-
-    8: Name  Casting Time  Range  Duration  Components  Ritual?
-
-    9: Name  Casting Time  Range  Duration  Components  Ritual?
+    
+    Nível de magia:
+    CD de resistência de magia:
+    Modificador de ataque mágico:
+    Espaços de magia:
+      1: (MÁX) (USADOS)
+      2: (MÁX) (USADOS)
+      3: (MÁX) (USADOS)
+      4: (MÁX) (USADOS)
+      5: (MÁX) (USADOS)
+      6: (MÁX) (USADOS)
+      7: (MÁX) (USADOS)
+      8: (MÁX) (USADOS)
+      9: (MÁX) (USADOS)
+    
+    Truques
+    Nome  Tempo de conjuração  Alcance  Duração  Componentes
+    
+    1: Nome  Tempo de conjuração  Alcance  Duração  Componentes  Ritual?
+    
+    2: Nome  Tempo de conjuração  Alcance  Duração  Componentes  Ritual?
+    
+    3: Nome  Tempo de conjuração  Alcance  Duração  Componentes  Ritual?
+    
+    4: Nome  Tempo de conjuração  Alcance  Duração  Componentes  Ritual?
+    
+    5: Nome  Tempo de conjuração  Alcance  Duração  Componentes  Ritual?
+    
+    6: Nome  Tempo de conjuração  Alcance  Duração  Componentes  Ritual?
+    
+    7: Nome  Tempo de conjuração  Alcance  Duração  Componentes  Ritual?
+    
+    8: Nome  Tempo de conjuração  Alcance  Duração  Componentes  Ritual?
+    
+    9: Nome  Tempo de conjuração  Alcance  Duração  Componentes  Ritual?
     --------------------------------------------------------------------------------------
     Carps and Crypts 5e
 

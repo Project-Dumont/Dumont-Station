@@ -1,31 +1,35 @@
-book-text-gaming1 = Can't stay for the game.
-      Engineering want me to keep a close eye on the singularity SMESes.
-      Leaving this so you know what's up.
-      Sorry.
-       - Alexander
+book-text-gaming1 =
+    Não vou poder ficar para o jogo.
+    A Engenharia quer que eu fique de olho nas SMES da singularidade.
+    Deixando isto para você saber o que está rolando.
+    Foi mal.
+     - Alexander
 
-book-text-gaming2 = Johny Clowe
-      Class: Druid
-      Alignment: Neutral Good
-      Str: 1,294,139
-      Dex: 4,102,103
-      Con: 9,522,913
-      Int: 528,491
-      Wis: 1
-      Cha: 1
-      Where's the age?
-      Why are those ability scores so ridiculous?
-      What even are you trying to do here, Leah? - Your Friendly DM
+book-text-gaming2 =
+    Johny Clowe
+    Classe: Druida
+    Tendência: Neutro e Bom
+    For: 1.294.139
+    Des: 4.102.103
+    Con: 9.522.913
+    Int: 528.491
+    Sab: 1
+    Car: 1
+    Cadê a idade?
+    Por que esses atributos são tão absurdos?
+    O que você está tentando fazer aqui, Leah? - Seu Mestre Camarada
 
-book-text-gaming3 = THE GIANT SPACE FLY FROM SPACE
-      Session 1: They should have just learned what's going on with the world and the Giant Space Fly.
-      Session 2: They should know to ask the Wizard's Court about seismic distortions.
-      Session 3: On their way to underground lair.
-      Session 4: Just ran into the Architect Of Flies.
-      Oh dear goodness they just started randomly killing everybody
+book-text-gaming3 =
+    A MOSCA ESPACIAL GIGANTE DO ESPAÇO
+    Sessão 1: Eles já deviam ter descoberto o que está acontecendo com o mundo e com a Mosca Espacial Gigante.
+    Sessão 2: Eles já deviam saber que precisam perguntar à Corte dos Magos sobre as distorções sísmicas.
+    Sessão 3: A caminho do covil subterrâneo.
+    Sessão 4: Acabaram de topar com o Arquiteto das Moscas.
+    Ai, meu Deus, eles começaram a matar todo mundo do nada
 
-book-text-gaming4 = Won't be able to come to the meet, chemist blew up the hospital again.
-      Fifth time this shift.
-      It's amazing.
-      But not in a good way.
-      Cheers, - Arielle
+book-text-gaming4 =
+    Não vou conseguir ir ao encontro, o Químico explodiu o hospital de novo.
+    Quinta vez neste turno.
+    É incrível.
+    Mas não no bom sentido.
+    Abraços, - Arielle
