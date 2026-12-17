@@ -9,3 +9,6 @@ secretplus-admeme-description = E todo mundo morreu...
 
 survivalplus-title = Sobrevivente+
 survivalplus-description = Começa calmo. Termina... Não tanto assim.
+
+secretplus-lowpop-title= Secreto+ Pouca gente
+secretplus-lowpop-description= Mais ativo, menos ameaçador. Para tripulações reduzidas.

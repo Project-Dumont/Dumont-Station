@@ -16,3 +16,5 @@ nav-beacon-pos-no-beacons = no meio do nada
 nav-beacon-pos-format = [color={$color}]perto de {$marker}[/color]
 nav-beacon-pos-format-direction = [color={$color}]{$modifier}ao {$direction} de {$marker}[/color]
 nav-beacon-pos-format-direction-mod-far = bem {""}
+
+station-map-filter-placeholder = Pesquisar por nome
