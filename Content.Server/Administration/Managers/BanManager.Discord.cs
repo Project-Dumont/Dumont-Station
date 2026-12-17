@@ -16,7 +16,7 @@ public sealed partial class BanManager
 
     private WebhookData? _webhookData;
 
-    private string _rolebans = "";
+    private List<string> _rolebans = new();
 
     private void InitializeDiscord()
     {
@@ -94,7 +94,7 @@ public sealed partial class BanManager
         try
         {
             await Task.Delay(2000); // Bandaid 
-            if (_webhookData is null || string.IsNullOrEmpty(_rolebans))
+            if (_webhookData is null || _rolebans.Count == 0)
                 return;
 
             var hook = _webhookData.Value.ToIdentifier();
@@ -106,19 +106,20 @@ public sealed partial class BanManager
                 ("id", id?.ToString() ?? "?"));
 
             var message = "...";
-            _rolebans = _rolebans.TrimEnd(',', ' ');
+            _rolebans.Sort();
+            var rolebans = string.Join(", ", _rolebans);
 
             if (ban.ExpirationTime is null)
                 message = Loc.GetString("ban-manager-notify-discord-role-perma",
                 ("admin", admin),
-                ("role", _rolebans),
+                ("role", rolebans),
                 ("player", player),
                 ("reason", ban.Reason));
             else
                 message = Loc.GetString("ban-manager-notify-discord-role",
                 ("admin", admin),
                 ("player", player),
-                ("role", _rolebans),
+                ("role", rolebans),
                 ("time", FormatTime(minutes)),
                 ("reason", ban.Reason));
 
@@ -142,7 +143,7 @@ public sealed partial class BanManager
                     },
                 },
             };
-            _rolebans = "";
+            _rolebans.Clear();
             await _discord.CreateMessage(hook, payload);
         }
         catch (Exception e)
