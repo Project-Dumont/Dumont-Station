@@ -13,5 +13,5 @@ ent-Mattress = colchão
 ent-WebBed = cama de teia
     .desc = Você foi enteiado.
 
-ent-PsychBed = divã do psicólogo
+ent-PsychBed = divã do Psicólogo
     .desc = Uma cama estofada para o atendimento psicológico de pacientes.

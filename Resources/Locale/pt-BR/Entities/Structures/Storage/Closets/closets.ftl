@@ -31,7 +31,7 @@ ent-ClosetMaintenance = armário de manutenção
 ent-ClosetEmergencyN2 = armário de emergência de nitrogênio
     .desc = Está cheio de equipamentos que salvam vidas. Isto é, se você respira nitrogênio.
 
-ent-ClosetJanitorBomb = armário de traje anti-bombas de zelador
+ent-ClosetJanitorBomb = armário de traje anti-bombas de Zelador
     .desc = É uma unidade de armazenamento para os trajes antiexplosão da zeladoria.
 
 ent-ClosetL3Science = armário de equipamentos de risco biológico nível 3

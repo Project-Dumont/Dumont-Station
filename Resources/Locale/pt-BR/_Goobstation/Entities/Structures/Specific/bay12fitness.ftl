@@ -4,7 +4,7 @@ ent-FitnessWeightsBench1 = banco de supino
 ent-FitnessWeightLifter = levantador de peso
     .desc = Sente-se ou seja sentado.
 
-ent-FitnessPunchingBagBopClown = saco de pancada de palhaço
+ent-FitnessPunchingBagBopClown = saco de pancada de Palhaço
     .desc = Um saco de treino com um palhaço estampado.
 
 ent-FitnessPunchingBag = saco de pancada

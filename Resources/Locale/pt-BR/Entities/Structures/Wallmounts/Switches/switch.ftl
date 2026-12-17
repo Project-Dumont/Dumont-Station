@@ -19,23 +19,23 @@ ent-LockableButtonCaptain = botão trancável
 
 ent-LockableButtonHeadOfPersonnel = botão trancável
     .desc = É um botão para ativar algo.
-    .suffix = Chefe dos Funcionários
+    .suffix = Chefe dos funcionários
 
 ent-LockableButtonChiefEngineer = botão trancável
     .desc = É um botão para ativar algo.
-    .suffix = Engenheiro Chefe
+    .suffix = Engenheiro chefe
 
 ent-LockableButtonChiefMedicalOfficer = botão trancável
     .desc = É um botão para ativar algo.
-    .suffix = Médico Chefe
+    .suffix = Médico chefe
 
 ent-LockableButtonHeadOfSecurity = botão trancável
     .desc = É um botão para ativar algo.
-    .suffix = Segurança Chefe
+    .suffix = Segurança chefe
 
 ent-LockableButtonResearchDirector = botão trancável
     .desc = É um botão para ativar algo.
-    .suffix = Diretor de Pesquisa
+    .suffix = Diretor de pesquisa
 
 ent-LockableButtonCommand = botão trancável
     .desc = É um botão para ativar algo.
@@ -75,7 +75,7 @@ ent-LockableButtonMedical = botão trancável
 
 ent-LockableButtonQuartermaster = botão trancável
     .desc = É um botão para ativar algo.
-    .suffix = Intendente Logístico
+    .suffix = Intendente logístico
 
 ent-LockableButtonSalvage = botão trancável
     .desc = É um botão para ativar algo.
@@ -194,7 +194,7 @@ ent-LockableButtonMining = botão trancável
 
 ent-LockableButtonBrigMedic = botão trancável
     .desc = É um botão para ativar algo.
-    .suffix = Clínico Brigadista
+    .suffix = Clínico brigadista
 
 ent-LockableButtonLibrary = botão trancável
     .desc = É um botão para ativar algo.

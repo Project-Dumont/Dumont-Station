@@ -1,6 +1,6 @@
-ent-LockerGeneticist = armário do geneticista
+ent-LockerGeneticist = armário do Geneticista
     .desc = Cheio de equipamentos médicos miscelâneos.
 
-ent-UniqueLockerGeneticistFilled = armário do geneticista
+ent-UniqueLockerGeneticistFilled = armário do Geneticista
     .desc = Cheio de equipamentos médicos miscelâneos.
     .suffix = MAPEAR ISTO, Único, Preenchido

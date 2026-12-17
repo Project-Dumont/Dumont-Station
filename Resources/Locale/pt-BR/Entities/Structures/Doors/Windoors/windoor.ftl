@@ -205,7 +205,7 @@ ent-WindoorSecureMedicalLocked = porta de vidro reforçado
 
 ent-WindoorSecureResearchDirectorLocked = porta de vidro reforçado
     .desc = É tipo uma janela e um portão em um!
-    .suffix = Diretor de Pesquisa, Trancado
+    .suffix = Diretor de pesquisa, Trancado
 
 ent-WindoorSecureSecurityLocked = porta de vidro reforçado
     .desc = É tipo uma janela e um portão em um!
@@ -229,7 +229,7 @@ ent-WindoorSecureServiceLocked = porta de vidro reforçado
 
 ent-WindoorSecureHeadOfPersonnelLocked = porta de vidro reforçado
     .desc = É tipo uma janela e um portão em um!
-    .suffix = Chefe dos Funcionários, Trancado
+    .suffix = Chefe dos funcionários, Trancado
 
 ent-WindoorSyndicateLocked = porta de vidro
     .desc = É tipo uma janela e uma porta em um!
@@ -325,7 +325,7 @@ ent-WindoorSalvMineLocked = porta de vidro
 
 ent-WindoorBrigMedicLocked = porta de vidro
     .desc = É tipo uma janela e uma porta em um!
-    .suffix = Clínico Brigadista, Trancado
+    .suffix = Clínico brigadista, Trancado
 
 ent-WindoorLibraryLocked = porta de vidro
     .desc = É tipo uma janela e uma porta em um!
@@ -369,7 +369,7 @@ ent-WindoorSecureSalvMineLocked = porta de vidro reforçado
 
 ent-WindoorSecureBrigMedicLocked = porta de vidro reforçado
     .desc = É tipo uma janela e um portão em um!
-    .suffix = Clínico Brigadista, Trancado
+    .suffix = Clínico brigadista, Trancado
 
 ent-WindoorSecureLibraryLocked = porta de vidro reforçado
     .desc = É tipo uma janela e um portão em um!

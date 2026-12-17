@@ -136,10 +136,10 @@ ent-LockerBluespaceStation = armário bluespace
     .desc = Tecnologia de armário avançada.
     .suffix = uma vez para a estação
 
-ent-LockerClown = armário do palhaço
+ent-LockerClown = armário do Palhaço
     .desc = Uma unidade de armazenamento de nanotrasen em edição padrão.
 
-ent-LockerMime = armário do mímico
+ent-LockerMime = armário do Mímico
     .desc = Uma unidade de armazenamento de nanotrasen em edição padrão.
 
 ent-LockerRepresentative = armário do representante

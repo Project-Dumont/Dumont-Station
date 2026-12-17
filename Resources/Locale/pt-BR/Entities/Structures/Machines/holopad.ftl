@@ -79,7 +79,7 @@ ent-HolopadCommandCaptain = holopad
 
 ent-HolopadCommandHop = holopad
     .desc = Um dispositivo para projetar imagens holográficas com aúdio.
-    .suffix = Chefe dos Funcionários
+    .suffix = Chefe dos funcionários
 
 ent-HolopadCommandCmo = holopad
     .desc = Um dispositivo para projetar imagens holográficas com aúdio.
@@ -95,11 +95,11 @@ ent-HolopadCommandCe = holopad
 
 ent-HolopadCommandRd = holopad
     .desc = Um dispositivo para projetar imagens holográficas com aúdio.
-    .suffix = Diretor de Pesquisa
+    .suffix = Diretor de pesquisa
 
 ent-HolopadCommandHos = holopad
     .desc = Um dispositivo para projetar imagens holográficas com aúdio.
-    .suffix = Segurança Chefe
+    .suffix = Segurança chefe
 
 ent-HolopadScienceAnomaly = holopad
     .desc = Um dispositivo para projetar imagens holográficas com aúdio.

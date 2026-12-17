@@ -439,7 +439,7 @@ ent-SignRestroom = placa do banheiro
 ent-SignMaterials = placa dos materiais
     .desc = Um presságio do suculento cofre de aço, vidro e plástico que está diante de você.
 
-ent-SignJanitor = placa do zelador
+ent-SignJanitor = placa do Zelador
     .desc = Uma placa que identifica uma área onde o zelador trabalha.
 
 ent-SignLaundromat = placa da lavanderia
