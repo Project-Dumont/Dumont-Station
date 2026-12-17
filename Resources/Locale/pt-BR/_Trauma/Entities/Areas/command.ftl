@@ -42,11 +42,11 @@ ent-AreaCapQuarters = aposentos do Capitão
     .desc = { "" }
     .suffix = AreaCommand
 
-ent-AreaOfficeCE = escritório do Engenheiro Chefe
+ent-AreaOfficeCE = escritório do Engenheiro chefe
     .desc = { "" }
     .suffix = AreaCommand, AreaEngineering
 
-ent-AreaOfficeCmo = escritório do Médico Chefe
+ent-AreaOfficeCmo = escritório do Médico chefe
     .desc = { "" }
     .suffix = AreaCommand, AreaMedical
 
@@ -54,7 +54,7 @@ ent-AreaOfficeHop = Chefe dos Funcionários
     .desc = { "" }
     .suffix = AreaCommand, AreaService
 
-ent-AreaOfficeHos = escritório do Segurança Chefe
+ent-AreaOfficeHos = escritório do Segurança chefe
     .desc = { "" }
     .suffix = AreaCommand, AreaSecurity
 
@@ -62,10 +62,10 @@ ent-AreaOfficeNtr = escritório do Representante da Nanotrasen
     .desc = { "" }
     .suffix = AreaCommand
 
-ent-AreaOfficeRd = escritório do Diretor de Pesquisa
+ent-AreaOfficeRd = escritório do Diretor de pesquisa
     .desc = { "" }
     .suffix = AreaCommand, AreaScience
 
-ent-AreaOfficeQm = escritório do Intendente Logístico
+ent-AreaOfficeQm = escritório do Intendente logístico
     .desc = { "" }
     .suffix = AreaCommand, AreaSupply
