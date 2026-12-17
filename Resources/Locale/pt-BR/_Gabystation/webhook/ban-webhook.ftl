@@ -17,7 +17,7 @@ ban-manager-notify-discord-role =
     | **Administrador:** {$admin}
     | **Duração:** {$time}
 
-    | **Funções** {$role}
+    | **Funções:** {$role}
     | **Motivo:** {$reason}
 
 ban-manager-notify-discord-role-perma = 
@@ -25,7 +25,7 @@ ban-manager-notify-discord-role-perma =
     | **Administrador:** {$admin}
     | **Duração:** Permanente
 
-    | **Funções** {$role}
+    | **Funções:** {$role}
     | **Motivo:** {$reason}
 
 ban-manager-notify-discord-footer = # Round {$round} - Id: {$id}

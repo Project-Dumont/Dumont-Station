@@ -2,6 +2,7 @@ using Content.Server.Discord;
 using Content.Shared._Gabystation.CCVar;
 using Content.Server.Database;
 using System.Text.RegularExpressions;
+using System.Threading.Tasks;
 
 namespace Content.Server.Administration.Managers;
 
@@ -14,6 +15,8 @@ public sealed partial class BanManager
     private static partial Regex DiscordRegex();
 
     private WebhookData? _webhookData;
+
+    private string _rolebans = "";
 
     private void InitializeDiscord()
     {
@@ -90,7 +93,8 @@ public sealed partial class BanManager
     { //roleban is SHIT, it send a message to every role
         try
         {
-            if (_webhookData is null)
+            await Task.Delay(200); // Bandaid 
+            if (_webhookData is null || string.IsNullOrEmpty(_rolebans))
                 return;
 
             var hook = _webhookData.Value.ToIdentifier();
@@ -102,18 +106,19 @@ public sealed partial class BanManager
                 ("id", id?.ToString() ?? "?"));
 
             var message = "...";
+            _rolebans = _rolebans.TrimEnd(',', ' ');
 
             if (ban.ExpirationTime is null)
                 message = Loc.GetString("ban-manager-notify-discord-role-perma",
                 ("admin", admin),
-                ("role", ban.Role),
+                ("role", _rolebans),
                 ("player", player),
                 ("reason", ban.Reason));
             else
                 message = Loc.GetString("ban-manager-notify-discord-role",
                 ("admin", admin),
                 ("player", player),
-                ("role", ban.Role),
+                ("role", _rolebans),
                 ("time", FormatTime(minutes)),
                 ("reason", ban.Reason));
 
@@ -137,7 +142,7 @@ public sealed partial class BanManager
                     },
                 },
             };
-
+            _rolebans = "";
             await _discord.CreateMessage(hook, payload);
         }
         catch (Exception e)
