@@ -14,3 +14,6 @@ wires-menu-dead-beef-text = DEAD-BEEF
 wires-menu-help-popup =
     Clique nos contatos dourados com uma multiferramenta na mão para pulsar o fio.
     Clique nos fios com um cortador de fios na mão para cortá-los ou consertá-los.
+
+    As luzes no topo mostram o estado da máquina; mexer nos fios provavelmente vai alterá-las.
+    O layout dos fios muda a cada rodada, mas é o mesmo entre máquinas do mesmo tipo.

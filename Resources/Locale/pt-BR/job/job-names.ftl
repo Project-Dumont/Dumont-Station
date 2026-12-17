@@ -119,6 +119,6 @@ JobSecurityClown = Palhaço da segurança
 JobERTChaplain = Capelão da ERT
 JobStationAi = IA da estação
 
-job-title-visitor = visitante
-job-title-cluwne = cluwne
-job-title-universal = universal
+job-title-visitor = Visitante
+job-title-cluwne = Cluwne
+job-title-universal = Universal

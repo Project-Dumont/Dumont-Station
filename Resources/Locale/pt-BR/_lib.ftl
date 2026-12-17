@@ -32,6 +32,16 @@ zzzz-fmt-power-joules = { TOSTRING($divided, "F1") } { $places ->
     *[5] ???
 }
 
+# Usado internamente pela função ENERGYWATTHOURS().
+zzzz-fmt-energy-watt-hours = { TOSTRING($divided, "F1") } { $places ->
+    [0] Wh
+    [1] kWh
+    [2] MWh
+    [3] GWh
+    [4] TWh
+    *[5] ???
+}
+
 # Usado internamente pela função ARTIGO-UM().
 zzzz-artigo-indefinido = { GENDER($ent) ->
     *[male] um
