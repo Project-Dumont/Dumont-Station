@@ -22,5 +22,5 @@ ent-BulletLaserHosRifle = raio laser do chefe de segurança
 ent-BulletLaserHosSniper = raio laser de precisão do chefe de segurança
     .desc = Se você consegue ver isso, provavelmente está morto!
 
-ent-BulletLaserCaptain = raio laser do capitão
+ent-BulletLaserCaptain = raio laser do Capitão
     .desc = Se você consegue ver isso, provavelmente está morto!

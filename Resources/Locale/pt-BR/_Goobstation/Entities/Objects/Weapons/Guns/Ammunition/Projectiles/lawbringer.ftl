@@ -1,4 +1,4 @@
-ent-BulletClownshot = tiro de palhaço
+ent-BulletClownshot = tiro de Palhaço
     .desc = Se você consegue ver isso, provavelmente está morto!
 
 ent-BulletPulse = pulso
