@@ -5,12 +5,12 @@ accent-words-frog-3 = REEE!!
 accent-words-frog-4 = REEEEE!!
 
 accent-words-alt-frog-1 = HUUUUU!!
-accent-words-alt-frog-2 = QUE FUMAÇAAAAA!!
-accent-words-alt-frog-3 = Olá, meu bem, olá, querida, olá, minha garota do ragtime.
-accent-words-alt-frog-4 = Que sensação ruim, cara.
+accent-words-alt-frog-2 = SMOOOOOKIN'!!
+accent-words-alt-frog-3 = Hello my baby, hello my honey, hello my rag-time gal.
+accent-words-alt-frog-4 = Feels bad, man.
 accent-words-alt-frog-5 = TIRA ESSE CARA DE CIMA DE MIM!!
-accent-words-alt-frog-6 = ALGUÉM ME SEGURA!!
-accent-words-alt-frog-7 = NORMIES, VAZEM!!
+accent-words-alt-frog-6 = SOMEBODY STOP ME!!
+accent-words-alt-frog-7 = NORMIES, GET OUT!!
 
 # Vaca
 accent-words-cow-1 = Muuuuuuuu!
@@ -53,7 +53,7 @@ accent-words-raven-1 = CRÁ!
 accent-words-raven-2 = C-CRÁÁ!
 accent-words-raven-3 = Cuá!
 
-accent-words-alt-raven-1 = Nunca mais...
+accent-words-alt-raven-1 = Nevermore...
 
 # Chacal
 accent-words-jackal-1 = YAP!
