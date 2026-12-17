@@ -348,19 +348,8 @@
   removes:
   - MutationGlowy
   addComponent:
-  - type: PointLight
-    # Point lights are composited additively by the lighting pass. A negative
-    # energy therefore subtracts light around the carrier instead of merely
-    # removing their own glow.
-    color: '#FFFFFF'
-    # Keep the subtractive field visible when several normal lights overlap
-    # it; the lighting pass composes all point lights additively.
-    energy: -8.0
-    radius: 5.5
-    softness: 5
-    falloff: 6.8
-    castShadows: false
-    enabled: true
+  - type: AntiGlowAura
+    radius: 2
 - type: structuralEnzymes
   id: MutationAntenna
   name: Antena

@@ -1,0 +1,19 @@
+light_mode unshaded;
+
+uniform highp vec4 auraColor;
+uniform highp float auraStrength;
+
+void fragment() {
+    // UV vai de 0 a 1 no quad da aura; a distancia fica de 0 no centro a 1 na borda.
+    highp vec2 centered = (UV - vec2(0.5)) * 2.0;
+    highp float dist = length(centered);
+
+    if (dist >= 1.0)
+        discard;
+
+    // Queda suave, com derivada zero na borda, para nao aparecer o contorno do quad.
+    highp float falloff = 1.0 - dist;
+    falloff = falloff * falloff * (3.0 - 2.0 * falloff);
+
+    COLOR = vec4(auraColor.rgb, auraColor.a * auraStrength * falloff);
+}
