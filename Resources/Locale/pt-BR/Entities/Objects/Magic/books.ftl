@@ -19,3 +19,16 @@ ent-KnockSpellbook = knock spellbook
 ent-FireballSpellbook = fireball spellbook
     .desc = { "" }
 
+ent-WizardsGrimoire = grimório do mago
+    .desc = { "" }
+    .suffix = Mago
+
+ent-WizardsGrimoireGhost = grimório fantasmagórico
+    .desc = Um grimório de mago modificado que pode ser usado por mais de uma pessoa e tem mais wizcoins, mas não pode comprar certos feitiços.
+    .suffix = Mago
+
+ent-WizardsGrimoireNoRefund = grimório do mago
+    .desc = { "" }
+    .suffix = Mago, Sem reembolso
+
+ent-ScrollRunes = pergaminho de armadilhas

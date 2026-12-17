@@ -97,3 +97,53 @@ ent-ToyAmongPequeno = among pequeno
 
 ent-CardSword = espada de papelão
     .desc = Um tubo de papelão no formato de uma espada.
+
+ent-ToyRubberDuck = patinho de borracha
+    .desc = Não foi trazido até aqui pelas correntes oceânicas.
+
+ent-RubberChicken = galinha de borracha
+    .desc = Uma paródia estressante da ave mais deliciosa da natureza.
+
+ent-RevolverCapGunFake = arma de espoleta
+    .desc = Parece quase de verdade! Para maiores de 8 anos.
+    .suffix = Falso
+
+ent-TennisBallDog = bola de tênis
+    .desc = Uma esfera felpuda de traição sem fim.
+
+ent-BeachBall = bola de praia
+    .desc = A simples bola de praia é um dos produtos mais populares da Nanotrasen. "Por que fazemos bolas de praia? Porque podemos! (TM)" - Nanotrasen
+
+ent-BalloonNT = balão da nanotrasen
+    .desc = Feito especialmente para infligir o máximo de dano psicológico aos operativos do Sindicato.
+
+ent-TeslaToy = Teddy Tesla
+    .desc = O brinquedo favorito do grande engenheiro Nikola Tesla.
+
+ent-FoamCutlass = sabre de espuma
+    .desc = Faça cosplay de pirata e obrigue seus amigos a andar na prancha.
+
+ent-ClownRecorder = gravador de palhaço
+    .desc = Para quando você simplesmente não consegue arrancar risadas do jeito natural!
+
+ent-ToyHammer = martelo de borracha
+    .desc = Um martelo de borracha de cores vivas.
+
+ent-WhoopieCushion = almofada de pum
+    .desc = Um aparelho de pegadinha baseado em humor de pum.
+
+ent-PlasticBanana = banana
+    .desc = Uma banana de plástico.
+    .suffix = Plástico
+
+ent-CrazyGlue = supercola
+    .desc = Um frasco de supercola fabricado pela Honk! Co.
+
+ent-NewtonCradle = pêndulo de Newton
+    .desc = Um aparelho que burocratas entediados usam para se lembrar de que o tempo ainda não parou. Contém gravidade.
+
+ent-PlushieGodo = pelúcia do Godo
+    .desc = Uma bolinha verde adorável que representa a própria felicidade e alegria.
+
+ent-PlushieGocrazy = pelúcia do Gocrazy
+    .desc = Uma bolinha cinza adorável que representa medo, tristeza e dor.

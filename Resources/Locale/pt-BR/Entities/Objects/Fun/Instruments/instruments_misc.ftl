@@ -22,3 +22,8 @@ ent-GunpetInstrument = arma-trombeta
 ent-BikeHornInstrument = buzina dourada
     .desc = Uma buzina bem-decorada, poderia tocar uma variedade de notas.
 
+ent-PhoneInstrumentSyndicate = telefone vermelho-sangue
+    .desc = Para pessoas malvadas ligarem para os amigos.
+
+ent-BananaPhoneInstrument = telefone banana
+    .desc = Uma linha direta com a Honkmãe. Parece sempre cair na caixa postal.

@@ -1,3 +1,6 @@
+ent-SyndicatePersonalAI = dispositivo de IA pessoal do Sindicato
+    .desc = Seu parceiro do Sindicato que é divertido de ter por perto!
+
 ent-PersonalAI = dispositivo de IA pessoal
     .desc = Seu parceiro eletrônico! Ele consegue ser seu amigo quando ninguém mais quer ser.
 

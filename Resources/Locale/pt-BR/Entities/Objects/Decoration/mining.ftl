@@ -8,3 +8,9 @@ ent-WoodenSupportBeam = viga de suporte de madeira
 
 ent-WoodenSupportWall = muro de suporte de madeira
     .desc = Um muro velho e podre.
+
+ent-WoodenSignRight = placa de madeira
+    .desc = Está apontando para algum lugar.
+
+ent-WoodenSupportWallBroken = muro de suporte de madeira
+    .desc = Um muro velho e podre.

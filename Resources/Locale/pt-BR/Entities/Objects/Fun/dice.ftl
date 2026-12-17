@@ -19,3 +19,5 @@ ent-d6Dice = d6
 ent-d4Dice = d4
     .desc = A die with four sides. The nerd's caltrop.
 
+ent-PercentileDie = dado percentual
+    .desc = Um dado de dez lados. Funciona melhor para rolagens de d100 do que uma bola de golfe.
