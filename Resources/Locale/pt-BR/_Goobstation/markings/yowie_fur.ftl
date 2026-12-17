@@ -24,3 +24,5 @@ marking-YowieFurFeetRight-yowie_fur_feet_right = Yowie pelo no pé direito
 
 marking-YowieFurFeetLeft = Yowie pelo no pé esquerdo
 marking-YowieFurFeetLeft-yowie_fur_feet_left = Yowie pelo no pé esquerdo
+
+marking-YowieFur = Pelagem corporal Yowie
