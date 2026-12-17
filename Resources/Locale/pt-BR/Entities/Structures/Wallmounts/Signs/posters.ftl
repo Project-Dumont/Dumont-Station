@@ -317,7 +317,7 @@ ent-PosterContrabandRise = Levante-se
     .desc = Um pôster que mostra um homem de camisa cinza segurando um pé de cabra, com a palavra Levante-se escrita embaixo.
 
 ent-PosterContrabandMoth = Mariposa do Sindicato - Operação Nuclear
-    .desc = Um pôster encomendado pelo Sindicato que usa a Mariposa do Sindicato™ para dizer ao leitor que deixe o disco de autenticação nuclear desprotegido. "A paz nunca foi uma opção!" Nenhum bom funcionário daria ouvidos a essa bobagem.
+    .desc = Um pôster encomendado pelo Sindicato que usa a Mariposa do Sindicato™ para dizer ao leitor que deixe o disco de autenticação nuclear desprotegido. "Peace was never an option!" Nenhum bom funcionário daria ouvidos a essa bobagem.
 
 ent-PosterContrabandCybersun600 = Cybersun: Pôster Comemorativo de 600 Anos
     .desc = Um pôster artístico que comemora 600 anos de negócios contínuos da Cybersun Industries.

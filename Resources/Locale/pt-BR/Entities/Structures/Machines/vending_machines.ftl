@@ -185,7 +185,7 @@ ent-VendingMachineStarkist = Máquina de Star-kist
     .desc = O sabor de uma estrela em forma líquida.
 
 ent-VendingMachineShamblersJuice = Máquina de Suco Shambler's
-    .desc = ~Me prepara um pouco daquele Shambler's Juice!~
+    .desc = ~Shake me up some of that Shambler's Juice!~
 
 ent-VendingMachinePwrGame = Máquina de Pwr Game
     .desc = Você quer, nós temos. Em parceria com Vlad's Salads.
