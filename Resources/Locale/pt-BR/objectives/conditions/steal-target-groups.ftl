@@ -1,5 +1,5 @@
 steal-target-groups-hypospray = hipospray
-steal-target-groups-clothing-hands-knuckledusters-qm = soco inglês dourado
+steal-target-groups-clothing-hands-knuckledusters-qm = soco inglês engravado do intendente logístico
 steal-target-groups-handheld-crew-monitor = monitor portátil da tripulação
 steal-target-groups-clothing-outer-hardsuit-rd = hardsuit experimental de pesquisa
 steal-target-groups-hand-teleporter = teletransportador de mão

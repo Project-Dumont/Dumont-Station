@@ -35,4 +35,4 @@ nukeops-role-commander = Comandante
 nukeops-role-agent = Médico
 nukeops-role-operator = Agente
 
-nukeops-roundend-name = um operativo nuclear
+nukeops-roundend-name = operativo nuclear
