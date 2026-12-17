@@ -2,7 +2,7 @@ ent-ClothingBackpackWizardClownBundle = risos von buzinton
     .desc = Uma mochila buzinástica! Feita por Honk! Co.
     .suffix = Pacote de Mago Palhaço
 
-ent-ClothingBackpackWizardMimeBundle = mochila do mímico
+ent-ClothingBackpackWizardMimeBundle = mochila do Mímico
     .desc = Uma mochila furtiva feita para pessoas que "não abrem a boca". Perfeita para guardar... Uhh... B-Baguette?
     .suffix = Pacote de Mago Mímico
 

@@ -40,7 +40,7 @@ ent-ClothingShoesCluwne = sapatos de cluwne
     .desc = Um par amaldiçoado de sapatos de cluwne.
     .suffix = Irremovível
 
-ent-ClothingShoesClownLarge = sapatos de palhaço grandes
+ent-ClothingShoesClownLarge = sapatos de Palhaço grandes
     .desc = Para quando você precisa se destacar numa sala cheia de palhaços!
 
 ent-ClothingShoesSkates = patins

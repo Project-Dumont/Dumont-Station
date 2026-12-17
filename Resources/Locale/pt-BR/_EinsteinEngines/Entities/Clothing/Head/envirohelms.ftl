@@ -14,40 +14,40 @@ ent-ClothingHeadEnvirohelmAtmos = capacete hermético atmosférico
 ent-ClothingHeadEnvirohelmCargo = capacete hermético da logística
     .desc = Um capacete hermético para Pessoas Plasma, feito para técnicos de logística.
 
-ent-ClothingHeadEnvirohelmCaptain = capacete hermético do capitão
+ent-ClothingHeadEnvirohelmCaptain = capacete hermético do Capitão
     .desc = Um capacete de contenção especial feito para o Capitão.
 
-ent-ClothingHeadEnvirohelmChiefEngineer = capacete hermético do engenheiro chefe
+ent-ClothingHeadEnvirohelmChiefEngineer = capacete hermético do Engenheiro chefe
     .desc = Um capacete de contenção especial feito para o Engenheiro Chefe; as listras roxas de sempre foram trocadas pelo verde do chefe.
 
-ent-ClothingHeadEnvirohelmChaplain = capacete hermético do capelão
+ent-ClothingHeadEnvirohelmChaplain = capacete hermético do Capelão
     .desc = Um capacete hermético feito especialmente para as Pessoas Plasma mais devotas.
 
-ent-ClothingHeadEnvirohelmDetective = capacete hermético do detetive
+ent-ClothingHeadEnvirohelmDetective = capacete hermético do Detetive
     .desc = Um capacete de contenção especial feito para detetives, que os protege de queimar vivos, entre outros inconvenientes.
 
 ent-ClothingHeadEnvirohelmChemist = capacete hermético de química
     .desc = Um capacete hermético para Pessoas Plasma feito para químicos, com duas listras laranja descendo pelo rosto.
 
-ent-ClothingHeadEnvirohelmClown = capacete hermético de palhaço
+ent-ClothingHeadEnvirohelmClown = capacete hermético de Palhaço
     .desc = A maquiagem é pintada; é um milagre que não descasque. HONK!
 
-ent-ClothingHeadEnvirohelmCMO = capacete hermético do médico chefe
+ent-ClothingHeadEnvirohelmCMO = capacete hermético do Médico chefe
     .desc = Um capacete de contenção especial feito para o Médico Chefe. A listra dourada o diferencia do resto da equipe médica.
 
 ent-ClothingHeadEnvirohelmEngineering = capacete hermético da engenharia
     .desc = Um capacete próprio para o espaço, feito especialmente para Pessoas Plasma engenheiras; as listras roxas de sempre foram trocadas pelo laranja da engenharia.
 
-ent-ClothingHeadEnvirohelmHoP = capacete hermético do chefe dos funcionários
+ent-ClothingHeadEnvirohelmHoP = capacete hermético do Chefe dos funcionários
     .desc = Um capacete de contenção especial feito para o Chefe dos Funcionários.
 
-ent-ClothingHeadEnvirohelmHoS = capacete hermético do segurança chefe
+ent-ClothingHeadEnvirohelmHoS = capacete hermético do Segurança chefe
     .desc = Um capacete de contenção especial feito para o Segurança Chefe. O par de listras douradas o diferencia dos outros membros da segurança.
 
 ent-ClothingHeadEnvirohelmHydroponics = capacete hermético de hidroponia
     .desc = Um capacete hermético verde e azul que identifica quem usa como botanista.
 
-ent-ClothingHeadEnvirohelmJanitor = capacete hermético de zelador
+ent-ClothingHeadEnvirohelmJanitor = capacete hermético de Zelador
     .desc = Um capacete cinza com um par de listras roxas, que identifica quem usa como zelador.
 
 ent-ClothingHeadEnvirohelmAncientVoid = capacete hermético NTSRA
@@ -59,16 +59,16 @@ ent-ClothingHeadEnvirohelmMedicalDoctor = capacete hermético médico
 ent-ClothingHeadEnvirohelmGenitcs = capacete hermético de genética
     .desc = Um capacete hermético para Pessoas Plasma, feito para geneticistas.
 
-ent-ClothingHeadEnvirohelmMime = capacete hermético de mímico
+ent-ClothingHeadEnvirohelmMime = capacete hermético de Mímico
     .desc = A maquiagem é pintada; é um milagre que não descasque. Não é muito colorido.
 
-ent-ClothingHeadEnvirohelmParamedic = capacete hermético de paramédico
+ent-ClothingHeadEnvirohelmParamedic = capacete hermético de Paramédico
     .desc = Um capacete hermético feito para paramédicos Pessoas Plasma, com listras de um azul mais escuro que o do modelo médico.
 
-ent-ClothingHeadEnvirohelmResearchDirector = capacete hermético do diretor de pesquisa
+ent-ClothingHeadEnvirohelmResearchDirector = capacete hermético do Diretor de pesquisa
     .desc = Um capacete de contenção especial feito para o Diretor de Pesquisa. Um detalhe marrom-claro o diferencia dos outros cientistas.
 
-ent-ClothingHeadEnvirohelmRoboticist = capacete hermético de roboticista
+ent-ClothingHeadEnvirohelmRoboticist = capacete hermético de Roboticista
     .desc = Um capacete hermético para Pessoas Plasma, feito para roboticistas.
 
 ent-ClothingHeadEnvirohelmSalvage = capacete hermético de exploração
@@ -89,7 +89,7 @@ ent-ClothingHeadEnvirohelmSecGrey = capacete hermético cinza da segurança
 ent-ClothingHeadEnvirohelmVirology = capacete hermético de virologia
     .desc = O capacete usado pelas pessoas mais seguras da estação, que são completamente imunes às monstruosidades que criam.
 
-ent-ClothingHeadEnvirohelmWarden = capacete hermético do carcereiro
+ent-ClothingHeadEnvirohelmWarden = capacete hermético do Carcereiro
     .desc = Um capacete de contenção para Pessoas Plasma feito para o carcereiro. Ganhou um par de listras brancas para diferenciá-lo dos outros membros da segurança.
 
 ent-ClothingHeadEnvirohelmOperative = capacete hermético de operativo
@@ -104,7 +104,7 @@ ent-ClothingHeadEnvirohelmCentcomAgent = capacete hermético de agente do Comand
 ent-ClothingHeadEnvirohelmCentcomOfficial = capacete hermético de oficial do Comando Central
     .desc = Um capacete de contenção especial feito para os funcionários do Comando Central. Eles adoram o verde deles.
 
-ent-ClothingHeadEnvirohelmCentcomOfficer = capacete hermético de oficial de segurança do Comando Central
+ent-ClothingHeadEnvirohelmCentcomOfficer = capacete hermético de Oficial de segurança do Comando Central
     .desc = Um capacete de contenção especial feito para os Oficiais do Comando Central.
 
 ent-ClothingHeadEnvirohelmCourier = capacete hermético do entregador
@@ -113,10 +113,10 @@ ent-ClothingHeadEnvirohelmCourier = capacete hermético do entregador
 ent-ClothingHeadEnvirohelmMailCarrier = capacete hermético do carteiro
     .desc = Tem cheiro de boa aposentadoria.
 
-ent-ClothingHeadEnvirohelmMusician = capacete hermético do músico
+ent-ClothingHeadEnvirohelmMusician = capacete hermético do Músico
     .desc = Os especialistas não entendem como as Pessoas Plasma ainda conseguem tocar trompete com este capacete.
 
-ent-ClothingHeadEnvirohelmReporter = capacete hermético de repórter
+ent-ClothingHeadEnvirohelmReporter = capacete hermético de Repórter
     .desc = Um capacete hermético para o repórter.
 
 ent-ClothingHeadEnvirohelmGladiator = capacete hermético de gladiador
@@ -131,7 +131,7 @@ ent-ClothingHeadEnvirohelmSafari = capacete hermético de safári
 ent-ClothingHeadEnvirohelmMartialGi = capacete hermético de gi
     .desc = Um capacete hermético branco com listras pretas, usado em artes marciais.
 
-ent-ClothingHeadEnvirohelmQM = capacete hermético do intendente logístico
+ent-ClothingHeadEnvirohelmQM = capacete hermético do Intendente logístico
     .desc = Um capacete de contenção especial feito para o Intendente Logístico.
 
 ent-ClothingHeadEnvirohelmBoxing = capacete hermético de boxe

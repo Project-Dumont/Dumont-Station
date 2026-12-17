@@ -7,13 +7,13 @@ ent-ClothingOuterArmourDurathread = armadura de durafio
 ent-ClothingOuterArmorHelldiver = hardsuit tático de exploração NT-01
     .desc = Esta armadura é o padrão da NanoTrasen, feita da mesma liga de titânio do casco do Goliath.
 
-ent-ClothingOuterArmorHoSVestWeb = colete tático do segurança chefe
+ent-ClothingOuterArmorHoSVestWeb = colete tático do Segurança chefe
     .desc = Um colete blindado de alta qualidade feito de um material sintético duro. É surpreendentemente flexível e leve, apesar da blindagem formidável.
 
-ent-ClothingOuterCapJacket = jaqueta blindada do capitão
+ent-ClothingOuterCapJacket = jaqueta blindada do Capitão
     .desc = Uma jaqueta caríssima com proteção extra de durafio no peito.
 
-ent-ClothingOuterWinterCapArmored = casaco de inverno chique do capitão
+ent-ClothingOuterWinterCapArmored = casaco de inverno chique do Capitão
     .desc = Um casaco de inverno ornamentado com placa balística, feito para os melhores da estação.
 
 ent-ClothingBlueshieldArmourVest = armadura de segurança do blueshield

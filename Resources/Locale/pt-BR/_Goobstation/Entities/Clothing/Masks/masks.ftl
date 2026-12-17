@@ -5,7 +5,7 @@ ent-ClothingMaskGasChronoUnremoveable = máscara de gás futurista
     .desc = Uma máscara de gás futurista de design desconhecido, com um número inimaginável de sistemas de filtragem.
     .suffix = Irremovível
 
-ent-ClothingMaskClownUnremoveable = peruca e máscara de palhaço banana irremovíveis
+ent-ClothingMaskClownUnremoveable = peruca e máscara de Palhaço banana irremovíveis
     .desc = O traje facial de um verdadeiro brincalhão. Um palhaço não está completo sem a peruca e a máscara.
 
 ent-ClothingMaskGasHalf = meia máscara de gás

@@ -10,14 +10,14 @@ ent-ClothingUniformJumpsuitRepairmanNT = macacão de reparador
 ent-ClothingUniformJumpsuitRepairmanSyndie = macacão de reparador do Sindicato
     .desc = Funcional, estiloso e foda. Os engenheiros da Nanotrasen queriam ficar tão bem assim.
 
-ent-ClothingUniformJumpsuitParamedicNT = macacão de paramédico
+ent-ClothingUniformJumpsuitParamedicNT = macacão de Paramédico
     .desc = Um macacão básico branco e azul, feito para os paramédicos da Nanotrasen alocados em setores de combate.
 
-ent-ClothingUniformJumpsuitParamedicSyndie = macacão de paramédico do Sindicato
+ent-ClothingUniformJumpsuitParamedicSyndie = macacão de Paramédico do Sindicato
     .desc = Por algum motivo, usar isto faz você sentir que está muito perto de violar a Convenção de Genebra.
 
-ent-ClothingUniformJumpsuitChiefEngineerNT = macacão de engenheiro chefe
+ent-ClothingUniformJumpsuitChiefEngineerNT = macacão de Engenheiro chefe
     .desc = Dizem por aí que o cargo de Engenheiro Chefe de setor de combate é para onde promovem os engenheiros que de fato pensam em logística. Boa sorte.
 
-ent-ClothingUniformJumpsuitChiefEngineerSyndie = macacão de engenheiro chefe do Sindicato
+ent-ClothingUniformJumpsuitChiefEngineerSyndie = macacão de Engenheiro chefe do Sindicato
     .desc = Um macacão de aparência maligna, com colete refletivo e camiseta vermelha por baixo.

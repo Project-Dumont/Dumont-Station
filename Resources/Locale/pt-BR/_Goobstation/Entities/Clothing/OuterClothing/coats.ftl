@@ -1,4 +1,4 @@
-ent-ClothingOuterArmorHoSExperimental = sobretudo blindado experimental do segurança chefe
+ent-ClothingOuterArmorHoSExperimental = sobretudo blindado experimental do Segurança chefe
     .desc = Um sobretudo reforçado com uma liga experimental assistida por bluespace, para dar proteção e estilo extras a quem tem presença de comando.
 
 ent-ClothingOuterCoatZeusJacket = jaqueta do zeus
@@ -10,16 +10,16 @@ ent-ClothingOuterDavidsJacket = jaqueta de socorrista
 ent-ClothingOuterDavidsJacketValid = jaqueta de edgerunner
     .desc = Você está bem no limite. Mostre a eles que você dá conta.
 
-ent-ClothingOuterCoatWardenBlue = jaqueta azul do carcereiro
+ent-ClothingOuterCoatWardenBlue = jaqueta azul do Carcereiro
     .desc = Uma jaqueta resistente e prática para quem conhece bem a prisão.
 
-ent-ClothingOuterCoatRDPurple = jaleco experimental do diretor de pesquisa
+ent-ClothingOuterCoatRDPurple = jaleco experimental do Diretor de pesquisa
     .desc = Tecido com tecnologia experimental... este jaleco não parece proteger mais do que o normal. Pelo menos é bonito.
 
-ent-ClothingOuterCoatRDPurpleOpened = jaleco experimental do diretor de pesquisa
+ent-ClothingOuterCoatRDPurpleOpened = jaleco experimental do Diretor de pesquisa
     .desc = Tecido com tecnologia de ponta, este jaleco ajuda a proteger contra radiação de forma parecida com o hardsuit experimental.
 
-ent-ClothingOuterCoatHoPLong = casaco longo do chefe dos funcionários
+ent-ClothingOuterCoatHoPLong = casaco longo do Chefe dos funcionários
     .desc = Um casaco longo elegante para o Chefe dos Funcionários.
 
 ent-ClothingOuterArmoredJacketOuterCommand = jaqueta do comando externo

@@ -34,7 +34,7 @@ ent-ClothingOuterCoatBlueWarden = jaqueta azul blindada do carcereiro
 ent-ClothingOuterCoatDetectiveLoadoutGrey = sobretudo noir
     .desc = Ah, seu velho sobretudo de confiança. Tem uns rasgos aqui e ali que dão um ar mais vivido. Pelo menos foi o que você disse a si mesmo quando descobriu que o conserto ia custar 200 spesos.
 
-ent-ClothingOuterCoatDetectiveLoadout = sobretudo do detetive
+ent-ClothingOuterCoatDetectiveLoadout = sobretudo do Detetive
     .desc = Um sobretudo multiuso do século 18. Quem usa isto não está para brincadeira.
 
 ent-ClothingOuterCoatTrench = sobretudo
@@ -43,43 +43,43 @@ ent-ClothingOuterCoatTrench = sobretudo
 ent-ClothingOuterCoatLabOpened = jaleco
     .desc = Um jaleco.
 
-ent-ClothingOuterCoatLabChemOpened = jaleco de químico
+ent-ClothingOuterCoatLabChemOpened = jaleco de Químico
     .desc = Um jaleco com detalhes em laranja nos ombros.
 
-ent-ClothingOuterCoatLabViro = jaleco de virologista
+ent-ClothingOuterCoatLabViro = jaleco de Virologista
     .desc = Um traje que protege contra bactérias e vírus. Tem uma faixa verde no ombro.
 
-ent-ClothingOuterCoatLabViroOpened = jaleco de virologista
+ent-ClothingOuterCoatLabViroOpened = jaleco de Virologista
     .desc = Um traje que protege contra bactérias e vírus. Tem uma faixa verde no ombro.
 
-ent-ClothingOuterCoatLabGene = jaleco de geneticista
+ent-ClothingOuterCoatLabGene = jaleco de Geneticista
     .desc = Um traje que protege contra pequenos derramamentos químicos. Tem uma faixa azul no ombro.
 
-ent-ClothingOuterCoatLabGeneOpened = jaleco de geneticista
+ent-ClothingOuterCoatLabGeneOpened = jaleco de Geneticista
     .desc = Um traje que protege contra pequenos derramamentos químicos. Tem uma faixa azul no ombro.
 
-ent-ClothingOuterCoatLabCmoOpened = jaleco do médico chefe
+ent-ClothingOuterCoatLabCmoOpened = jaleco do Médico chefe
     .desc = Um jaleco azul.
 
-ent-ClothingOuterCoatRnd = jaleco de cientista
+ent-ClothingOuterCoatRnd = jaleco de Cientista
     .desc = Um traje que protege contra pequenos derramamentos químicos. Tem uma faixa roxa no ombro.
 
-ent-ClothingOuterCoatRndOpened = jaleco de cientista
+ent-ClothingOuterCoatRndOpened = jaleco de Cientista
     .desc = Um traje que protege contra pequenos derramamentos químicos. Tem uma faixa roxa no ombro.
 
-ent-ClothingOuterCoatRobo = jaleco de roboticista
+ent-ClothingOuterCoatRobo = jaleco de Roboticista
     .desc = Mais um casaco excêntrico do que um jaleco. Ajuda a fazer as manchas de sangue parecerem parte do estilo. Vem com ombreiras vermelhas.
 
-ent-ClothingOuterCoatRoboOpened = jaleco de roboticista
+ent-ClothingOuterCoatRoboOpened = jaleco de Roboticista
     .desc = Mais um casaco excêntrico do que um jaleco. Ajuda a fazer as manchas de sangue parecerem parte do estilo. Vem com ombreiras vermelhas.
 
-ent-ClothingOuterCoatRD = jaleco do diretor de pesquisa
+ent-ClothingOuterCoatRD = jaleco do Diretor de pesquisa
     .desc = Tecido com tecnologia de ponta, este jaleco ajuda a proteger contra radiação de forma parecida com o hardsuit experimental.
 
-ent-ClothingOuterCoatRDOpened = jaleco do diretor de pesquisa
+ent-ClothingOuterCoatRDOpened = jaleco do Diretor de pesquisa
     .desc = Tecido com tecnologia de ponta, este jaleco ajuda a proteger contra radiação de forma parecida com o hardsuit experimental.
 
-ent-ClothingOuterCoatWarden = jaqueta blindada do carcereiro
+ent-ClothingOuterCoatWarden = jaqueta blindada do Carcereiro
     .desc = Uma jaqueta resistente e prática, feita para proteger o carcereiro de qualquer ameaça na prisão.
 
 ent-ClothingOuterDameDane = casaco da yakuza
@@ -91,7 +91,7 @@ ent-ClothingOuterClownPriest = vestes da Mãe Honk
 ent-ClothingOuterDogi = dogi de samurai
     .desc = O dogi é um tipo de roupa tradicional japonesa. Feito de tecido grosso e durável, é prático em combate e tem visual estiloso. As costas são decoradas com padrões e bordados detalhados.
 
-ent-ClothingOuterCoatParamedicWB = corta-vento de paramédico
+ent-ClothingOuterCoatParamedicWB = corta-vento de Paramédico
     .desc = O corta-vento de confiança do paramédico, para todo o vento espacial.
 
 ent-ClothingOuterCoatSyndieCap = casaco do Sindicato
@@ -109,10 +109,10 @@ ent-ClothingOuterCoatLabSeniorResearcher = jaleco de pesquisador sênior
 ent-ClothingOuterCoatLabSeniorResearcherOpened = jaleco de pesquisador sênior
     .desc = Um traje que protege contra pequenos derramamentos químicos. Tem gola e punhos roxos.
 
-ent-ClothingOuterCoatLabSeniorPhysician = jaleco de médico sênior
+ent-ClothingOuterCoatLabSeniorPhysician = jaleco de Médico sênior
     .desc = Um traje que protege contra pequenos derramamentos químicos. Tem mangas azul-claras e um detalhe laranja na cintura.
 
-ent-ClothingOuterCoatLabSeniorPhysicianOpened = jaleco de médico sênior
+ent-ClothingOuterCoatLabSeniorPhysicianOpened = jaleco de Médico sênior
     .desc = Um traje que protege contra pequenos derramamentos químicos. Tem mangas azul-claras e um detalhe laranja na cintura.
 
 ent-ClothingOuterCoatSpaceAsshole = o casaco do babaca espacial

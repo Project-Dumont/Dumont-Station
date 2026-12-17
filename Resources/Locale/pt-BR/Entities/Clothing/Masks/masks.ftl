@@ -67,7 +67,7 @@ ent-ClothingMaskGasVoiceCraftable = máscara moduladora de voz
 ent-ClothingMaskBreathMedicalSecurity = máscara médica de estilo militar
     .desc = Uma máscara médica com uma pequena camada de proteção contra dano e vírus, parecida com a usada nas unidades médicas da primeira guerra corporativa.
 
-ent-ClothingMaskClownSecurity = peruca e máscara de palhaço da segurança
+ent-ClothingMaskClownSecurity = peruca e máscara de Palhaço da segurança
     .desc = Uma máscara e uma peruca protetoras, embora discutivelmente contraditórias.
 
 ent-ClothingMaskCluwne = rosto e cabelo de cluwne
@@ -110,19 +110,19 @@ ent-ClothingMaskNeckGaiter = polaina de pescoço
 ent-ClothingMaskNeckGaiterRed = polaina de pescoço azul
     .desc = Uma polaina estilosa para o seu pescoço. Será que protege do vento cósmico?...
 
-ent-ClothingMaskSexyClown = máscara de palhaço sexy
+ent-ClothingMaskSexyClown = máscara de Palhaço sexy
     .desc = Alguns palhaços safados acham que a Mãe Honk é assim.
 
-ent-ClothingMaskSexyMime = máscara de mímico sexy
+ent-ClothingMaskSexyMime = máscara de Mímico sexy
     .desc = Essas bochechas coradas estão só esperando um carinho.
 
-ent-ClothingMaskSadMime = máscara de mímico triste
+ent-ClothingMaskSadMime = máscara de Mímico triste
     .desc = Muita gente acha que uma máscara de mímico de verdade é assim.
 
-ent-ClothingMaskScaredMime = máscara de mímico assustado
+ent-ClothingMaskScaredMime = máscara de Mímico assustado
     .desc = Parece que gritaria se não fosse uma máscara.
 
-ent-ClothingMaskMimeSecurity = máscara de mímico da segurança
+ent-ClothingMaskMimeSecurity = máscara de Mímico da segurança
     .desc = Você tem o direito de permanecer calado.
 
 ent-ClothingMaskItalianMoustache = bigode italiano

@@ -28,7 +28,7 @@ ent-ClothingOuterSuitAtmosFire = traje de bombeiro da atmos
 ent-ClothingOuterSuitIan = traje de ian
     .desc = Quem é um bom garoto?
 
-ent-ClothingOuterSuitJanitorBomb = traje anti-bombas de zelador
+ent-ClothingOuterSuitJanitorBomb = traje anti-bombas de Zelador
     .desc = Uma armadura corporal pesada, feita para aguentar explosões causadas por reações entre químicos.
 
 ent-ClothingOuterSuitSpaceNinja = traje de ninja espacial

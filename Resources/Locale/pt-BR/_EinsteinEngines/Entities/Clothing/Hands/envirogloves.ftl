@@ -23,16 +23,16 @@ ent-ClothingHandsGlovesEnviroglovesEngineering = luvas herméticas da engenharia
 ent-ClothingHandsGlovesEnviroglovesAtmos = luvas herméticas atmosféricas
     .desc = Cobre essas mãos ossudas escandalosas.
 
-ent-ClothingHandsGlovesEnviroglovesHoP = luvas herméticas do chefe dos funcionários
+ent-ClothingHandsGlovesEnviroglovesHoP = luvas herméticas do Chefe dos funcionários
     .desc = Cobre essas mãos ossudas escandalosas. Parece uma tentativa de imitar as luvas do capitão.
 
-ent-ClothingHandsGlovesEnviroglovesCaptain = luvas herméticas do capitão
+ent-ClothingHandsGlovesEnviroglovesCaptain = luvas herméticas do Capitão
     .desc = Cobre essas mãos ossudas escandalosas, com classe.
 
-ent-ClothingHandsGlovesEnviroglovesChiefEngineer = luvas herméticas do engenheiro chefe
+ent-ClothingHandsGlovesEnviroglovesChiefEngineer = luvas herméticas do Engenheiro chefe
     .desc = Cobre essas mãos ossudas escandalosas.
 
-ent-ClothingHandsGlovesEnviroglovesResearchDirector = luvas herméticas do diretor de pesquisa
+ent-ClothingHandsGlovesEnviroglovesResearchDirector = luvas herméticas do Diretor de pesquisa
     .desc = Cobre essas mãos ossudas escandalosas.
 
 ent-ClothingHandsGlovesEnviroglovesPurple = luvas herméticas roxas

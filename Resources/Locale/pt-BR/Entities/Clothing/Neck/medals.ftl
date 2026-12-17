@@ -19,5 +19,5 @@ ent-ClothingNeckSciencemedal = medalha da ciência
 ent-ClothingNeckSecuritymedal = medalha da segurança
     .desc = Concedida pelo melhor trabalho no departamento de segurança.
 
-ent-ClothingNeckClownmedal = medalha de palhaço
+ent-ClothingNeckClownmedal = medalha de Palhaço
     .desc = Concedida pela melhor piada do universo. HONK!

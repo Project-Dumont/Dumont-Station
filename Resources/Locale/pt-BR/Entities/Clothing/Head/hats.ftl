@@ -157,13 +157,13 @@ ent-ClothingHeadHatCasa = casa
 ent-ClothingHeadHatBeretRND = boina científica
     .desc = Uma boina para cientistas de verdade.
 
-ent-ClothingHeadHatBeretQM = boina do intendente logístico
+ent-ClothingHeadHatBeretQM = boina do Intendente logístico
     .desc = Uma boina com a insígnia do departamento de logística.
 
-ent-ClothingHeadHatBeretSeniorPhysician = boina de médico
+ent-ClothingHeadHatBeretSeniorPhysician = boina de Médico
     .desc = Com as cores da medicina e da química, os médicos são o orgulho deste departamento!
 
-ent-ClothingHeadHatBeretBrigmedic = boina do clínico brigadista
+ent-ClothingHeadHatBeretBrigmedic = boina do Clínico brigadista
     .desc = Uma boina branca para clínicos brigadistas.
 
 ent-ClothingHeadHatBeretMerc = boina de mercenário
@@ -187,7 +187,7 @@ ent-ClothingHeadHatJester = chapéu de bobo da corte
 ent-ClothingHeadHatJesterAlt = chapéu de bobo da corte
     .desc = Um chapéu com sininhos, para dar um pouco de alegria à sua cabeça.
 
-ent-ClothingHeadHatBeretCmo = boina do médico chefe
+ent-ClothingHeadHatBeretCmo = boina do Médico chefe
     .desc = Uma boina turquesa com uma cruz na frente. Só de ver, você se acalma e tem certeza de que vai ser curado.
 
 ent-ClothingHeadHatPirateTricord = chapéu de pirata
@@ -214,7 +214,7 @@ ent-ClothingHeadHatHetmanHat = chapéu de hetman
 ent-ClothingHeadHatMagician = cartola de mágico
     .desc = A cartola de um mágico.
 
-ent-ClothingHeadHatCapcap = quepe do capitão
+ent-ClothingHeadHatCapcap = quepe do Capitão
     .desc = Um quepe imponente e estiloso usado pelo Capitão. Mostra para a estação quem manda.
 
 ent-ClothingHeadHatCentcomcap = quepe do Comando Central

@@ -4,7 +4,7 @@ ent-ClothingHeadHatHoodZeusHood = capuz do zeus
 ent-ClothingHeadHatHoodWinterBso = capuz de casaco de inverno do blueshield
     .desc = Um capuz feito para manter sua cabeça aquecida.
 
-ent-ClothingHeadHatHoodWinterCapFancy = capuz de casaco de inverno chique do capitão
+ent-ClothingHeadHatHoodWinterCapFancy = capuz de casaco de inverno chique do Capitão
     .desc = Um capuz feito para manter sua cabeça aquecida.
 
 ent-ClothingHeadHatHoodHereticCostume = capuz ocultista

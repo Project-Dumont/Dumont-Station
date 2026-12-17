@@ -4,7 +4,7 @@ ent-ClothingHeadHatBeretEliteNavyOfficer = boina de oficial naval de elite
 ent-ClothingHeadHatBeretNavyOfficer = boina de oficial naval
     .desc = Uma boina preta com o escudo prateado das forças de segurança da Nanotrasen.
 
-ent-ClothingHeadHatBeretNavyCaptain = boina de capitão naval
+ent-ClothingHeadHatBeretNavyCaptain = boina de Capitão naval
     .desc = Uma boina branca engomada.
 
 ent-ClothingHeadHatBeretBlueshield = boina blindada do blueshield
@@ -34,7 +34,7 @@ ent-ClothingHeadHatTrainer = chapéu do NCT
 ent-ClothingHeadBeretTrainer = boina do NCT
     .desc = Uma boina fornecida aos Treinadores de Carreira da Nanotrasen. Faz você se sentir estiloso.
 
-ent-ClothingHeadHatBeretHeadOfSecurityAdvanced = boina de desfile do segurança chefe
+ent-ClothingHeadHatBeretHeadOfSecurityAdvanced = boina de desfile do Segurança chefe
     .desc = Uma boina especialmente dourada, feita para o Segurança Chefe.
 
 ent-ClothingHeadHatBeretSeniorBotanist = boina botânica
@@ -43,14 +43,14 @@ ent-ClothingHeadHatBeretSeniorBotanist = boina botânica
 ent-ClothingHeadSanabi = chapéu de general de brigada
     .desc = Tem cheiro de aço.
 
-ent-ClothingHeadLehmin = chapéu supremo do médico chefe
+ent-ClothingHeadLehmin = chapéu supremo do Médico chefe
     .desc = Química. Administração. Outra coisa.
     .suffix = ADMIN
 
-ent-ClothingHeadHatJanitorCap = boné de zelador
+ent-ClothingHeadHatJanitorCap = boné de Zelador
     .desc = Um boné roxo extravagante, só para os MELHORES zeladores.
 
-ent-ClothingHeadHatCapcapSenior = quepe do capitão sênior
+ent-ClothingHeadHatCapcapSenior = quepe do Capitão sênior
     .desc = Um quepe imponente e estiloso usado pelos Capitães Seniores. Mostra para a estação quem manda.
     .suffix = NÃO MAPEAR
 

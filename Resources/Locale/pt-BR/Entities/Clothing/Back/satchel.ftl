@@ -49,7 +49,7 @@ ent-ClothingBackpackSatchelGenetics = bolsa da genética
 ent-ClothingBackpackSatchelCargo = bolsa de carga
     .desc = Uma bolsa forte para roubar os suprimentos da estação, e vender por 10 patacas.
 
-ent-ClothingBackpackSatchelBrigmedic = bolsa do clínico brigadista
+ent-ClothingBackpackSatchelBrigmedic = bolsa do Clínico brigadista
     .desc = Uma bolsa esterilizada para as necessidades médicas.
 
 ent-ClothingBackpackSatchelAdmin = bolsa da administração

@@ -88,8 +88,8 @@ ent-ClothingHeadHatBlacksoft = boné preto
 ent-ClothingHeadHatBlacksoftFlipped = boné preto
     .desc = Um boné de beisebol preto.
 
-ent-ClothingHeadHatParamedicsoft = boné de paramédico
+ent-ClothingHeadHatParamedicsoft = boné de Paramédico
     .desc = Um boné de beisebol azul com uma cruz na frente.
 
-ent-ClothingHeadHatParamedicsoftFlipped = boné de paramédico
+ent-ClothingHeadHatParamedicsoftFlipped = boné de Paramédico
     .desc = Um boné de beisebol azul com uma cruz na frente.

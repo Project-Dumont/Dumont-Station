@@ -43,10 +43,10 @@ ent-ClothingNeckCloakGoliathCloak = capa de goliath
 ent-ClothingNeckCloakCentcom = capa do comandante central
     .desc = Uma capa verde pomposa e de elite, com um belo acabamento dourado, feita sob medida para o Comandante Central. É tão pesada que o dourado pode ser de verdade.
 
-ent-ClothingNeckCloakWhiteCe = capa branca do engenheiro chefe
+ent-ClothingNeckCloakWhiteCe = capa branca do Engenheiro chefe
     .desc = Uma capa branca com detalhes laranja, dada a quem provou dominar a arte precisa da engenharia.
 
-ent-ClothingNeckCloakGreenCe = capa verde do engenheiro chefe
+ent-ClothingNeckCloakGreenCe = capa verde do Engenheiro chefe
     .desc = Uma capa verde com detalhes amarelos e azuis, dada a quem provou dominar a arte precisa da engenharia.
 
 ent-ClothingNeckCloakSalvagerSupreme = capa do explorador supremo

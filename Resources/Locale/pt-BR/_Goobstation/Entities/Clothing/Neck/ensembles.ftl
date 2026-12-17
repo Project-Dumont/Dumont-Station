@@ -1,32 +1,32 @@
-ent-ClothingNeckEnsembleCaptain = conjunto do capitão
+ent-ClothingNeckEnsembleCaptain = conjunto do Capitão
     .desc = Você é um veterano calejado e governa esta estação com mão de ferro. Aquela partida de xadrez? Nunca aconteceu.
     .suffix = NÃO MAPEAR
 
-ent-ClothingNeckEnsembleChiefEngineerWhite = conjunto branco do engenheiro chefe
+ent-ClothingNeckEnsembleChiefEngineerWhite = conjunto branco do Engenheiro chefe
     .desc = Em caso de delaminação, isto não vai proteger você da radiação. Com o tempo que você faz isso, não aconteceria. Né?
     .suffix = NÃO MAPEAR
 
-ent-ClothingNeckEnsembleChiefEngineerGreen = conjunto verde do engenheiro chefe
+ent-ClothingNeckEnsembleChiefEngineerGreen = conjunto verde do Engenheiro chefe
     .desc = Em caso de delaminação, isto não vai proteger você da radiação. Com o tempo que você faz isso, não aconteceria. Né?
     .suffix = NÃO MAPEAR
 
-ent-ClothingNeckEnsembleChiefMedicalOfficer = conjunto do médico chefe
+ent-ClothingNeckEnsembleChiefMedicalOfficer = conjunto do Médico chefe
     .desc = Com tantas enfermarias que você já viu, é um verdadeiro polímata: desempacota gente como se fosse encomenda e tritura corpos como se nada fosse. Você VAI montar a clonagem, né?
     .suffix = NÃO MAPEAR
 
-ent-ClothingNeckEnsembleHeadOfSecurity = conjunto do segurança chefe
+ent-ClothingNeckEnsembleHeadOfSecurity = conjunto do Segurança chefe
     .desc = Manchado com o sangue dos tiders e as lágrimas dos cadetes. A palavra "shitsec" te traz alegria e uma lágrima nos olhos.
     .suffix = NÃO MAPEAR
 
-ent-ClothingNeckEnsembleResearchDirector = conjunto do diretor de pesquisa
+ent-ClothingNeckEnsembleResearchDirector = conjunto do Diretor de pesquisa
     .desc = Todo caminho da pesquisa termina aqui. Você é mesmo o auge da ciência, um monumento às conquistas da Nanotrasen e à capacidade dela de colar você de volta. Precisa explodir com tanta frequência?
     .suffix = NÃO MAPEAR
 
-ent-ClothingNeckEnsembleQuarterMaster = conjunto do intendente logístico
+ent-ClothingNeckEnsembleQuarterMaster = conjunto do Intendente logístico
     .desc = Feito com cuidado, com os materiais mais premium que os spesos podem comprar; uma capa que representa de verdade o Espírito da Cargonia... e a sua conta bancária.
     .suffix = NÃO MAPEAR
 
-ent-ClothingNeckEnsembleHeadOfPersonnel = conjunto do chefe dos funcionários
+ent-ClothingNeckEnsembleHeadOfPersonnel = conjunto do Chefe dos funcionários
     .desc = Não há nada mais doce neste mundo que as lágrimas de alguém obrigado a preencher cinco parágrafos de papelada. Que você negou depois, claro.
     .suffix = NÃO MAPEAR
 

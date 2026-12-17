@@ -94,10 +94,10 @@ ent-ClothingOuterHardsuitMime = hardsuit de mímico
 ent-ClothingOuterHardsuitGoliath = hardsuit de goliath
     .desc = Uma hardsuit leve feita de couro duro de goliath.
 
-ent-ClothingOuterHardsuitBrigmedic = hardsuit do clínico brigadista
+ent-ClothingOuterHardsuitBrigmedic = hardsuit do Clínico brigadista
     .desc = O hardsuit especial do anjo da guarda da prisão. É a versão médica do hardsuit de segurança.
 
-ent-ClothingOuterHardsuitWarden = hardsuit do carcereiro
+ent-ClothingOuterHardsuitWarden = hardsuit do Carcereiro
     .desc = Um traje antimotim especializado, preparado para ambientes de baixa pressão.
 
 ent-ClothingOuterHardsuitLuxury = hardsuit de mineração de luxo
@@ -113,7 +113,7 @@ ent-ClothingOuterHardsuitPirateEVA = traje EVA de espaço profundo
 ent-ClothingOuterHardsuitPirateCap = hardsuit do capitão pirata
     .desc = Um hardsuit blindado antigo, perfeito para se defender do escorbuto espacial e de patifes armados com caixas de ferramentas.
 
-ent-ClothingOuterHardsuitERTChaplain = hardsuit de capelão da ERT
+ent-ClothingOuterHardsuitERTChaplain = hardsuit de Capelão da ERT
     .desc = Um hardsuit de proteção usado pelos capelães de uma Equipe de Resposta a Emergências.
 
 ent-ClothingOuterHardsuitSanta = hardsuit do Papai Noel

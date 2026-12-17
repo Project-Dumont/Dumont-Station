@@ -27,7 +27,7 @@ ent-ClothingSingulothArmor = armadura de cavaleiro singuloth
 ent-ClothingOuterHardsuitVoxRaiderStealth = traje furtivo de saqueador vox
     .desc = Um traje preto e elegante. Parece ter uma cauda e é muito pesado.
 
-ent-ClothingOuterHardsuitDetective = hardsuit do detetive
+ent-ClothingOuterHardsuitDetective = hardsuit do Detetive
     .desc = Um hardsuit feito sob medida para o Detetive. Tem um cheiro forte de bebida alcoólica e cigarro.
 
 ent-ClothingOuterHardsuitContractor = hardsuit de contratado

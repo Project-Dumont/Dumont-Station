@@ -76,10 +76,10 @@ ent-ClothingHeadHelmetHardsuitGoliath = capacete de hardsuit golias
 ent-ClothingHeadHelmetHardsuitMaxim = capacete maxim de exploração
     .desc = Uma predição de decadência toma conta da sua mente.
 
-ent-ClothingHeadHelmetHardsuitBrigmedic = capacete de hardsuit do clínico brigadista
+ent-ClothingHeadHelmetHardsuitBrigmedic = capacete de hardsuit do Clínico brigadista
     .desc = O capacete leve do hardsuit do clínico brigadista. Protege contra vírus e palhaços.
 
-ent-ClothingHeadHelmetHardsuitWarden = capacete de hardsuit do carcereiro
+ent-ClothingHeadHelmetHardsuitWarden = capacete de hardsuit do Carcereiro
     .desc = Um capacete antimotim modificado. Estranhamente confortável.
 
 ent-ClothingHeadHelmetHardsuitLuxury = capacete de hardsuit de mineração de luxo
@@ -96,13 +96,13 @@ ent-ClothingHeadHelmetHardsuitPirateCap = capacete de hardsuit do capitão pirat
     .desc = Um capacete de hardsuit especial, feito para o capitão de um navio pirata.
     .suffix = Pirata
 
-ent-ClothingHeadHelmetHardsuitERTChaplain = capacete de hardsuit de capelão da ERT
+ent-ClothingHeadHelmetHardsuitERTChaplain = capacete de hardsuit de Capelão da ERT
     .desc = Um capacete de hardsuit especial usado por membros de uma equipe de resposta a emergências.
 
-ent-ClothingHeadHelmetHardsuitClown = capacete de hardsuit de palhaço
+ent-ClothingHeadHelmetHardsuitClown = capacete de hardsuit de Palhaço
     .desc = Um capacete de hardsuit de palhaço.
 
-ent-ClothingHeadHelmetHardsuitMime = capacete de hardsuit de mímico
+ent-ClothingHeadHelmetHardsuitMime = capacete de hardsuit de Mímico
     .desc = Um capacete de hardsuit de mímico.
 
 ent-ClothingHeadHelmetHardsuitSanta = capacete de hardsuit do Papai Noel

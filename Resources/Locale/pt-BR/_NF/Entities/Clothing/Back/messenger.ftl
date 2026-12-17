@@ -1,7 +1,7 @@
 ent-ClothingBackpackMessenger = bolsa carteiro
     .desc = Uma bolsa robusta para guardar coisas pequenas.
 
-ent-ClothingBackpackMessengerCaptain = bolsa carteiro do capitão
+ent-ClothingBackpackMessengerCaptain = bolsa carteiro do Capitão
     .desc = Uma bolsa robusta feita exclusivamente para os oficiais da Nanotrasen.
 
 ent-ClothingBackpackMessengerCentcomm = bolsa carteiro do Comando Central
@@ -40,10 +40,10 @@ ent-ClothingBackpackMessengerGenetics = bolsa carteiro de genética
 ent-ClothingBackpackMessengerScience = bolsa carteiro da ciência
     .desc = Uma bolsa robusta para levar materiais de pesquisa.
 
-ent-ClothingBackpackMessengerClown = bolsa carteiro de palhaço
+ent-ClothingBackpackMessengerClown = bolsa carteiro de Palhaço
     .desc = Uma bolsa robusta para guardar tortas extras.
 
-ent-ClothingBackpackMessengerMime = bolsa carteiro de mímico
+ent-ClothingBackpackMessengerMime = bolsa carteiro de Mímico
     .desc = Uma bolsa robusta para guardar o voto de silêncio.
 
 ent-ClothingBackpackMessengerHydroponics = bolsa carteiro de hidroponia
@@ -52,7 +52,7 @@ ent-ClothingBackpackMessengerHydroponics = bolsa carteiro de hidroponia
 ent-ClothingBackpackMessengerSecurity = bolsa carteiro da segurança
     .desc = Uma bolsa robusta para guardar equipamento extra de prisão.
 
-ent-ClothingBackpackMessengerBrigmedic = bolsa carteiro do clínico brigadista
+ent-ClothingBackpackMessengerBrigmedic = bolsa carteiro do Clínico brigadista
     .desc = Uma bolsa robusta para guardar ferramentas cirúrgicas extras para tortur... tratar os detentos.
 
 ent-ClothingBackpackMessengerSyndicate = bolsa carteiro do Sindicato

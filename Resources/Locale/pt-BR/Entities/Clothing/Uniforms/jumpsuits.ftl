@@ -232,10 +232,10 @@ ent-ClothingUniformJumpsuitClownBanana = roupa de bananium
 ent-ClothingUniformJumpsuitDeathSquad = uniforme do esquadrão da morte
     .desc = Macacão blindado avançado usado pelas forças especiais em operações especiais.
 
-ent-ClothingUniformJumpsuitJacketMonkey = jaqueta de bartender para macaco
+ent-ClothingUniformJumpsuitJacketMonkey = jaqueta de Bartender para macaco
     .desc = Uma jaqueta decente, para um macaco decente.
 
-ent-ClothingUniformJumpsuitChiefEngineerTurtle = gola alta do engenheiro chefe
+ent-ClothingUniformJumpsuitChiefEngineerTurtle = gola alta do Engenheiro chefe
     .desc = Uma gola alta amarela feita especialmente para trabalhar nas condições do departamento de engenharia.
 
 ent-ClothingUniformJumpsuitCentcomAgent = macacão de agente do Comando Central
@@ -253,7 +253,7 @@ ent-ClothingUniformJumpsuitJester = traje de bobo da corte
 ent-ClothingUniformJumpsuitJesterAlt = traje de bobo da corte
     .desc = Uma roupa alegre, ótima para entreter seu mestre, titio.
 
-ent-ClothingUniformJumpsuitCMOTurtle = macacão de gola alta do médico chefe
+ent-ClothingUniformJumpsuitCMOTurtle = macacão de gola alta do Médico chefe
     .desc = É uma gola alta usada por quem tem experiência para ser Médico Chefe. Dá uma pequena proteção biológica.
 
 ent-ClothingUniformJumpsuitCommandGeneric = macacão do comando
@@ -262,19 +262,19 @@ ent-ClothingUniformJumpsuitCommandGeneric = macacão do comando
 ent-ClothingUniformJumpsuitKimono = quimono
     .desc = Roupa tradicional chinesa.
 
-ent-ClothingUniformJumpsuitBrigmedic = macacão do clínico brigadista
+ent-ClothingUniformJumpsuitBrigmedic = macacão do Clínico brigadista
     .desc = Este uniforme é fornecido a pessoal qualificado e treinado. Ninguém liga que o treinamento durou meio dia.
 
-ent-ClothingUniformJumpsuitQMTurtleneck = gola alta do intendente logístico
+ent-ClothingUniformJumpsuitQMTurtleneck = gola alta do Intendente logístico
     .desc = Uma gola alta elegante, feita para o ambiente de trabalho pesado da logística.
 
-ent-ClothingUniformJumpsuitQMFormal = terno formal do intendente logístico
+ent-ClothingUniformJumpsuitQMFormal = terno formal do Intendente logístico
     .desc = Inspirado nos intendentes militares do passado, o traje perfeito para abastecer uma ocasião formal.
 
-ent-ClothingUniformJumpsuitScientistFormal = macacão formal de cientista
+ent-ClothingUniformJumpsuitScientistFormal = macacão formal de Cientista
     .desc = Um uniforme para cientistas sofisticados; fica melhor com a gravata que combina.
 
-ent-ClothingUniformJumpsuitRoboticist = macacão de roboticista
+ent-ClothingUniformJumpsuitRoboticist = macacão de Roboticista
     .desc = É um preto que afina, com costuras reforçadas; ótimo para trabalho industrial.
 
 ent-ClothingUniformSecurityTrooper = uniforme de trooper
@@ -292,13 +292,13 @@ ent-ClothingUniformJumpsuitMercenary = macacão de mercenário
 ent-ClothingUniformJumpsuitNinja = macacão ninja
     .desc = Um traje ninja confortável, prático para relaxar e para quando precisar treinar.
 
-ent-ClothingUniformJumpsuitAtmosCasual = macacão casual de técnico atmosférico
+ent-ClothingUniformJumpsuitAtmosCasual = macacão casual de Técnico atmosférico
     .desc = Já que o seu trabalho é tão fácil, pode muito bem relaxar.
 
 ent-ClothingUniformJumpsuitSafari = traje de safári
     .desc = Perfeito para uma excursão na selva.
 
-ent-ClothingUniformJumpsuitERTChaplain = uniforme de capelão da ERT
+ent-ClothingUniformJumpsuitERTChaplain = uniforme de Capelão da ERT
     .desc = Um traje especial feito para o corpo de elite de capelães do Comando Central.
 
 ent-ClothingUniformJumpsuitERTEngineer = uniforme de engenharia da ERT
@@ -307,13 +307,13 @@ ent-ClothingUniformJumpsuitERTEngineer = uniforme de engenharia da ERT
 ent-ClothingUniformJumpsuitERTJanitor = uniforme de zeladoria da ERT
     .desc = Um traje especial feito para os zeladores de elite do Comando Central.
 
-ent-ClothingUniformJumpsuitERTLeader = uniforme de líder da ERT
+ent-ClothingUniformJumpsuitERTLeader = uniforme de Líder da ERT
     .desc = Um traje especial feito para a elite da elite do Comando Central.
 
 ent-ClothingUniformJumpsuitERTMedic = uniforme médico da ERT
     .desc = Um traje especial feito para os médicos de elite do Comando Central.
 
-ent-ClothingUniformJumpsuitERTSecurity = uniforme de segurança da ERT
+ent-ClothingUniformJumpsuitERTSecurity = uniforme de Segurança da ERT
     .desc = Um traje especial feito para a segurança de elite do Comando Central.
 
 ent-ClothingUniformJumpsuitCluwne = traje de cluwne
@@ -353,7 +353,7 @@ ent-ClothingUniformJumpsuitSeniorEngineer = macacão de engenheiro sênior
 ent-ClothingUniformJumpsuitSeniorResearcher = macacão de pesquisador sênior
     .desc = Um sinal de habilidade e prestígio no departamento de ciência.
 
-ent-ClothingUniformJumpsuitSeniorPhysician = macacão de médico sênior
+ent-ClothingUniformJumpsuitSeniorPhysician = macacão de Médico sênior
     .desc = Um sinal de habilidade e prestígio no departamento médico.
 
 ent-ClothingUniformJumpsuitSeniorOfficer = macacão de oficial sênior

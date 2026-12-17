@@ -13,19 +13,19 @@ ent-ClothingUniformJumpskirtTrainer = Saia do NCT
 ent-ClothingUniformSkirtMailCarrier = saia do carteiro
     .desc = Inimigo dos cachorros de todo lugar.
 
-ent-ClothingUniformJumpskirtCommandMaid = uniforme de empregada do comando
+ent-ClothingUniformJumpskirtCommandMaid = uniforme de Empregada do comando
     .desc = Um uniforme de empregada estiloso, feito especialmente para as Empregadas de Elite do Comando. Une profissionalismo e um toque de elegância.
 
-ent-ClothingUniformJumpskirtSalvageSpecialist = saia do especialista de exploração
+ent-ClothingUniformJumpskirtSalvageSpecialist = saia do Especialista de exploração
     .desc = É uma saia elegante com uma jardineira resistente. Está muito suja.
 
 ent-ClothingUniformJumpskirtShaftMiner = saia de minerador
     .desc = É uma saia elegante com uma jardineira resistente. Parece queimada.
 
-ent-ClothingUniformJumpskirtResearchDirectorAlt = gola alta do diretor de pesquisa
+ent-ClothingUniformJumpskirtResearchDirectorAlt = gola alta do Diretor de pesquisa
     .desc = É uma gola alta usada por quem tem o conhecimento para chegar ao cargo de Diretor de Pesquisa. O tecido dá uma pequena proteção contra contaminantes biológicos.
 
-ent-ClothingUniformJumpskirtReporter = vestido de repórter
+ent-ClothingUniformJumpskirtReporter = vestido de Repórter
     .desc = Um vestido preto extravagante, feito para chamar a atenção do máximo de pessoas possível.
 
 ent-ClothingUniformJumpskirtCentcomPencilSkirt = saia lápis do Comando Central

@@ -67,5 +67,5 @@ ent-ClothingBackpackDuffelCargo = mala de carga
 ent-ClothingBackpackDuffelCBURN = mala da CBURN
     .desc = Uma mala que contém uma variedade de equipamentos de "contenção" biológica.
 
-ent-ClothingBackpackDuffelBrigmedic = mala de viagem do clínico brigadista
+ent-ClothingBackpackDuffelBrigmedic = mala de viagem do Clínico brigadista
     .desc = Uma mala grande para levar material médico extra.

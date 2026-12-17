@@ -160,7 +160,7 @@ ent-ClothingUniformJumpskirtLawyerPurple = saia roxa de terno de advogado
 ent-ClothingUniformJumpskirtLawyerGood = terno de bom advogado
     .desc = Um terno brega perfeito para um advogado CRIMINAL!
 
-ent-ClothingUniformJumpskirtChiefEngineerTurtle = gola alta do engenheiro chefe
+ent-ClothingUniformJumpskirtChiefEngineerTurtle = gola alta do Engenheiro chefe
     .desc = Uma gola alta amarela feita especialmente para trabalhar nas condições do departamento de engenharia.
 
 ent-ClothingUniformJumpskirtVirology = saia de virologia
@@ -169,22 +169,22 @@ ent-ClothingUniformJumpskirtVirology = saia de virologia
 ent-ClothingUniformJumpskirtGenetics = saia de genética
     .desc = É feito de uma fibra especial que dá proteção extra contra riscos biológicos. Tem uma faixa de patente de geneticista.
 
-ent-ClothingUniformJumpskirtCMOTurtle = saia de gola alta do médico chefe
+ent-ClothingUniformJumpskirtCMOTurtle = saia de gola alta do Médico chefe
     .desc = É uma gola alta usada por quem tem experiência para ser Médico Chefe. Dá uma pequena proteção biológica.
 
 ent-ClothingUniformJumpskirtCommandGeneric = saia do comando
     .desc = Um uniforme genérico nas cores do Comando, sem ligação com nenhum departamento específico.
 
-ent-ClothingUniformJumpskirtBrigmedic = saia do clínico brigadista
+ent-ClothingUniformJumpskirtBrigmedic = saia do Clínico brigadista
     .desc = Este uniforme é fornecido a pessoal qualificado e treinado. Ninguém liga que o treinamento durou meio dia.
 
-ent-ClothingUniformJumpskirtQMTurtleneck = gola alta do intendente logístico
+ent-ClothingUniformJumpskirtQMTurtleneck = gola alta do Intendente logístico
     .desc = Uma gola alta elegante, feita para o ambiente de trabalho pesado da logística.
 
-ent-ClothingUniformJumpskirtRoboticist = saia de roboticista
+ent-ClothingUniformJumpskirtRoboticist = saia de Roboticista
     .desc = É um preto que afina, com costuras reforçadas; ótimo para trabalho industrial.
 
-ent-ClothingUniformJumpskirtLibrarian = saia de bibliotecário
+ent-ClothingUniformJumpskirtLibrarian = saia de Bibliotecário
     .desc = Um suéter verde aconchegante, digno de um curador de livros.
 
 ent-ClothingUniformJumpskirtCurator = saia sensata
@@ -211,7 +211,7 @@ ent-ClothingUniformJumpskirtSeniorEngineer = saia de engenheiro sênior
 ent-ClothingUniformJumpskirtSeniorResearcher = saia de pesquisador sênior
     .desc = Um sinal de habilidade e prestígio no departamento de ciência.
 
-ent-ClothingUniformJumpskirtSeniorPhysician = saia de médico sênior
+ent-ClothingUniformJumpskirtSeniorPhysician = saia de Médico sênior
     .desc = Um sinal de habilidade e prestígio no departamento médico.
 
 ent-ClothingUniformJumpskirtSeniorOfficer = saia de oficial sênior
@@ -238,13 +238,13 @@ ent-ClothingUniformJumpskirtCasualGreen = saia casual verde
 ent-ClothingUniformJumpskirtOldDress = vestido antigo
     .desc = Um vestido gasto de muito tempo atrás.
 
-ent-ClothingUniformJumpskirtMusician = saia de músico
+ent-ClothingUniformJumpskirtMusician = saia de Músico
     .desc = Uma saia chique para quem tem talento musical. Perfeita para qualquer show de lounge!
 
-ent-ClothingUniformJumpskirtPsychologist = terninho com saia de psicólogo
+ent-ClothingUniformJumpskirtPsychologist = terninho com saia de Psicólogo
     .desc = Eu não perco as coisas. Eu coloco as coisas em lugares que depois me escapam.
 
-ent-ClothingUniformJumpskirtClown = saia de palhaço
+ent-ClothingUniformJumpskirtClown = saia de Palhaço
     .desc = HONK!
 
 ent-ClothingUniformJumpskirtCasualWhite = saia casual branca

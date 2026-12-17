@@ -10,64 +10,64 @@ ent-ClothingUniformEnvirosuitAtmos = traje hermético atmosférico
 ent-ClothingUniformEnvirosuitCargo = traje hermético de técnico de logística
     .desc = Um traje hermético usado pelos técnicos de logística Pessoas Plasma.
 
-ent-ClothingUniformEnvirosuitCaptain = traje hermético do capitão
+ent-ClothingUniformEnvirosuitCaptain = traje hermético do Capitão
     .desc = É um traje hermético azul com algumas marcas douradas que indicam a patente de "Capitão".
 
-ent-ClothingUniformEnvirosuitChiefEngineer = traje hermético do engenheiro chefe
+ent-ClothingUniformEnvirosuitChiefEngineer = traje hermético do Engenheiro chefe
     .desc = Um traje vedado, feito para Pessoas Plasma doidas o bastante para chegar à patente de "Engenheiro Chefe".
 
-ent-ClothingUniformEnvirosuitChaplain = traje hermético do capelão
+ent-ClothingUniformEnvirosuitChaplain = traje hermético do Capelão
     .desc = Um traje hermético feito especialmente para as Pessoas Plasma mais devotas.
 
-ent-ClothingUniformEnvirosuitChef = traje hermético do chefe de cozinha
+ent-ClothingUniformEnvirosuitChef = traje hermético do Chefe de cozinha
     .desc = Um traje hermético branco para Pessoas Plasma, feito para a prática culinária. Dá para se perguntar por que alguém de uma espécie que não precisa comer viraria chef.
 
 ent-ClothingUniformEnvirosuitChemist = traje hermético de química
     .desc = Um traje hermético para Pessoas Plasma, feito para químicos.
 
-ent-ClothingUniformEnvirosuitClown = traje hermético de palhaço
+ent-ClothingUniformEnvirosuitClown = traje hermético de Palhaço
     .desc = HONK!
 
-ent-ClothingUniformEnvirosuitCMO = traje hermético do médico chefe
+ent-ClothingUniformEnvirosuitCMO = traje hermético do Médico chefe
     .desc = É um traje hermético usado por quem tem experiência para ser "Médico Chefe".
 
 ent-ClothingUniformEnvirosuitEngineering = traje hermético da engenharia
     .desc = Um traje vedado, feito para Pessoas Plasma que trabalham como engenheiros; as listras roxas de sempre foram trocadas pelo laranja da engenharia.
 
-ent-ClothingUniformEnvirosuitDetective = traje hermético do detetive
+ent-ClothingUniformEnvirosuitDetective = traje hermético do Detetive
     .desc = O projeto pessoal de uma Pessoa Plasma especialmente chique; este traje sob medida foi modificado pela Nanotrasen para os seus detetives.
 
-ent-ClothingUniformEnvirosuitHoP = traje hermético do chefe dos funcionários
+ent-ClothingUniformEnvirosuitHoP = traje hermético do Chefe dos funcionários
     .desc = É um traje hermético usado por quem ocupa o cargo de "Chefe dos Funcionários".
 
-ent-ClothingUniformEnvirosuitHoS = traje hermético do segurança chefe
+ent-ClothingUniformEnvirosuitHoS = traje hermético do Segurança chefe
     .desc = Um traje de contenção para Pessoas Plasma, decorado para os poucos com dedicação para chegar ao cargo de Segurança Chefe.
 
 ent-ClothingUniformEnvirosuitHydroponics = traje hermético de hidroponia
     .desc = Um traje hermético verde e azul, feito para proteger Pessoas Plasma de pequenos ferimentos causados por plantas.
 
-ent-ClothingUniformEnvirosuitJanitor = traje hermético de zelador
+ent-ClothingUniformEnvirosuitJanitor = traje hermético de Zelador
     .desc = Um traje hermético cinza e roxo, destinado aos zeladores Pessoas Plasma.
 
 ent-ClothingUniformEnvirosuitAncientVoid = traje hermético NTSRA
     .desc = Feito a partir de um traje de vácuo NTSRA modificado, este traje, que não serve para o espaço, foi o primeiro traje hermético projetado pela NanoTrasen para Pessoas Plasma.
 
-ent-ClothingUniformEnvirosuitMedicalDoctor = traje hermético de médico
+ent-ClothingUniformEnvirosuitMedicalDoctor = traje hermético de Médico
     .desc = Um traje feito para os médicos mais à base de plasma da estação.
 
 ent-ClothingUniformEnvirosuitGenetics = traje hermético de genética
     .desc = Um traje hermético para Pessoas Plasma, feito para geneticistas.
 
-ent-ClothingUniformEnvirosuitMime = traje hermético de mímico
+ent-ClothingUniformEnvirosuitMime = traje hermético de Mímico
     .desc = Não é muito colorido.
 
-ent-ClothingUniformEnvirosuitParamedic = traje hermético de paramédico
+ent-ClothingUniformEnvirosuitParamedic = traje hermético de Paramédico
     .desc = Um traje feito para os paramédicos Pessoas Plasma da estação.
 
-ent-ClothingUniformEnvirosuitResearchDirector = traje hermético do diretor de pesquisa
+ent-ClothingUniformEnvirosuitResearchDirector = traje hermético do Diretor de pesquisa
     .desc = É um traje hermético usado por quem tem o conhecimento para chegar ao cargo de Diretor de Pesquisa.
 
-ent-ClothingUniformEnvirosuitRoboticist = traje hermético de roboticista
+ent-ClothingUniformEnvirosuitRoboticist = traje hermético de Roboticista
     .desc = Um traje hermético para Pessoas Plasma, feito para roboticistas.
 
 ent-ClothingUniformEnvirosuitSalvage = traje hermético de exploração
@@ -88,7 +88,7 @@ ent-ClothingUniformEnvirosuitSecGrey = traje hermético cinza da segurança
 ent-ClothingUniformEnvirosuitVirology = traje hermético de virologia
     .desc = O traje usado pelas pessoas mais seguras da estação, que são completamente imunes às monstruosidades que criam.
 
-ent-ClothingUniformEnvirosuitWarden = traje hermético do carcereiro
+ent-ClothingUniformEnvirosuitWarden = traje hermético do Carcereiro
     .desc = Um traje de contenção para Pessoas Plasma feito para o carcereiro; ganhou listras brancas para diferenciá-lo dos outros membros da segurança.
 
 ent-ClothingUniformEnvirosuitOperative = traje hermético de operativo
@@ -103,7 +103,7 @@ ent-ClothingUniformEnvirosuitCentcomAgent = traje hermético de agente do Comand
 ent-ClothingUniformEnvirosuitCentcomOfficial = traje hermético de oficial do Comando Central
     .desc = É um traje hermético usado pelos funcionários do Comando Central.
 
-ent-ClothingUniformEnvirosuitCentcomOfficer = traje hermético de oficial de segurança do Comando Central
+ent-ClothingUniformEnvirosuitCentcomOfficer = traje hermético de Oficial de segurança do Comando Central
     .desc = É um traje hermético usado pelos Oficiais do Comando Central.
 
 ent-ClothingUniformEnvirosuitBlueshield = traje hermético do blueshield
@@ -115,10 +115,10 @@ ent-ClothingUniformEnvirosuitCourier = traje hermético do entregador
 ent-ClothingUniformEnvirosuitMailCarrier = traje hermético do carteiro
     .desc = Um traje hermético sob medida para o carteiro. As cores deixam os pitbulls malucos.
 
-ent-ClothingUniformEnvirosuitMusician = traje hermético do músico
+ent-ClothingUniformEnvirosuitMusician = traje hermético do Músico
     .desc = Um traje hermético para tocar música.
 
-ent-ClothingUniformEnvirosuitReporter = traje hermético de repórter
+ent-ClothingUniformEnvirosuitReporter = traje hermético de Repórter
     .desc = Um traje hermético para as Pessoas Plasma que vivem de notícia.
 
 ent-ClothingUniformEnvirosuitGladiator = traje hermético de gladiador
@@ -133,7 +133,7 @@ ent-ClothingUniformEnvirosuitSafari = traje hermético de safári
 ent-ClothingUniformEnvirosuitMartialGi = traje hermético de gi
     .desc = Um traje hermético solto, feito sob medida para artes marciais, que não limita sua mobilidade.
 
-ent-ClothingUniformEnvirosuitQM = traje hermético do intendente logístico
+ent-ClothingUniformEnvirosuitQM = traje hermético do Intendente logístico
     .desc = Um traje vedado, feito para Pessoas Plasma doidas o bastante para chegar à patente de "Intendente Logístico".
 
 ent-ClothingUniformEnvirosuitBoxing = traje hermético de boxe
@@ -192,7 +192,7 @@ ent-ClothingUniformEnvirosuitEnviroslacksMNKAlt = traje hermético social MNK
     .desc = O icônico traje hermético social, com a estética monocromática característica da MNK. Noir!
     .suffix = Alternativo
 
-ent-ClothingUniformEnvirosuitEnviroslacksPsychologist = traje hermético social de psicólogo
+ent-ClothingUniformEnvirosuitEnviroslacksPsychologist = traje hermético social de Psicólogo
     .desc = O projeto pessoal de uma Pessoa Plasma especialmente chique; esta variante foi feita para o psicólogo. De dar nó na cabeça!
 
 ent-ClothingUniformEnvirosuitColorWhite = traje hermético branco

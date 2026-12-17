@@ -74,10 +74,10 @@ ent-ClothingBackpackCluwne = jisos jon juzinton
     .desc = Juma jochila juzinástica! Jeita jor Jonk! Jo.
     .suffix = irremovível
 
-ent-ClothingBackpackBrigmedic = mochila do clínico brigadista
+ent-ClothingBackpackBrigmedic = mochila do Clínico brigadista
     .desc = É uma mochila bem esterilizada.
 
-ent-ClothingBackpackERTChaplain = mochila de capelão da ERT
+ent-ClothingBackpackERTChaplain = mochila de Capelão da ERT
     .desc = Uma mochila espaçosa, cheia de bolsos, usada pelos capelães de uma Equipe de Resposta a Emergências.
 
 ent-ClothingBackpackDeathSquad = mochila do esquadrão da morte

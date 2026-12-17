@@ -1,8 +1,8 @@
-ent-ClothingUniformJumpsuitAtmosSyndie = macacão de técnico atmosférico
+ent-ClothingUniformJumpsuitAtmosSyndie = macacão de Técnico atmosférico
     .desc = Estou no trabalho. Não posso sair do trabalho. O trabalho está respirando. Estou testando a qualidade do ar.
     .suffix = Contorcionista
 
-ent-ClothingUniformJumpsuitAtmosSyndieAdvanced = macacão de técnico atmosférico
+ent-ClothingUniformJumpsuitAtmosSyndieAdvanced = macacão de Técnico atmosférico
     .desc = Estou no trabalho. Não posso sair do trabalho. O trabalho está respirando. Estou testando a qualidade do ar.
     .suffix = Contorcionista, Inventário
 

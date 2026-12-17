@@ -8,7 +8,7 @@ ent-ClothingHeadsetChronolegioneerUnremoveable = fone auricular futurista
     .desc = Um fone do futuro que capta a maioria das frequências da estação.
     .suffix = Irremovível
 
-ent-ClothingHeadsetAltWarden = fone auricular do carcereiro
+ent-ClothingHeadsetAltWarden = fone auricular do Carcereiro
     .desc = Um intercomunicador modular e atualizado, que permite comunicação rápida com o pessoal do comando.
 
 ent-ClothingHeadsetDeathsquad = fone auricular do esquadrão da morte

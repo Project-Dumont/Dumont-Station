@@ -61,22 +61,22 @@ ent-ClothingUniformJumpsuitDevil = terno diabólico
 ent-ClothingUniformJumpsuitMercer = streetwear de Manhattan
     .desc = Só alguém que tentaria fugir com a arma biológica mais mortal da Terra ia querer usar isto.
 
-ent-ClothingUniformJumpsuitHoSSummer = camisa de verão do segurança chefe
+ent-ClothingUniformJumpsuitHoSSummer = camisa de verão do Segurança chefe
     .desc = A roupa de verão encomendada sob medida pelo segurança chefe, para quando correr atrás de tiders esquenta.
 
-ent-ClothingUniformJumpsuitRDSummer = camisa de verão do diretor de pesquisa
+ent-ClothingUniformJumpsuitRDSummer = camisa de verão do Diretor de pesquisa
     .desc = A roupa de verão encomendada sob medida pelo diretor de pesquisa, para quando as anomalias de fogo estão te fazendo suar.
 
-ent-ClothingUniformJumpsuitQMSummer = camisa de verão do intendente logístico
+ent-ClothingUniformJumpsuitQMSummer = camisa de verão do Intendente logístico
     .desc = A roupa de verão encomendada sob medida pelo intendente logístico, para quando você quer exibir sua grana para os outros departamentos.
 
-ent-ClothingUniformJumpsuitCaptainSummer = camisa de verão do capitão
+ent-ClothingUniformJumpsuitCaptainSummer = camisa de verão do Capitão
     .desc = A roupa de verão encomendada sob medida pelo capitão, para quando você está no verde há um tempo.
 
-ent-ClothingUniformJumpsuitHoPSummer = camisa de verão do chefe dos funcionários
+ent-ClothingUniformJumpsuitHoPSummer = camisa de verão do Chefe dos funcionários
     .desc = A roupa de verão encomendada sob medida pelo chefe dos funcionários, para quando você quer fazer papelada com conforto.
 
-ent-ClothingUniformJumpsuitCESummer = camisa de verão do engenheiro chefe
+ent-ClothingUniformJumpsuitCESummer = camisa de verão do Engenheiro chefe
     .desc = A roupa de verão encomendada sob medida pelo engenheiro chefe, para quando você só quer deitar e ficar olhando a tesla.
 
 ent-ClothingUniformJumpsuitPassengerQuarterzip = blusa meio-zíper cinza
@@ -95,13 +95,13 @@ ent-ClothingUniformJumpsuitShaftMiner = macacão de minerador
 ent-ClothingUniformOverallsCargo = jardineira de técnico de logística
     .desc = É uma jardineira resistente. Está um pouco empoeirada.
 
-ent-ClothingUniformOverallsSalvageSpecialist = jardineira do especialista de exploração
+ent-ClothingUniformOverallsSalvageSpecialist = jardineira do Especialista de exploração
     .desc = É uma jardineira resistente. Está muito suja.
 
 ent-ClothingUniformOverallsShaftMiner = jardineira de minerador
     .desc = É uma jardineira resistente; parece um pouco queimada.
 
-ent-ClothingUniformJumpsuitResearchDirectorAlt = gola alta do diretor de pesquisa
+ent-ClothingUniformJumpsuitResearchDirectorAlt = gola alta do Diretor de pesquisa
     .desc = É uma gola alta usada por quem tem o conhecimento para chegar ao cargo de Diretor de Pesquisa. O tecido dá uma pequena proteção contra contaminantes biológicos.
 
 ent-ClothingUniformJumpsuitVeteranSecurity = Macacão Arejado da Segurança

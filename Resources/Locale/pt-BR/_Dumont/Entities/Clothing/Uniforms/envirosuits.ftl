@@ -4,5 +4,5 @@ ent-ClothingUniformEnvirosuitBitrunner = traje hermético de bitrunner
 ent-ClothingUniformEnvirosuitCamouflage = traje hermético camuflado
     .desc = Tudo o que é necessário fica escondido.
 
-ent-ClothingUniformEnvirosuitERTSecurity = traje hermético de segurança da ERT
+ent-ClothingUniformEnvirosuitERTSecurity = traje hermético de Segurança da ERT
     .desc = Um traje especial feito para a segurança de elite do Comando Central.

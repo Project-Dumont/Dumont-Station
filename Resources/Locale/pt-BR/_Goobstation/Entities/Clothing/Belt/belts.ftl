@@ -1,11 +1,11 @@
-ent-ClothingBeltMilitaryWebbingCMO = colete tático do médico chefe
+ent-ClothingBeltMilitaryWebbingCMO = colete tático do Médico chefe
     .desc = Um colete tático médico com bolsos fundos, para profissionais da saúde.
 
 ent-ClothingBeltDeathsquadWebbing = colete tático de operativo do esquadrão da morte
     .desc = Um colete tático robusto e durável, com tudo que você precisa para continuar na luta. Provavelmente você não vai precisar usar.
     .suffix = NÃO MAPEAR
 
-ent-ClothingBeltSecurityWebbingMedical = colete tático de médico da ERT
+ent-ClothingBeltSecurityWebbingMedical = colete tático de Médico da ERT
     .desc = Um colete tático médico com bolsos fundos, para operativos da ERT.
 
 ent-ClothingBeltCorporateJudo = Faixa de Judô Corporativo
@@ -14,7 +14,7 @@ ent-ClothingBeltCorporateJudo = Faixa de Judô Corporativo
 ent-ClothingBeltChemBagSyndi = bolsa médica do Sindicato
     .desc = Uma bolsa robusta para suprimentos médicos, usada pelos operativos dos Saqueadores Gorlex. Tem cheiro de desoxiefedrina.
 
-ent-ClothingBeltSheathHeadOfSecurity = bainha do segurança chefe
+ent-ClothingBeltSheathHeadOfSecurity = bainha do Segurança chefe
     .desc = Uma bainha resistente, feita para guardar a espada de energia personalizada do Segurança Chefe.
 
 ent-ClothingBeltMilitaryRigGrenadier = cinto de granadeiro

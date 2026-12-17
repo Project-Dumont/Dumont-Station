@@ -32,13 +32,13 @@ ent-ClothingHeadHatPaperWizard = chapéu mágico de papel
 ent-ClothingHeadHatMimeReal = boina mágica
     .desc = Uma boina vermelha mágica.
 
-ent-ClothingOuterWizardMimeReal = vestes de mímico
+ent-ClothingOuterWizardMimeReal = vestes de Mímico
     .desc = Vestes vermelhas, pretas e brancas. Não há muito mais o que dizer sobre elas.
 
 ent-ClothingHeadHatClownReal = chapéu de mago roxo
     .desc = Um chapéu roxo de aparência estranha que com certeza pertence a um usuário de magia de verdade.
 
-ent-ClothingOuterWizardClownReal = vestes de palhaço
+ent-ClothingOuterWizardClownReal = vestes de Palhaço
     .desc = Um conjunto de vestes blindadas que parecem irradiar um poder sombrio. Isso e más decisões de moda.
 
 ent-ClothingHeadHatPsyReal = amplificador psíquico

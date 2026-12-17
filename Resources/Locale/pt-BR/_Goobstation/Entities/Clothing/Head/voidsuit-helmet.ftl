@@ -14,7 +14,7 @@ ent-ClothingHeadHelmetHardsuitDreadnought = capacete de traje Dreadnought da Cyb
 ent-ClothingHeadHelmetVoidsuitSecurity = capacete de hardsuit de segurança
     .desc = Uma viseira bem construída, presa ao hardsuit de segurança.
 
-ent-ClothingHeadHelmetHardsuitHeadOfSecurityExperimental = capacete de hardsuit avançado do segurança chefe
+ent-ClothingHeadHelmetHardsuitHeadOfSecurityExperimental = capacete de hardsuit avançado do Segurança chefe
     .desc = Capacete de hardsuit de segurança com o mais novo e ultrassecreto software NT-HUD. Este parece mais durável que os capacetes padrão.
 
 ent-ClothingHeadHelmetHardsuitExperimentalNanorep = capacete NTX5-Mirrorduss
@@ -26,7 +26,7 @@ ent-ClothingHeadSinguloth = elmo de cavaleiro singuloth
 ent-ClothingHeadHelmetHardsuitVoxRaiderStealth = capacete furtivo de saqueador vox
     .desc = Um capacete alienígena preto-fosco de contornos suaves.
 
-ent-ClothingHeadHelmetHardsuitDetective = capacete de hardsuit do detetive
+ent-ClothingHeadHelmetHardsuitDetective = capacete de hardsuit do Detetive
     .desc = Um capacete com um fedora embutido, para o hardsuit do detetive.
 
 ent-ClothingHeadHelmetHardsuitContractor = capacete de hardsuit de contratado

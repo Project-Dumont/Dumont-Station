@@ -59,64 +59,64 @@ ent-ClothingHeadHatHoodMoth = máscara de mariposa
 ent-ClothingHeadHatHoodWinterDefault = capuz de casaco de inverno padrão
     .desc = Um capuz feito para manter sua cabeça aquecida.
 
-ent-ClothingHeadHatHoodWinterBartender = capuz de casaco de inverno do bartender
+ent-ClothingHeadHatHoodWinterBartender = capuz de casaco de inverno do Bartender
     .desc = Um capuz feito para manter sua cabeça aquecida.
 
-ent-ClothingHeadHatHoodWinterCaptain = capuz de casaco de inverno do capitão
+ent-ClothingHeadHatHoodWinterCaptain = capuz de casaco de inverno do Capitão
     .desc = Um capuz caro, para manter a cabeça do capitão aquecida.
 
 ent-ClothingHeadHatHoodWinterCargo = capuz de casaco de inverno da logística
     .desc = Um capuz feito para manter sua cabeça aquecida.
 
-ent-ClothingHeadHatHoodWinterCE = capuz de casaco de inverno do engenheiro chefe
+ent-ClothingHeadHatHoodWinterCE = capuz de casaco de inverno do Engenheiro chefe
     .desc = Um capuz feito para manter sua cabeça aquecida.
 
 ent-ClothingHeadHatHoodWinterCentcom = capuz de casaco de inverno do Comando Central
     .desc = Um capuz para manter a cabeça do comandante central aquecida.
 
-ent-ClothingHeadHatHoodWinterChem = capuz de casaco de inverno do químico
+ent-ClothingHeadHatHoodWinterChem = capuz de casaco de inverno do Químico
     .desc = Um capuz feito para manter sua cabeça aquecida.
 
-ent-ClothingHeadHatHoodWinterCMO = capuz de casaco de inverno do médico chefe
+ent-ClothingHeadHatHoodWinterCMO = capuz de casaco de inverno do Médico chefe
     .desc = Um capuz feito para manter sua cabeça aquecida.
 
 ent-ClothingHeadHatHoodWinterEngineer = capuz de casaco de inverno de engenheiro
     .desc = Um capuz feito para manter sua cabeça aquecida.
 
-ent-ClothingHeadHatHoodWinterHOP = capuz de casaco de inverno do chefe dos funcionários
+ent-ClothingHeadHatHoodWinterHOP = capuz de casaco de inverno do Chefe dos funcionários
     .desc = Um capuz feito para manter sua cabeça aquecida.
 
-ent-ClothingHeadHatHoodWinterHOS = capuz de casaco de inverno do segurança chefe
+ent-ClothingHeadHatHoodWinterHOS = capuz de casaco de inverno do Segurança chefe
     .desc = Um capuz feito para manter sua cabeça aquecida.
 
 ent-ClothingHeadHatHoodWinterHydro = capuz de casaco de hidroponia
     .desc = Um capuz feito para manter sua cabeça aquecida.
 
-ent-ClothingHeadHatHoodWinterJani = capuz de casaco de zelador
+ent-ClothingHeadHatHoodWinterJani = capuz de casaco de Zelador
     .desc = Um capuz feito para manter sua cabeça aquecida.
 
 ent-ClothingHeadHatHoodWinterMed = capuz de casaco médico
     .desc = Um capuz feito para manter sua cabeça aquecida.
 
-ent-ClothingHeadHatHoodWinterMime = capuz de casaco de mímico
+ent-ClothingHeadHatHoodWinterMime = capuz de casaco de Mímico
     .desc = Um capuz feito para manter sua cabeça aquecida.
 
 ent-ClothingHeadHatHoodWinterMiner = capuz de casaco de minerador
     .desc = Um capuz feito para manter sua cabeça aquecida.
 
-ent-ClothingHeadHatHoodWinterPara = capuz de casaco de paramédico
+ent-ClothingHeadHatHoodWinterPara = capuz de casaco de Paramédico
     .desc = Um capuz feito para manter sua cabeça aquecida.
 
-ent-ClothingHeadHatHoodWinterQM = capuz de casaco do intendente logístico
+ent-ClothingHeadHatHoodWinterQM = capuz de casaco do Intendente logístico
     .desc = Um capuz feito para manter sua cabeça aquecida.
 
-ent-ClothingHeadHatHoodWinterRD = capuz de casaco do diretor de pesquisa
+ent-ClothingHeadHatHoodWinterRD = capuz de casaco do Diretor de pesquisa
     .desc = Um capuz feito para manter sua cabeça aquecida.
 
 ent-ClothingHeadHatHoodWinterRobo = capuz de casaco de robótica
     .desc = Um capuz feito para manter sua cabeça aquecida.
 
-ent-ClothingHeadHatHoodWinterSci = capuz de casaco de cientista
+ent-ClothingHeadHatHoodWinterSci = capuz de casaco de Cientista
     .desc = Um capuz feito para manter sua cabeça aquecida.
 
 ent-ClothingHeadHatHoodWinterSec = capuz de casaco da segurança
@@ -125,7 +125,7 @@ ent-ClothingHeadHatHoodWinterSec = capuz de casaco da segurança
 ent-ClothingHeadHatHoodWinterSyndie = capuz de casaco do Sindicato
     .desc = Um capuz feito para manter sua cabeça aquecida.
 
-ent-ClothingHeadHatHoodWinterWarden = capuz de casaco do carcereiro
+ent-ClothingHeadHatHoodWinterWarden = capuz de casaco do Carcereiro
     .desc = Um capuz feito para manter sua cabeça aquecida.
 
 ent-ClothingHeadHatHoodWinterWeb = capuz de casaco de teia

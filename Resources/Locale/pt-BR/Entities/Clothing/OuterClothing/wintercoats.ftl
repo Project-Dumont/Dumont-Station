@@ -85,13 +85,13 @@ ent-ClothingOuterWinterMusician = casaco de músico
 ent-ClothingOuterWinterCoatToggleable = casaco de inverno com capuz
     .desc = Uma roupa de frio pesada, feita com pelos sintéticos.
 
-ent-ClothingOuterWinterChef = casaco de câmara fria do chefe de cozinha
+ent-ClothingOuterWinterChef = casaco de câmara fria do Chefe de cozinha
     .desc = Um casaco feito especialmente para trabalhar dentro da câmara fria, muito necessário para chefs lagartos de sangue frio.
 
-ent-ClothingOuterWinterHoSUnarmored = casaco de inverno do segurança chefe
+ent-ClothingOuterWinterHoSUnarmored = casaco de inverno do Segurança chefe
     .desc = Um casaco resistente, um casaco quente, mas não um casaco blindado.
 
-ent-ClothingOuterWinterWardenUnarmored = casaco de inverno do carcereiro
+ent-ClothingOuterWinterWardenUnarmored = casaco de inverno do Carcereiro
     .desc = Um casaco resistente, um casaco quente, mas não um casaco blindado.
 
 ent-ClothingOuterWinterSyndieCap = casaco de inverno do Sindicato
