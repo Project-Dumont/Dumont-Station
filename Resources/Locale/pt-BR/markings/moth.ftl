@@ -394,3 +394,6 @@ marking-MothLArmWitchwing = Moth Left Arm (Witch Wing)
 
 marking-MothRArmWitchwing-witchwing_r_arm = Right Arm
 marking-MothRArmWitchwing = Moth Right Arm (Witch Wing)
+
+marking-MothWingsMaple-maple_primary = Primária
+marking-MothWingsMaple-maple_secondary = Secundária
