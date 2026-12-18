@@ -261,3 +261,111 @@ reagent-desc-sindkol = Uma cerveja leve e suave, tipo Pilsen. Se beber, não dir
 
 reagent-name-corote = corote
 reagent-desc-corote = Introduzindo adolescentes ao alcoolismo desde 1958.
+
+reagent-name-alien-brain-hemorrhage = hemorragia cerebral alienígena
+reagent-desc-alien-brain-hemorrhage = Talvez seja bom dar uma passada no Médico pra ver isso aí.
+
+reagent-name-blue-hawaiian = Blue Hawaiian
+reagent-desc-blue-hawaiian = Aloha! Isso quer dizer oi ou tchau?
+
+reagent-name-bronx = Bronx
+reagent-desc-bronx = O primo com sabor de laranja do Manhattan e do Martini.
+
+reagent-name-coconut-rum = rum de coco
+reagent-desc-coconut-rum = Rum com coco, para aquele clima tropical.
+
+reagent-name-cosmopolitan = cosmopolitan
+reagent-desc-cosmopolitan = Mesmo nas piores situações, nada supera um cosmopolitan fresquinho.
+
+reagent-name-crush-depth = profundidade de esmagamento
+reagent-desc-crush-depth = Uma bebida estígia, que remete às profundezas abissais. Escura e fria, ela serve de lembrete de que a emoção mais antiga é o medo, e o tipo mais forte de medo é o do desconhecido.
+
+reagent-name-dark-and-stormy = dark & stormy
+reagent-desc-dark-and-stormy = Dá quase para ouvir o trovão.
+
+reagent-name-eggnog = gemada
+reagent-desc-eggnog = Falta ovo.
+
+reagent-name-electric-shark = tubarão elétrico
+reagent-desc-electric-shark = Curiosidade sobre tubarões: selácios formam 20% da equipe de Engenharia da Space Station 16!
+
+reagent-name-jack-rose = Jack Rose
+reagent-desc-jack-rose = Vermelho em excesso.
+
+reagent-name-jungle-bird = jungle bird
+reagent-desc-jungle-bird = Apesar do nome, não é tão popular assim entre os vox.
+
+reagent-name-kalimotxo = kalimotxo
+reagent-desc-kalimotxo = Uma Cuba Libre de alta classe, para o alcoólatra exigente.
+
+reagent-name-tortuga = Tortuga
+reagent-desc-tortuga = Perfeito para piratas escolhidos como motorista da rodada. Yarr!
+
+reagent-name-monkey-business = macacada
+reagent-desc-monkey-business = Dá para imaginar o que os macacos acham dessa bebida.
+
+reagent-name-painkiller = painkiller
+reagent-desc-painkiller = A cura para o que te aflige.
+
+reagent-name-pina-colada = Piña Colada
+reagent-desc-pina-colada = Para se perder na chuva.
+
+reagent-name-radler = radler
+reagent-desc-radler = Um clássico simples, mas indispensável, direto da Alemanha Espacial.
+
+reagent-name-vampiro = vampiro
+reagent-desc-vampiro = Popular no México e na Transilvânia.
+
+reagent-name-vodka-red-bool = vodka red bool
+reagent-desc-vodka-red-bool = Porque insuficiência cardíaca e insuficiência hepática andam de mãos dadas.
+
+reagent-name-xeno-basher = Esmaga-Xeno
+reagent-desc-xeno-basher = A bebida perfeita antes de uma expedição.
+
+reagent-name-irish-bool = Irish bool
+reagent-desc-irish-bool = Como um bool numa loja da Irlanda.
+
+reagent-name-budget-insuls = insuls de pobre
+reagent-desc-budget-insuls = A bebida preferida de um tider.
+
+reagent-name-watermelon-wakeup = despertar de melancia
+reagent-desc-watermelon-wakeup = Se você quer ficar acordado, isso resolve... E ainda é docinho.
+
+reagent-name-rubberneck = rubberneck
+reagent-desc-rubberneck = Uma bebida popular entre quem segue uma dieta totalmente sintética.
+
+reagent-name-daiquiri = daiquiri
+reagent-desc-daiquiri = Um coquetel clássico de rum que continua popular até nos confins gelados do espaço.
+
+reagent-name-death-in-the-afternoon = morte à tarde
+reagent-desc-death-in-the-afternoon = "Coloque uma dose de absinto numa taça de champanhe. Adicione champanhe gelado até atingir a turvação leitosa e opalescente adequada. Beba de três a cinco destes, devagar." - Ernest Hemingway
+
+reagent-name-empress-75 = empress 75
+reagent-desc-empress-75 = Uma versão mais refinada da mimosa. Bem o tipo de coisa que Maria Antonieta beberia antes da revolução.
+
+reagent-name-espresso-martini = espresso martini
+reagent-desc-espresso-martini = Para te acordar e te acalmar. Decorado com grãos de café e geladíssimo.
+
+reagent-name-mayojito = maionito
+reagent-desc-mayojito = Uma afronta a Deus e aos homens. Não beba isso.
+
+reagent-name-mimeosa = mimeosa
+reagent-desc-mimeosa = Tem um gosto de laranja tão azedo que não dá nem para descrever.
+
+reagent-name-mimosa = mimosa
+reagent-desc-mimosa = Perfeito para um brunch animado com as amigas.
+
+reagent-name-moscow-mule = moscow mule
+reagent-desc-moscow-mule = Um drinque surpreendentemente forte e refrescante, servido na icônica caneca de cobre.
+
+reagent-name-the-sun-also-rises = o sol também se levanta
+reagent-desc-the-sun-also-rises = Um coquetel forte, misturado até ficar turvo. O favorito secreto de escritores atormentados.
+
+reagent-name-whiskey-sour = whisky sour
+reagent-desc-whiskey-sour = Qual é o ingrediente secreto? Ovo. É ovo.
+
+reagent-name-zombiecocktail = Zumbi
+reagent-desc-zombiecocktail = Ele entra na sua cabeça. Na sua ca-be-ê-ça.
+
+reagent-name-bacchus-blessing = bênção de Baco
+reagent-desc-bacchus-blessing = Você não imaginava que um líquido pudesse ser tão absurdamente repugnante. Tem certeza disso...?

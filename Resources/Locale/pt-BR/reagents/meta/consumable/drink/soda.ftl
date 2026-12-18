@@ -42,3 +42,15 @@ reagent-desc-fourteen-loko = Uma substânica líquida altamente processada passa
 
 reagent-name-shamblers-juice = Shambler's Juice
 reagent-desc-shamblers-juice = ~Agite-me um pouco desse Shambler's Juice!~
+
+reagent-name-shirley-temple = Shirley Temple
+reagent-desc-shirley-temple = A favorita dos membros mais novos da tripulação.
+
+reagent-name-lemon-lime-cranberry = Smite Cranberry
+reagent-desc-lemon-lime-cranberry = Cranberry azedinho, Natal e um toque de limão e lima.
+
+reagent-name-sol-dry = Sol Dry
+reagent-desc-sol-dry = Refrigerante doce de gengibre vindo do espaço sideral!
+
+reagent-name-roy-rogers = Roy Rogers
+reagent-desc-roy-rogers = A prova de que EXISTE, sim, doce demais.

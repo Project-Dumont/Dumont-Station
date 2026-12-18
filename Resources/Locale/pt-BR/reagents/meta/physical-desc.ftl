@@ -95,3 +95,6 @@ reagent-physical-desc-reflective = reflexivo
 reagent-physical-desc-holy = sagrado
 reagent-physical-desc-slimy = viscoso
 reagent-physical-desc-neural = neuronal
+reagent-physical-desc-inversed = invertido
+reagent-physical-desc-unidentifiable = não identificável
+reagent-physical-desc-non-newtonian = não newtoniano
