@@ -19,3 +19,10 @@ ent-BlackCheckerPiece = black piece
 ent-BlackCheckerQueen = black queen
     .desc = A checkerboard. Pieces included!
 
+ent-CheckerPieceWhite = peça branca de damas
+
+ent-CheckerCrownWhite = dama branca coroada
+
+ent-CheckerPieceBlack = peça preta de damas
+
+ent-CheckerCrownBlack = dama preta coroada
