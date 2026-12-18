@@ -141,3 +141,129 @@ ent-ClothingHeadHatBrownFlatcap = boné plano cinza
 
 ent-ClothingHeadHatStrawHat = chapéu de palha
  .desc = Para uma festa junina.
+
+ent-ClothingHeadHatBeretFrench = boina francesa
+    .desc = Uma boina francesa. "Vive la France!"
+
+ent-ClothingHeadHatBeretSecurity = boina da segurança
+    .desc = Uma boina com a insígnia do departamento de segurança. Para oficiais que ligam mais para estilo do que para segurança.
+
+ent-ClothingHeadHatSecurityTrooper = chapéu de trooper
+    .desc = Um chapéu de campanha dos Troopers da Nanotrasen. Era para vir com um estojo também...
+
+ent-ClothingHeadHatCasa = casa
+    .desc = Chapéu em forma de cone.
+
+ent-ClothingHeadHatBeretRND = boina científica
+    .desc = Uma boina para cientistas de verdade.
+
+ent-ClothingHeadHatBeretQM = boina do Intendente logístico
+    .desc = Uma boina com a insígnia do departamento de logística.
+
+ent-ClothingHeadHatBeretSeniorPhysician = boina de Médico
+    .desc = Com as cores da medicina e da química, os médicos são o orgulho deste departamento!
+
+ent-ClothingHeadHatBeretBrigmedic = boina do Clínico brigadista
+    .desc = Uma boina branca para clínicos brigadistas.
+
+ent-ClothingHeadHatBeretMerc = boina de mercenário
+    .desc = Uma boina verde-oliva com um distintivo de um chacal sobre uma rocha.
+
+ent-ClothingHeadHatBeretCommand = boina do comando
+    .desc = Uma boina com o logo da Nanotrasen. Tem uma aura de autoridade.
+
+ent-ClothingHeadHatCanadaBeanie = gorro
+    .desc = Vermelho, branco e aconchegante. Passa uma sensação de lar, se o seu lar for frio e cheio de cafeterias.
+
+ent-ClothingHeadWehcellentCap = boné wehcelente
+    .desc = "Era um boné de rede! Os tiders usam o tempo todo! Tem furinhos atrás para circular uma brisa e tudo!"
+
+ent-ClothingHeadSafari = chapéu de safári
+    .desc = Protege seus olhos do sol. Faz de você um alvo para os nativos.
+
+ent-ClothingHeadHatJester = chapéu de bobo da corte
+    .desc = Um chapéu com sininhos, para dar um pouco de alegria à sua cabeça.
+
+ent-ClothingHeadHatJesterAlt = chapéu de bobo da corte
+    .desc = Um chapéu com sininhos, para dar um pouco de alegria à sua cabeça.
+
+ent-ClothingHeadHatBeretCmo = boina do Médico chefe
+    .desc = Uma boina turquesa com uma cruz na frente. Só de ver, você se acalma e tem certeza de que vai ser curado.
+
+ent-ClothingHeadHatPirateTricord = chapéu de pirata
+    .desc = "Io-ho-ho e uma garrafa de rum!"
+
+ent-ClothingHeadHatWatermelon = capacete de melancia
+    .desc = Metade de uma melancia cortada sem cuidado e esvaziada por dentro, para usar como capacete. Pode amortecer um golpe na cabeça.
+
+ent-ClothingHeadHatHolyWatermelon = auréola de melancia
+    .desc = Santo Deus.
+
+ent-ClothingHeadHatSyndie = chapéu do Sindicato
+    .desc = Um chapéu de lembrança do "Sindilândia", cuja produção já foi encerrada.
+
+ent-ClothingHeadHatSyndieMAA = chapéu de mestre de armas
+    .desc = Chapéu de mestre de armas. Parece intimidador; duvido que você vá querer conversar com o dono dele...
+
+ent-ClothingHeadHatTacticalMaidHeadband = tiara de empregada tática
+    .desc = Uma tiara vermelha. Não vá se achando o Rambo e sair pegando metralhadoras.
+
+ent-ClothingHeadHatHetmanHat = chapéu de hetman
+    .desc = Da Sich de Zaporíjia, com amor.
+
+ent-ClothingHeadHatMagician = cartola de mágico
+    .desc = A cartola de um mágico.
+
+ent-ClothingHeadHatCapcap = quepe do Capitão
+    .desc = Um quepe imponente e estiloso usado pelo Capitão. Mostra para a estação quem manda.
+
+ent-ClothingHeadHatCentcomcap = quepe do Comando Central
+    .desc = Um quepe extravagante e estiloso usado pelos oficiais do Comando Central. Mostra para o Capitão quem manda.
+
+ent-ClothingHeadHatGladiator = capacete de gladiador
+    .desc = Protege a cabeça dos ventos de cinzas e de lanças de brinquedo.
+
+ent-ClothingHeadHatPartyRed = chapéu de festa vermelho
+    .desc = Espalhe alegria!
+
+ent-ClothingHeadHatPartyYellow = chapéu de festa amarelo
+    .desc = Espalhe alegria!
+
+ent-ClothingHeadHatPartyGreen = chapéu de festa verde
+    .desc = Espalhe alegria!
+
+ent-ClothingHeadHatPartyBlue = chapéu de festa azul
+    .desc = Espalhe alegria!
+
+ent-ClothingHeadHatPartyWaterCup = chapéu de festa de copo d'água
+    .desc = Não é tão gratificante quanto você esperava...
+
+ent-ClothingHeadHatCowboyBrown = chapéu de caubói marrom
+    .desc = "Este chapéu não é grande o bastante para nós dois."
+
+ent-ClothingHeadHatCowboyBlack = chapéu de caubói preto
+    .desc = "Este chapéu não é grande o bastante para nós dois."
+
+ent-ClothingHeadHatCowboyGrey = chapéu de caubói cinza
+    .desc = "Este chapéu não é grande o bastante para nós dois."
+
+ent-ClothingHeadHatCowboyRed = chapéu de caubói vermelho
+    .desc = "Este chapéu não é grande o bastante para nós dois."
+
+ent-ClothingHeadHatCowboyWhite = chapéu de caubói branco
+    .desc = "Este chapéu não é grande o bastante para nós dois."
+
+ent-ClothingHeadHatCowboyBountyHunter = chapéu de caubói de caçador de recompensas
+    .desc = "Este chapéu não é grande o bastante para nós dois."
+
+ent-ClothingHeadHatBeretMedic = boina médica
+    .desc = Uma boina branca esterilizada.
+
+ent-ClothingHeadHatSolidHeadband = faixa de cabeça sólida
+    .desc = "Você vai se sentir invisível usando isto! (AVISO: NÃO DEIXA QUEM USA INVISÍVEL DE VERDADE)"
+
+ent-ClothingHeadPropellerHat = chapéu de hélice
+    .desc = Você é o melhorzinho de todos.
+
+ent-ClothingHeadHatTramDriver = chapéu de motorneiro
+    .desc = Tem cheiro de confiança.

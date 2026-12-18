@@ -15,3 +15,9 @@ ent-ClothingOuterVestHazard = colete refletivo
 
 ent-ClothingOuterVest = colete
      .desc = Um colete grosso com revestimento emborrachado e resistente à água.
+
+ent-ClothingOuterVestWebElite = colete tático de elite
+    .desc = Um colete de armadura sintético. Este tem tiras de carga extras e fibras resistentes ao calor.
+
+ent-ClothingOuterVestTank = arreio de tanque
+    .desc = Um arreio simples que segura um tanque de gás.

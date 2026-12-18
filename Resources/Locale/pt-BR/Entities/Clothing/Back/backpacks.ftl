@@ -73,3 +73,35 @@ ent-ClothingBackpackMerc = mochila de mercenário
 ent-ClothingBackpackCluwne = jisos jon juzinton
     .desc = Juma jochila juzinástica! Jeita jor Jonk! Jo.
     .suffix = irremovível
+
+ent-ClothingBackpackBrigmedic = mochila do Clínico brigadista
+    .desc = É uma mochila bem esterilizada.
+
+ent-ClothingBackpackERTChaplain = mochila de Capelão da ERT
+    .desc = Uma mochila espaçosa, cheia de bolsos, usada pelos capelães de uma Equipe de Resposta a Emergências.
+
+ent-ClothingBackpackDeathSquad = mochila do esquadrão da morte
+    .desc = Carrega o equipamento dos agentes mais temidos do Comando Central.
+
+ent-ClothingBackpackSyndicate = mochila do Sindicato
+    .desc = Você coloca nas costas e guarda itens dentro.
+
+ent-ClothingBackpackElectropack = eletropack
+    .desc = Dá choque ao receber o sinal. Usado para manter sob controle um criminoso especialmente perigoso.
+    .suffix = Irremovível
+
+ent-ClothingBackpackDebug = wackpack
+    .desc = Que porra é essa?
+    .suffix = Debug
+
+ent-ClothingBackpackDebug2 = wackpack grande
+    .desc = Que porra é essa?
+    .suffix = Debug
+
+ent-ClothingBackpackDebug3 = wackpack gay
+    .desc = Que porra é essa?
+    .suffix = Debug
+
+ent-ClothingBackpackDebug4 = wackpack deslocado
+    .desc = Que porra é essa?
+    .suffix = Debug

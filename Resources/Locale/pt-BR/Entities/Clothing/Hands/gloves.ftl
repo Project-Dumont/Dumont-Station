@@ -44,3 +44,34 @@ ent-ThievingGloves = luvas pretas
     .desc = Aparentemente inofensivas, mas contam com uma tecnologia nanotech nas pontas dos dedos que facilitam o furto.
     .suffix = Thieving
 
+ent-ClothingHandsGlovesBoxingRigged = luvas de boxe azuis
+    .desc = Regras do clube da luta: "Jamais fale sobre o clube da luta..."
+    .suffix = Adulteradas
+
+ent-ClothingHandsGlovesHop = luvas à prova de corte de papel
+    .desc = Perfeitas para lidar com papelada e assuntos burocráticos.
+
+ent-ClothingHandsTacticalMaidGloves = luvas de empregada tática
+    .desc = Luvas de empregada tática. Toda empregada que se preze deve saber eliminar seus alvos com discrição.
+
+ent-ClothingHandsMercGlovesCombat = luvas de combate de mercenário
+    .desc = Luvas de combate de alta qualidade, que protegem as mãos de dano mecânico em combate.
+
+ent-ClothingHandsGlovesFingerlessInsulated = luvas isolantes sem dedos
+    .desc = Luvas isolantes resistentes a choques. Ou pelo menos eram.
+
+ent-ClothingHandsGlovesMercFingerless = luvas sem dedos de mercenário
+    .desc = Luvas que talvez não protejam seus dedos de queimaduras, mas deixam você mais estiloso.
+
+ent-ClothingHandsGlovesCluwne = mãos de cluwne
+    .desc = Um par amaldiçoado de mãos de cluwne.
+    .suffix = Irremovível
+
+ent-ClothingHandsGlovesNorthStar = luvas da estrela do norte
+    .desc = Só de olhar para elas dá vontade de encher alguém de porrada.
+
+ent-ClothingHandsGlovesForensic = luvas forenses
+    .desc = Não deixam fibras nem digitais. Se você trabalha sem elas, você é UM DETETIVE PÉSSIMO.
+
+ent-ClothingHandsGlovesJanitor = luvas de borracha
+    .desc = Luvas de borracha de alta qualidade, rangendo para fazer uma faxina!

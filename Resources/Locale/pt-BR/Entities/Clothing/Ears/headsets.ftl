@@ -51,3 +51,9 @@ ent-ClothingHeadsetFreelance = fone de ouvido de nômade
 
 ent-ClothingHeadsetCMO = fone de ouvido do médico chefe
     .desc = Um fone de ouvido usado pelo Médico Chefe.
+
+ent-ClothingHeadsetBrigmedic = fone de ouvido do Clínico brigadista
+    .desc = Um fone que ajuda a ouvir os gritos de morte.
+
+ent-ClothingHeadsetWizard = fone de ouvido de mago
+    .desc = Um fone usado pelos temidos magos espaciais.

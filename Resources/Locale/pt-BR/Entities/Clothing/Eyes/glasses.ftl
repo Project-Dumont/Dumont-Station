@@ -54,3 +54,24 @@ ent-ClothingEyesGlassesMedDiag = óculos meddiag
 
 ent-ClothingEyesGlassesMedChem = óculos medchem
  .desc = Um óculos que consegue analisar a saúde de seres vivos e reagentes.
+
+ent-ClothingEyesGlassesJensen = óculos do Jensen
+    .desc = Um par de óculos dobráveis com lentes amarelas. Você nunca pediu por isso.
+
+ent-ClothingEyesGlassesJamjar = óculos fundo de garrafa
+    .desc = Esses óculos retrô lembram uma época mais simples.
+
+ent-ClothingEyesGlassesOutlawGlasses = óculos de fora da lei
+    .desc = Indispensáveis para todo agente infiltrado que se preze.
+
+ent-ClothingEyesGlassesCheapSunglasses = óculos de sol baratos
+    .desc = Um par de óculos de sol pretos. Não bloqueia bem a luz; é mais um acessório do que algo útil.
+
+ent-ClothingEyesGlassesMercenary = óculos de mercenário
+    .desc = Óculos feitos para combate, que protegem os olhos de clarões ofuscantes.
+
+ent-ClothingEyesGlassesChemical = óculos de análise química
+    .desc = Óculos que conseguem escanear a composição química de uma solução.
+
+ent-ClothingEyesVisorNinja = visor ninja
+    .desc = Um visor avançado que protege os olhos de um ninja contra luzes ofuscantes.
