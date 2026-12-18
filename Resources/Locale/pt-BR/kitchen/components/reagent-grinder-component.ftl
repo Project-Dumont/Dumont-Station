@@ -12,3 +12,7 @@ grinder-menu-chamber-content-box-button = Ejetar
 grinder-menu-beaker-content-box-label = Becker
 grinder-menu-beaker-content-box-button = Ejetar Becker
 grinder-menu-beaker-content-box-is-empty = Vázio
+
+grinder-menu-auto-label = Modo automático
+grinder-menu-auto-button-off = Desligado
+grinder-menu-manual-label = Modo manual

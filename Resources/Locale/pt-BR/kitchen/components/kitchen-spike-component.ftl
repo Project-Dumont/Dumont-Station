@@ -16,3 +16,6 @@ comp-kitchen-spike-remove-meat = Você removeu um pedaço de carne de { THE($vic
 comp-kitchen-spike-remove-meat-last = Você removeu o ultimo pedaço de carne de { THE($victim) }!
 
 comp-kitchen-spike-meat-name = { $name } ({ $victim })
+
+comp-kitchen-spike-deny-absorbed = { CAPITALIZE(ARTIGO-O($victim)) } { $victim } não tem mais nada para ser cortado.
+comp-kitchen-spike-deny-changeling = { CAPITALIZE(ARTIGO-O($victim)) } { $victim } resiste a ser colocado { PREPOSICAO-EM($this) } { $this }.
