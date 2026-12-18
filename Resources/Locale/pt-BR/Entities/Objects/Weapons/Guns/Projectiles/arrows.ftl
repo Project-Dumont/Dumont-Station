@@ -16,3 +16,6 @@ ent-ArrowImprovised = flecha improvisada
 
 ent-Arrow = flecha
  .desc = Hora de caçar.
+
+ent-ArrowRegular = flecha
+    .desc = Você sente o poder da estepe dentro de você.

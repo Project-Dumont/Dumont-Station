@@ -1,0 +1,1 @@
+ent-ShellShotgunPulse = cartucho (pulso)

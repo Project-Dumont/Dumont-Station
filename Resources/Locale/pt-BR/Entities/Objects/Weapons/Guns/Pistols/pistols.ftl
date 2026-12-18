@@ -7,8 +7,8 @@ ent-WeaponPistolViper = víbora
 ent-WeaponPistolHandmade = pistola caseira
      .desc = Parece não confiável. Usa munição automática .35.
 
-ent-WeaponPistolCobra = cobra
-     .desc = Uma pistola de operador robusta e robusta com silenciador embutido. Usa munição .25 sem caixa.
+ent-WeaponPistolCobra = Cobra
+     .desc = Uma pistola semiautomática com supressor integrado, que não deixa rastros. Por serem subsônicas, as balas são quase silenciosas, à custa de dano. Usa carregadores de pistola 9.5mm.
 
 ent-WeaponPistolMk58 = Mk 58
      .desc = Uma arma barata e onipresente, produzida por uma subsidiária da NanoTrasen. Usa munição automática .35.

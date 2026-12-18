@@ -13,3 +13,6 @@ ent-CartridgeRiflePractice = cartucho (.20 rifle prática)
 ent-CartridgeRifleRubber = cartucho (.20 rifle borracha)
     .desc = { "" }
 
+ent-CartridgeRifleIncendiary = cartucho (.20 rifle incendiário)
+
+ent-CartridgeRifleUranium = cartucho (.20 rifle urânio)
