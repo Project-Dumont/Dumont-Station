@@ -15,7 +15,7 @@ ent-CrateVendingMachineRestockNutriMaxFilled = caixa de restoque de nutrimax
 ent-CrateVendingMachineRestockSeedsFilled = caixa de restoque de mega-sementes
  .desc = Contém um restoque para uma máquina de venda Mega-Sementes.
 
-ent-CrateHydroponicsTools = kit de equipamento de botanista
+ent-CrateHydroponicsTools = kit de equipamento de Botanista
  .desc = Suprimentos para crescer um jardim imenso! Tem alguns sprays com químicos botânicos, ferramentas, luvas e um avental de botanista.
 
 ent-CrateHydroponicsSeedsExotic = caixa de sementes exóticas

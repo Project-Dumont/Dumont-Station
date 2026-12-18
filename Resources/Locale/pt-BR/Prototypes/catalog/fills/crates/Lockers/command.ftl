@@ -5,37 +5,37 @@ ent-LockerHeadOfSecurityFilled = armário do chefe de segurança
 ent-LockerHeadOfSecurityFilledHardsuit = armário do chefe de segurança
     .desc = O equipamento da lei.
 
-ent-LockerResearchDirectorFilled = armário do diretor de pesquisa
+ent-LockerResearchDirectorFilled = armário do Diretor de pesquisa
     .desc = Algumas das maiores invenções que a NanoTrasen pesquisou estão nesse armário.
 
-ent-LockerResearchDirectorFilledHardsuit = armário do diretor de pesquisa
+ent-LockerResearchDirectorFilledHardsuit = armário do Diretor de pesquisa
     .desc = Algumas das maiores invenções que a NanoTrasen pesquisou estão nesse armário.
 
-ent-LockerChiefMedicalOfficerFilled = armário do médico chefe
+ent-LockerChiefMedicalOfficerFilled = armário do Médico chefe
     .desc = Apenas as ferramentas cirúrgicas de mais alta qualidade para o suposto médico de mais alta qualidade.
 
-ent-LockerChiefMedicalOfficerFilledHardsuit = armário do médico chefe
+ent-LockerChiefMedicalOfficerFilledHardsuit = armário do Médico chefe
     .desc = Apenas as ferramentas cirúrgicas de mais alta qualidade para o suposto médico de mais alta qualidade.
 
-ent-LockerChiefEngineerFilled = armário do engenheiro chefe
+ent-LockerChiefEngineerFilled = armário do Engenheiro chefe
     .desc = Cheio de ferramentas de última geração. E um lança foguetes.
 
-ent-LockerChiefEngineerFilledHardsuit = armário do engenheiro chefe
+ent-LockerChiefEngineerFilledHardsuit = armário do Engenheiro chefe
     .desc = Cheio de ferramentas de última geração. E um lança foguetes.
 
-ent-LockerHeadOfPersonnelFilled = armário do chefe dos funcionários
+ent-LockerHeadOfPersonnelFilled = armário do Chefe dos funcionários
     .desc = Tudo que precisa para tudo relacionado com burocracia!
 
-ent-LockerCaptainFilledNoLaser = armário do capitão
+ent-LockerCaptainFilledNoLaser = armário do Capitão
     .desc = Agentes do sindicato iriam se matar para pegar as coisas dentro desse armário.
 
-ent-LockerCaptainFilledHardsuit = armário do capitão
+ent-LockerCaptainFilledHardsuit = armário do Capitão
     .desc = Agentes do sindicato iriam se matar para pegar as coisas dentro desse armário.
 
-ent-LockerCaptainFilled = armário do capitão
+ent-LockerCaptainFilled = armário do Capitão
     .desc = Agentes do sindicato iriam se matar para pegar as coisas dentro desse armário.
 
-ent-LockerQuarterMasterFilled = armário do intendente logístico
+ent-LockerQuarterMasterFilled = armário do Intendente logístico
     .desc = O armário pessoal do intendente logístico, com folhas de ouro e as cores da logística.
 
 ent-LockerAdministrativeAssistantFilled = armário do assistente administrativo

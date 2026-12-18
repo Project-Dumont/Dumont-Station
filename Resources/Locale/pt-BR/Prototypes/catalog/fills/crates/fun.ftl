@@ -12,7 +12,7 @@ ent-CrateFunBoardGames = caixa de jogos de tabuleiro
 ent-CrateFunLizardPlushieBulk = caixa de pelúcias de lagarto
  .desc = Weh! Boa sorte explicando essa compra.
 
-ent-CrateFunClownCarCargo = caixa de carro de palhaço
+ent-CrateFunClownCarCargo = caixa de carro de Palhaço
  .desc = Contém um carro, palhaço não incluido.
 
 ent-CrateFunFoamGuns = caixa de armas de espuma

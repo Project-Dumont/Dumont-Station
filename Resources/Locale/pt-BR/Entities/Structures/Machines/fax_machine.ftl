@@ -9,6 +9,6 @@ ent-FaxMachineCentcom = máquina de fax de longo alcance da central de comando
 ent-FaxMachineSyndie = máquina de fax de longo alcance do sindicato
  .desc = Tecnologias bluespace utilizadas para resolver problemas de burocracia.
 
-ent-FaxMachineCaptain = máquina de fax de longo alcance do capitão
+ent-FaxMachineCaptain = máquina de fax de longo alcance do Capitão
  .desc = Tecnologias bluespace utilizadas para resolver problemas de burocracia.
 

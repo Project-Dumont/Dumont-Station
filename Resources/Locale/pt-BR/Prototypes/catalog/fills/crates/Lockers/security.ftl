@@ -1,20 +1,20 @@
 
-ent-LockerBrigmedicFilled = armário do clínico brigadista
+ent-LockerBrigmedicFilled = armário do Clínico brigadista
     .desc = Para quem não conseguiu decidir o trabalho deles.
 
-ent-LockerDetectiveFilled = armário do detetive
+ent-LockerDetectiveFilled = armário do Detetive
     .desc = Normalmente está vazio e frio... Igual seu coração.
 
-ent-LockerDetectiveFilledHardsuit = armário do detetive
+ent-LockerDetectiveFilledHardsuit = armário do Detetive
     .desc = Normalmente está vazio e frio... Igual seu coração.
 
-ent-LockerSecurityFilled = armário de oficial de segurança
+ent-LockerSecurityFilled = armário de Oficial de segurança
     .desc = Cheio de equipamentos não letais para manter a ordem na estação.
 
-ent-LockerWardenFilled = armário do carcereiro
+ent-LockerWardenFilled = armário do Carcereiro
     .desc = Para quem precisa lidar com ser esfaqueado por prisoneiros diariamente.
 
-ent-LockerWardenFilledHardsuit = armário do carcereiro
+ent-LockerWardenFilledHardsuit = armário do Carcereiro
     .desc = Para quem precisa lidar com ser esfaqueado por prisoneiros diariamente.
 
 ent-GunSafeLaserCarbine = cofre de armas de energia

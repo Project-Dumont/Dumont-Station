@@ -19,11 +19,11 @@ ent-InducerScientificBattery = { ent-BaseInducer }
 
 ent-InducerEngineeringWhite = { ent-BaseInducer }
     .desc = { ent-BaseInducer.desc }
-    .suffix = Vazio, Engenheiro Chefe
+    .suffix = Vazio, Engenheiro chefe
 
 ent-InducerEngineeringWhiteBattery = { ent-BaseInducer }
     .desc = { ent-BaseInducer.desc }
-    .suffix = Bateria, Engenheiro Chefe
+    .suffix = Bateria, Engenheiro chefe
 
 ent-InducerCombat = indutor de combate
     .desc = Um dispositivo para transferir energia sem fio de uma bateria para outros dispositivos. Essa versão é feita para ser compátivel com armas laser, para recarregamento em combate.
