@@ -2,6 +2,7 @@
 
 gas-analyzer-component-player-cannot-reach-message = Você não consegue alcançar.
 gas-analyzer-shutoff = O analisador de gás desligou.
+gas-analyzer-object-out-of-range = O objeto saiu do alcance.
 
 ## UI
 
@@ -16,6 +17,8 @@ gas-analyzer-window-pressure-text = Pressão:
 gas-analyzer-window-pressure-val-text = {$pressure} kPa
 gas-analyzer-window-temperature-text = Temperatura:
 gas-analyzer-window-temperature-val-text = {$tempK}K ({$tempC}°C)
+gas-analyzer-window-volume-text = Volume:
+gas-analyzer-window-volume-val-text = {$volume} L
 gas-analyzer-window-gas-column-name = Gás
 gas-analyzer-window-molarity-column-name = mol
 gas-analyzer-window-percentage-column-name = %
