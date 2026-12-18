@@ -9,6 +9,7 @@
     - !type:DepartmentTimeRequirement
       department: Security
       time: 14400 #4 hrs
+  displayWeight: 6
   startingGear: PrisonGuardGear
   canBeAntag: false
   icon: "JobIconPrisonGuard"

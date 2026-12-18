@@ -92,6 +92,7 @@
     - !type:DepartmentTimeRequirement
       department: Security
       time: 9000 #2.5 hrs
+  displayWeight: 5
   startingGear: SecurityOfficerGear
   icon: "JobIconSecurityOfficer"
   supervisors: job-supervisors-hos

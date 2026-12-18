@@ -195,7 +195,7 @@ public sealed partial class ActivatableUISystem : EntitySystem
 
     private void OnActivate(EntityUid uid, ActivatableUIComponent component, ActivateInWorldEvent args)
     {
-        if (args.Handled || !args.Complex && TryComp<GhostComponent>(args.User, out var ghost) && !ghost.CanGhostOpenUI) // Orion-Edit
+        if (args.Handled || !args.Complex && component.RequiresComplex && TryComp<GhostComponent>(args.User, out var ghost) && !ghost.CanGhostOpenUI) // Orion-Edit
             return;
 
         if (component.VerbOnly)
