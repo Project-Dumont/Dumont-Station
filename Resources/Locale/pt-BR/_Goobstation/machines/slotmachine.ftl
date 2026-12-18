@@ -1,0 +1,17 @@
+slotmachine-verb = Girar
+slotmachine-message = Puxe a alavanca e teste sua sorte no caça-níquel!
+slotmachine-no-money = Dinheiro insuficiente!
+slotmachine-win-normal = Parabéns, você ganhou { $amount } spesos!
+slotmachine-win-jackpot = PARABÉNS, VOCÊ GANHOU O JACKPOT!!
+slotmachine-win-godpot = ERRO DE ESTOURO DE INTEIRO, DISPENSANDO "GODPOT"
+wires-board-name-slot-machine = Caça-níquel
+advertisement-slotmachine-1 = Só dá para perder até certo ponto!
+advertisement-slotmachine-2 = Jogo é uma doença, mas é a única doença em que dá para ganhar um monte de dinheiro!
+advertisement-slotmachine-3 = SÓ MAIS UMA RODADA!!
+advertisement-slotmachine-4 = Ignore a reabilitação, eles só não querem ver você vencer!
+advertisement-slotmachine-5 = Só mais um jogo e aí você para!
+advertisement-slotmachine-6 = Chegue mais e me dê uma girada!
+coinflipper-win = Vencedor! Você ganhou { $amount } spesos!
+clawmachine-fail-self = Você se atrapalha e deixa a pelúcia cair!
+clawmachine-fail-other = { $user } se atrapalha e deixa a pelúcia cair!
+clawmachine-fail-generic = A pelúcia escorrega da garra, que decepção...

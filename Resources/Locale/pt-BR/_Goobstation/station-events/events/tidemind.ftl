@@ -1,0 +1,1 @@
+station-event-tidemind-message = [color=#AAAAAF]Você sente um forte senso de união com os outros passageiros. Agora você pode usar a [color=gray][bold]Mente da Maré[/bold][/color] com [bold]+t[/bold].[/color]

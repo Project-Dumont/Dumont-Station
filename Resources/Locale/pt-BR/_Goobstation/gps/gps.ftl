@@ -1,0 +1,12 @@
+gps-window-title = SISTEMA DE POSICIONAMENTO GLOBAL
+gps-window-name-label = Designação
+gps-window-gps-position-label = Coordenadas do GPS
+gps-window-tracked-position-label = Coordenadas rastreadas
+gps-window-position-none = N/D
+gps-window-clear-tracking-button = Limpar
+gps-window-visibility-on = Visibilidade: ligada
+gps-window-visibility-off = Visibilidade: desligada
+gps-window-visibility-tooltip = Controla se este GPS aparece nos outros radares.
+gps-window-alarm-tooltip = Botão de alarme: destaca este GPS nos outros radares. Use em emergências!
+gps-window-clear-tooltip = Limpa a seleção do alvo atual.
+gps-window-footer-text = Lembre-se de ativar a visibilidade para não se perder!

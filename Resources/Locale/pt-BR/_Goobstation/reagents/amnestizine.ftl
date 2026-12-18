@@ -1,0 +1,9 @@
+amnestizine-effect-forget = Você sente que esqueceu algo importante...
+amnestizine-effect-hole = Você sente um buraco queimando na sua mente.
+amnestizine-effect-blank = Sua mente parece em branco.
+amnestizine-effect-distracted = Hã? Onde você está? Quem é você?
+amnestizine-effect-leave = Você sente que devia sair daqui.
+amnestizine-effect-peaceful = Você sente uma estranha sensação de paz...
+amnestizine-effect-soul = Você sente que estão encarando sua alma.
+amnestizine-effect-widen = Você sente sua visão se ampliar quase na hora...
+amnestizine-effect-listen = Você... devia ouvir seus superiores.

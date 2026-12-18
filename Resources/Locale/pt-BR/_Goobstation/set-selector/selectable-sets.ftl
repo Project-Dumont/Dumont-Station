@@ -295,3 +295,11 @@ selectable-set-research-director-modsuit-desc =
     Um traje reforçado modular perfeitamente blindado para transformá-lo em um tanque de pesquisa;
     nem mesmo os experimentos mais perigosos irão machucá-lo com isso,
     e até os piores assistentes pensarão duas vezes antes de invadir a ciência.
+
+selectable-set-syndicate-western-name = Pacote Faroeste
+selectable-set-syndicate-western-description =
+    Acenda o holo-charuto de faroeste, incline o chapéu e deixe a música tocar.
+    Contém: holo-charuto de faroeste, chave de criptografia do Sindicato,
+    macacão ressonante, óculos de sol, poncho clássico,
+    chapéu e botas de cowboy, dois revólveres Python, seis carregadores rápidos perfurantes
+    e dois medipens de combate avançados.
