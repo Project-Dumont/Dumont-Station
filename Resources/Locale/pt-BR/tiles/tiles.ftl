@@ -1,3 +1,5 @@
+tiles-abyss-floor = piso abissal
+
 tiles-space = espaço
 tiles-plating = chapa
 tiles-lattice = treliça

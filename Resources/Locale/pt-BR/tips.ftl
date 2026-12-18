@@ -1,3 +1,5 @@
+tips-dataset-138 = Se quiser impedir que o prisioneiro fuja da cela logo depois de tirar as algemas, ative o modo de combate enquanto tira as algemas: isso vai derrubar o prisioneiro com um empurrão.
+
 tips-dataset-1 = Caso você esteja pegando fogo, clique R e role no chão!
 tips-dataset-2 = Você pode visualizar e editar todos os atalhos de teclado usados ​​no jogo a qualquer momento através do menu Opções.
 tips-dataset-3 = Você pode acessar o guia do jogo através do menu Esc ou pressionando Numpad 0 por padrão.

@@ -1,3 +1,6 @@
+device-frequency-prototype-name-xenoborg = Xenoborg
+device-frequency-prototype-name-mothership = Nave-mãe
+
 # named frequencies
 device-frequency-prototype-name-atmos = Dispositivos Atmosféricos
 device-frequency-prototype-name-suit-sensors = Sensores de trajes
