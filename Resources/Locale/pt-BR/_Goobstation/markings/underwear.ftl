@@ -1,0 +1,10 @@
+marking-UnderwearDefault-boxers = Roupa Íntima
+marking-UnderwearDefault = Roupa Íntima (Padrão)
+marking-UnderwearBriefs-briefs = Roupa Íntima
+marking-UnderwearBriefs = Roupa Íntima (Cueca Slip)
+marking-UnderwearLowriders-lowriders = Roupa Íntima
+marking-UnderwearLowriders = Roupa Íntima (Cintura Baixa)
+marking-UnderwearSatin-satin = Roupa Íntima
+marking-UnderwearSatin = Roupa Íntima (Cetim)
+marking-UnderwearTanga-tanga = Roupa Íntima
+marking-UnderwearTanga = Roupa Íntima (Tanga)
