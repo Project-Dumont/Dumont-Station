@@ -1,0 +1,41 @@
+# SPDX-FileCopyrightText: 2026 Dumont Station Contributors
+#
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+# Visual used by the "Spatial Instability" gene at both ends of a jump.
+# It layers the bluespace anomaly pulse on top of the teleport burst so the
+# jump reads as a bluespace teleport rather than a random blink.
+- type: entity
+  id: DumontSpatialInstabilityEffect
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Transform
+    anchored: True
+  - type: Sprite
+    sprite: Structures/Specific/Anomalies/Cores/bluespace_core.rsi
+    layers:
+    - state: pulse
+      shader: unshaded
+  - type: PointLight
+    radius: 3.5
+    energy: 3
+    color: "#00ccff"
+    castShadows: false
+  - type: TimedDespawn
+    lifetime: 0.9
+
+- type: entity
+  id: DumontSpatialInstabilityBurst
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Transform
+    anchored: True
+  - type: Sprite
+    sprite: _Goobstation/Effects/bluespace_lifeline.rsi
+    noRot: true
+    layers:
+    - state: bluespace_lifeline
+      shader: unshaded
+      scale: 1.2, 1.2
+  - type: TimedDespawn
+    lifetime: 1.2

@@ -274,7 +274,9 @@ public abstract class SharedMeleeWeaponSystem : EntitySystem
 
     private void OnMeleeShotAttempted(EntityUid uid, MeleeWeaponComponent comp, ref ShotAttemptedEvent args)
     {
-        if (comp.NextAttack > Timing.CurTime)
+        // Only the melee weapon itself inherits its own cooldown; separate guns
+        // (like the genetics laser) must not be cancelled by a punch/shove.
+        if (args.Used.Owner == uid && comp.NextAttack > Timing.CurTime)
             args.Cancel();
     }
 

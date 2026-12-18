@@ -26,3 +26,26 @@
     canBeEaten: false
   - type: ItemToggle
     onUse: false
+
+- type: entity
+  parent: HandTelekinesisGun
+  id: HandSuperTelekinesisGun
+  name: super telekinetic hand
+  components:
+  - type: Sprite
+    color: "#48a9ff"
+  - type: Item
+    # The hand is represented by the slot icon itself. Do not add an
+    # additional in-hand overlay to the player's wrist/fist.
+    inhandVisuals:
+      left: []
+      right: []
+  - type: TetherGun
+    canTetherAlive: true
+    # Living targets are heavier than loose objects. Increase the joint force
+    # and responsiveness so they can be moved without dragging behind.
+    maxForce: 5000
+    frequency: 20
+    dampingRatio: 1.0
+    lineColor: "#48a9ff"
+  - type: SuperTelekinesisTargeting

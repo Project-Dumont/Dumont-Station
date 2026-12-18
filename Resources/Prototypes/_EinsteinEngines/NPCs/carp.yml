@@ -27,6 +27,11 @@
       - Carp
       - CannotSuicide #Goob edit end
     - type: GhostTakeoverAvailable
+    # Corvax-Wega-Genetics-start
+    - type: DnaModifier
+      upper: MobFeroxi
+      lowest: MobCarpGoldfish
+    # Corvax-Wega-Genetics-end
     - type: Sprite
       drawdepth: Mobs
       sprite: _EinsteinEngines/Mobs/Aliens/Carps/goldfish.rsi # goob edit - move sprites to EE

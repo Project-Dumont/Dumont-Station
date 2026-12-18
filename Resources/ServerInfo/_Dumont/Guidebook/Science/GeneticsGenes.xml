@@ -1,0 +1,386 @@
+<!--
+SPDX-FileCopyrightText: 2026 Dumont Station Contributors
+
+SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+
+<Document>
+  # Genes
+
+  Os genes definem o que o corpo pode fazer. Esta parte reúne a tabela completa, as regras de instabilidade e a condição do Genoma Defeituoso.
+
+  [head=2][color=#9AD0C2]Gene de Espécie[/color][/head]
+
+  O último gene da lista é sempre o de [bold]Espécie[/bold]. Ele não é uma habilidade nem uma doença: define a espécie do portador e o formato do corpo. Ativá-lo pode transformar o sujeito no protótipo humanoide correspondente, então guarde um backup de DNA antes de mexer nele.
+
+  [head=2][color=#C41E3A]Instabilidade Genética[/color][/head]
+
+  Cada gene carrega um custo de instabilidade. Poderes e habilidades geralmente [bold]aumentam[/bold] a carga; doenças [bold]reduzem[/bold]. O valor começa em zero e é a soma dos genes ativos.
+
+  Muitos poderes sem compensação levam o corpo ao colapso. O geneticista pode equilibrar a conta inserindo doenças propositais, mas deve acompanhar o paciente de perto.
+
+  <Box Margin="6"/>
+
+  <Table Columns="2">
+    <ColorBox><Box Background="#222222" Margin="2">Instabilidade</Box></ColorBox>
+    <ColorBox><Box Background="#222222" Margin="2">Efeito</Box></ColorBox>
+    <ColorBox><Box Margin="2">0 a 25</Box></ColorBox>
+    <ColorBox><Box Margin="2">Estável. Sem efeitos colaterais.</Box></ColorBox>
+    <ColorBox><Box Margin="2">26 a 35</Box></ColorBox>
+    <ColorBox><Box Margin="2">Leve. A pele fica sensível.</Box></ColorBox>
+    <ColorBox><Box Margin="2">36 a 65</Box></ColorBox>
+    <ColorBox><Box Margin="2">Grave. Deformações e membros debilitados.</Box></ColorBox>
+    <ColorBox><Box Margin="2">66 a 99</Box></ColorBox>
+    <ColorBox><Box Margin="2">Colapso iminente. Deformações violentas e frequentes.</Box></ColorBox>
+    <ColorBox><Box Margin="2">100 ou mais</Box></ColorBox>
+    <ColorBox><Box Margin="2">Colapso genético. O corpo não suporta a carga.</Box></ColorBox>
+  </Table>
+
+  <Box Margin="6"/>
+
+  [head=2][color=#6FB3E0]Tabela de Genes[/color][/head]
+
+  A tabela reúne os genes que podem aparecer no console. Em [bold]Instabilidade[/bold], o sinal indica se o gene aumenta (+) ou reduz (-) a carga genética.
+
+  <Box Margin="6"/>
+
+  <Table Columns="3">
+    <ColorBox><Box Background="#222222" Margin="2">Nome</Box></ColorBox>
+    <ColorBox><Box Background="#222222" Margin="2">[color=#7A0000]Instabilidade[/color]</Box></ColorBox>
+    <ColorBox><Box Background="#222222" Margin="2">Efeito</Box></ColorBox>
+
+    <ColorBox><Box Background="#222222" Margin="2" HorizontalAlignment="Stretch">[color=#00C7CF][bold]Poderes[/bold][/color]</Box></ColorBox>
+    <ColorBox><Box/></ColorBox><ColorBox><Box/></ColorBox>
+
+    <ColorBox><Box Margin="2">Cuspe Ácido</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+20[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Cospe ácido à distância.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Hulk</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+20[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Pele verde, força e resistência sobre-humanas.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Metamorfismo</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+20[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Copia a aparência e o nome de outra pessoa.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Olhos Laser</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+20[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Dispara lasers pelos olhos.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Ork</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+20[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Pele verde, força bruta e resistência.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Super Telecinese</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+20[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Telecinese muito mais forte.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Supersoldado</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+20[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Combina velocidade, força e fôlego extra.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Adaptação Térmica</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+10[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Imunidade a frio e calor extremos.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Antena</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+10[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Rádio integrado; fala e ouve o canal comum.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Criocinese</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+10[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Lança projeções que congelam o alvo.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Telecinese</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+10[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Move objetos e pessoas à distância.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Telepatia</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+5[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Comunicação mental.</Box></ColorBox>
+
+    <ColorBox><Box Background="#222222" Margin="2" HorizontalAlignment="Stretch">[color=#D9B44A][bold]Habilidades[/bold][/color]</Box></ColorBox>
+    <ColorBox><Box/></ColorBox><ColorBox><Box/></ColorBox>
+
+    <ColorBox><Box Margin="2">Camaleão</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+20[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Fica invisível enquanto permanece parado.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Força 2</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+15[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Aumenta bastante o dano dos golpes.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Translucitose</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+15[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Fica invisível na escuridão.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Velocidade 2</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+15[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Muito mais velocidade, com certa fragilidade.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Imunidade a Choque</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+10[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Imune a eletricidade.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Neotenia</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+10[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Membros perdidos voltam a crescer.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Regeneração</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+10[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Cura passiva de ferimentos e queimaduras.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Respirar no Vácuo</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+10[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Não precisa respirar.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Visão Noturna</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+10[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Enxerga perfeitamente no escuro.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Visão Térmica</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+10[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Vê silhuetas de calor através de paredes.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Adaptação à Pressão</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+5[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Imune a mudanças de pressão.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Astuto</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+5[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Interage com objetos complexos; ganha mãos.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Bioluminescência</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+5[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Emite uma luz azul ao redor do corpo.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Comedor de Matéria</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+5[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Come objetos inorgânicos.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Morfocitose</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+5[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Altera a própria aparência à vontade.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Salto</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+5[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Salta grandes distâncias.</Box></ColorBox>
+
+    <ColorBox><Box Background="#222222" Margin="2" HorizontalAlignment="Stretch">[color=#50C878][bold]Aptidões[/bold][/color]</Box></ColorBox>
+    <ColorBox><Box/></ColorBox><ColorBox><Box/></ColorBox>
+
+    <ColorBox><Box Margin="2">Forte</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+15[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Socos mais fortes.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Adaptação ao Calor</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+10[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Imunidade a calor extremo e fogo.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Olfato</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+10[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Rastreia o cheiro de criaturas.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Adaptação ao Frio</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+5[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Imunidade a frio extremo.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Aracnapneia</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+5[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Produz teia e ignora teias.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Empatia</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+5[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Vê saúde, intenções e pensamentos superficiais.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Estimulado</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+5[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Metabolismo acelerado; reagentes agem e saem mais rápido.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Força 1</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+5[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Aumenta o dano dos golpes.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Imunidade a Flashs</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+5[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Imune à cegueira causada por flashes.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Mente Colmeia</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+5[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Vê através dos olhos de aliados conectados.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Resistência Psíquica</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+5[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Protege contra telepatia e efeitos mentais.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Sem Impressões</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+5[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Não deixa impressões digitais.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Sóbrio</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+5[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Metaboliza álcool rapidamente e não se embriaga.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Velocidade 1</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+5[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Mais velocidade, com certa fragilidade.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Visão Longa</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]+5[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Enxerga mais longe.</Box></ColorBox>
+
+    <ColorBox><Box Background="#222222" Margin="2" HorizontalAlignment="Stretch">[color=#E74C3C][bold]Doenças[/bold][/color]</Box></ColorBox>
+    <ColorBox><Box/></ColorBox><ColorBox><Box/></ColorBox>
+
+    <ColorBox><Box Margin="2">Boca de Trombone</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]0[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Fala muito alto.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Ceceio</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]0[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Fala com ceceio.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Cômico</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]0[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Fala com sotaque de palhaço.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Latim Suíno</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]0[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Fala em latim suíno.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Medieval</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]0[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Fala em português arcaico.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Nervosismo</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]0[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Gagueira.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Sotaque Imperial</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]0[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Fala com sotaque imperial.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Sulista</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]0[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Fala com sotaque sulista.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Chifres</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]0[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Cresce chifres na cabeça.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Gigantismo</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]0[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Aumenta o tamanho do corpo.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Nanismo</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]0[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Reduz o tamanho do corpo.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Afasia</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]-5[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Dificuldade de formular frases.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Ininteligível</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]-5[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Fala de forma incompreensível.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Símbolos Wingdings</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]-5[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Fala apenas em símbolos.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Bioscotocronia</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]-5[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Absorve a luz ao redor, criando escuridão.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Daltonismo</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]-5[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Não distingue cores.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Instabilidade Espacial</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]-5[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Teleportes aleatórios e curtos.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Megacefalia</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]-5[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Cabeça maior que o normal.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Desajeitado</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]-10[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Derruba objetos e tropeça.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Epilepsia</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]-10[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Convulsões aleatórias.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Fraqueza</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]-10[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Golpes mais fracos.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Fraqueza ao Calor</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]-10[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Sofre mais com o calor.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Fraqueza ao Frio</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]-10[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Sofre mais com o frio.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Miopia</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]-10[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Visão muito limitada.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Mudo</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]-10[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Não consegue falar.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Síndrome de Tourette</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]-10[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Tiques e xingamentos involuntários.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Pneumospasmo</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]-10[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Tosse incontrolável.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Vertigem</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]-10[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Tontura constante.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Analgesia Congênita</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]-15[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Não sente dor.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Colapso Homeostático</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]-15[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Perde a regulação térmica; sofre com frio e calor.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Mitocôndrias Incendiárias</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]-15[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Pode entrar em combustão espontânea.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Paraplégico</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]-15[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Pernas paralisadas.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Radioatividade</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]-15[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Emite radiação e luz verde, ferindo quem estiver perto.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Surdez</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]-15[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Não ouve.</Box></ColorBox>
+
+    <ColorBox><Box Margin="2">Cegueira</Box></ColorBox>
+    <ColorBox><Box Margin="2">[color=#C41E3A]-20[/color]</Box></ColorBox>
+    <ColorBox><Box Margin="2">Cegueira total.</Box></ColorBox>
+  </Table>
+
+  <Box Margin="6"/>
+
+  [head=2][color=#C8A2E8]Genoma Defeituoso[/color][/head]
+
+  Alguns tripulantes nascem com uma [color=#C8A2E8]condição genética instável[/color], registrada nos arquivos médicos como Genoma Defeituoso. O corpo deles carrega uma tendência a manifestar desvios genéticos sem aviso.
+
+  No início do turno, essa condição se manifesta de uma de duas formas: em metade dos casos, um [color=#C8A2E8]desvio prejudicial[/color] se ativa e passa a incomodar o portador; na outra metade, um [color=#C8A2E8]desvio benéfico latente[/color] se acomoda no corpo, adormecido.
+
+  O desvio latente não se manifesta de imediato. Ele desperta quando o corpo é exposto ao gatilho que combina com ele — [color=#C8A2E8]vácuo[/color], [color=#C8A2E8]frio[/color] ou [color=#C8A2E8]calor[/color] — e, a partir daí, age como qualquer outro gene ativo.
+</Document>

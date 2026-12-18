@@ -1,0 +1,172 @@
+# SPDX-FileCopyrightText: 2026 Space Station 14 Contributors
+#
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+# Disease / 8 0 2
+- type: structuralEnzymes
+  id: GeneticsAuldImperialDisease
+  name: Sotaque Imperial
+  abbreviation: Sotaque Imperial
+  message: genetics-auld-imperial-message
+  typeDeviation: Disease
+  addComponent:
+  - type: AuldImperialAccent
+
+- type: structuralEnzymes
+  id: GeneticsColourblindnessDisease
+  name: Daltonismo
+  abbreviation: Daltonismo
+  message: genetics-colourblindness-message
+  typeDeviation: Disease
+  costInstability: -5
+  addComponent:
+  - type: ColourBlindness
+
+- type: structuralEnzymes
+  id: GeneticsComicDisease
+  name: Cômico
+  abbreviation: Cômico
+  message: genetics-comic-message
+  typeDeviation: Disease
+  addComponent:
+  - type: ClownAccent
+
+- type: structuralEnzymes
+  id: GeneticsCoughingDisease
+  name: Pneumospasmo
+  abbreviation: Pneumospasmo
+  message: genetics-coughing-message
+  typeDeviation: Disease
+  costInstability: -10
+  addComponent:
+  - type: UncontrollableCough
+
+- type: structuralEnzymes
+  id: GeneticsDizzyDisease
+  name: Vertigem
+  abbreviation: Vertigem
+  message: genetics-dizzy-message
+  typeDeviation: Disease
+  costInstability: -10
+  addComponent:
+  - type: DizzyGen
+
+- type: structuralEnzymes
+  id: GeneticsEpilepsyDisease
+  name: Epilepsia
+  abbreviation: Epilepsia
+  message: genetics-epilepsy-message
+  typeDeviation: Disease
+  costInstability: -10
+  addComponent:
+  - type: EpilepsyGen
+
+- type: structuralEnzymes
+  id: GeneticsHornsDisease
+  name: Chifres
+  abbreviation: Chifres
+  message: genetics-horns-message
+  typeDeviation: Disease
+  addComponent:
+  - type: EnsureHornsGen
+
+- type: structuralEnzymes
+  id: GeneticsIncendiaryMitochondriaDisease
+  name: Mitocôndrias Incendiárias
+  abbreviation: Mitocôndrias Incendiárias
+  message: genetics-incendiary-mitochondria-message
+  typeDeviation: Disease
+  costInstability: -15
+  addComponent:
+  - type: IncendiaryMitochondriaGen
+
+- type: structuralEnzymes
+  id: GeneticsLispDisease
+  name: Ceceio
+  abbreviation: Ceceio
+  message: genetics-lisp-message
+  typeDeviation: Disease
+  addComponent:
+  - type: LispAccent
+
+- type: structuralEnzymes
+  id: GeneticsLoudDisease
+  name: Boca de Trombone
+  abbreviation: Boca de Trombone
+  message: genetics-loud-message
+  typeDeviation: Disease
+  addComponent:
+  - type: LoudAccent
+
+- type: structuralEnzymes
+  id: GeneticsSouthernDisease
+  name: Sulista
+  abbreviation: Sulista
+  message: genetics-southern-message
+  typeDeviation: Disease
+  addComponent:
+  - type: SouthernAccent
+
+- type: structuralEnzymes
+  id: GeneticsTourettesSyndromeDisease
+  name: Síndrome de Tourette
+  abbreviation: Síndrome de Tourette
+  message: genetics-tourettes-message
+  typeDeviation: Disease
+  costInstability: -10
+  addComponent:
+  - type: TourettesSyndrome
+
+- type: structuralEnzymes
+  id: GeneticsUnintelligibleDisease
+  name: Ininteligível
+  abbreviation: Ininteligível
+  message: genetics-unintelligible-message
+  typeDeviation: Disease
+  costInstability: -5
+  addComponent:
+  - type: UnintelligibleAccent
+
+- type: structuralEnzymes
+  id: GeneticsWeaknessDisease
+  name: Fraqueza
+  abbreviation: Fraqueza
+  message: genetics-weakness-message
+  typeDeviation: Disease
+  costInstability: -10
+  addComponent:
+  - type: WeaknessGen
+
+- type: structuralEnzymes
+  id: GeneticsWingdingsDisease
+  name: Símbolos Wingdings
+  abbreviation: Símbolos Wingdings
+  message: genetics-wingdings-message
+  typeDeviation: Disease
+  costInstability: -5
+  removes:
+  - GeneticsAphasiaDisease
+  addComponent:
+  - type: WingdingsAccent
+
+- type: structuralEnzymes
+  id: GeneticsAphasiaDisease
+  name: Afasia
+  abbreviation: Afasia
+  message: genetics-aphasia-message
+  typeDeviation: Disease
+  costInstability: -5
+  removes:
+  - GeneticsWingdingsDisease
+  addComponent:
+  - type: AphasiaAccent
+
+- type: structuralEnzymes
+  id: GeneticsParalyzedDisease
+  name: Paraplégico
+  abbreviation: Paraplégico
+  message: genetics-paralyzed-message
+  typeDeviation: Disease
+  costInstability: -15
+  addComponent:
+  - type: LegsParalyzed

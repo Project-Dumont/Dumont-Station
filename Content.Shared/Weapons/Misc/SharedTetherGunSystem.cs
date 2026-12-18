@@ -20,7 +20,10 @@ using Content.Shared.Hands.Components;
 using Content.Shared.Hands.EntitySystems;
 using Content.Shared.Interaction;
 using Content.Shared.Mobs.Systems;
+using Content.Shared.Mobs.Components;
+using Content.Shared.Genetics;
 using Content.Shared.Movement.Events;
+using Content.Shared.Popups;
 using Content.Shared.Throwing;
 using Content.Shared.Toggleable;
 using Robust.Shared.Audio.Systems;
@@ -48,6 +51,7 @@ public abstract partial class SharedTetherGunSystem : EntitySystem
     [Dependency] protected readonly SharedTransformSystem TransformSystem = default!;
     [Dependency] private readonly ThrowingSystem _throwing = default!;
     [Dependency] private readonly ThrownItemSystem _thrown = default!;
+    [Dependency] private readonly SharedPopupSystem _popup = default!;
 
     private const string TetherJoint = "tether";
 
@@ -198,6 +202,21 @@ public abstract partial class SharedTetherGunSystem : EntitySystem
 
         if (physics.Mass > component.MassLimit)
             return false;
+
+        // Super telekinesis is deliberately limited to mob entities. This
+        // keeps it from pulling loose items or map objects while retaining the
+        // normal tether behaviour for the regular telekinesis hand.
+        if (HasComp<SuperTelekinesisTargetingComponent>(uid) && !HasComp<MobStateComponent>(target))
+            return false;
+
+        // Psychically resistant minds cannot be grabbed by super telekinesis.
+        if (HasComp<SuperTelekinesisTargetingComponent>(uid) && HasComp<PsyResistGenComponent>(target))
+        {
+            if (user != null)
+                _popup.PopupEntity(Loc.GetString("super-telekinesis-psy-resist", ("target", target)), user.Value, user.Value, PopupType.MediumCaution);
+
+            return false;
+        }
 
         if (!component.CanTetherAlive && _mob.IsAlive(target))
             return false;

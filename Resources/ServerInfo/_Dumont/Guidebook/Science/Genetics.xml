@@ -1,0 +1,18 @@
+<!--
+SPDX-FileCopyrightText: 2026 Dumont Station Contributors
+
+SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+
+<Document>
+  # Genética
+
+  A genética é o estudo do DNA. O laboratório de genética fica na Ciência, normalmente perto da Ala Médica. O geneticista sequencia o genoma dos tripulantes para revelar genes, gerar pontos para o servidor de Pesquisa e Desenvolvimento e ajudar quem sofre de desvios genéticos quando possível. Também cabe a ele tratar doenças genéticas, guardar amostras de DNA limpo e devolver o paciente à normalidade.
+
+  Cada ser vivo carrega dois conjuntos de informação: as [bold]enzimas únicas[/bold], que definem a aparência, e as [bold]enzimas estruturais[/bold], que definem habilidades, poderes e doenças. O trabalho começa no escâner.
+
+  Este guia está dividido em duas partes:
+
+  - [bold]Escâneres[/bold] — o equipamento do laboratório, as abas do console e como funciona o sequenciamento.
+  - [bold]Genes[/bold] — a tabela completa, as regras de instabilidade e o Genoma Defeituoso.
+</Document>

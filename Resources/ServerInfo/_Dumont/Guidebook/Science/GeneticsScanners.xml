@@ -1,0 +1,76 @@
+<!--
+SPDX-FileCopyrightText: 2026 Dumont Station Contributors
+
+SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+
+<Document>
+  # Escâneres
+
+  O laboratório usa dois equipamentos. O [bold]escâner tradicional[/bold] fica fixo no console e é o único que altera o corpo. O [bold]escâner portátil[/bold] acompanha o geneticista em campo e serve para ler e estudar genes sem mexer no paciente. Os dois usam os mesmos [bold]discos de DNA[/bold].
+
+  <Box>
+    <GuideEntityEmbed Entity="DnaModifierConsole" Caption="Computador de Modificador de DNA"/>
+    <GuideEntityEmbed Entity="MedicalScanner" Caption="Scanner médico"/>
+  </Box>
+
+  [head=2][color=#6FB3E0]Escâner Tradicional[/color][/head]
+
+  O sujeito entra no scanner médico ligado ao console. O console precisa de energia, do scanner por perto e de um corpo válido dentro dele. A janela tem cinco abas.
+
+  [head=2][color=#6FB3E0]Aba Enzimas Únicas (EU)[/color][/head]
+
+  A aba [color=#6FB3E0][bold]Enzimas Únicas[/bold][/color] é um editor de genes visuais: cor da pele, tipo e cor de cabelo, barba, marcas, olhos, altura e largura. As EU não dão habilidades nem curam doenças; cada campo editado tem seu próprio sequenciamento e cobra um pequeno preço do corpo, e uma falha deixa dano genético e uma nuvem de fumaça.
+
+  [head=2][color=#9AD0C2]Aba Enzimas Estruturais (EE)[/color][/head]
+
+  A aba [color=#9AD0C2][bold]Enzimas Estruturais[/bold][/color] cuida das habilidades, dos poderes e das doenças. Cada bloco é um gene, e genes desconhecidos aparecem como [bold]???[/bold]. Selecione um bloco para abrir a sequência e preencher as lacunas.
+
+  Depois de descoberto, o gene pode ser ligado ou desligado pelos botões [bold]LIG.[/bold] e [bold]DESL.[/bold]. Ligar cobra um pouco de dano genético; desligar é grátis. Um gene descoberto pode ser religado depois sem novo sequenciamento.
+
+  ## Sequenciamento
+
+  O sequenciamento usa [bold]12 pares de bases[/bold]. Cada base combina com uma complementar:
+
+  - [bold]A[/bold] combina com [bold]T[/bold].
+  - [bold]T[/bold] combina com [bold]A[/bold].
+  - [bold]G[/bold] combina com [bold]C[/bold].
+  - [bold]C[/bold] combina com [bold]G[/bold].
+
+  A sequência mostra as duas fitas lado a lado. As posições conhecidas já vêm preenchidas; as lacunas aparecem como [bold]X[/bold]. Clique em uma lacuna para avançar entre as bases e use o botão direito para voltar. Descubra a base que falta pela complementar visível; quando as duas metades do par estiverem ocultas, deduza pela sequência e teste as possibilidades.
+
+  Ao terminar, clique em [bold]Sequenciar[/bold]. Se a resposta estiver correta, o gene é desbloqueado e ativado. Se estiver errada, o sujeito sofre dano genético e uma fumaça genética aparece no local. Genes já ativos usam uma versão mais fácil do quebra-cabeça, com menos lacunas.
+
+  [head=2][color=#E0A96D]Aba Combinar[/color][/head]
+
+  A aba [color=#E0A96D][bold]Combinar[/bold][/color] junta dois genes já descobertos. Selecione os dois e inicie a reação; ela leva alguns segundos. Alguns pares dão origem a um terceiro gene, que não aparece sozinho no genoma:
+
+  - [bold]Força 2[/bold] = Gigantismo + Força 1.
+  - [bold]Adaptação Térmica[/bold] = Adaptação ao Frio + Adaptação ao Calor.
+
+  Se o par não tiver resultado, a combinação falha.
+
+  [head=2][color=#8FBC8F]Aba Buffer de Dados[/color][/head]
+
+  O [color=#8FBC8F][bold]Buffer de Dados[/bold][/color] guarda amostras de DNA em três células. Você pode salvar só as EU, só as EE ou as duas juntas, renomear, limpar e exportar para um disco.
+
+  [head=2][color=#C7A6D9]Aba Produtos Químicos[/color][/head]
+
+  A aba [color=#C7A6D9][bold]Produtos Químicos[/bold][/color] mostra os reagentes e contêineres carregados no scanner. Confira o que está disponível antes de aplicar qualquer substância.
+
+  [head=2][color=#6FB3E0]Escâner Portátil[/color][/head]
+
+  <Box>
+    <GuideEntityEmbed Entity="PortableGeneticAnalyzer" Caption="Analisador genético portátil"/>
+  </Box>
+
+  O [bold]escâner portátil[/bold] consulta informações genéticas sem alterar o alvo. Ele mostra as abas [color=#6FB3E0][bold]Enzimas Únicas[/bold][/color], [color=#9AD0C2][bold]Enzimas Estruturais[/bold][/color] e [color=#8FBC8F][bold]Buffer de Dados[/bold][/color], e permite abrir a sequência de um gene desconhecido em modo somente leitura. Você pode estudar e até descobrir o gene, mas [bold]não[/bold] pode ativá-lo nem modificar o corpo: isso continua sendo função do escâner tradicional.
+
+  [head=2][color=#8FBC8F]Discos de DNA[/color][/head]
+
+  <Box>
+    <GuideEntityEmbed Entity="DnaModifierDisk" Caption="Disco de DNA"/>
+  </Box>
+
+  Os [bold]discos de DNA[/bold] guardam amostras do buffer. Servem para transportar um genoma limpo entre o laboratório e o campo, fazer backup antes de experimentos ou levar um DNA de referência para outro console. O disco entra nos dois escâneres; no portátil, ele serve para ler e exportar, mas o portátil não altera o corpo.
+</Document>
