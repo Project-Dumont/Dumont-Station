@@ -6,3 +6,9 @@ ent-MobHoloparasiteGuardian = Holoparasita
 
 ent-MobIfritGuardian = Ifrit
      .desc = Um gênio corrompido, conjurado para servir às necessidades mesquinhas do mago. Ele permanece perverso, sintonizando-se com a vida de seu dono para se sustentar.
+
+ent-ActionToggleGuardian = Alternar guardião
+    .desc = Manifesta o guardião ou o chama de volta para o seu corpo.
+
+ent-ActionSelfToggleGuardian = Recolher-se
+    .desc = Volta para dentro do corpo do seu hospedeiro.

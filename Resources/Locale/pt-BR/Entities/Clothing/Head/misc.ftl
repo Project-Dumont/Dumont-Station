@@ -39,3 +39,6 @@ ent-ClothingHeadHatCatEars = orelhas de gato
 
 ent-ClothingHeadHatFlowerWreath = guirlanda
     .desc = Uma guirlanda de flores. Pode ser usado na cabeça e no pescoço.
+
+ent-ActionBecomeValid = Virar alvo válido
+    .desc = *percebe sua marca de morte* owo o que é isso

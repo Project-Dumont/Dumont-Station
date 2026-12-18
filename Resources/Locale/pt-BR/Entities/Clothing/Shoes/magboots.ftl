@@ -9,3 +9,6 @@ ent-ClothingShoesBootsMagBlinding = botas magnéticas de velocidade ofuscante
 
 ent-ClothingShoesBootsMagSyndie = botas magnéticas vermelho-sangue
      .desc = Botas magnéticas de engenharia reversa que possuem forte atração magnética. Propriedade dos Saqueadores Gorlax.
+
+ent-ActionToggleMagboots = Ligar/desligar botas magnéticas
+    .desc = Liga e desliga as botas magnéticas.

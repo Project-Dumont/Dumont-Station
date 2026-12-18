@@ -15,3 +15,6 @@ ent-ClothingShoesTourist = calçado turístico
 
 ent-ClothingShoeSlippersLizard = chinelos de pelúcia de reptiliano
      .desc= Um par de chinelos adoráveis que parecem um reptiliano. Pega uma roupa verde e você vira a pessoa mais maneira da estação.
+
+ent-ActionToggleSpeedBoots = Ligar/desligar botas de velocidade
+    .desc = Liga e desliga as botas de velocidade.
