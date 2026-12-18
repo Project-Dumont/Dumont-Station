@@ -79,3 +79,17 @@ ent-FoodCondimentBottleSmallVinegar = vinagre
 ent-FoodCondimentPacketTrash = pacote de condimentos vazio
      .desc = Um pacote de condimentos rasgado. Inútil.
 
+ent-FoodCondimentPacketColdsauce = molho frio
+    .desc = Molho frio. Deixa a língua dormente por onde passa.
+
+ent-FoodCondimentPacketMustard = mostarda
+    .desc = Um condimento feito das sementes moídas da planta de mostarda.
+
+ent-FoodCondimentBottleVinegar = garrafa de vinagre
+    .desc = Usado na culinária para realçar o sabor.
+
+ent-FoodShakerSalt = saleiro
+    .desc = Sal. Dos oceanos espaciais, presumivelmente.
+
+ent-FoodShakerPepper = pimenteiro
+    .desc = Muito usado para temperar comida ou fazer as pessoas espirrarem.

@@ -46,3 +46,14 @@ ghostrole-fire-shark-desc = Ajude seu invocador a chegar na ascensão. Queime su
 ghostrole-rustwalker-desc = Ajude seu invocador a chegar na ascensão. Espalhe ferrujem por tudo.
 ghostrole-stargazer-desc = Ajude seu invocador a acabar com tudo.
 ghostrole-ghoul-rules = Você é um [color=red][bold]Antagonista em equipe[/bold][/color] com o que invocou você e os outros seres sobrenaturais.
+
+heretic-ghoul-briefing-start =
+    Você foi invocado para este mundo por {CAPITALIZE(THE($ent))}!
+heretic-ghoul-briefing-start-noname =
+    Você foi invocado para este mundo por forças sobrenaturais.
+heretic-ghoul-briefing-end =
+    Obedeça às ordens dos seus mestres, aconteça o que acontecer.
+
+    Use a tecla +m no chat para acessar o elo do Mansus.
+ghostrole-flesh-mimic-name = Mímico de carne
+ghostrole-flesh-mimic-desc = Ajude quem o invocou a alcançar a ascensão. Saiba que você morre com o tempo.

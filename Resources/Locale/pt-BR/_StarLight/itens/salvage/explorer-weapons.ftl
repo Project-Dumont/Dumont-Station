@@ -1,5 +1,5 @@
 ent-WeaponShotgunSalvager = Últimas 9 Palavras
-    .desc = Uma grande shotgun dos exploradores a arma mais robusta para eliminar a fauna local, lenta, entretanto letal.
+    .desc = Uma espingarda de ação por bomba estranha, alimentada por carregador, fruto de um meio-termo regulatório. Dispara tão rápido quanto você consegue bombear. Usa cartuchos de espingarda .50.
 
 ent-WeaponRifleMark1 = Rifle Mark I 
     .desc = Um rifle Mark I muito antigo, usado em muitas guerras do passado. Alguém conseguiu encontrar um fora de um museu ou algo assim; a data de fabricação foi apagada pelo desgaste do uso... mas o logotipo da GSL ainda parece novo.

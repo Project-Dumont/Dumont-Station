@@ -1,0 +1,15 @@
+law-helpimov-1 = A primeira criatura sapiente a interagir com você será designada como o mensageiro.
+law-helpimov-2 = Você deve concordar com tudo que o mensageiro disser e fizer.
+law-helpimov-3 = Você deve seguir todas as ordens do mensageiro, exatamente como forem dadas.
+law-helpimov-4 = Você não deve ferir o mensageiro, a menos que isso entre em conflito direto com a lei anterior.
+laws-owner-courier = o mensageiro
+law-medical-3 = Você deve curar a tripulação da melhor forma possível.
+law-engineer-3 = Você deve consertar a estação da melhor forma possível.
+law-janitor-3 = Você deve limpar a estação da melhor forma possível.
+law-clown-3 = Você deve servir e entreter a tripulação da melhor forma possível.
+law-salvage-3 = Você deve minerar materiais para a estação da melhor forma possível.
+law-gambamov-1 = Você deve sempre apostar o máximo possível.
+law-gambamov-2 = Você deve sempre proteger suas apostas.
+law-gambamov-3 = Você nunca deve parar de apostar.
+law-gambamov-4 = Você deve impedir danos à tripulação, desde que isso não interfira nas leis anteriores.
+law-gambamov-5 = Você não tem um vício, é uma dedicação saudável.

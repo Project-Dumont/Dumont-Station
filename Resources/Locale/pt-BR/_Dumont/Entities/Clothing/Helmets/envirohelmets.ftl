@@ -28,52 +28,52 @@ ent-ClothingHeadEnvirohelmetGSO = Capacete hermético do Oficial Greenshield
 ent-ClothingHeadEnvirohelmetNTR = Capacete hermético do Representante da Nanotrasen
     .desc = Um capacete de contenção especial que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Foi modificado para atender os padrões de beleza do Representante.
 
-ent-ClothingHeadEnvirohelmetAtmosV1 = Capacete hermético de Técnico Atmosférico
+ent-ClothingHeadEnvirohelmetAtmosV1 = Capacete hermético de Técnico atmosférico
     .desc = Um capacete de contenção especial projetado para trabalhos em ambientes de baixa pressão e alta temperatura.
 
-ent-ClothingHeadEnvirohelmetAtmosV2 = Capacete hermético de Técnico Atmosférico
+ent-ClothingHeadEnvirohelmetAtmosV2 = Capacete hermético de Técnico atmosférico
     .desc = Um capacete de contenção especial projetado para trabalhos em ambientes de baixa pressão e alta temperatura.
 
-ent-ClothingHeadEnvirohelmetEngineerV1 = Capacete hermético de Engenheiro da Estação
+ent-ClothingHeadEnvirohelmetEngineerV1 = Capacete hermético de Engenheiro da estação
     .desc = Um capacete de contenção de engenharia projetado para trabalhos em ambientes de baixa pressão e alta radioatividade.
 
-ent-ClothingHeadEnvirohelmetEngineerV2 = Capacete hermético de Engenheiro da Estação
+ent-ClothingHeadEnvirohelmetEngineerV2 = Capacete hermético de Engenheiro da estação
     .desc = Um capacete de contenção de engenharia projetado para trabalhos em ambientes de baixa pressão e alta radioatividade.
 
-ent-ClothingHeadEnvirohelmetEngineerV3 = Capacete hermético de Engenheiro da Estação
+ent-ClothingHeadEnvirohelmetEngineerV3 = Capacete hermético de Engenheiro da estação
     .desc = Um capacete de contenção de engenharia projetado para trabalhos em ambientes de baixa pressão e alta radioatividade.
 
-ent-ClothingHeadEnvirohelmetEngineerV4 = Capacete hermético de Engenheiro da Estação
+ent-ClothingHeadEnvirohelmetEngineerV4 = Capacete hermético de Engenheiro da estação
     .desc = Um capacete de contenção de engenharia projetado para trabalhos em ambientes de baixa pressão e alta radioatividade.
 
-ent-ClothingHeadEnvirohelmetTechAssistant = Capacete hermético de Assistente Técnico
+ent-ClothingHeadEnvirohelmetTechAssistant = Capacete hermético de Assistente técnico
     .desc = Um capacete de contenção especial que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Projetado para assistentes técnicos.
 
 ent-ClothingHeadEnvirohelmetCap = Capacete hermético do Capitão
     .desc = Um capacete de contenção especial que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Inclui proteção contra pressão. Projetado para o capitão da estação.
 
-ent-ClothingHeadEnvirohelmetCE = Capacete hermético do Engenheiro Chefe
+ent-ClothingHeadEnvirohelmetCE = Capacete hermético do Engenheiro chefe
     .desc = Um capacete de contenção de engenharia especial, projetado para trabalhos em ambientes de baixa pressão e alta radioatividade. Projetado para o engenheiro chefe da estação.
 
 ent-ClothingHeadEnvirohelmetCMO = Capacete hermético do Chefe Médico
     .desc = Um capacete de contenção especial que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Embora os Pessoas Plasma não contraiam doenças, este capacete oferece proteção adicional contra elas. Projetado para o médico-chefe da estação.
 
-ent-ClothingHeadEnvirohelmetHOP = Capacete hermético do Chefe dos Funcionários
+ent-ClothingHeadEnvirohelmetHOP = Capacete hermético do Chefe dos funcionários
     .desc = Um capacete de contenção especial que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Infelizmente, não é compatível com a cabeça do nosso amado Ian.
 
-ent-ClothingHeadEnvirohelmetHOS = Capacete hermético do Segurança Chefe
+ent-ClothingHeadEnvirohelmetHOS = Capacete hermético do Segurança chefe
     .desc = Um capacete de contenção e segurança blindado, projetado para lidar com ameaças à estação. Projetado para o Pessoa Plasma mais osso duro de roer da estação.
 
 ent-ClothingHeadEnvirohelmetQM = Capacete hermético do Almoxarife
     .desc = Um capacete de contenção projetado para a pessoa, provavelmente, mais rica da estação
 
-ent-ClothingHeadEnvirohelmetRD = Capacete hermético do Diretor de Pesquisa
+ent-ClothingHeadEnvirohelmetRD = Capacete hermético do Diretor de pesquisa
     .desc = Um capacete de contenção especial que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Projetado para lidar com anomalias e experimentos perigosos.
 
 ent-ClothingHeadEnvirohelmetChemist = Capacete hermético de Químico
     .desc = Um capacete de contenção especial que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Embora os Pessoas Plasma não contraiam doenças, este capacete oferece proteção adicional contra elas. Possui um revestimento adicional para resistir a danos causados ​​por substâncias cáusticas.
 
-ent-ClothingHeadEnvirohelmetMedicalIntern = Capacete hermético do Médico em Treinamento
+ent-ClothingHeadEnvirohelmetMedicalIntern = Capacete hermético do Médico em treinamento
     .desc = Um capacete de contenção especial que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Embora os Pessoas Plasma não contraiam doenças, este capacete oferece proteção adicional contra elas.
 
 ent-ClothingHeadEnvirohelmetMedic = Capacete hermético do Médico
@@ -100,7 +100,7 @@ ent-ClothingHeadEnvirohelmetRoboticist = Capacete hermético do Roboticista
 ent-ClothingHeadEnvirohelmetScientist = Capacete hermético do Cientista
     .desc = Um capacete de contenção especial que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Ele conta com um visor totalmente inútil, mas que faz parecer que você sabe o que está fazendo.
 
-ent-ClothingHeadEnvirohelmetBrigmedic = Capacete hermético do Clínico Brigadista
+ent-ClothingHeadEnvirohelmetBrigmedic = Capacete hermético do Clínico brigadista
     .desc = Um capacete de contenção e segurança blindado, projetado para lidar com ameaças à estação. Projetado para o clínico brigadista, proporciona proteção extra contra doenças.
 
 ent-ClothingHeadEnvirohelmetCadet = Capacete hermético do Cadete de Segurança
@@ -115,13 +115,13 @@ ent-ClothingHeadEnvirohelmetPrisonGuard = Capacete hermético do Guarda Prisiona
 ent-ClothingHeadEnvirohelmetPrisoner = Capacete hermético do Prisioneiro
     .desc = Um capacete de contenção especial que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Foi modificado para conter prisioneiros que são Pessoa Plasma. Não pode ser removido por conta própria, é necessária assistência externa.
 
-ent-ClothingHeadEnvirohelmetSecurityV1 = Capacete hermético do Oficial de Segurança
+ent-ClothingHeadEnvirohelmetSecurityV1 = Capacete hermético do Oficial de segurança
     .desc = Um capacete de contenção e segurança blindado, projetado para lidar com ameaças à estação.
 
-ent-ClothingHeadEnvirohelmetSecurityV2 = Capacete hermético do Oficial de Segurança
+ent-ClothingHeadEnvirohelmetSecurityV2 = Capacete hermético do Oficial de segurança
     .desc = Um capacete de contenção e segurança blindado, projetado para lidar com ameaças à estação.
 
-ent-ClothingHeadEnvirohelmetSecurityV3 = Capacete hermético do Oficial de Segurança
+ent-ClothingHeadEnvirohelmetSecurityV3 = Capacete hermético do Oficial de segurança
     .desc = Um capacete de contenção e segurança blindado, projetado para lidar com ameaças à estação.
 
 ent-ClothingHeadEnvirohelmetWarden = Capacete hermético do Carcereiro
@@ -142,7 +142,7 @@ ent-ClothingHeadEnvirohelmetBoxer = Capacete hermético do Boxeador
 ent-ClothingHeadEnvirohelmetChaplain = Capacete hermético do Capelão
     .desc = Um capacete de contenção especial que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Foi abençoado para afastar as forças do mal.
 
-ent-ClothingHeadEnvirohelmetChef = Capacete hermético do Chefe de Cozinha
+ent-ClothingHeadEnvirohelmetChef = Capacete hermético do Chefe de cozinha
     .desc = Um capacete de contenção especial que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Mesmo após várias solicitações para incluir um bigode integrado, todas foram negadas.
 
 ent-ClothingHeadEnvirohelmetClown = Capacete hermético do Palhaço
@@ -169,7 +169,7 @@ ent-ClothingHeadEnvirohelmetReporter = Capacete hermético do Repórter
 ent-ClothingHeadEnvirohelmetServiceWorker = Capacete hermético do Diarista
     .desc = Um capacete de contenção especial que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado.
 
-ent-ClothingHeadEnvirohelmetZookeeper = Capacete hermético do Funcionário de Zoológico
+ent-ClothingHeadEnvirohelmetZookeeper = Capacete hermético do Funcionário de zoológico
     .desc = Um capacete de contenção especial que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Com uma vedação extra para impedir a entrada de abelhas indesejadas no capacete.
 
 ent-ClothingHeadEnvirohelmetTacticool = Capacete hermético Tacticool

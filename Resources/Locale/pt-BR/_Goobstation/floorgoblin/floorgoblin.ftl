@@ -1,0 +1,17 @@
+language-FloorGoblin-name = Goblin do Piso
+language-FloorGoblin-description = Mimimi mimimi iyoyoyo memimimimi bibibibibi mimim mimimi
+chat-language-FloorGoblin-name = Goblin do Piso
+chat-speech-verb-name-floor-goblin = Goblin do Piso
+chat-speech-verb-floor-goblin-1 = resmunga
+chat-speech-verb-floor-goblin-2 = guincha
+chat-speech-verb-floor-goblin-3 = berra
+ghost-role-information-floor-goblin-name = Goblin do Piso
+ghost-role-information-floor-goblin-description = Roube sapatos, morda tornozelos, fuja de tiders com pés de cabra.
+crawl-under-floor-toggle-on = { $name } rastejou para dentro do piso.
+crawl-under-floor-toggle-off = { $name } rastejou para fora do piso.
+crawl-under-floor-toggle-on-self = Você rasteja para dentro do piso.
+crawl-under-floor-toggle-off-self = Você rasteja para fora do piso.
+steal-shoes-event = Você roubou { ARTIGO-O($shoes) } { $shoes } de { $target }!
+steal-shoes-no-shoes = Não há sapatos para roubar!
+steal-shoes-covered = Você não alcança os sapatos daqui!
+shoes-stolen-target-event = Seus sapatos foram roubados!

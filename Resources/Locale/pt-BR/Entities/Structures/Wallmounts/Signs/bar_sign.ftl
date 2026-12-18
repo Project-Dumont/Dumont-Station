@@ -97,3 +97,11 @@ ent-BarSignEmprah = 4 The Emprah
     .desc = Enjoyed by fanatics, heretics, and brain-damaged patrons alike.
     .suffix = Random
 
+ent-BarSignSpacebucks = Spacebucks
+    .desc = Não dá para fugir deles, nem no espaço, e nem depois que começamos a chamá-los de 'spesos'.
+
+ent-BarSignMaltroach = The Maltroach
+    .desc = Squeak!
+
+ent-BarSignWhiskeyEchoes = Ecos de Uísque
+    .desc = Um bar de elite para oper... espera, isto é uma estação da Nanotrasen. Por que esta placa está no banco de dados?

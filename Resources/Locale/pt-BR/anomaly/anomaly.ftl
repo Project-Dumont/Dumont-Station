@@ -95,3 +95,8 @@ anomaly-behavior-inconstancy = [color=crimson]Foi detectada impermanência. Os t
 anomaly-behavior-fast = [color=crimson]A frequência da pulsação está fortemente aumentada.[/color]
 anomaly-behavior-strenght = [color=crimson]A potência da pulsação está significativamente aumentada.[/color]
 anomaly-behavior-moving = [color=crimson]Instabilidade de coordenadas foi detectada.[/color]
+
+anomaly-sync-connect-verb-text = Conectar anomalia
+anomaly-sync-disconnect-verb-text = Desconectar anomalia
+anomaly-sync-disconnect-verb-message = Desconecta a anomalia conectada { PREPOSICAO-DE($machine) } { $machine }.
+anomaly-behavior-invisibility = Foi detectada uma distorção de ondas de luz.

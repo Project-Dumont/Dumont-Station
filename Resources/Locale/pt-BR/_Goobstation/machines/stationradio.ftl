@@ -1,0 +1,9 @@
+signal-port-name-vinyl-player = Saída do toca-discos
+signal-port-description-vinyl-player = A saída de música do toca-discos, conecte ao equipamento de rádio.
+signal-port-name-radio-rig = Entrada do equipamento de rádio
+signal-port-description-radio-rig = A entrada de um equipamento de rádio. Conecte um toca-discos aqui e depois conecte o equipamento ao servidor de rádio.
+signal-port-name-radio-server = Entrada do servidor
+signal-port-description-radio-server = A entrada do servidor de rádio. Conecte um equipamento de rádio aqui para tocar música pela estação!
+vinyl-popout-no-station = O vinil se ejeta sozinho, você não está numa estação!
+vinyl-popout-no-power = O vinil se ejeta sozinho, o toca-discos está sem energia!
+vinyl-popout-no-radio-connection = O vinil se ejeta sozinho, o toca-discos não está conectado ao sistema de rádio!

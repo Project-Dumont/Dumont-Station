@@ -34,3 +34,6 @@ news-write-ui-richtext-tooltip = Os artigos de notícias suportam texto formatad
     {"[bullet/]bullet[/color]"}
 
 news-pda-notification-header = Novo artigo de notícias
+
+news-write-ui-save-text = Salvar
+news-publish-admin-announcement = { $actor } publicou a matéria { $title } de { $author }

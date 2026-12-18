@@ -31,3 +31,9 @@ ent-ClothingHeadsetAltScience = headset do diretor de pesquisa
 
 ent-ClothingHeadsetAltFreelance = headset de nômade
     .desc = Utilizado por um grupo de nômades.
+
+ent-ClothingHeadsetAltFreelancer = fone auricular de mercenário
+    .desc = Um intercomunicador modular e atualizado que se encaixa sobre a cabeça. Aceita chaves de criptografia.
+
+ent-ClothingHeadsetAltWizard = fone auricular de mago
+    .desc = Um intercomunicador modular e atualizado que se encaixa sobre a cabeça. Aceita chaves de criptografia.

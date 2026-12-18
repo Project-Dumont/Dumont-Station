@@ -40,3 +40,27 @@ ent-PowerCellMicroreactor = pequena célula de microrreator
 ent-PowerCellAntiqueProto = protótipo de célula de energia antiga
      .desc = Uma pequena célula que se recarrega automaticamente. Usado em pesquisas antigas sobre armas a laser.
      .suffix = Completo
+
+ent-PowerCellSmallNuclear = célula de energia nuclear de pequena capacidade
+    .desc = Uma célula de energia autorrecarregável, feita para recarregar rápido em troca de menos capacidade.
+
+ent-PowerCageSmall = gaiola de energia de pequena capacidade
+    .desc = Uma gaiola de energia recarregável para dispositivos grandes. Este é o tipo mais barato que você pode encontrar.
+
+ent-PowerCageMedium = gaiola de energia de média capacidade
+    .desc = Uma gaiola de energia recarregável para dispositivos grandes. O padrão-ouro de capacidade e custo.
+
+ent-PowerCageHigh = gaiola de energia de alta capacidade
+    .desc = Uma gaiola de energia recarregável para dispositivos grandes. Mais capacidade para mais energia.
+
+ent-PowerCellMicroreactorPrinted = pequena célula de microrreator
+    .desc = Uma célula de microrreator padronizada recarregável. Destinado a dispositivos de baixo consumo de energia, ele recarrega sozinho lentamente.
+
+ent-PowerCageSmallEmpty = gaiola de energia de pequena capacidade
+    .desc = Uma gaiola de energia recarregável para dispositivos grandes. Este é o tipo mais barato que você pode encontrar.
+
+ent-PowerCageMediumEmpty = gaiola de energia de média capacidade
+    .desc = Uma gaiola de energia recarregável para dispositivos grandes. O padrão-ouro de capacidade e custo.
+
+ent-PowerCageHighEmpty = gaiola de energia de alta capacidade
+    .desc = Uma gaiola de energia recarregável para dispositivos grandes. Mais capacidade para mais energia.

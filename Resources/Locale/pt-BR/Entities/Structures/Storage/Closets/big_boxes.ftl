@@ -9,3 +9,6 @@ ent-GhostBox = caixa de fantasmas
 
 ent-Exclamation = exclamação
     .desc =  Surpresa!
+
+ent-BigBox = caixa de papelão
+    .desc = Huh? Apenas uma caixa ...

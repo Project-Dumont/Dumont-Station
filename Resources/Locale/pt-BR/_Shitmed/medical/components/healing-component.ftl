@@ -1,0 +1,13 @@
+medical-item-cant-use-rebell = Você não consegue ajudar { $target }. O sangramento é forte demais...
+cant-heal-damage-container-rebell = Você não consegue ajudar { $target } com { $used }
+rebell-medical-item-stop-bleeding-fully = Você estancou o sangramento por completo.
+rebell-medical-item-stop-bleeding-partially = Você estancou parcialmente o sangramento
+missing-body-part = A parte do corpo está faltando.
+puts-on-a-tourniquet = { CAPITALIZE($user) } coloca um torniquete em { $part }.
+takes-off-a-tourniquet = { CAPITALIZE($user) } remove o torniquete de { $part }.
+take-off-tourniquet = Remover o torniquete de { $part }
+already-tourniqueted = Colocar outro torniquete seria fatal.
+cant-tourniquet = É impossível aplicar um torniquete aqui...
+no-wounds-tourniquet = Não há ferimentos para aplicar um torniquete.
+cant-put-tourniquet-here = Você não pode colocar um torniquete aqui.
+medical-item-requires-surgery-rebell = Você fez tudo que podia. { $target } precisa de cirurgia.

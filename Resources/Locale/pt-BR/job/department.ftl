@@ -8,3 +8,5 @@ department-Science = Departamento de Pesquisa e Desenvolvimento
 department-Specific = Específicos da Estação
 department-CentralCommand =  Central de Comando
 department-Silicon = Silício
+
+department-Unknown = Desconhecido

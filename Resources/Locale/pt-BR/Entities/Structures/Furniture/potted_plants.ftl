@@ -92,3 +92,5 @@ ent-PottedPlant28 = vaso com planta de plástico
 ent-PottedPlant29 = vaso com planta de plástico
     .desc = Falsa e barata. Perfeita pra quem não sabem cuidar de plantas.
 
+ent-PottedPlant30 = vaso com planta de plástico
+    .desc = Falsa e barata. Perfeita pra quem não sabem cuidar de plantas.

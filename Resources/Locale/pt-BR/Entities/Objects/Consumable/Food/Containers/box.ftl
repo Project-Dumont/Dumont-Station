@@ -59,3 +59,39 @@ ent-FoodBoxDonkpocketStonk = caixa de donk-pockets de ações
 ent-FoodBoxDonkpocketCarp = caixa de donk-pockets de carpa
     .desc = Instruções: Aquecer no micro-ondas. O produto esfriará se não for consumido em sete minutos.
     .suffix = Preenchido
+
+ent-FoodBoxPizzaCotton = caixa de pizza
+    .desc = Uma caixa de papelão para guardar coisas.
+    .suffix = Pizza de algodão
+
+ent-FoodBoxDonkpocketMoth = caixa de moth-pockets
+    .desc = Instruções: aqueça no micro-ondas. O produto esfria se não for comido em até sete minutos.
+
+ent-HappyHonk = lanche feliz honk
+    .desc = O brinquedo é mais comestível que a comida.
+    .suffix = Brinquedo seguro
+
+ent-HappyHonkMime = lanche feliz honk
+    .desc = Uma edição limitada do lanche feliz honk, versão mímico.
+    .suffix = Brinquedo seguro
+
+ent-HappyHonkNukie = lanche nukie robusto
+    .desc = Um lanche suspeito, com uma surpresa potencialmente explosiva.
+    .suffix = Brinquedo perigoso
+
+ent-HappyHonkNukieSnacks = caixa de petiscos do Sindicato
+    .desc = Um lanche suspeito, com uma surpresa potencialmente explosiva.
+    .suffix = Brinquedo perigoso, Petiscos
+
+ent-HappyHonkCluwne = lanche cluwne lamentável
+    .desc = Nada de bom pode vir disso.
+
+ent-FoodMealHappyHonkClown = lanche feliz honk
+    .desc = O brinquedo é mais comestível que a comida.
+    .suffix = gerador de comida aleatória
+
+ent-FoodMealHappyHonkBigBite = Lanche Happy Honk Big Bite
+    .desc = Alguém pagou caro para mandar este fast food até aqui. De algum jeito, ainda cheira a fresco.
+
+ent-FoodBoxCloth = caixa de tecido da marca FlutterSoft
+    .desc = Fibra é a refeição mais importante do dia de uma mariposa! Não pule nem coma tralha do fundo do armário: compre tecido de alta qualidade da marca FlutterSoft.

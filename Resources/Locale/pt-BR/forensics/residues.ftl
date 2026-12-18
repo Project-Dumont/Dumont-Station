@@ -9,3 +9,6 @@ residue-blue = azul
 residue-red = vermelho
 residue-grey = cinza
 residue-brown = marrom
+
+residue-powdered = em pó
+residue-white = branco

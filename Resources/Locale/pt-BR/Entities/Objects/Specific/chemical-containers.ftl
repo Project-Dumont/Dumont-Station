@@ -25,3 +25,6 @@ ent-JugNitrogen = { ent-Jug }
 ent-JugOxygen = { ent-Jug }
 ent-JugPlantBGone = { ent-Jug }
 ent-JugWeldingFuel = { ent-Jug }
+
+ent-TanqueDeReagenteMelhor = tanque de reagente
+    .desc = Um tanque metálico feito para segurar uma quantidade enorme de soluções, há um espaço onde uma seringa pode ser inserida.

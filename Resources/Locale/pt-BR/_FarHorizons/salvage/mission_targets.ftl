@@ -1,0 +1,3 @@
+salvage-mission-disarm-ui-menu-title = Sequência de desarme
+salvage-mission-disarm-ui-menu-submit-button = Enviar
+salvage-mission-disarm-ui-menu-code-placeholder = Digite o código...

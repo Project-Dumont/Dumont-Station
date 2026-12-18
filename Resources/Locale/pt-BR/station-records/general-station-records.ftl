@@ -16,3 +16,7 @@ general-station-record-prints-filter = Digitais
 general-station-record-dna-filter = DNA
 general-station-record-console-search-records = Busca
 general-station-record-console-reset-filters = Reseta
+
+general-station-record-job-filter = Cargo
+general-station-record-species-filter = Espécie
+general-station-record-console-delete = Excluir

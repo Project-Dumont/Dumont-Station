@@ -28,3 +28,22 @@ ent-ClosetL3Janitor = armário de equipamentos de risco biológico nível 3
 ent-ClosetMaintenance = armário de manutenção
     .desc = É uma unidade de armazenamento.
 
+ent-ClosetEmergencyN2 = armário de emergência de nitrogênio
+    .desc = Está cheio de equipamentos que salvam vidas. Isto é, se você respira nitrogênio.
+
+ent-ClosetJanitorBomb = armário de traje anti-bombas de Zelador
+    .desc = É uma unidade de armazenamento para os trajes antiexplosão da zeladoria.
+
+ent-ClosetL3Science = armário de equipamentos de risco biológico nível 3
+    .desc = É uma unidade de armazenamento para equipamentos de risco biológico de nível 3.
+
+ent-LockerSyndicate = armário do arsenal
+    .desc = É uma unidade de armazenamento.
+
+ent-ClosetBluespace = armário suspeito
+    .desc = É uma unidade de armazenamento... né?
+    .suffix = Bluespace
+
+ent-ClosetBluespaceUnstable = armário suspeito
+    .desc = É uma unidade de armazenamento... né?
+    .suffix = Bluespace instável

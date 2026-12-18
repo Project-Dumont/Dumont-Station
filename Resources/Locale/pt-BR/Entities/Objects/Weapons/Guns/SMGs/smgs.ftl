@@ -11,7 +11,7 @@ ent-WeaponSubMachineGunVector = Vetor
      .desc = Um excelente SMG pesado totalmente automático. Usa munição .40 magnum.
 
 ent-WeaponSubMachineGunWt550 = WT550
-     .desc = Um excelente SMG, produzido pela Divisão de Armas Leves da NanoTrasen. Usa munição automática .35.
+     .desc = Uma arma de fogo realmente única: a WT550 usa um carregador próprio montado em cima, paralelo ao cano. A cadência não é grande coisa, mas o tamanho compacto e o coice estável permitem usá-la com uma mão só. Usa carregadores superiores de SMG .35 auto.
 
 ent-WeaponSubMachineGunVectorRubber = Vetor
      .desc = Um excelente SMG pesado totalmente automático. Usa munição .40 magnum.

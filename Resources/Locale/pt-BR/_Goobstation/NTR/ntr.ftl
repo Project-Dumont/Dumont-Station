@@ -163,3 +163,8 @@ ntr-console-task-fail = Falha ao carregar a tarefa.
 
 ntr-bounty-console-menu-title = Console de tarefas NTR
 ntr-bounty-console-print-button = Aceitar
+
+ntr-experimental-hardsuit-name = Encomendar um hardsuit
+ntr-experimental-hardsuit-desc = A Nanotrasen está testando um exotraje experimental feito com placas condutoras de bluespace, criadas por engenharia reversa do Traje do Pavor Redspace da Cybersun, com testes ao vivo conduzidos sob sua supervisão.
+ntr-executive-cassette-name = Toca-fitas executivo
+ntr-executive-cassette-desc = Um toca-fitas para ouvir umas músicas enquanto você fecha negócios importantes.

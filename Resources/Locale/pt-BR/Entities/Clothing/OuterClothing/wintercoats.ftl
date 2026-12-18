@@ -82,3 +82,59 @@ ent-ClothingOuterWinterWarden = casaco blindado do carcereiro
 ent-ClothingOuterWinterMusician = casaco de músico
     .desc = Um tuxedo largo, utilizado por um músico de classe.
 
+ent-ClothingOuterWinterCoatToggleable = casaco de inverno com capuz
+    .desc = Uma roupa de frio pesada, feita com pelos sintéticos.
+
+ent-ClothingOuterWinterChef = casaco de câmara fria do Chefe de cozinha
+    .desc = Um casaco feito especialmente para trabalhar dentro da câmara fria, muito necessário para chefs lagartos de sangue frio.
+
+ent-ClothingOuterWinterHoSUnarmored = casaco de inverno do Segurança chefe
+    .desc = Um casaco resistente, um casaco quente, mas não um casaco blindado.
+
+ent-ClothingOuterWinterWardenUnarmored = casaco de inverno do Carcereiro
+    .desc = Um casaco resistente, um casaco quente, mas não um casaco blindado.
+
+ent-ClothingOuterWinterSyndieCap = casaco de inverno do Sindicato
+    .desc = O casaco de inverno do Sindicato é feito de tecido durável, com padrões dourados e lã grossa.
+
+ent-ClothingOuterWinterSyndieCapArmored = casaco de inverno blindado do Sindicato
+    .desc = O casaco de inverno blindado do Sindicato é feito de tecido durável, com padrões dourados e lã grossa.
+
+ent-ClothingOuterWinterSyndie = casaco de inverno do Sindicato
+    .desc = Casaco de inverno isolante; parece produto oficial do "Sindilândia".
+
+ent-ClothingOuterWinterWeb = casaco de inverno de teia
+    .desc = Parece o interior de um casulo, não que isso faça você ter menos medo de ficar preso em um.
+
+ent-ClothingOuterWinterColorBlack = casaco de inverno preto
+    .desc = Uma roupa de frio pesada, feita com pelos sintéticos.
+
+ent-ClothingOuterWinterColorPurple = casaco de inverno roxo
+    .desc = Uma roupa de frio pesada, feita com pelos sintéticos.
+
+ent-ClothingOuterWinterColorRed = casaco de inverno vermelho
+    .desc = Uma roupa de frio pesada, feita com pelos sintéticos.
+
+ent-ClothingOuterWinterColorBlue = casaco de inverno azul
+    .desc = Uma roupa de frio pesada, feita com pelos sintéticos.
+
+ent-ClothingOuterWinterColorBrown = casaco de inverno marrom
+    .desc = Uma roupa de frio pesada, feita com pelos sintéticos.
+
+ent-ClothingOuterWinterColorGray = casaco de inverno cinza
+    .desc = Uma roupa de frio pesada, feita com pelos sintéticos.
+
+ent-ClothingOuterWinterColorGreen = casaco de inverno verde
+    .desc = Uma roupa de frio pesada, feita com pelos sintéticos.
+
+ent-ClothingOuterWinterColorLightBrown = casaco de inverno marrom-claro
+    .desc = Uma roupa de frio pesada, feita com pelos sintéticos.
+
+ent-ClothingOuterWinterColorOrange = casaco de inverno laranja
+    .desc = Uma roupa de frio pesada, feita com pelos sintéticos.
+
+ent-ClothingOuterWinterColorWhite = casaco de inverno branco
+    .desc = Uma roupa de frio pesada, feita com pelos sintéticos.
+
+ent-ClothingOuterWinterColorYellow = casaco de inverno amarelo
+    .desc = Uma roupa de frio pesada, feita com pelos sintéticos.

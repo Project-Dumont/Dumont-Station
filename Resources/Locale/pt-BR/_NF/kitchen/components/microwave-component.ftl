@@ -1,0 +1,15 @@
+microwave-component-range-interact-item-too-big = { CAPITALIZE(ARTIGO-O($item)) } { $item } é grande demais para caber no forno!
+microwave-component-assembler-interact-item-too-big = { CAPITALIZE(ARTIGO-O($item)) } { $item } é grande demais para caber no Food-O-Mat!
+microwave-component-medical-assembler-interact-item-too-big = { CAPITALIZE(ARTIGO-O($item)) } { $item } é grande demais para caber no montador médico!
+microwave-component-upgrade-cook-time = tempo de cozimento
+microwave-component-assembler-no-valid-recipe = Nenhuma receita válida encontrada!
+assembler-bound-user-interface-insert-ingredients = INSIRA OS MATERIAIS
+assembler-bound-user-interface-cook-time-label = TEMPO RESTANTE: { $time }
+microwave-menu-range-title = Fogão elétrico
+microwave-menu-range-footer-flavor-left = A NT não se responsabiliza por danos causados por incêndios na cozinha.
+assembler-menu-title = Food-O-Mat
+assembler-menu-medical-title = Montador médico
+assembler-menu-start-button = Montar
+assembler-menu-footer-flavor-left = Lembre-se de armazenar os alimentos em temperaturas seguras.
+assembler-menu-medical-footer-flavor-left = Certificado 99,99% nanoestéril.
+assembler-menu-footer-flavor-right = v0.2.1

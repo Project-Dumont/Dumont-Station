@@ -56,3 +56,12 @@ traitor-role-codewords-short =
     As palavras chave são:
     {$codewords}.
 traitor-role-uplink-code-short = Seu código do uplink é {$code}. Defina-o como toque do seu PDA para acessar o uplink.
+
+traitor-role-uplink-pen-code =
+    Gire sua caneta até a combinação [color = lightgray]{$code}[/color] para desbloquear seu uplink.
+    Os graus representam ângulos de rotação. O uplink trava sozinho ao ser fechado.
+traitor-role-uplink-implant =
+    Seu implante de uplink foi ativado; acesse-o pela sua barra de atalhos.
+    O uplink fica seguro, a menos que alguém o remova do seu corpo.
+traitor-role-uplink-pen-code-short = O código do uplink da sua caneta é {$code}. Gire a caneta para desbloquear. Trava ao ser fechada.
+traitor-role-uplink-implant-short = Seu uplink foi implantado. Acesse-o pela sua barra de atalhos.

@@ -1,0 +1,12 @@
+station-ai-hologram-scurret = Aparência de scurret
+station-ai-hologram-cat = Aparência de gato
+station-ai-hologram-dog = Aparência de corgi
+station-ai-hologram-kobold = Aparência de kobold
+station-ai-hologram-monkey = Aparência de macaco
+station-ai-earlyleave-button = Desligar IA
+station-ai-earlyleave-menu-title = Desligar IA
+station-ai-earlyleave-menu-text = Tem certeza? Você será removido da rodada e sua vaga de cargo será aberta.
+station-ai-earlyleave-menu-confirm = Confirmar
+station-ai-earlyleave-menu-deny = Recusar
+station-ai-earlyleave-announcement = { $character } (IA da estação) entrou em hibernação!
+station-ai-earlyleave-announcement-sender = Núcleo da IA

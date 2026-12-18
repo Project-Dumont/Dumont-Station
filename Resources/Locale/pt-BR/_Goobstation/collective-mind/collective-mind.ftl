@@ -15,3 +15,6 @@ collective-mind-dronemind = Dronemind
 collective-mind-empathy = Empathy
 collective-mind-bingle = Binglemind
 collective-mind-vampire = ClãVampiro
+
+collective-mind-shadow-mind = Mente sombria
+collective-mind-xeno = Mente de colmeia

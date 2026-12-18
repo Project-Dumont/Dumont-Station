@@ -8,3 +8,7 @@ janitorial-trolley-slot-component-slot-name-spray = Spray
 janitorial-trolley-slot-component-slot-name-bucket = Balde
 janitorial-trolley-slot-component-slot-name-trashbag = Saco de lixo
 janitorial-trolley-slot-component-slot-name-mop = Mop
+
+mop-bucket-slot-component-slot-name-item = Item
+mop-bucket-slot-component-eject-verb = Retirar
+janitorial-trolley-slot-component-slot-name-goldenplunger = Desentupidor dourado

@@ -10,3 +10,7 @@ construction-category-tiles = Pisos
 construction-category-utilities = Utilidades
 construction-category-misc = Misc
 construction-category-clothing = Roupas
+
+construction-category-favorites = Favoritos
+construction-add-favorite-button = Adicionar aos favoritos
+construction-remove-from-favorite-button = Remover dos favoritos

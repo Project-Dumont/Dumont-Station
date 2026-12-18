@@ -1,0 +1,9 @@
+disease-type-viral = Viral
+disease-type-bacterial = Bacteriana
+disease-type-owncells = Cancerígena
+disease-type-prion = Príon
+disease-type-parasite = Parasita
+disease-type-debug = Desconhecida
+disease-spread-aerial = Aérea
+disease-spread-blood = Sangue
+disease-spread-debug = Debug

@@ -171,3 +171,10 @@ objective-condition-blob-capture-title = Domine a estação
 objective-condition-blob-capture-description = Seu único objetivo é dominar toda a estação. Você precisa ter pelo menos {$count} tiles de blob.
 objective-condition-success = { $condition } | [color={ $markupColor }]Sucesso![/color]
 objective-condition-fail = { $condition } | [color={ $markupColor }]Falha![/color] ({ $progress }%)
+
+blob-alert-shuttle-arrived = Risco biológico detectado a bordo. Todo o pessoal deve evacuar imediatamente.
+admin-verb-make-blob = Transforma o alvo em portador do Blob.
+admin-verb-text-make-blob = Tornar portador do Blob
+language-Blob-name = Blob
+chat-language-Blob-name = Blob
+language-Blob-description = Bleeb bob! Blob blob!

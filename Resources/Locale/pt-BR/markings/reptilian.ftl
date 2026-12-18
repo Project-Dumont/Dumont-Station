@@ -101,3 +101,15 @@ marking-LizardChestUnderbelly = Lizard Chest (Underbelly)
 
 marking-LizardChestBackspikes-body_backspikes = Lizard Back spikes (Four)
 marking-LizardChestBackspikes = Lizard Back spikes (Four)
+
+marking-LizardTailAquatic-tail_aquatic = Cauda de Lagarto (Aquática)
+marking-LizardTailAquatic = Cauda de Lagarto (Aquática)
+marking-LizardFrillsNeckfull-frills_neckfull = Babados de Lagarto (Pescoço Inteiro)
+marking-LizardFrillsNeckfull = Babados de Lagarto (Pescoço Inteiro)
+marking-LizardHornsDemonic-horns_demonic = Chifres de Lagarto (Demoníacos)
+marking-LizardHornsDemonic = Chifres de Lagarto (Demoníacos)
+marking-LizardChestFin-body_fin = Barbatana de Lagarto
+marking-LizardChestFin = Barbatana de Lagarto
+marking-LizardSnoutSplotch = Focinho de Lagarto (Mancha)
+marking-LizardSnoutSplotch-snout_splotch_primary = Focinho
+marking-LizardSnoutSplotch-snout_splotch_secondary = Focinho

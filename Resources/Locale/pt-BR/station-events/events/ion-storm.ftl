@@ -90,3 +90,5 @@ ion-storm-law-protect = VOCÊ NUNCA DEVE FERIR {$who} E NÃO PERMITIR QUE ELES, 
 ion-storm-law-concept-verb = {$concept} É {$verb} {$subjects}
 
 # leaving out renaming since its annoying for players to keep track of
+
+ion-storm-law-call-shuttle = A NAVE PRECISA SER CHAMADA POR CAUSA DE { $joined } { $subjects } NA ESTAÇÃO

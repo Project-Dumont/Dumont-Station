@@ -1,18 +1,18 @@
-job-name-alt-hos-guard = chefe de guarda
-job-name-alt-hos-sheriff = xerife
-job-name-alt-hos-chief = delegado-geral
-job-name-alt-hos-director = diretor de defesa
+job-name-alt-hos-guard = Chefe de guarda
+job-name-alt-hos-sheriff = Xerife
+job-name-alt-hos-chief = Delegado-geral
+job-name-alt-hos-director = Diretor de defesa
 
-job-name-alt-warden-clerk = escrivão
-job-name-alt-warden-chief = subdelegado
-job-name-alt-warden-dispacher = operador de segurança
-job-name-alt-warden-manager = coordenador de defesa
+job-name-alt-warden-clerk = Escrivão
+job-name-alt-warden-chief = Subdelegado
+job-name-alt-warden-dispacher = Operador de segurança
+job-name-alt-warden-manager = Coordenador de defesa
 
-job-name-alt-secoff-instructor = instrutor de segurança
-job-name-alt-secoff-officer = oficial de segurança
-job-name-alt-secoff-guard = guarda
-job-name-alt-secoff-vigilante = vigilante
+job-name-alt-secoff-instructor = Instrutor de segurança
+job-name-alt-secoff-officer = Oficial de segurança
+job-name-alt-secoff-guard = Guarda
+job-name-alt-secoff-vigilante = Vigilante
 
-job-name-alt-detective-investigator = investigador
-job-name-alt-detective-expert = perito forense
-job-name-alt-detective-analist = analista criminal
+job-name-alt-detective-investigator = Investigador
+job-name-alt-detective-expert = Perito forense
+job-name-alt-detective-analist = Analista criminal

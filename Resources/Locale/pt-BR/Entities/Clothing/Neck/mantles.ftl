@@ -16,3 +16,14 @@ ent-ClothingNeckMantleHOS = manto do segurança chefe
 ent-ClothingNeckMantleRD = manto do diretor de pesquisa
     .desc = Para um dia produtivo. Cheio de explosões, gases venenosos, artefatos alienígenas etc.
 
+ent-ClothingNeckMantleWhiteCE = manto branco do Engenheiro chefe
+    .desc = Alta visibilidade, ok. Sistema RIG, ok. Célula de alta capacidade, ok. Tudo que um engenheiro chefe poderia precisar, num manto estiloso.
+
+ent-ClothingNeckMantleOrangeCE = manto laranja do Engenheiro chefe
+    .desc = Alta visibilidade, ok. Sistema RIG, ok. Célula de alta capacidade, ok. Tudo que um engenheiro chefe poderia precisar, num manto estiloso.
+
+ent-ClothingNeckMantleQM = manto do Intendente logístico
+    .desc = Para o mestre dos bens e materiais governar o departamento: um manto à altura, para exibir sua superioridade!
+
+ent-ClothingNeckMantle = manto
+    .desc = Um manto macio, feito com as mesmas peles animais "sintéticas" do icônico casaco de inverno.

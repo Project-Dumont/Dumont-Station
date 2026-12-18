@@ -32,3 +32,15 @@ ent-IntercomAll = interfone
 
 ent-IntercomFreelance = interfone
  .desc = Um interfone, para quando a estação precisa saber de algo.
+
+ent-IntercomScience = interfone
+    .desc = Um interfone. Para quando a estação simplesmente precisa saber de algo.
+    .suffix = Ciência
+
+ent-IntercomSupply = interfone
+    .desc = Um interfone. Para quando a estação simplesmente precisa saber de algo.
+    .suffix = Suprimentos
+
+ent-IntercomPrison = interfone
+    .desc = Um interfone. Para quando a estação simplesmente precisa saber de algo.
+    .suffix = Prisão

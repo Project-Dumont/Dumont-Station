@@ -1,0 +1,7 @@
+ent-SpawnPodMagazineBoxChesterRifle = SpawnSupplyMagazineBoxChesterRifle
+
+ent-SpawnPodMagazineBoxChesterRifleUranium = SpawnSupplyMagazineBoxChesterRifleUranium
+
+ent-SpawnPodMagazineBoxChesterRifleIncendiary = SpawnSupplyMagazineBoxChesterRifleIncendiary
+
+ent-SpawnPodMagazineBoxChesterRifleDisabler = SpawnSupplyMagazineBoxChesterRifleDisabler

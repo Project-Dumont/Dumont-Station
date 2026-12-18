@@ -76,3 +76,20 @@ ent-ClothingHeadHatBizarreSoft = boné de valentão
 ent-ClothingHeadHatBizarreSoftFlipped = boné de valentão ao contrário
     .desc = Isso foi uma JOJO REFERENCE??!! AO CONTRÁRIA??!! E BEM MANEIRA??!!
 
+ent-ClothingHeadHatCommandSoft = boné do comando
+    .desc = Um boné de beisebol no tom de azul característico do comando.
+
+ent-ClothingHeadHatCommandSoftFlipped = boné do comando
+    .desc = Um boné de beisebol no tom de azul característico do comando.
+
+ent-ClothingHeadHatBlacksoft = boné preto
+    .desc = Um boné de beisebol preto.
+
+ent-ClothingHeadHatBlacksoftFlipped = boné preto
+    .desc = Um boné de beisebol preto.
+
+ent-ClothingHeadHatParamedicsoft = boné de Paramédico
+    .desc = Um boné de beisebol azul com uma cruz na frente.
+
+ent-ClothingHeadHatParamedicsoftFlipped = boné de Paramédico
+    .desc = Um boné de beisebol azul com uma cruz na frente.

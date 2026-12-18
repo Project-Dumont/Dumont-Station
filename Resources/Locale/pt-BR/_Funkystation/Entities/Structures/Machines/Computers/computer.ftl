@@ -6,7 +6,7 @@ ent-ScienceComputerComms = Computador de comunicação de pesquisa
 ent-SecurityComputerComms = Computador de comunicação de segurança
     .desc = Um computador de comunicação, feito para ser usado pelo Chefe de Segurança para fazer anúncios públicos relacionados a seu departamento.
 
-ent-MedicalComputerComms = Computador de comunicação de médico
+ent-MedicalComputerComms = Computador de comunicação de Médico
     .desc = Um computador de comunicação, feito para ser usado pelo Médico Chefe para fazer anúncios públicos relacionados a seu departamento.
 
 ent-CargoComputerComms = Computador de comunicação de logística

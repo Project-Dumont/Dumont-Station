@@ -1,0 +1,11 @@
+weapon-upgrade-slot-name-bayonet = Baioneta
+weapon-upgrade-slot-name-flashlight = Lanterna
+weapon-upgrade-slot-name-first = Primeiro espaço de melhoria
+weapon-upgrade-slot-name-second = Segundo espaço de melhoria
+weapon-upgrade-slot-name-third = Terceiro espaço de melhoria
+weapon-upgrade-slot-name-fourth = Quarto espaço de melhoria
+weapon-upgrade-slot-name-fifth = Quinto espaço de melhoria
+weapon-upgrade-slot-name-main = Melhoria principal
+weapon-upgrade-slot-name-blade = Melhoria da lâmina
+weapon-upgrade-slot-name-handle = Melhoria do cabo
+weapon-upgrade-slot-name-special = Melhoria especial

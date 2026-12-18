@@ -45,3 +45,7 @@ ent-BaseUplinkRadio350TC = uplink do Sindicato
 ent-BaseUplinkRadioDebug = uplink do Sindicato
     .desc = Rádio antigo com aparência suspeita...
     .suffix = Depurar
+
+ent-BaseUplinkContractor = uplink do contratado
+    .desc = Um terminal de mão que dá acesso à loja da guilda e ao quadro de recompensas.
+    .suffix = Vazio

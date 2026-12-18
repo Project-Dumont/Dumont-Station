@@ -18,3 +18,9 @@ ent-RosethornBlade = lâmina da Rosa
 
 ent-EnergyKatana = katana de energia
     .desc = Uma katana infundida com energia poderosa. Utilizada pelos melhores agentes do clã aranha.
+
+ent-Cutlass = alfanje
+    .desc = Uma lâmina perversamente curva, muito vista nas mãos de piratas espaciais.
+
+ent-Throngler = throngler
+    .desc = Se a Segurança ousar tirá-la de você, lembre-os de que eles são, sim, mortais.

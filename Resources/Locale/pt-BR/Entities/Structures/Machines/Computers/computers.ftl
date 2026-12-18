@@ -111,3 +111,33 @@ ent-ComputerCargoOrdersEngineering = console de requisições de engenharia
 
 ent-ComputerTechnlogyDiskTerminal = terminal de discos de pesquisa
     .desc = Utiliza pontos de pesquisa para imprimir discos de pesquisa de qualquer nível. É tipo apostar com seus pontos de pesquisa.
+
+ent-ComputerAnalysisConsole = console de análise
+    .desc = Um computador usado para interagir com o analisador de artefatos.
+
+ent-CentcommComputerComms = computador de comunicações do Comando Central
+    .desc = Um computador usado para fazer anúncios para o mundo inteiro pelo teclado. O primo superior do computador de comunicações comum.
+
+ent-ComputerFundingAllocation = computador de alocação de verbas
+    .desc = Terminal para controlar a distribuição de verbas e salários aos departamentos.
+
+ent-ComputerSalvageJobBoard = quadro de trabalhos de exploração
+    .desc = Console para acessar trabalhos de exploração, se você for durão o bastante.
+
+ent-ComputerSalvageExpedition = computador de expedições de exploração
+    .desc = Usado para aceitar missões de exploração, se você for durão o bastante.
+
+ent-ComputerMassMedia = console do gerenciador de notícias
+    .desc = Escreva sua mensagem para o mundo!
+
+ent-ComputerRoboticsControl = console de controle de robótica
+    .desc = Usado para monitorar, desativar e destruir remotamente os ciborgues da estação.
+
+ent-StationAiUploadComputer = console de upload de IA
+    .desc = Usado para atualizar as leis da IA da estação.
+
+ent-ComputerSupermatter = console de monitoramento da supermatéria
+    .desc = Usado para monitorar o estado dos cristais de supermatéria.
+
+ent-StationAiFixerComputer = console de restauração de IA
+    .desc = Usado para reparar inteligências artificiais danificadas.

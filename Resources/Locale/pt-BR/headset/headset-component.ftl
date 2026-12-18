@@ -1,3 +1,6 @@
+chat-radio-xenoborg = Xenoborg
+chat-radio-mothership = Nave-mãe
+
 # Chat window radio wrap (prefix and postfix)
 # Einstein Engines - Languages begin (change text color based on language color set in handler)
 chat-radio-message-wrap = [color={$color}]{$channel} [bold]{$name}[/bold] {$verb}, "[/color][font="{$fontType}" size={$fontSize}][color={$languageColor}]{$message}[/color][/font][color={$color}]"[/color]

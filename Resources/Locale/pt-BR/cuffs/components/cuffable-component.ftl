@@ -15,3 +15,6 @@ cuffable-component-remove-cuffs-fail-message = Você falha em remover as algemas
 
 # UncuffVerb
 uncuff-verb-get-data-text = Desalgemar
+
+cuffable-component-start-uncuffing-self-observer = { $user } começa a se soltar!
+cuffable-component-remove-cuffs-push-success-message = Você remove as amarras e derruba { $otherName }.

@@ -1,5 +1,5 @@
-ent-DrinkGlass = copo de vidro
-     .desc = Um copo.
+ent-DrinkGlass = copo metamórfico
+     .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
 
 ent-DrinkAbsintheGlass = copo de absinto
      .desc = Absinto, anis, meu Deus.
@@ -378,3 +378,194 @@ ent-DrinkHellRamen = ramen do inferno
 
 ent-DrinkKvassGlass = copo de kvass
      .desc = Uma bebida refrescante com um toque de socialismo.
+
+ent-DrinkGlassCoupeShaped = taça coupe
+    .desc = Uma clássica taça coupe de haste fina, o ícone das etiquetas de "frágil" nos caixotes por toda a galáxia.
+
+ent-DrinkAlienBrainHemorrhage = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = hemorragia cerebral alienígena
+
+ent-DrinkArnoldPalmer = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = Arnold Palmer
+
+ent-DrinkBlueHawaiianGlass = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = Blue Hawaiian
+
+ent-DrinkBronxGlass = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = Bronx
+
+ent-BudgetInsulsDrinkGlass = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = luvas isolantes baratas
+
+ent-RubberneckGlass = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = rubberneck
+
+ent-DrinkCoconutRum = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = rum de coco
+
+ent-DrinkCoconutWaterGlass = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = água de coco
+
+ent-DrinkCosmopolitan = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = cosmopolitan
+
+ent-DrinkCrushDepthGlass = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = profundidade de esmagamento
+
+ent-DrinkDarkandStormyGlass = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = dark and stormy
+
+ent-DrinkEggnog = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = gemada
+
+ent-DrinkElectricSharkGlass = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = tubarão elétrico
+
+ent-DrinkGildlagerGlass = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = gildlager
+
+ent-IrishBoolGlass = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = Irish bool
+
+ent-DrinkCoffeeLiqueurGlass = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = licor de café
+
+ent-DrinkJackRoseGlass = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = Jack Rose
+
+ent-DrinkJungleBirdGlass = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = jungle bird
+
+ent-DrinkKalimotxoGlass = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = kalimotxo
+
+ent-DrinkMonkeyBusinessGlass = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = macaquice
+
+ent-DrinkPainkillerGlass = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = painkiller
+
+ent-DrinkPinaColadaGlass = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = piña colada
+
+ent-DrinkPoscaGlass = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = posca
+
+ent-DrinkRadlerGlass = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = radler
+
+ent-DrinkRoyRogersGlass = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = Roy Rogers
+
+ent-DrinkCogChampBase = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = cogchamp
+
+ent-DrinkShirleyTempleGlass = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = Shirley Temple
+
+ent-DrinkSolDryGlass = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = Sol Dry
+
+ent-DrinkTheMartinez = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = O Martinez
+
+ent-DrinkTortugaGlass = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = Tortuga
+
+ent-DrinkVampiroGlass = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = vampiro
+
+ent-DrinkVodkaRedBool = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = vodka Red Bool
+
+ent-DrinkWatermelonWakeup = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = despertar de melancia
+
+ent-XenoBasherGlass = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = xeno basher
+
+ent-DrinkCaipirinha = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = caipirinha
+
+ent-DrinkDaiquiri = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = daiquiri
+
+ent-DrinkDeathInTheAfternoon = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = morte à tarde
+
+ent-DrinkEmpress75 = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = empress 75
+
+ent-DrinkEspressoMartini = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = espresso martini
+
+ent-DrinkMayojito = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = maionjito
+
+ent-DrinkMimeosa = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = mimeosa
+
+ent-DrinkMimosa = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = mimosa
+
+ent-DrinkMoscowMule = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = moscow mule
+
+ent-DrinkTheSunAlsoRises = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = o sol também se levanta
+
+ent-DrinkWhiskeySour = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = whiskey sour
+
+ent-DrinkBloodGlass = copo metamórfico
+    .desc = Um copo metamórfico que vira, como que por mágica, o copo certo para a bebida que está dentro. Tem um número de patente lixado no fundo.
+    .suffix = sangue
+
+ent-DrinkBacchusBlessing = copo metamórfico
+    .desc = Você não imaginava que um líquido pudesse ser tão absolutamente repugnante. Tem certeza disso...?
+    .suffix = bênção de Baco

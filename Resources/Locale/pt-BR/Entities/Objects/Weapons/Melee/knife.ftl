@@ -27,3 +27,6 @@ ent-PlasmaShiv = faca improvisada de plasma
 
 ent-UraniumShiv = faca improvisada de urânio
  .desc = Uma arma improvisada feita de um pedaço de pano e um pedaço de vidro de urânio.
+
+ent-ThrowingKnife = faca de arremesso
+    .desc = Esta faca vermelho-sangue é bem aerodinâmica e fácil de arremessar, mas boa sorte tentando lutar corpo a corpo com ela.

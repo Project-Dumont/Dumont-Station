@@ -18,3 +18,9 @@ bounty-console-flavor-right = v1.4
 
 bounty-manifest-header = [font size=14][bold]Official manifesto de recompensa de carga[/bold] (ID#{$id})[/font]
 bounty-manifest-list-start = Manifesto de item:
+
+bounty-console-tab-available-label = Disponíveis
+bounty-console-tab-history-label = Histórico
+bounty-console-history-empty-label = Nenhum histórico de recompensas encontrado
+bounty-console-history-notice-completed-label = [color=limegreen]Concluída[/color]
+bounty-console-history-notice-skipped-label = [color=red]Pulada[/color] por {$id}

@@ -1,0 +1,3 @@
+keyring-start-unlock-popup = Você começa a se atrapalhar com as chaves...
+keyring-unlock-fail-popup = Você não tem chave para esta porta!
+keyring-finish-unlock-popup = Por acaso você tem a chave desta porta!

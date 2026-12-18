@@ -17,3 +17,5 @@ reagent-dispenser-window-no-container-loaded-text = Nenhum container carregado.
 reagent-dispenser-window-reagent-name-not-found-text = Nome de reagente não encontrado
 reagent-dispenser-window-unknown-reagent-text = Reagente desconhecido
 reagent-dispenser-window-quantity-label-text = {$quantity}u
+
+reagent-dispenser-window-eject-container-button = ⏏

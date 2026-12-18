@@ -82,3 +82,33 @@ ent-FloraTreeChristmas02 = árvore de natal
 ent-FloraTreeStumpConifer = toco de árvore
     .desc = Sim, é uma árvore.
 
+ent-FloraRockSolid = pedregulho
+    .desc = Pesado como uma coisa bem pesada.
+
+ent-FloraStalagmite = estalagmite
+    .desc = Pontas de pedra naturais.
+
+ent-FloraGreyStalagmite = estalagmite
+    .desc = Pontas de pedra naturais.
+
+ent-FloraTree = árvore
+    .desc = É, é uma árvore.
+
+ent-FloraTreeSnow = árvore nevada
+    .desc = É, é uma árvore.
+
+ent-FloraTreeLarge = árvore grande
+    .desc = É, é uma árvore.
+
+ent-FloraTreeConifer = conífera nevada
+    .desc = É, é uma árvore.
+
+ent-FloraTreeChristmas03 = árvore de Natal
+    .desc = É, é uma árvore.
+    .suffix = Presentes insanos
+
+ent-ShadowTree = madeira sombria
+    .desc = As folhas estão sussurrando sobre você.
+
+ent-LightTree = árvore brilhante
+    .desc = Uma árvore maravilhosa cheia de uma energia estranha.

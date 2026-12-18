@@ -99,3 +99,11 @@ barsign-prototype-description-empbarsign = Algo deu muito errado.
 
 ## SignOff
 barsign-prototype-description-sign-off = Esse letreiro não está ligado.
+
+barsign-ui-menu = Configuração da Placa do Bar
+barsign-ui-set-label = Definir placa:
+
+barsign-prototype-name-maltroach = A Barata Maltada
+barsign-prototype-description-maltroach = Iiic!
+barsign-prototype-name-whiskeyechoes = Ecos de Uísque
+barsign-prototype-description-whiskeyechoes = Um bar de elite para operad... pera, esta é uma estação da Nanotrasen. Por que essa placa está no banco de dados?

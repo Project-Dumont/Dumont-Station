@@ -20,3 +20,5 @@ permissions-eui-edit-admin-rank-button = Editar
 permissions-eui-edit-admin-rank-window-title = Editar posição do Admin
 permissions-eui-edit-admin-window-save-button = Salvar
 permissions-eui-edit-admin-window-remove-flag-button = Remover
+
+permissions-eui-edit-admin-window-suspended = Suspenso?

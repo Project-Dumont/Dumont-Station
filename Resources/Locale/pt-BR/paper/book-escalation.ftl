@@ -1,27 +1,29 @@
-book-text-escalation = When it comes to getting robusted, it's all about strategy. Do it right and you'll be the envy of the station. Do it wrong and the gods themselves may turn against you. Personally, I always aim for the former...
+book-text-escalation =
+    Quando o assunto é levar uma surra, tudo é questão de estratégia. Faça direito e você será a inveja da estação. Faça errado e os próprios deuses podem se voltar contra você. Pessoalmente, eu sempre miro na primeira opção...
+    
+    Antes de tudo: solte os insultos! Esta é sua chance de deixar bem claro para o seu oponente o que você acha daqueles sapatos ridiculamente grandes e daquela buzina de bicicleta irritante.
+    
+    Nenhum conflito está completo sem um pouco de contato físico. Dê um ou dois bons empurrões no seu oponente e, com sorte, ele vai tropeçar e cair, abrindo ainda mais oportunidades para insultos.
+    
+    Mas cuidado, porque a essa altura seu oponente provavelmente está tentando te matar. Então, tente acalmar um pouco as coisas. Isso vai pegar bem na inevitável investigação de homicídio.
+    
+    Se a desescalada não funcionar, é hora de pegar uma arma. Mas seja esperto: escolha algo que não pareça nem um pouco letal, como este livro.
+    
+    E se os dois ainda estiverem de pé, é hora de sacar a artilharia pesada. Encontre a coisa mais afiada que puder e acabe com isso, porque a essa altura todo mundo já cansou dessa história.
+    
+    Agora desfile com seu oponente derrotado pelos corredores até a enfermaria, para que todos saibam o quão robusto você realmente é.
+    
+    Lembre-se: tudo é questão de economizar energia. Deixe o seu oponente fazer parte da escalada por você. Todo mundo sai ganhando!
 
-        First things first: let the insults fly! This is your chance to really let your opponent know what you think of their ridiculously large shoes and that annoying bike horn.
-
-        No conflict is complete without a little bit of physicality. Give your opponent a good shove or two, and if you're lucky, they'll stumble and fall, providing even more opportunities for insults.
-
-        But beware, because by now your opponent is probably trying to kill you. So, try to calm things down a bit. It'll make you look good during the inevitable homicide investigation.
-
-        If deescalation doesn't work, it's time to grab a weapon. But be smart about it - choose something that looks like it couldn't possibly be deadly, like this book.
-
-        And if you're both still standing, it's time to pull out the big guns. Find the sharpest thing you can and end things, because everyone's getting kind of tired of this by now.
-
-        Now parade your vanquished opponent through the halls to the medbay so that everyone knows just how robust you really are.
-
-        Remember, it's all about conserving energy. Let your opponent do some of the escalation for you - it's a win-win!
-
-book-text-escalation-security = Get it right and you'll have the whole station calling you shitsec. Get it wrong and you'll face harmbatoning from the gods. Personally, I always aim for the former...
-
-        They say the pen is mightier than the sword, but you don't have a sword, you have a stun baton, and as soon as you start writing, any suspect is going to leave.
-
-        So, try starting your confrontations with words. It probably won't get you called shitsec, but it's also not likely to be very effective against someone with lethal intent.
-
-        Your next move should be to use non-lethal or less lethal devices, like stun batons, disablers, flashes, and flashbangs. Just make sure you get some training on these before trying to use them - offering them to a suspect in exchange for their cooperation is not an effective use of these tools.
-
-        If you're lucky enough to run into a suspect who is a lethal threat, it's time to bust out all the goodies you've been hoarding from the armory.
-
-        For an extra intimidation factor, take your robusted suspects to the medbay to be healed instead of the brig. That way, the whole crew can see just how robust you are.
+book-text-escalation-security =
+    Faça direito e a estação inteira vai te chamar de shitsec. Faça errado e você vai levar cacetada dos deuses. Pessoalmente, eu sempre miro na primeira opção...
+    
+    Dizem que a caneta é mais poderosa que a espada, mas você não tem uma espada, tem um bastão de choque, e assim que começar a escrever, qualquer suspeito vai embora.
+    
+    Então, tente começar seus confrontos com palavras. Provavelmente não vão te chamar de shitsec por isso, mas também não deve ser muito eficaz contra alguém com intenção letal.
+    
+    Seu próximo passo deve ser usar dispositivos não letais ou menos letais, como bastões de choque, desabilitadores, flashes e granadas de luz. Só garanta que você recebeu treinamento antes de tentar usá-los: oferecê-los a um suspeito em troca da cooperação dele não é um uso eficaz dessas ferramentas.
+    
+    Se você tiver a sorte de dar de cara com um suspeito que seja uma ameaça letal, é hora de tirar todos os brinquedinhos que você anda acumulando do arsenal.
+    
+    Para um fator extra de intimidação, leve seus suspeitos espancados para a enfermaria para serem curados, em vez da prisão. Assim, a tripulação inteira vê o quão robusto você é.

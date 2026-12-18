@@ -1,3 +1,6 @@
+ent-Dinkystar = adesivo de estrela
+    .desc = Uma estrelinha só para os oficiais de segurança mais esforçados! Nem cola mais.
+
 ent-ClothingNeckHeadphones = fones de ouvido
     .desc = Áudio de qualidade, é com a UBL.
 
@@ -10,3 +13,4 @@ ent-ClothingNeckBling = cordão de ouro
 ent-ClothingNeckLawyerbadge = distintivo de advogado
     .desc = Saul Goodman, a seu dispor.
 
+ent-ActionStethoscope = Ouvir com estetoscópio

@@ -16,3 +16,5 @@ comp-space-heater-ui-High-power-consumption = Alto
 
 comp-space-heater-device-name = Aquecedor Espacial
 comp-space-heater-unanchored = O {$device} não está ancorado
+
+comp-space-heater-ui-title = Unidade de controle de temperatura

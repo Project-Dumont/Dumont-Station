@@ -1,0 +1,9 @@
+execution-popup-gun-initial-internal = Você encosta o cano { PREPOSICAO-DE($weapon) } { $weapon } na cabeça de { $victim }.
+execution-popup-gun-initial-external = { $attacker } encosta o cano { PREPOSICAO-DE($weapon) } { $weapon } na cabeça de { $victim }.
+execution-popup-gun-complete-internal = Você explode a cabeça de { $victim }!
+execution-popup-gun-complete-external = { $attacker } explode a cabeça de { $victim }!
+execution-popup-gun-empty = { CAPITALIZE(ARTIGO-O($weapon)) } { $weapon } faz clique.
+suicide-popup-gun-initial-internal = Você coloca o cano { PREPOSICAO-DE($weapon) } { $weapon } na boca.
+suicide-popup-gun-initial-external = { $attacker } coloca o cano { PREPOSICAO-DE($weapon) } { $weapon } na boca.
+suicide-popup-gun-complete-internal = Você atira na própria cabeça!
+suicide-popup-gun-complete-external = { $attacker } atira na própria cabeça!

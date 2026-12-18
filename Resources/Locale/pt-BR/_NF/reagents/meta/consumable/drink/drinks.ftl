@@ -1,0 +1,12 @@
+reagent-name-gin-and-sonic = gin e sônica
+reagent-desc-gin-and-sonic = Por que o ouriço foi para Saturno? Para pegar os anéis!
+reagent-name-golden-cat = gato dourado
+reagent-desc-golden-cat = Lendas falam de um gato dourado que vendeu um hambúrguer por uma fortuna. Tem cheiro metálico.
+reagent-name-pineapple-blast = explosão de abacaxi
+reagent-desc-pineapple-blast = Para quando as árvores começam a falar. Cheiro tropical, com notas de enxofre.
+reagent-name-torpedo-juice = suco de torpedo
+reagent-desc-torpedo-juice = A alegria de beber e da guerra submarina irrestrita combinadas! Tem um forte cheiro alcoólico.
+reagent-name-bees-knees = bee’s knees
+reagent-desc-bees-knees = ABEEEEEEEEEEEEELHAS!!! Tem cheiro de ferroada.
+reagent-name-pumpkin-spice-latte = latte de abóbora com especiarias
+reagent-desc-pumpkin-spice-latte = É outono em algum lugar. Cheira a canela e cravo.

@@ -39,3 +39,51 @@ ent-ClothingNeckCloakTrans = capa de vampiro
 
 ent-ClothingNeckCloakGoliathCloak = capa de goliath
     .desc = Uma capa feito do couro de fauna perigosa de um planeta distante.
+
+ent-ClothingNeckCloakCentcom = capa do comandante central
+    .desc = Uma capa verde pomposa e de elite, com um belo acabamento dourado, feita sob medida para o Comandante Central. É tão pesada que o dourado pode ser de verdade.
+
+ent-ClothingNeckCloakWhiteCe = capa branca do Engenheiro chefe
+    .desc = Uma capa branca com detalhes laranja, dada a quem provou dominar a arte precisa da engenharia.
+
+ent-ClothingNeckCloakGreenCe = capa verde do Engenheiro chefe
+    .desc = Uma capa verde com detalhes amarelos e azuis, dada a quem provou dominar a arte precisa da engenharia.
+
+ent-ClothingNeckCloakSalvagerSupreme = capa do explorador supremo
+    .desc = Usada pelos exploradores mais habilidosos, por quem dominou o espaço e fez do asteroide de mineração seu domínio. Não é qualquer um que ganha uma dessas, sabe?
+
+ent-ClothingNeckCloakPirateCap = capa do capitão pirata
+    .desc = Uma capa pirata preta bem charmosa, com direito a estampa de caveira.
+
+ent-ClothingNeckCloakMoth = capa de mariposa
+    .desc = Uma capa em forma de asas de mariposa: uma peça incomum e original do guarda-roupa, que chama a atenção dos outros. É feita de um tecido fino que imita asas de mariposa, com bordas macias e fofas. Fecha no pescoço com velcro e tem um capuz em forma de cabeça de mariposa.
+
+ent-ClothingNeckCloakVoid = capa do vazio
+    .desc = Uma capa de escuridão. Para quem passou para o lado sombrio da força.
+
+ent-ClothingNeckCloakAce = capa de piloto
+    .desc = Capa concedida aos melhores ases espaciais da Nanotrasen.
+
+ent-ClothingNeckCloakAro = capa de lobisomem
+    .desc = Esta capa mostra aos outros que você é um lobo solitário.
+
+ent-ClothingNeckCloakAroace = capa de aeropiloto
+    .desc = Capa concedida aos melhores pilotos da Nanotrasen em planetas de atmosfera habitável.
+
+ent-ClothingNeckCloakBi = capa venenosa
+    .desc = A cor roxa deixa claro que você é venenoso.
+
+ent-ClothingNeckCloakIntersex = capa de ciclope
+    .desc = O círculo nesta capa representa o olho de um ciclope.
+
+ent-ClothingNeckCloakLesbian = capa de poeta
+    .desc = Esta capa pertenceu a um poeta antigo; você esqueceu qual.
+
+ent-ClothingNeckCloakGay = capa de marketing multinível
+    .desc = Esta capa é muito cobiçada nos escritórios de marketing da Nanotrasen.
+
+ent-ClothingNeckCloakEnby = capa de caçador de tesouros
+    .desc = Esta capa pertenceu a um caçador de tesouros ganancioso.
+
+ent-ClothingNeckCloakPan = capa de chef
+    .desc = Feita para ser usada junto com uma frigideira.

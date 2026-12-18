@@ -28,40 +28,40 @@ ent-ClothingShoesEnvirobootsGSO = Botas herméticas do Oficial Greenshield
 ent-ClothingShoesEnvirobootsNTR = Botas herméticas do Representante da Nanotrasen
     .desc = Um par de botas de contenção especiais que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Foi modificado para atender os padrões de beleza do Representante.
 
-ent-ClothingShoesEnvirobootsAtmos = Botas herméticas de Técnico Atmosférico
+ent-ClothingShoesEnvirobootsAtmos = Botas herméticas de Técnico atmosférico
     .desc = Um par modificado de botas de contenção para ambientes de risco. Elas possuem solas magnéticas que garantem que o usuário permaneça firmemente fixado ao solo.
 
-ent-ClothingShoesEnvirobootsEngineer = Botas herméticas de Engenheiro da Estação
+ent-ClothingShoesEnvirobootsEngineer = Botas herméticas de Engenheiro da estação
     .desc = Um par modificado de botas de contenção para ambientes de risco. Elas possuem solas magnéticas que garantem que o usuário permaneça firmemente fixado ao solo.
 
-ent-ClothingShoesEnvirobootsTechAssistant = Botas herméticas de Assistente Técnico
+ent-ClothingShoesEnvirobootsTechAssistant = Botas herméticas de Assistente técnico
     .desc = Um par modificado de botas de contenção para ambientes de risco. Elas possuem solas magnéticas que garantem que o usuário permaneça firmemente fixado ao solo.
 
 ent-ClothingShoesEnvirobootsCap = Botas herméticas do Capitão
     .desc = Um par de botas de contenção especiais que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Projetado para o capitão da estação.
 
-ent-ClothingShoesEnvirobootsCE = Botas herméticas do Engenheiro Chefe
+ent-ClothingShoesEnvirobootsCE = Botas herméticas do Engenheiro chefe
     .desc = Um par modificado de botas de contenção para ambientes de risco. Elas possuem solas magnéticas que garantem que o usuário permaneça firmemente fixado ao solo.
 
 ent-ClothingShoesEnvirobootsCMO = Botas herméticas do Chefe Médico
     .desc = Um par de botas de contenção especiais que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Projetado para o médico chefe da estação.
 
-ent-ClothingShoesEnvirobootsHOP = Botas herméticas do Chefe dos Funcionários
+ent-ClothingShoesEnvirobootsHOP = Botas herméticas do Chefe dos funcionários
     .desc = Um par de botas de contenção especiais que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Projetado para o chefe dos funcionários da estação.
 
-ent-ClothingShoesEnvirobootsHOS = Botas herméticas do Segurança Chefe
+ent-ClothingShoesEnvirobootsHOS = Botas herméticas do Segurança chefe
     .desc = Um par de botas de contenção blindadas, com placas reforçadas, que permite a formas de vida baseadas em plasma existirem com segurança em um ambiente oxigenado. Projetado para o Pessoa Plasma mais osso duro de roer da estação.
 
 ent-ClothingShoesEnvirobootsQM = Botas herméticas do Almoxarife
     .desc = Um par de botas de contenção projetadas para a pessoa, provavelmente, mais rica da estação
 
-ent-ClothingShoesEnvirobootsRD = Botas herméticas do Diretor de Pesquisa
+ent-ClothingShoesEnvirobootsRD = Botas herméticas do Diretor de pesquisa
     .desc = Um par de botas de contenção especiais que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Projetado para lidar com anomalias e experimentos perigosos.
 
 ent-ClothingShoesEnvirobootsChemist = Botas herméticas de Químico
     .desc = Um par de botas de contenção especiais que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Possui um revestimento adicional para resistir a danos causados ​​por substâncias cáusticas.
 
-ent-ClothingShoesEnvirobootsMedicalIntern = Botas herméticas do Médico em Treinamento
+ent-ClothingShoesEnvirobootsMedicalIntern = Botas herméticas do Médico em treinamento
     .desc = Um par de botas de contenção especiais que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado.
 
 ent-ClothingShoesEnvirobootsMedic = Botas herméticas do Médico
@@ -87,7 +87,7 @@ ent-ClothingShoesEnvirobootsRoboticist = Botas herméticas do Roboticista
 ent-ClothingShoesEnvirobootsScientist = Botas herméticas do Cientista
     .desc = Um par de botas de contenção especiais que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado.
 
-ent-ClothingShoesEnvirobootsBrigmedic = Botas herméticas do Clínico Brigadista
+ent-ClothingShoesEnvirobootsBrigmedic = Botas herméticas do Clínico brigadista
     .desc = Um par de botas de contenção blindadas, com placas reforçadas, que permite a formas de vida baseadas em plasma existirem com segurança em um ambiente oxigenado.
 
 ent-ClothingShoesEnvirobootsCadet = Botas herméticas do Cadete de Segurança
@@ -102,7 +102,7 @@ ent-ClothingShoesEnvirobootsPrisonGuard = Botas herméticas do Guarda Prisional
 ent-ClothingShoesEnvirobootsPrisoner = Botas herméticas do Prisioneiro
     .desc = Um par de botas de contenção especiais que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Foi modificado para conter prisioneiros que são Pessoa Plasma. Não pode ser removido por conta própria, é necessária assistência externa.
 
-ent-ClothingShoesEnvirobootsSecurity = Botas herméticas do Oficial de Segurança
+ent-ClothingShoesEnvirobootsSecurity = Botas herméticas do Oficial de segurança
     .desc = Um par de botas de contenção blindadas, com placas reforçadas, que permite a formas de vida baseadas em plasma existirem com segurança em um ambiente oxigenado.
 
 ent-ClothingShoesEnvirobootsWarden = Botas herméticas do Carcereiro
@@ -123,7 +123,7 @@ ent-ClothingShoesEnvirobootsBoxer = Botas herméticas do Boxeador
 ent-ClothingShoesEnvirobootsChaplain = Botas herméticas do Capelão
     .desc = Um par de botas de contenção especiais que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Foi abençoado para afastar as forças do mal.
 
-ent-ClothingShoesEnvirobootsChef = Botas herméticas do Chefe de Cozinha
+ent-ClothingShoesEnvirobootsChef = Botas herméticas do Chefe de cozinha
     .desc = Um par de botas de contenção especiais que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado.
 
 ent-ClothingShoesEnvirobootsClown = Botas herméticas do Palhaço
@@ -150,7 +150,7 @@ ent-ClothingShoesEnvirobootsReporter = Botas herméticas do Repórter
 ent-ClothingShoesEnvirobootsServiceWorker = Botas herméticas do Diarista
     .desc = Um par de botas de contenção especiais que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado.
 
-ent-ClothingShoesEnvirobootsZookeeper = Botas herméticas do Funcionário de Zoológico
+ent-ClothingShoesEnvirobootsZookeeper = Botas herméticas do Funcionário de zoológico
     .desc = Um par de botas de contenção especiais que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Com uma vedação extra para impedir a entrada de abelhas indesejadas no traje.
 
 ent-ClothingShoesEnvirobootsTacticool = Botas herméticas Tacticool

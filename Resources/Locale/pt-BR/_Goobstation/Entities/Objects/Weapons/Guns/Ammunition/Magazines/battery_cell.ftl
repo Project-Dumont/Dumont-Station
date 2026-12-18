@@ -47,3 +47,22 @@ ent-PowerCellIonRevolver = célula de energia Taro (íon)
 
 ent-MilitaryPowerCellLMG = bateria LMG
  .desc = Uma bateria de carro compatível com o LMG laser. A nota ao lado diz: "Insira dentro da mochila de energia."
+
+ent-PowerCellBluespaceSMG = célula de energia bluespace de SMG
+    .desc = Uma célula de energia militarizada compatível com lasers de porte SMG, que dispara feixes de partículas bluespace calibradas que atravessam alguns centímetros de armadura.
+    .suffix = Cheia
+
+ent-PowerCellIonSMG = célula de energia de íons de SMG
+    .desc = Uma célula de energia militarizada compatível com lasers de porte SMG, que dispara feixes de íons.
+    .suffix = Cheia
+
+ent-PowerCellBluespaceSniper = célula de energia bluespace de precisão
+    .desc = Uma célula de energia militarizada compatível com lasers de precisão, que dispara feixes de partículas bluespace calibradas que atravessam alguns centímetros de armadura.
+    .suffix = Cheia
+
+ent-PowerCellBluespaceRevolver = célula de energia bluespace de revólver
+    .desc = Uma célula de energia militarizada compatível com revólveres laser, que dispara feixes de partículas bluespace calibradas que atravessam alguns centímetros de armadura.
+    .suffix = Cheia
+
+ent-MilitaryPowerCellBluespaceLMG = bateria bluespace de metralhadora leve
+    .desc = Bateria bluespace muito avançada que dispara partículas fotônicas bluespace energizadas, calibradas para atravessar com facilidade alguns centímetros de armadura.

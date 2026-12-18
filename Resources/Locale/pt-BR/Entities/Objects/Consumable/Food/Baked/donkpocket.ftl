@@ -35,7 +35,7 @@ ent-FoodDonkpocketHonkWarm = honk-pocket quente
     .desc = O premiado donk-pocket, agora quente e tostado.
 
 ent-FoodDonkpocketBerry = berry-pocket
-    .desc = Um donk-pocket exageradamente doce criado para uso na Operação Iraqi Freedom.
+    .desc = Um donk-pocket implacavelmente doce. Feito com 100% de aromatizante artificial.
 
 ent-FoodDonkpocketBerryWarm = berry-pocket quente
     .desc = Um donk-pocket exageradamente doce, agora quente e delicioso.
@@ -57,3 +57,14 @@ ent-FoodDonkpocketCarp = carp-pocket
 
 
 
+ent-FoodDonkpocketStonkWarm = stonk-pocket quente
+    .desc = Gostoso, mas uma triste lembrança da grande queda da bolsa de 24.
+
+ent-FoodDonkpocketCarpWarm = carp-pocket quente
+    .desc = Uma edição há muito perdida do donk-pocket, feita especialmente para os recuperadores esforçados.
+
+ent-FoodDonkpocketMoth = moth-pocket
+    .desc = Edição zumbidora do donk-pocket, criada durante os protestos em massa so-... Na verdade, quem liga? É só donk-pocket para mariposas.
+
+ent-FoodDonkpocketMothWarm = moth-pocket quente
+    .desc = Edição zumbidora do donk-pocket, criada durante os protestos em massa so-... Na verdade, quem liga? É só donk-pocket para mariposas.

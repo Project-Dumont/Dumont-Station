@@ -16,3 +16,7 @@ wieldable-component-not-enough-free-hands = {$number ->
 wieldable-component-not-in-hands = { CAPITALIZE(THE($item)) } não está em suas mãos!
 
 wieldable-component-requires = { CAPITALIZE(THE($item))} deve ser empunhado!
+
+wieldable-component-blocked-wield = { CAPITALIZE(ARTIGO-O($blocker)) } { $blocker } impede você de empunhar { ARTIGO-O($item) } { $item }.
+gunwieldbonus-component-examine = Esta arma tem precisão melhor quando empunhada.
+gunrequireswield-component-examine = Esta arma só pode disparar quando empunhada.

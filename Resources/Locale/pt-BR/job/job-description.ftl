@@ -47,3 +47,7 @@ job-description-station-ai = Siga suas leis e sirva a tripulação.
 job-description-visitor = Aproveite sua visita à estação.
 job-description-warden = Patrulhe o departamento de segurança, certifique-se de que ninguém esteja roubando do arsenal e certifique-se de que todos os prisioneiros tenham históricos criminais ​​e sejam libertados quando o tempo acabar.
 job-description-zookeeper = Faça uma exibição alegre de animais fofos e carpas espaciais para toda a tripulação ver.
+
+job-description-command-maid = Limpe a ponte, as salas do comando e tudo mais que o comando mandar.
+job-description-party-maker = Faça a maior festa que esta estação já viu!
+job-description-security-clown = Faça o trabalho da segurança, mas não esqueça de fazer isso com o seu tempero de palhaço.

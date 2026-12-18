@@ -7,3 +7,7 @@ zombie-role-desc =  Uma criatura malévola dos mortos.
 zombie-role-rules = Você é um antagonista. Procure os vivos e morda-os para transformá-los em zumbis. Trabalhe junto com os outros zumbis para sobrepujar a estação.
 
 zombie-permadeath = Desta vez, você está morto de verdade.
+
+zombification-resistance-coefficient-value = - Chance de [color=violet]infecção[/color] reduzida em [color=lightblue]{ $value }%[/color].
+zombie-cured-popup = A infecção zumbi desaparece sem deixar vestígios!
+zombie-cure-failed-popup = A cura não pega!

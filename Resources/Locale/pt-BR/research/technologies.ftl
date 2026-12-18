@@ -73,3 +73,11 @@ research-technology-advanced-spray = Spray Avançado
 research-technology-bluespace-cargo-transport = Bluespace Transporte de Cargas
 research-technology-quantum-fiber-weaving = Tecelagem de fibra quântica
 research-technology-bluespace-chemistry = Química Bluespace
+
+research-technology-optimized-microgalvanism = Microgalvanismo otimizado
+research-technology-special-means = Meios especiais
+research-technology-kinetic-modifications = Modificações cinéticas
+research-technology-thermal-weaponry = Armamento térmico
+research-technology-dual-wielding-technology = Tecnologia de empunhadura dupla
+research-technology-bluespace-time-manipulation = Manipulação temporal bluespace
+research-technology-clowning-utilities = Utilidades de palhaçada

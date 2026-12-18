@@ -13,3 +13,17 @@ ent-SolarAssembly = conjunto de solar
 
 ent-SolarTracker = rastreador solar
     .desc = Um rastreador solar. Rastreia a estrela mais próxima.
+
+ent-SolarPanelPlasma = painel solar de plasma
+    .desc = Algumas placas de vidro de plasma que geram eletricidade quando atingidas por fótons.
+
+ent-SolarPanelUranium = painel solar de urânio
+    .desc = Algumas placas de vidro de urânio que geram eletricidade quando atingidas por fótons.
+
+ent-SolarPanelPlasmaBroken = painel solar de plasma
+    .desc = Um painel solar de plasma quebrado.
+    .suffix = Quebrado
+
+ent-SolarPanelUraniumBroken = painel solar de urânio
+    .desc = Um painel solar de urânio quebrado.
+    .suffix = Quebrado

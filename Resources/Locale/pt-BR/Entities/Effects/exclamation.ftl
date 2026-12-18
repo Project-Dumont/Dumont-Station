@@ -1,0 +1,1 @@
+ent-WhistleExclamation = exclamação

@@ -1,23 +1,31 @@
 ent-FloorCarpetItemRed = tapete vermelho
-     .desc = { "" }
+     .desc = Era pro chão segurar isso, não você.
 
 ent-FloorCarpetItemBlack = tapete preto
-     .desc = { "" }
+     .desc = Era pro chão segurar isso, não você.
 
 ent-FloorCarpetItemBlue = tapete azul
-     .desc = { "" }
+     .desc = Era pro chão segurar isso, não você.
 
 ent-FloorCarpetItemGreen = tapete verde
-     .desc = { "" }
+     .desc = Era pro chão segurar isso, não você.
 
 ent-FloorCarpetItemOrange = tapete laranja
-     .desc = { "" }
+     .desc = Era pro chão segurar isso, não você.
 
 ent-FloorCarpetItemSkyBlue = tapete azul celeste
-     .desc = { "" }
+     .desc = Era pro chão segurar isso, não você.
 
 ent-FloorCarpetItemPurple = tapete roxo
-     .desc = { "" }
+     .desc = Era pro chão segurar isso, não você.
 
 ent-FloorCarpetItemPink = tapete rosa
-     .desc = { "" }
+     .desc = Era pro chão segurar isso, não você.
+
+ent-FloorCarpetItemCyan = tapete ciano
+    .desc = Era pro chão segurar isso, não você.
+    .suffix = Ciano
+
+ent-FloorCarpetItemWhite = tapete branco
+    .desc = Era pro chão segurar isso, não você.
+    .suffix = Branco

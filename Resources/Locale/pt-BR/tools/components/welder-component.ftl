@@ -8,7 +8,7 @@ welder-component-on-examine-detailed-message = Gás: [color={$colorName}]{$fuelL
     {$status}
 welder-component-suicide-lit-others-message = {$victim} solda todos os seus buracos fechados! Parece que eles estão tentando cometer suicídio!
 welder-component-suicide-lit-message = Você solda todos os seus buracos fechados!
-welder-component-suicide-unlit-others-message = {$victim} bashes themselves with the unlit welding torch!
+welder-component-suicide-unlit-others-message = { $victim } se golpeia com o soldador apagado!
 welder-component-suicide-unlit-message = Você se bate com a tocha de soldagem apagada!
 welder-component-after-interact-refueled-message = Gás recarregado!
 welder-component-already-full = O soldador está cheio de gás e pronto para ser usado!

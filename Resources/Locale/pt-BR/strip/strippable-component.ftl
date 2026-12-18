@@ -24,3 +24,6 @@ strippable-bound-user-interface-stripping-menu-title = Inventário de {$ownerNam
 strippable-bound-user-interface-stripping-menu-ensnare-button = Atar pernas
 strippable-bound-user-interface-stripping-menu-handcuffs-button = Contenções
 strippable-bound-user-interface-stripping-menu-obfuscate = Ocupado
+
+strippable-component-alert-owner-insert-hand = { CAPITALIZE(ARTIGO-O($user)) } { $user } está colocando { ARTIGO-UM($item) } { $item } na sua mão!
+strip-all-verb-get-data-text = Despir tudo

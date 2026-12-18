@@ -1,2 +1,23 @@
 popup-grab-release-too-soon = Você ainda está se recuperando da tentativa anterior.
 
+popup-grab-soft-target = { CAPITALIZE($puller) } agarrou você de leve.
+popup-grab-hard-target = { CAPITALIZE($puller) } agarrou você com firmeza.
+popup-grab-suffocate-target = { CAPITALIZE($puller) } começou a te estrangular!
+popup-grab-no-target = { CAPITALIZE($puller) } parou de agarrar você.
+popup-grab-soft-self = Você agarrou { CAPITALIZE($target) } de leve.
+popup-grab-hard-self = Você agarrou { CAPITALIZE($target) } com firmeza.
+popup-grab-suffocate-self = Você começou a estrangular { CAPITALIZE($target) }.
+popup-grab-no-self = Você parou de agarrar { CAPITALIZE($target) }.
+popup-grab-soft-others = { CAPITALIZE($puller) } agarrou { CAPITALIZE($target) } de leve.
+popup-grab-hard-others = { CAPITALIZE($puller) } agarrou { CAPITALIZE($target) } com firmeza.
+popup-grab-suffocate-others = { CAPITALIZE($puller) } começou a estrangular { CAPITALIZE($target) }!
+popup-grab-no-others = { CAPITALIZE($puller) } parou de agarrar { CAPITALIZE($target) }.
+popup-grab-release-fail-self = Você está tentando escapar.
+popup-grab-release-success-self = Você escapou da pegada!
+popup-grab-release-success-puller = { CAPITALIZE($target) } escapou!
+popup-grab-retake-fail = { CAPITALIZE($puller) } não está deixando você puxar { CAPITALIZE($pulled) }!
+popup-grab-retake-fail-puller = { CAPITALIZE($puller) } está tentando soltar { CAPITALIZE($pulled) }!
+popup-grab-retake-success = Você soltou { CAPITALIZE($pulled) } da pegada de { CAPITALIZE($puller) }!
+popup-grab-retake-success-puller = { CAPITALIZE($puller) } soltou { CAPITALIZE($pulled) } da sua pegada!
+popup-grabbed-cant-speak = Você não consegue respirar!
+popup-grab-need-hand = Você precisa de uma mão livre!

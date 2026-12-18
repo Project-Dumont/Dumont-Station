@@ -73,7 +73,7 @@ ent-FoodSoupMystery = sopa misteriosa
 ent-FoodSoupChiliHot = vasilha de pimenta malagueta
      .desc = Um chili texano com cinco alarmes!
 
-ent-FoodSoupChiliCold = pimenta gelada
+ent-FoodSoupChiliCold = chili frio
      .desc = Essa lama mal chega a ser líquida!
 
 ent-FoodSoupChiliClown = chili com carnaval
@@ -126,3 +126,6 @@ ent-FoodSaladColeslaw = salada de repolho
 
 ent-FoodSaladKimchi = salada de kimchi
      .desc = É só uma salada muito picante.
+
+ent-FoodSoupEscargot = escargot
+    .desc = Uma tigela cremosa e rica de caracóis, bon appétit!

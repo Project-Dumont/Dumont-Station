@@ -251,3 +251,6 @@ loadout-group-tram-driver-shoes = Sapatos do Condutor
 loadout-group-boxer-jumpsuit = Roupa do pugilista
 loadout-group-boxer-gloves = Luvas do pugilista
 loadout-group-boxer-shoes = Sapatos do pugilista
+
+loadout-group-tram-driver-outerclothing = Traje de condutor de bonde
+loadout-group-survival-syndicate = O GitHub está me obrigando a escrever um texto que é literalmente duas vezes impossível de o jogador ver, socorro

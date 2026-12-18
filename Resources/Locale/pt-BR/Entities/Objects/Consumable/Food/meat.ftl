@@ -160,3 +160,44 @@ ent-FoodMeatSpiderCutletCooked = costeleta de aranha
 ent-FoodMeatXenoCutletCooked = xeno costeleta
      .desc = Uma costeleta de xeno cozido, pingando... Gosto?
 
+ent-FoodMeatHuman = carne humana crua
+    .desc = Nojento.
+
+ent-FoodMeatSnake = carne de cobra crua
+    .desc = Um pedaço comprido de carne de cobra, de preferência não venenosa.
+
+ent-FoodMeatRouny = carne de rouny crua
+    .desc = Uma posta de carne de um inocente amigo vermelho.
+
+ent-FoodMeatPatty = hambúrguer de carne
+    .desc = Uma posta achatada de carne moída. Pronta para a grelha.
+
+ent-FoodMeatSnail = carne de caracol crua
+    .desc = Fica melhor com sal.
+
+ent-FoodMeatAnomaly = massa de carne anômala
+    .desc = Uma posta de carne impossivelmente densa. Só de olhar você fica desconfortável.
+
+ent-MaterialSmileExtract = extrato de sorriso
+    .desc = É uma verdadeira panaceia. Mas a que custo?
+
+ent-FoodMeatRounyCooked = bife de rouny
+    .desc = Alguns matam para sobreviver. Você, por outro lado, mata por diversão.
+
+ent-FoodMeatPattyCooked = hambúrguer de carne grelhado
+    .desc = Um hambúrguer de carne grelhado.
+
+ent-FoodMeatSnailCooked = caracol cozido
+    .desc = Fica melhor com sal.
+
+ent-FoodMeatAnomalyCooked = bife anômalo
+    .desc = Uma massa gigantesca de carne cozida. Um prato para um jantar com convidados, ou para alguém com MUITA fome.
+
+ent-FoodMeatDragonCooked = bife de dragão
+    .desc = Jogar ketchup nisto é considerado crime capital na maioria das estações.
+
+ent-FoodMeatDragonCutlet = costeleta de dragão crua
+    .desc = Uma costeleta crua de carne de dragão.
+
+ent-FoodMeatDragonCutletCooked = costeleta de dragão
+    .desc = É um prato digno de reis!

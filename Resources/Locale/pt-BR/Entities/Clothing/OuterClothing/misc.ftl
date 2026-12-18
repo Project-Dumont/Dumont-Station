@@ -61,3 +61,22 @@ ent-ClothingOuterNunRobe = túnica de freira
 
 ent-ClothingOuterGhostSheet = fantasia de fantasma
     .desc = BOO!
+
+ent-ClothingOuterApronBar = avental
+    .desc = Um avental mais escuro, feito para bartenders.
+    .suffix = Bartender
+
+ent-ClothingOuterHospitalGown = bata hospitalar
+    .desc = Feita com a lã de cordeirinhos abatidos. A crueldade deixa ela mais macia.
+
+ent-ClothingOuterFlannelRed = jaqueta de flanela vermelha
+    .desc = Uma jaqueta de flanela vermelha à moda antiga, para o outono espacial.
+
+ent-ClothingOuterFlannelBlue = jaqueta de flanela azul
+    .desc = Uma jaqueta de flanela azul à moda antiga, para o outono espacial.
+
+ent-ClothingOuterFlannelGreen = jaqueta de flanela verde
+    .desc = Uma jaqueta de flanela verde à moda antiga, para o outono espacial.
+
+ent-ClothingOuterRedRacoon = fantasia de panda-vermelho
+    .desc = Fantasia fofinha de panda-vermelho!

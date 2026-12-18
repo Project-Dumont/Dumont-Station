@@ -41,3 +41,9 @@ reagent-desc-soysauce = Um salgado tempero a base de soja.
 
 reagent-name-table-salt = sal de cozinha
 reagent-desc-table-salt = Comumente conhecido como apenas sal, o Cloreto de Sódio é frequentemente usado para temperar a comida.
+
+reagent-name-coldsauce = molho gelado
+reagent-desc-coldsauce = Deixa a língua dormente por onde passa.
+
+reagent-name-syrup = xarope
+reagent-desc-syrup = Um xarope delicioso feito de seiva de árvore, de algum jeito mais grudento que cola.

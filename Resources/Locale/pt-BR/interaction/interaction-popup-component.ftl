@@ -106,3 +106,6 @@ hugging-success-generic-target = { CAPITALIZE(THE($user)) } te dá um tapinha na
 
 petting-success-tesla = Você faz carinho em {THE($target)}, violando as leis da natureza e da física.
 petting-failure-tesla = Você tenta se aproximar de {THE($target)}, mas {SUBJECT($target)} {CONJUGATE-BASIC($target, "zap", "zaps")} sua mão para longe.
+
+petting-success-scurret = Você faz carinho na cabeça juridicamente distinta { PREPOSICAO-DE($target) } { $target }.
+petting-failure-scurret = Você estica a mão para fazer carinho { PREPOSICAO-EM($target) } { $target }, mas leva um mortal para trás!

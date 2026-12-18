@@ -37,3 +37,5 @@ interaction-ShakeOther-fail-target-popup = { CAPITALIZE(ARTIGO-O($user)) } { $us
 interaction-ShakeOther-success-self-popup = Você agarra e sacode { ARTIGO-O($target) } { $target }.
 interaction-ShakeOther-success-target-popup = { CAPITALIZE(ARTIGO-O($user)) } { $user } te agarra e sacode.
 interaction-ShakeOther-success-others-popup = { CAPITALIZE(ARTIGO-O($user)) } { $user } agarra e sacode { ARTIGO-O($target) } { $target }.
+
+interaction-ForceDown-delayed-others-popup = { CAPITALIZE(ARTIGO-O($user)) } { $user } tenta derrubar { ARTIGO-O($target) } { $target } à força...
