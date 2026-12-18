@@ -1,0 +1,10 @@
+signal-port-name-nuclear-reactor-data-receiver = Monitor do reator
+signal-port-description-nuclear-reactor-data-receiver = Recebe informações sobre um reator nuclear.
+signal-port-name-nuclear-reactor-receiver-insert = Inserir barras de controle
+signal-port-description-nuclear-reactor-receiver-insert = Aumenta o nível de inserção das barras de controle.
+signal-port-name-nuclear-reactor-receiver-retract = Retirar barras de controle
+signal-port-description-nuclear-reactor-receiver-retract = Diminui o nível de inserção das barras de controle.
+signal-port-name-gas-turbine-receiver-increase = Aumentar carga
+signal-port-description-gas-turbine-receiver-increase = Aumenta a carga do estator da turbina.
+signal-port-name-gas-turbine-receiver-decrease = Diminuir carga
+signal-port-description-gas-turbine-receiver-decrease = Diminui a carga do estator da turbina.

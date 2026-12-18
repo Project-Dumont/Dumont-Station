@@ -1,0 +1,10 @@
+drone-active = Um drone de manutenção. Parece não se importar nem um pouco com você.
+drone-dormant = Um drone de manutenção inativo. Quem sabe quando vai acordar?
+drone-activated = O drone ganha vida com um zumbido!
+drone-too-close = Atenção à sua proximidade { PREPOSICAO-DE($being) } { $being }.
+drone-cant-use-nearby = Este ato pode causar dano { PREPOSICAO-EM($being) } { $being }. Sua programação impede isso.
+drone-cant-use = Este ato pode causar dano à estação ou aos seus habitantes. Sua programação impede isso.
+drone-med-battery = Atenção: você vai parar de funcionar permanentemente quando sua bateria acabar.
+drone-low-battery = Procure uma estação de recarga imediatamente. Você está em perigo existencial.
+alerts-drone-battery-name = Bateria
+alerts-drone-battery-desc = Se sua bateria acabar, você vai se autodestruir.

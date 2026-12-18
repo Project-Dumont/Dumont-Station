@@ -1,0 +1,3 @@
+collective-mind-chat-wrap-message = [bold]{ $channel } { $number }[/bold]: { $message }
+collective-mind-chat-wrap-message-admin = [bold]\[ADMIN|{ $channel } { $number }\]: { $source }[/bold]: { $message }
+collective-mind-chat-wrap-message-named = [bold]\[{ $channel }\] { $source }[/bold]: { $message }

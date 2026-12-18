@@ -1,0 +1,1 @@
+station-event-vent-creatures-start-announcement-deltav = Atenção. Um grande influxo de formas de vida desconhecidas foi detectado nos sistemas de ventilação perto de { $location }. Todo o pessoal deve deixar a área imediatamente.
