@@ -50,6 +50,10 @@ public sealed partial class DnaModifierSystem
     {
         if (gene.EnzymesPrototypeId == StructuralEnzymesIndexerSystem.SpeciesGene)
             return gene.Active;
+        // A recipe result is never active until the combine tab unlocks it,
+        // even if a stale sample or prototype carried the flag as true.
+        if (IsRecipeResult(gene.EnzymesPrototypeId) && !IsGeneDiscovered(gene.EnzymesPrototypeId))
+            return false;
         if (subject.Comp.IntrinsicGenes.Contains(gene.EnzymesPrototypeId))
             return gene.Active && subject.Comp.GeneComponents.ContainsKey(gene.EnzymesPrototypeId);
         // Keep the UI synchronized with both the requested state and the
@@ -58,11 +62,13 @@ public sealed partial class DnaModifierSystem
 
     }
 
-    private HashSet<string>? _recipeResults;
     private readonly HashSet<string> _discoveredGenes = new();
 
-    private bool IsRecipeResult(string id) => (_recipeResults ??= _prototype
-        .EnumeratePrototypes<GeneticRecipePrototype>().Select(r => r.Result).ToHashSet()).Contains(id);
+    // Resolve the recipe set fresh on every use. A cached set built before the
+    // prototypes finish loading (or after a reload) would silently treat every
+    // recipe result as an ordinary gene and let the test controls activate it.
+    private bool IsRecipeResult(string id) => _prototype
+        .EnumeratePrototypes<GeneticRecipePrototype>().Any(recipe => recipe.Result == id);
 
     /// <summary>Whether this gene was unlocked this round by sequencing or combining.</summary>
     public bool IsGeneDiscovered(string id) => _discoveredGenes.Contains(id);

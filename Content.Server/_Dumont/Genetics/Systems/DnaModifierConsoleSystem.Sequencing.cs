@@ -122,7 +122,7 @@ public sealed partial class DnaModifierConsoleSystem
     {
         if (!TryComp<DnaModifierComponent>(subjectUid, out var dna) ||
             dna.EnzymesPrototypes?.FirstOrDefault(g => g.Order == number) is not { } gene ||
-            IsRecipeResult(gene.EnzymesPrototypeId) || IsDiscovered(gene.EnzymesPrototypeId))
+            IsDiscovered(gene.EnzymesPrototypeId))
             return;
 
         var id = gene.EnzymesPrototypeId;
@@ -160,6 +160,10 @@ public sealed partial class DnaModifierConsoleSystem
             pending.User != user || pending.State.Token != token || pending.Gene is not { } id)
             return false;
         _pendingSequences.Remove(analyzer);
+        // Recipe results are never obtained from sequencing, even if a client
+        // bypasses the read-only puzzle and sends a crafted answer.
+        if (IsRecipeResult(id))
+            return false;
         if (!GeneticSequence.Validate(pending.State.Original, answer, pending.Answer))
             return false;
 
@@ -169,9 +173,11 @@ public sealed partial class DnaModifierConsoleSystem
         return _dnaModifier.DiscoverGene(id);
     }
 
-    private HashSet<string>? _recipeResults;
-    public bool IsRecipeResult(string id) => (_recipeResults ??= _prototypeManager
-        .EnumeratePrototypes<GeneticRecipePrototype>().Select(r => r.Result).ToHashSet()).Contains(id);
+    // Resolve the recipe set fresh on every use. Caching it can keep an empty
+    // set if the call happens before the prototypes finish loading or after a
+    // reload, which would let recipe results bypass every lock below.
+    public bool IsRecipeResult(string id) => _prototypeManager
+        .EnumeratePrototypes<GeneticRecipePrototype>().Any(recipe => recipe.Result == id);
     // Structural enzyme prototypes use Trauma's original hidden-position
     // difficulty. Active genes get the facilitated three-to-four-gap puzzle.
     private int Difficulty(string id) => _prototypeManager.TryIndex<StructuralEnzymesPrototype>(id, out var proto)
@@ -217,11 +223,6 @@ public sealed partial class DnaModifierConsoleSystem
             .ThenBy(g => g.Order);
         foreach (var gene in genes)
         {
-            // Unknown until the recipe is combined: sending a "???" block would
-            // advertise a gene the sequencing menu refuses to open.
-            if (IsRecipeResult(gene.EnzymesPrototypeId) && !IsDiscovered(gene.EnzymesPrototypeId))
-                continue;
-
             var known = IsDiscovered(gene.EnzymesPrototypeId);
             state.Genes.Add(new GeneticGeneState
             {
@@ -288,7 +289,7 @@ public sealed partial class DnaModifierConsoleSystem
     private void OnSelectGene(EntityUid uid, DnaModifierConsoleComponent component, GeneticSelectMessage args)
     {
         if (!TrySubject(uid, component, out var subject) || FindGene(subject, args.Number) is not { } gene ||
-            IsRecipeResult(gene.EnzymesPrototypeId) || IsDiscovered(gene.EnzymesPrototypeId))
+            IsDiscovered(gene.EnzymesPrototypeId))
             return;
         var id = gene.EnzymesPrototypeId;
         if (!_geneAnswers.TryGetValue(id, out var answer))
@@ -303,7 +304,16 @@ public sealed partial class DnaModifierConsoleSystem
         _pendingSequences[uid] = new PendingSequence
         {
             Subject = subject, User = args.Actor, Gene = id, Answer = answer,
-            State = new GeneticPuzzleState { Token = ++_sequenceToken, Title = $"{gene.Order} : ???", Original = clue }
+            State = new GeneticPuzzleState
+            {
+                Token = ++_sequenceToken,
+                Title = $"{gene.Order} : ???",
+                Original = clue,
+                // Recipe results still open their sequencing view, but the X
+                // gaps are read-only so the gene cannot be sequenced directly.
+                // Only the combine tab can unlock a crafted result.
+                ReadOnly = IsRecipeResult(id)
+            }
         };
         UpdateUserInterface(uid, component);
     }
@@ -341,7 +351,8 @@ public sealed partial class DnaModifierConsoleSystem
         // out, and DiscoverGene refuses the latter even if this loop changes.
         foreach (var gene in subject.Comp.EnzymesPrototypes ?? new())
         {
-            if (gene.EnzymesPrototypeId != StructuralEnzymesIndexerSystem.SpeciesGene)
+            if (gene.EnzymesPrototypeId != StructuralEnzymesIndexerSystem.SpeciesGene &&
+                !IsRecipeResult(gene.EnzymesPrototypeId))
                 _dnaModifier.DiscoverGene(gene.EnzymesPrototypeId);
         }
 
@@ -364,6 +375,15 @@ public sealed partial class DnaModifierConsoleSystem
             return;
         // Consume attempts before applying damage, rewards or polymorphing. No replay rewards.
         _pendingSequences.Remove(uid);
+        // The client renders a recipe puzzle read-only, but a modified client
+        // could still send GeneticSubmitMessage with the deduced answer.
+        if (pending.Gene is { } recipeId && IsRecipeResult(recipeId))
+        {
+            _geneticStatus[uid] = Loc.GetString("dna-sequence-failed");
+            _audio.PlayPvs(component.CombineFailureSound, uid);
+            UpdateUserInterface(uid, component);
+            return;
+        }
         if (!GeneticSequence.Validate(pending.State.Original, args.Answer, pending.Answer))
         {
             // Show the failed reaction where the scanned body is located, so

@@ -557,10 +557,6 @@ public sealed class PortableGeneticAnalyzerSystem : EntitySystem
         foreach (var gene in enzymes?.OrderBy(g => g.EnzymesPrototypeId == "Species") ?? Enumerable.Empty<EnzymesPrototypeInfo>())
         {
             var discovered = _sequencing.IsGeneDiscovered(gene.EnzymesPrototypeId);
-            // Match the console grid: recipe results stay hidden until combined.
-            if (_sequencing.IsRecipeResult(gene.EnzymesPrototypeId) && !discovered)
-                continue;
-
             var label = discovered ? gene.EnzymesPrototypeId : "???";
             if (discovered && _prototypes.TryIndex<StructuralEnzymesPrototype>(label, out var proto))
                 label = string.IsNullOrWhiteSpace(proto.Abbreviation) ? proto.Name : proto.Abbreviation;

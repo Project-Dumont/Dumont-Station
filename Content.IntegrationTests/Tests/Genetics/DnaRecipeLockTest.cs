@@ -57,6 +57,7 @@ public sealed class DnaRecipeLockTest
 
         await server.WaitAssertion(() =>
         {
+            dna.ClearDiscoveredGenes();
             recipeIds = RecipeIds(prototypes);
             Assert.That(recipeIds, Is.Not.Empty, "the recipe prototypes must be loaded");
 
@@ -143,6 +144,7 @@ public sealed class DnaRecipeLockTest
 
         await server.WaitAssertion(() =>
         {
+            dna.ClearDiscoveredGenes();
             console = entMan.Spawn("DnaModifierConsole", map.MapCoords);
             entMan.GetComponent<ApcPowerReceiverComponent>(console).Powered = true;
             subject = SpawnScannedBody(console, entMan, containers,
@@ -196,6 +198,7 @@ public sealed class DnaRecipeLockTest
 
         await server.WaitAssertion(() =>
         {
+            dna.ClearDiscoveredGenes();
             var recipeIds = RecipeIds(prototypes);
             var body = entMan.Spawn("MobHuman", map.MapCoords);
             var comp = entMan.GetComponent<DnaModifierComponent>(body);
@@ -224,11 +227,12 @@ public sealed class DnaRecipeLockTest
     }
 
     [Test]
-    public async Task SequencingRefusesRecipeGenes()
+    public async Task SequencingLocksRecipeGapsButKeepsOrdinaryGapsEditable()
     {
         await using var pair = await PoolManager.GetServerClient(new PoolSettings { Connected = true });
         var server = pair.Server;
         var entMan = server.EntMan;
+        var dna = server.System<DnaModifierSystem>();
         var sequencing = server.System<DnaModifierConsoleSystem>();
         var containers = server.System<SharedContainerSystem>();
         var prototypes = server.ResolveDependency<IPrototypeManager>();
@@ -238,9 +242,11 @@ public sealed class DnaRecipeLockTest
         EntityUid subject = default;
         var recipeOrder = 0;
         var ordinaryOrder = 0;
+        var recipeId = string.Empty;
 
         await server.WaitAssertion(() =>
         {
+            dna.ClearDiscoveredGenes();
             var recipeIds = RecipeIds(prototypes);
             console = entMan.Spawn("DnaModifierConsole", map.MapCoords);
             entMan.GetComponent<ApcPowerReceiverComponent>(console).Powered = true;
@@ -257,21 +263,46 @@ public sealed class DnaRecipeLockTest
             Assert.That(ordinary, Is.Not.Null, "the subject needs an ordinary block for this test");
             recipeOrder = recipe!.Order;
             ordinaryOrder = ordinary!.Order;
+            recipeId = recipe.EnzymesPrototypeId;
 
-            // The console refuses to open a sequencing puzzle for a recipe block.
+            // The console opens the recipe block's sequencing view, but the
+            // puzzle is read-only: its X gaps cannot be clicked.
             entMan.EventBus.RaiseLocalEvent(console, new GeneticSelectMessage(recipeOrder));
-            Assert.That(sequencing.GetPortablePuzzle(console, subject), Is.Null,
-                "a recipe block must not open a sequencing puzzle");
+            var recipePuzzle = sequencing.GetPortablePuzzle(console, subject);
+            Assert.That(recipePuzzle, Is.Not.Null,
+                "a recipe block must still open its sequencing view");
+            Assert.That(recipePuzzle!.ReadOnly, Is.True,
+                "recipe X gaps must not be clickable");
 
-            // And the handheld analyzer refuses it as well.
-            sequencing.TrySelectPortableGene(console, subject, subject, recipeOrder);
+            // A modified client could still forge a submit with a guessed answer.
+            entMan.EventBus.RaiseLocalEvent(console,
+                new GeneticSubmitMessage(recipePuzzle.Token, new string('A', GeneticSequence.StructuralPairs)));
             Assert.That(sequencing.GetPortablePuzzle(console, subject), Is.Null,
-                "the portable analyzer must not open a recipe puzzle");
+                "a forged recipe submit must be consumed without applying anything");
+            Assert.That(sequencing.IsGeneDiscovered(recipeId), Is.False,
+                "a forged recipe submit must not discover the gene");
 
-            // Ordinary genes still open normally, so the lock is not too broad.
+            // Ordinary genes keep editable X gaps, so the lock is not too broad.
             entMan.EventBus.RaiseLocalEvent(console, new GeneticSelectMessage(ordinaryOrder));
-            Assert.That(sequencing.GetPortablePuzzle(console, subject), Is.Not.Null,
+            var ordinaryPuzzle = sequencing.GetPortablePuzzle(console, subject);
+            Assert.That(ordinaryPuzzle, Is.Not.Null,
                 "an ordinary block must still be sequenceable");
+            Assert.That(ordinaryPuzzle!.ReadOnly, Is.False,
+                "ordinary X gaps must remain clickable");
+
+            // The handheld analyzer also shows the recipe view as read-only.
+            sequencing.TrySelectPortableGene(console, subject, subject, recipeOrder);
+            var portablePuzzle = sequencing.GetPortablePuzzle(console, subject);
+            Assert.That(portablePuzzle, Is.Not.Null,
+                "the portable analyzer must still open the recipe sequencing view");
+            Assert.That(portablePuzzle!.ReadOnly, Is.True,
+                "portable recipe X gaps must not be clickable");
+
+            Assert.That(sequencing.TrySubmitPortableGene(console, subject, subject,
+                    portablePuzzle.Token, new string('A', GeneticSequence.StructuralPairs)), Is.False,
+                "the portable analyzer must refuse a forged recipe submit");
+            Assert.That(sequencing.IsGeneDiscovered(recipeId), Is.False,
+                "the portable analyzer must not discover a recipe gene");
         });
 
         await pair.CleanReturnAsync();

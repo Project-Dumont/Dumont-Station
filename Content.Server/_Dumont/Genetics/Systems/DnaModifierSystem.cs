@@ -1054,6 +1054,7 @@ public sealed partial class DnaModifierSystem : SharedDnaModifierSystem
         {
             var id = gene.EnzymesPrototypeId;
             if (!gene.Active || id == StructuralEnzymesIndexerSystem.SpeciesGene ||
+                IsRecipeResult(id) && !IsGeneDiscovered(id) ||
                 ent.Comp.AppliedGenes.Contains(id) || ent.Comp.GeneComponents.ContainsKey(id) ||
                 !_prototype.TryIndex<StructuralEnzymesPrototype>(id, out var prototype))
                 continue;
