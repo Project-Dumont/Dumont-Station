@@ -20,3 +20,8 @@ loadouts-max-limit = Max: {$count}
 loadouts-points-limit = Pontos: {$count} / {$max}
 
 loadouts-points-restriction = Pontos insuficientes
+
+loadouts-count-items-in-group = {$item} e mais {$count} {$count ->
+    [1] item
+   *[other] itens
+}

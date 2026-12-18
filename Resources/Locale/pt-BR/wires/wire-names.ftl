@@ -67,3 +67,12 @@ wire-name-bomb-boom = BOOM
 wire-name-bomb-bolt = PINO
 wire-name-speech = SOM
 wire-name-listen = MIC
+
+wires-board-name-barsign = Placa do Bar
+wires-board-name-computer = Computador
+wires-board-name-holopad = Holopad
+wires-board-name-jukebox = Jukebox
+wires-board-name-turret-controls = Painel de controle da torreta sentinela
+wires-board-name-weapon-energy-turret = Torreta sentinela
+
+wire-name-log = REG

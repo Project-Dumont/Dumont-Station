@@ -1,1 +1,1 @@
-JobPermaPrisoner = prisioneiro
+JobPermaPrisoner = Prisioneiro

@@ -51,3 +51,13 @@ humanoid-profile-editor-job-priority-never-button = Nunca
 humanoid-profile-editor-naming-rules-warning = Crie seu próprio nome único e realista. Consulte a regra nº 10 para todas as restrições e expectativas.
 humanoid-profile-editor-markings-tab = Marcas
 humanoid-profile-editor-flavortext-tab = Descrição
+
+humanoid-profile-editor-reset-button = Redefinir
+humanoid-profile-editor-export-image-button = Exportar imagem
+humanoid-profile-editor-open-image-button = Abrir imagens
+humanoid-profile-editor-no-traits = Nenhuma característica disponível
+humanoid-profile-editor-trait-count-hint = Pontos disponíveis: [{$current}/{$max}]
+
+trait-category-disabilities = Deficiências
+trait-category-speech = Características de fala
+trait-category-quirks = Peculiaridades
