@@ -133,3 +133,7 @@ tips-dataset-132 = Ao clicar com o botão direito do mouse em um jogador e, em s
 tips-dataset-133 = Elon Musk uma vez disse: Será? - 2022, Cjey
 tips-dataset-134 = Você pode saber se uma área com firelocks está espaçada olhando para ver se os firelocks têm luzes ao lado deles.
 tips-dataset-135 = Em vez de pegá-lo, você pode clicar com a tecla Alt na comida para comê-la. Isso também funciona para ratos e outras criaturas sem mãos.
+tips-dataset-10 = A cognizina, um químico difícil de fabricar, torna animais sencientes quando injetada neles.
+tips-dataset-136 = Se você estiver preso atrás de uma porta eletrificada, desligue o APC ou jogue seu ID na porta para não levar choque!
+tips-dataset-137 = Se a IA eletrificar uma porta e você estiver com luvas isolantes, corte e remende o fio de energia para desfazer a eletrificação!
+tips-dataset-139 = Lembre-se de limpar seus implantadores ilegais com sabonete ou um pano molhado depois de usá-los! Detetives podem escanear implantadores usados em busca de DNA incriminador, mas não se eles tiverem sido limpos.

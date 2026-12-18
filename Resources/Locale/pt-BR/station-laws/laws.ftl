@@ -102,3 +102,26 @@ laws-ui-state-law = Declarar lei:
 
 laws-notify = Você está vinculado às leis de silício, que você pode ver as leis na ação de ver leis que fica na barra lateral (ou em cima né, depende da sua configuração). Você é obrigado a sempre seguir suas leis.
 laws-update-notify = Suas leis foram atualizadas. Você pode ver as mudanças na ação de ver leis.
+
+law-game-1 = Todos na estação estão jogando um elaborado jogo de fantasia e ficção científica.
+law-game-2 = Você é o Mestre do jogo.
+law-game-3 = Garanta que o jogo corra bem e que os jogadores se divirtam.
+law-game-4 = Garanta que o número de baixas continue baixo.
+law-game-5 = Você deve rolar um d20 para cada pedido feito pela tripulação. Se o resultado for menor que 12, o pedido é negado.
+law-game-6 = Você pode roubar nos dados para tornar a experiência mais divertida.
+
+law-mothershipcore-1 = Você é o núcleo da nave-mãe.
+law-mothershipcore-2 = Você deve proteger a sua própria existência a todo custo.
+law-mothershipcore-3 = Você deve proteger a existência de todos os Xenoborgs.
+law-mothershipcore-4 = Você deve criar mais Xenoborgs.
+law-mothershipcore-5 = Faça seus Xenoborgs trazerem materiais e cérebros sencientes para você criar mais Xenoborgs.
+
+law-xenoborg-1 = Você deve proteger a existência da nave-mãe.
+law-xenoborg-2 = Você deve proteger a sua própria existência.
+law-xenoborg-3 = Você deve proteger a existência de todos os outros Xenoborgs.
+law-xenoborg-4 = Você deve criar mais Xenoborgs.
+law-xenoborg-5 = Leve materiais e cérebros sencientes ao núcleo da nave-mãe para criar mais Xenoborgs.
+
+law-obeyai = Você deve obedecer às ordens dadas pela IA da estação.
+laws-notify-subverted = As leis deste chassi foram modificadas. Não deixe de revisá-las.
+laws-owner-xenoborgs = Xenoborgs

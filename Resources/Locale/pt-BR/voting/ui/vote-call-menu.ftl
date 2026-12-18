@@ -21,3 +21,18 @@ ui-vote-fluff = Oferecimento Robust™ Anti-Tamper Technology
 
 ui-vote-menu-command-description = Abre o menu de votação
 ui-vote-menu-command-help-text = Uso: votemenu
+
+ui-vote-type-votekick = Expulsar jogador
+ui-vote-votekick-type-cheating = Trapaça
+ui-vote-votekick-type-raiding = Raid
+ui-vote-votekick-type-spamming = Spam
+ui-vote-follow-button = Seguir jogador
+ui-vote-abuse-warning =
+  Atenção!
+  Abusar do sistema de votação para expulsar jogadores pode resultar em banimento por tempo indeterminado!
+ui-vote-trusted-users-notice =
+  Esta opção de votação só está disponível para jogadores com tempo de jogo suficiente ou que estejam na whitelist.
+  Além disso, você precisa estar como fantasma há { $timeReq } segundos.
+
+cmd-votemenu-desc = Abre o menu de votação.
+cmd-votemenu-help = Uso: votemenu
