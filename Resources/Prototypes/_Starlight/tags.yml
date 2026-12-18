@@ -1,3 +1,12 @@
 # Used to define clothing that the security K9 can wear.
 - type: Tag
   id: K9Wearable
+
+- type: Tag
+  id: ReflectiveArmorVest
+
+- type: Tag
+  id: SovietDungeonWeh
+
+- type: Tag
+  id: SovietWarehouse

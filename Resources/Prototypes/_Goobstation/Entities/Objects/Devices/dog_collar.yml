@@ -23,7 +23,7 @@
     sprite: _Starlight/Objects/Devices/dog_collar.rsi
     state: pda
   - type: Pda
-    id: AssistantIDCard
+    id: PassengerIDCard
     paiSlot:
       priority: -2
       whitelist:

@@ -71,6 +71,9 @@
   id: Bible
 
 - type: Tag
+  id: BibleThwackRemovable
+
+- type: Tag
   id: Blobbernaut
 
 - type: Tag

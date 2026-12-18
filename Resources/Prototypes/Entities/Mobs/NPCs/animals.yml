@@ -3497,9 +3497,9 @@
     allowedEmotes: [ 'Bark', 'Snarl', 'Whine', 'Howl', 'Growl', 'Yip' ]
   - type: Vocal
     sounds:
-      Male: Dog
-      Female: Dog
-      Unsexed: Dog
+      Male: MobDog
+      Female: MobDog
+      Unsexed: MobDog
   - type: UserInterface
     interfaces:
       enum.ScentSniffUiKey.Key:
@@ -3534,7 +3534,7 @@
   - type: Puller
     needsHands: false
   # Starlight Start
-    pullingAlert: CorgiPulling
+    pullingAlert: Pulling
   - type: MobThresholds
     thresholds:
       0: Alive

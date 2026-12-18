@@ -514,9 +514,9 @@
     - Canilunzt
   - type: Vocal
     sounds:
-      Male: Dog
-      Female: Dog
-      Unsexed: Dog
+      Male: MobDog
+      Female: MobDog
+      Unsexed: MobDog
   - type: UserInterface
     interfaces:
       enum.ScentSniffUiKey.Key:
@@ -649,9 +649,9 @@
     - Canilunzt
   - type: Vocal
     sounds:
-      Male: Dog
-      Female: Dog
-      Unsexed: Dog
+      Male: MobDog
+      Female: MobDog
+      Unsexed: MobDog
   - type: Emoting
   - type: Smeller
   - type: UserInterface

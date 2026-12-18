@@ -1,2 +1,5 @@
 - type: playTimeTracker
+  id: JobSalvageLead
+
+- type: playTimeTracker
   id: JobK9

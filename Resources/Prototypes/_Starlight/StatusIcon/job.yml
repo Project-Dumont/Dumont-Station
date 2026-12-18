@@ -5,8 +5,6 @@
     sprite: /Textures/_Starlight/Interface/Misc/job_icons.rsi
     state: K9
   jobName: job-name-k9
-  tags:
-  - JobIconCrew
 
 - type: jobIcon
   parent: JobIcon
@@ -15,5 +13,3 @@
     sprite: /Textures/_Starlight/Interface/Misc/job_icons.rsi
     state: SalvageLead
   jobName: job-name-salvagelead
-  tags:
-  - JobIconCrew
