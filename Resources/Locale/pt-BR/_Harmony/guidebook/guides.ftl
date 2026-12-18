@@ -1,0 +1,16 @@
+guide-entry-rules-sl-restricted-list = Listas de Restrições
+guide-entry-rules-sop = Procedimento de Operação Padrão
+guide-entry-blood-brothers = Laço de Sangue
+guide-entry-rules-harmony-title = Regras do Harmony
+guide-entry-rules-harmony-r0 = R0
+guide-entry-rules-harmony-r1 = R1
+guide-entry-rules-harmony-r2 = R2
+guide-entry-rules-harmony-r3 = R3
+guide-entry-rules-harmony-r4 = R4
+guide-entry-rules-harmony-r5 = R5
+guide-entry-rules-harmony-r6 = R6
+guide-entry-rules-harmony-r7 = R7
+guide-entry-rules-harmony-r8 = R8
+guide-entry-rules-harmony-s1 = S1
+guide-entry-rules-harmony-s2 = S2
+guide-entry-rules-harmony-s3 = S3
