@@ -17,3 +17,18 @@ ent-FloorDrain = dreno
 
 ent-RagItem = pano molhado
      .desc = Para limpar bagunças em uma emergência.
+
+ent-AdvMopItem = esfregão avançado
+    .desc = Esfregão motorizado com um reservatório maior, que troca rapidamente os reagentes de dentro por água. Contramedida Automática Antipalhaço não inclusa.
+
+ent-Plunger = desentupidor
+    .desc = Um desentupidor com ventosa de plástico vermelho e cabo de madeira. Usado para desentupir ralos.
+
+ent-GoldenPlunger = desentupidor dourado
+    .desc = Um desentupidor com a ventosa de plástico coberta por uma fina camada de ouro, dado como agradecimento por anos de serviço. Ainda serve para desentupir ralos.
+
+ent-WireBrush = escova de aço
+    .desc = Uma escova de cerdas de arame de aço, perfeita para raspar até as manchas de ferrugem mais difíceis.
+
+ent-WetFloorSignMineExplosive = sinal de piso molhado
+    .desc = Cuidado! Piso molhado!

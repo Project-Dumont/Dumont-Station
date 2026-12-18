@@ -6,3 +6,6 @@ ent-TrashBagBlue = saco de lixo
 
 ent-BagOfSummoningGarbage = Nenhum
      .desc = { "" }
+
+ent-BorgTrashBag = saco de lixo interno
+    .desc = Um saco de lixo melhorado com mais volume interno, instalado direto em um ciborgue zelador.
