@@ -6,3 +6,10 @@ ent-Flash = flash
 
 ent-PortableFlasher = flasher portátil
      .desc = Uma lâmpada ultrabrilhante com gatilho de proximidade, útil para tornar uma área apenas de segurança.
+
+ent-Truncheon = cassetete de aço
+    .desc = Um bastão rígido cravejado de aço, feito para machucar.
+
+ent-SciFlash = flash
+    .desc = Um flash ultrabrilhante com gatilho, que faz com que a vítima fique atordoada e perca a visão por um momento. Inútil quando queimado.
+    .suffix = 2 cargas

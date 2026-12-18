@@ -64,3 +64,39 @@ ent-WeaponEnergyShotgun = Espingarda de energia
 ent-WeaponLaserLMG = EL-20 HAMRR
      .desc = Uma metralhadora leve difícil de segurar e usar que puxa energia de sua mochila especializada. As modificações feitas para permitir sua cadência de tiro insana causam ela a ser pesada e imprecisa.
 
+ent-WeaponLaserSvalinn = Svalinn
+    .desc = Uma pistola laser barata e modular, muito usada por civis. Usa células de energia padrão; as de maior capacidade aumentam a capacidade e a potência do feixe.
+
+ent-WeaponTeslaGun = arma tesla
+    .desc = O poder do elemento primordial do raio nas suas mãos.
+
+ent-WeaponLaserCarbinePractice = carabina laser de treino
+    .desc = Uma carabina laser modificada que dispara feixes quase inofensivos na faixa de 40 watts, para treino de tiro ou simulações.
+
+ent-WeaponParticleDecelerator = desacelerador de partículas portátil
+    .desc = Um desacelerador de partículas portátil capaz de decompor uma tesla ou uma singularidade.
+
+ent-WeaponDisablerPractice = atordoador de treino
+    .desc = Uma arma de autodefesa que esgota alvos orgânicos, enfraquecendo-os até caírem. Este foi desregulado para uso em treinamentos ou prática de tiro.
+
+ent-WeaponTaserSuper = taser de elite
+    .desc = Uma arma de choque de baixa capacidade, à base de energia, usada por equipes de segurança de elite para derrubar até os alvos mais resistentes.
+    .suffix = ADMEME
+
+ent-WeaponPistolCHIMP = canhão de mão C.H.I.M.P.
+    .desc = Só porque é um C.H.I.M.P.anzinho não quer dizer que não bata como um G.O.R.I.L.A.
+
+ent-WeaponPistolCHIMPUpgraded = canhão de mão C.H.I.M.P. experimental
+    .desc = Este C.H.I.M.P. parece bater mais forte que o normal...
+
+ent-WeaponBehonkerLaser = olho de behonker
+    .desc = O olho de um behonker. Dispara um laser quando apertado.
+
+ent-WeaponTemperatureGun = arma de temperatura
+    .desc = Uma arma de energia versátil que dispara projéteis que alteram a temperatura interna do corpo. Foi feita originalmente para oponentes em hardsuits blindados. Provavelmente é algum tipo de crime de guerra no espaço corporativo.
+
+ent-XenoborgLaserGun = arma laser de xenoborg
+    .desc = Uma arma laser experimental com uma bateria nuclear autocarregável.
+
+ent-XenoborgHeavyLaserGun = arma laser pesada de xenoborg
+    .desc = Uma arma laser experimental com uma bateria nuclear autocarregável.

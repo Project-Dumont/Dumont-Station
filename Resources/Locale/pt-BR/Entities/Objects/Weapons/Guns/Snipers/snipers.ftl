@@ -13,3 +13,6 @@ ent-Musket = mosquete
 ent-WeaponPistolFlintlock = pistola de pederneira
      .desc = Companheiro de um pirata. Yarr! Usa munição anti-material .60.
 
+ent-WeaponPistolFlintlockEmpty = pistola de pederneira
+    .desc = A companheira de um pirata. Yarrr! Carrega uma bala .45 Magnum.
+    .suffix = Vazia
