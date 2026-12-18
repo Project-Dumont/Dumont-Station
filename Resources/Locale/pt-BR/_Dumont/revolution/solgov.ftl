@@ -12,7 +12,7 @@ job-name-solgov-expedition = Soldado da Força Expedicionária do Governo Sol
 job-name-solgov-expedition-leader = Líder da Força Expedicionária do Governo Sol
 job-description-solgov-expedition = Auxilie a estação a conter a revolução e garanta que a evacuação aconteça.
 job-description-solgov-expedition-leader = Comande os soldados da Força Expedicionária, contenha a revolução e garanta que a evacuação aconteça.
-job-supervisors-solgov = governo da Federação Trans-Solar
+job-supervisors-solgov = ao governo da Federação Trans-Solar
 
 ghost-role-information-solgov-trooper-name = Força Expedicionária do Governo Sol
 ghost-role-information-solgov-trooper-description = Um recruta da Federação Trans-Solar enviado para retomar uma estação perdida para a revolução.

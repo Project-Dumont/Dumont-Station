@@ -1,0 +1,12 @@
+cargo-account-cargo-name = Orçamento de suprimentos da estação
+cargo-account-cargo-code = SUP
+cargo-account-engineering-name = Poupança de manutenção
+cargo-account-engineering-code = ENG
+cargo-account-medical-name = Fundo de saúde da tripulação
+cargo-account-medical-code = MED
+cargo-account-science-name = Fomento ao desenvolvimento interestelar
+cargo-account-science-code = P&D
+cargo-account-security-name = Reservas de defesa da estação
+cargo-account-security-code = SEG
+cargo-account-service-name = Fundos coletivos de serviço
+cargo-account-service-code = SRV

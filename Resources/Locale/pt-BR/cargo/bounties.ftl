@@ -141,3 +141,15 @@ bounty-description-tooth-sharkminnow = O chef afirma que os dentes dos sharminno
 
 bounty-skip-message = Recompensa [bold]{$bounty}[/bold] foi pulada por [bold]{$user}[/bold].
 bounty-skip-unknown = desconhecido
+
+bounty-item-diamond = Diamante
+bounty-item-ore-bananium = Minério de bananium
+bounty-item-ore-gold = Minério de ouro
+bounty-item-ore-plasma = Minério de plasma
+bounty-item-ore-silver = Minério de prata
+bounty-item-ore-uranium = Minério de urânio
+bounty-item-scrap = Sucata
+bounty-item-ring = Anel
+bounty-item-remains = Restos de hivelord
+bounty-item-plates = Placas de couro de golias
+bounty-description-ring = Neste dia EXTRAORDINÁRIO haverá um casamento entre os Gelt, mas o Sr. Gelt perdeu as alianças. Mande um par de anéis.

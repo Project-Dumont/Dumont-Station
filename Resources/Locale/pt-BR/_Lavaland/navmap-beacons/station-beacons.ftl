@@ -1,0 +1,11 @@
+station-beacon-ruin-lavaland = Lavaland
+station-beacon-ruin-abductor = Sinal alienígena
+station-beacon-ruin-arrivals = Sinal da nave de chegada
+station-beacon-ruin-beach-biodome = Biodomo de praia
+station-beacon-ruin-golem-shuttle = Sinal de autônomos
+station-beacon-ruin-hierophant-arena = Sinal fervoroso
+station-beacon-ruin-hunter-shelter = Sinal de caçador
+station-beacon-ruin-small-outpost = Pequeno posto avançado
+station-beacon-ruin-rouge-ai = Laboratório desconhecido
+station-beacon-ruin-snow-biodome = Biodomo de neve
+station-beacon-ruin-syndicate = Sinal do Sindicato

@@ -1,1 +1,1 @@
-job-supervisors-command = todo o departamento de comando
+job-supervisors-command = a todo o departamento de comando
