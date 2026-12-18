@@ -196,7 +196,13 @@ public static class AppearanceGene
 
     /// <summary>DNA color field of a layered category for the given slot and channel.</summary>
     public static string MarkingColorField(string colorGroup, int slot, char channel)
-        => slot <= 1 ? colorGroup + channel : colorGroup + slot + channel;
+    {
+        // C# 14 lowers direct string + char concatenation through
+        // ReadOnlySpan<char>, which the client sandbox rejects. Materializing
+        // the suffix first keeps string.Concat(string, string).
+        var channelSuffix = channel.ToString();
+        return slot <= 1 ? colorGroup + channelSuffix : colorGroup + slot + channelSuffix;
+    }
 
     /// <summary>
     /// Identifies a layered-marking field and its slot. Returns null for

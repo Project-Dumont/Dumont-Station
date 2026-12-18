@@ -381,7 +381,11 @@ public sealed partial class DnaModifierWindow
             var prefix = field.Substring(0, field.Length - 1);
             int Channel(char channel)
             {
-                var channelField = prefix + channel;
+                // C# 14 lowers direct string + char/ToString() concatenation
+                // through ReadOnlySpan<char>, which the client sandbox rejects.
+                // Materializing the suffix first keeps string.Concat(string, string).
+                var channelSuffix = channel.ToString();
+                var channelField = prefix + channelSuffix;
                 return colorControls.TryGetValue(channelField, out var slider)
                     ? (int) slider.Value
                     : ReadAppearanceValue(state, channelField, 255);
