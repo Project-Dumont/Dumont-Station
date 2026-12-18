@@ -12,3 +12,6 @@ mixing-verb-holy = abençoar
 default-mixing-success = Você mistura o {$mixed} com o {$mixer}
 bible-mixing-success = Você abençoa o {$mixed} com o {$mixer}
 
+mixing-verb-stir = mexer
+mixing-verb-shake = agitar
+spoon-mixing-success = Você mexe { ARTIGO-O($mixed) } { $mixed } com { ARTIGO-O($mixer) } { $mixer }

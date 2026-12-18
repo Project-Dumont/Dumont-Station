@@ -33,3 +33,5 @@ plant-holder-component-heat-improper-warning = O [color=orange]alerta de nível 
 plant-holder-component-pressure-improper-warning = O [color=lightblue]alerta de nível impróprio de pressão do ambiente[/color] está piscando.
 plant-holder-component-gas-missing-warning = O [color=cyan]alerta de nível impróprio de gás do ambiente[/color] está piscando.
 plant-holder-component-early-sample-message = A planta ainda não cresceu o suficiente para se tirar uma amostra.
+
+plant-holder-component-ligneous-cant-harvest-message = A planta é dura demais para colher com as mãos.

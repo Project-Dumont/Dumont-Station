@@ -48,4 +48,6 @@ gun-revolver-spin = Girar revólver
 gun-revolver-spun = Girou
 gun-speedloader-empty = Carregador rápido vazio
 
-
+gun-magazine-fired-empty = Sem munição!
+examine-gun-spread-modifier-reduction = A dispersão foi reduzida em [color=yellow]{ $percentage }%[/color].
+examine-gun-spread-modifier-increase = A dispersão foi aumentada em [color=yellow]{ $percentage }%[/color].

@@ -1,3 +1,5 @@
+radio-jammer-component-switch-setting = A chave de potência está em "[color=yellow]{ $powerLevel }[/color]".
+
 radio-jammer-component-on-use = O bloqueador de rádio agora está {$state}.
 radio-jammer-component-on-state = ligado
 radio-jammer-component-off-state = desligado

@@ -1,0 +1,1 @@
+station-event-greytide-virus-start-announcement = Vírus Gr3y.T1d3 detectado nas sub-rotinas de criptografia das travas de segurança da estação. Nível de gravidade { $severity }. Recomenda-se o envolvimento da IA da estação.

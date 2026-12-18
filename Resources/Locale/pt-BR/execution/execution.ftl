@@ -1,0 +1,10 @@
+execution-verb-name = Executar
+execution-verb-message = Use sua arma para executar alguém.
+execution-popup-melee-initial-internal = Você posiciona { ARTIGO-O($weapon) } { $weapon } contra a garganta { PREPOSICAO-DE($victim) } { $victim }.
+execution-popup-melee-initial-external = { CAPITALIZE(ARTIGO-O($attacker)) } { $attacker } posiciona { ARTIGO-O($weapon) } { $weapon } contra a garganta { PREPOSICAO-DE($victim) } { $victim }.
+execution-popup-melee-complete-internal = Você corta a garganta { PREPOSICAO-DE($victim) } { $victim }!
+execution-popup-melee-complete-external = { CAPITALIZE(ARTIGO-O($attacker)) } { $attacker } corta a garganta { PREPOSICAO-DE($victim) } { $victim }!
+execution-popup-self-initial-internal = Você posiciona { ARTIGO-O($weapon) } { $weapon } contra a própria garganta.
+execution-popup-self-initial-external = { CAPITALIZE(ARTIGO-O($attacker)) } { $attacker } posiciona { ARTIGO-O($weapon) } { $weapon } contra a própria garganta.
+execution-popup-self-complete-internal = Você corta a própria garganta!
+execution-popup-self-complete-external = { CAPITALIZE(ARTIGO-O($attacker)) } { $attacker } corta a própria garganta!

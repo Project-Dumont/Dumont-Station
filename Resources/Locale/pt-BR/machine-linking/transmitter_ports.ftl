@@ -66,3 +66,10 @@ signal-port-description-power-charging = Esta porta é acionada como ALTA quando
 
 signal-port-name-power-discharging = Descarregando
 signal-port-description-power-discharging = Esta porta é acionada como ALTA quando a bateria está perdendo carga e BAIXA quando não está.
+
+signal-port-name-dockstatus = Status de acoplamento
+signal-port-description-dockstatus = Esta porta é acionada com ALTO quando acoplado e BAIXO quando desacoplado.
+signal-port-name-trigger-sender = Gatilho
+signal-port-description-trigger-sender = Esta porta é acionada sempre que o dispositivo dispara.
+signal-port-name-item-detected = Detectado
+signal-port-description-item-detected = Esta porta é acionada sempre que o transmissor detecta um item.

@@ -12,3 +12,4 @@ damage-type-shock = Choque
 damage-type-slash = Cortes
 damage-type-structural = Estrutural
 
+damage-type-holy = Sagrado

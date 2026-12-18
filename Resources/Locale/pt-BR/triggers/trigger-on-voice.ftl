@@ -1,0 +1,10 @@
+trigger-on-voice-examine = O visor diz: "{ $keyphrase }"
+trigger-on-voice-uninitialized = O visor diz: Não inicializado...
+trigger-on-voice-record = Gravar
+trigger-on-voice-stop = Parar
+trigger-on-voice-clear = Apagar gravação
+trigger-on-voice-start-recording = Gravação iniciada.
+trigger-on-voice-stop-recording = Gravação encerrada.
+trigger-on-voice-record-failed-too-long = Mensagem longa demais, tente de novo.
+trigger-on-voice-record-failed-too-short = Mensagem curta demais, tente de novo.
+trigger-on-voice-recorded = Gravado com sucesso!

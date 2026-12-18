@@ -43,3 +43,9 @@ network-configurator-examine-switch-modes = Aperte {$key} para trocar o modo
 # item status
 network-configurator-item-status-label = Modo: {$mode}
     Switch: {$keybinding}
+
+network-configurator-text-set = Definir
+network-configurator-text-add = Adicionar
+network-configurator-text-clear = Limpar
+network-configurator-text-copy = Copiar
+network-configurator-text-show = Mostrar

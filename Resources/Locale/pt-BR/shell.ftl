@@ -47,3 +47,8 @@ shell-argument-number-invalid = O Argumento {$index} deve ser um número válido
 # Hints
 shell-argument-username-hint = <username>
 shell-argument-username-optional-hint = [username]
+
+shell-must-have-body = Você precisa ter um corpo para usar este comando.
+shell-need-exactly-zero-arguments = Este comando não aceita argumentos.
+shell-missing-required-permission = Você precisa de { $perm } para este comando!
+shell-entity-target-lacks-component = A entidade alvo não tem o componente { $componentName }

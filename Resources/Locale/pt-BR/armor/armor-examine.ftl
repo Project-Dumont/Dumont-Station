@@ -17,3 +17,5 @@ armor-damage-type-cold = frio
 armor-damage-type-poison = veneno
 armor-damage-type-shock = choque
 armor-damage-type-structural = estrutural
+
+armor-damage-type-holy = Sagrado

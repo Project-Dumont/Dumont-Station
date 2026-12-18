@@ -12,3 +12,5 @@ expendable-light-spent-purple-glowstick-name = graveto de luz roxo gasto
 expendable-light-spent-yellow-glowstick-name = graveto de luz amarelo gasto
 expendable-light-spent-blue-glowstick-name = graveto de luz azul gasto
 expendable-light-spent-glowstick-desc = Parece que esse graveto parou de brilhar. Que trágico.
+
+expendable-light-spent-prefix = { $baseName } gasto

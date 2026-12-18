@@ -21,3 +21,9 @@ comp-stack-becomes-full = A Pilha agora está cheia.
 comp-stack-split = Você separa a pilha.
 comp-stack-split-halve = Dividir no Meio
 comp-stack-split-too-small = A Pilha é muito pequena para separar.
+
+comp-stack-split-custom = Dividir quantidade...
+comp-stack-split-size = Máx: { $size }
+ui-custom-stack-split-title = Dividir quantidade
+ui-custom-stack-split-line-edit-placeholder = Quantidade
+ui-custom-stack-split-apply = Dividir

@@ -12,3 +12,10 @@ admin-verb-text-make-nuclear-operative = Torna Agente Nuclear
 admin-verb-text-make-pirate = Torna Pirata
 admin-verb-text-make-head-rev = Tornar Chefe Revolucionário
 admin-verb-text-make-thief = Torna Ladrão
+
+admin-verb-make-initial-infected = Transforma o alvo em Infectado Inicial.
+admin-verb-make-paradox-clone = Cria um papel fantasma de Clone Paradoxal do alvo.
+admin-verb-make-vampire = Transforma o alvo em vampiro.
+admin-verb-text-make-initial-infected = Tornar Infectado Inicial
+admin-verb-text-make-paradox-clone = Criar Clone Paradoxal
+admin-overlay-antag-classic = ANTAG

@@ -7,3 +7,5 @@ toilet-component-suicide-message-others = {CAPITALIZE(THE($victim))} se bate na 
 toilet-component-suicide-message = Você se bate na {THE($owner)}!
 toilet-seat-close = Levantar Tábua
 toilet-seat-open = Abaixar Tábua
+
+plunger-unblock = Você desentope { ARTIGO-O($target) } { $target }!

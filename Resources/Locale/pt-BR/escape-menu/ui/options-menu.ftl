@@ -384,3 +384,5 @@ ui-options-admin-enable-overlay-starting-job = Mostrar trabalho inicial
 ui-options-admin-overlay-merge-distance = Distância de fusão de pilha
 ui-options-admin-overlay-ghost-fade-distance = A sobreposição fantasma tem um alcance de transição a partir do mouse.
 ui-options-admin-overlay-ghost-hide-distance = A sobreposição fantasma oculta o alcance do mouse.
+
+ui-options-function-toggle-knockdown = Alternar rastejar

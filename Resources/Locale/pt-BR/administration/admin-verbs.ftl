@@ -13,3 +13,8 @@ admin-verbs-erase-description = Remove o jogador da rodada, do manifesto da trip
     Os jogadores veem um pop-up indicando que no jogo é como se nunca tivessem existido.
 toolshed-verb-mark = Marcar
 toolshed-verb-mark-description = Coloca essa entidade na variável $marked, uma lista de entidades, substituindo seu valor anterior.
+
+admin-verbs-freeze-and-mute = Congelar e silenciar
+admin-verbs-camera = Abrir câmera
+admin-verbs-camera-description = Abre uma janela de câmera que segue a entidade selecionada.
+export-entity-verb-get-data-text = Exportar sprite

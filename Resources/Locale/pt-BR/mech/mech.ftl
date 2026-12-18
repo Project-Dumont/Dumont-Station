@@ -46,3 +46,6 @@ mech-energy-display = Energy: {$amount}%
 mech-slot-display = Open Slots: {$amount}
 
 mech-no-enter = Você não consegue pilotar isso.
+
+mech-energy-missing = Energia: AUSENTE
+mech-eject-pilot-alert = { $user } está puxando o piloto para fora { PREPOSICAO-DE($item) } { $item }!

@@ -8,3 +8,5 @@ lock-comp-has-user-access-fail = Acesso negado
 
 toggle-lock-verb-unlock = Destrancar
 toggle-lock-verb-lock = Trancar
+
+lock-comp-generic-fail = A trava está fechada.

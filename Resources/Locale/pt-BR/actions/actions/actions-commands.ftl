@@ -10,3 +10,5 @@ upgradeaction-command-entity-does-not-exist = Esta entidade não existe, é nece
 upgradeaction-command-entity-is-not-action = Esta entidade não possui o componente de atualização de ação, portanto esta ação não pode ser nivelada.
 upgradeaction-command-cannot-level-up = A ação não pode ser nivelada.
 upgradeaction-command-description = Atualiza uma ação em um nível ou para o nível especificado, se aplicável.
+
+upgradeaction-command-help = Uso: upgradeaction <entityUid> [level]

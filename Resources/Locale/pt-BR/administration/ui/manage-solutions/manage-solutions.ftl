@@ -8,3 +8,8 @@ admin-solutions-window-heat-capacity-label = Capacidade de Calor: {$heatCapacity
 admin-solutions-window-temperature-label = Temperatura (K):
 admin-solutions-window-thermal-energy-label = Energia Térmica (J):
 admin-solutions-window-thermals = Térmicos
+
+admin-solutions-window-solution-button = Solução
+admin-solutions-window-solution-button-tooltip = Abre a instância de Solution correspondente no servidor no ViewVariables. Útil para depurar problemas de predição.
+admin-solutions-window-vv-button = VV
+admin-solutions-window-vv-button-tooltip = Abre a entidade de solução correspondente no ViewVariables.
