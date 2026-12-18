@@ -76,3 +76,11 @@ ent-FoodDonutJellySlugcat = sonho do slugcat
 ent-FoodDonutPoison = rosquinha
     .desc = Cai bem com latte de soja.
 
+ent-FoodDonutBluePumpkin = rosquinha de abóbora azul
+    .desc = Combina muito bem com uma caneca de abóbora azul bêbada e relaxante.
+
+ent-FoodDonutJellyBluePumpkin = rosquinha recheada de abóbora azul
+    .desc = Combina muito bem com uma caneca de abóbora azul bêbada e relaxante.
+
+ent-FoodDonutJellyScurret = rosquinha recheada de scurret
+    .desc = Sem furos nesta rosquinha, caso apareça um poste de aparência suspeita.

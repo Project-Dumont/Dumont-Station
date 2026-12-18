@@ -18,3 +18,7 @@ ent-CigPackSyndicate = maço de syndicate smokes
 
 ent-CigPackMedical = maço de cigarros chemlab
  .desc = Feito pelas grandes indústrias farmacêuticas para elas mesmas. Contém 10 cigarros super-absorventes para encher de químicos.
+
+ent-CigPackMixed = cigarros encharcados do Dan
+    .desc = Dan trabalhou com a química da NT para se livrar do excesso de químicos, APROVEITE.
+    .suffix = Misto

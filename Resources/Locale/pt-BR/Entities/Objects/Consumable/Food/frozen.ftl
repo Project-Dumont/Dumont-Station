@@ -45,3 +45,6 @@ ent-FoodFrozenSnowconeTrash = cone de papel
 
 ent-FoodFrozenPopsicleTrash = palito de picolé
      .desc = Uma vez realizada uma guloseima deliciosa. Agora, é estéril.
+
+ent-FoodFrozenSnowconeBase = raspadinha doce
+    .desc = É só gelo raspado e xarope simples, esforço mínimo.

@@ -42,3 +42,28 @@ ent-DrinkEnergyDrinkCan = lata de bool-vermelha energética
 
 ent-DrinkCanPack = pacote de seis
      .desc = Um pacote de seis espaço-cola, Uau!
+
+ent-DrinkColaCanEmpty = lata de espaço-cola
+    .desc = Um refrigerante doce e gaseificado.
+    .suffix = vazia
+
+ent-DrinkLemonLimeCranberryCan = lata de Smite Cranberry
+    .desc = Vai um Smite Cranberry aí? Amado por administradores de todo lugar. Beba com moderação. Edição limitada de fim de ano!
+
+ent-DrinkSolDryCan = lata de Sol Dry
+    .desc = Refrigerante doce de gengibre direto do espaço sideral!
+
+ent-DrinkNukieCan = lata de Blood-red Brew
+    .desc = Uma bebida caseira feita pelas mentes insanas do Sindicato. Não recomendada por médicos.
+
+ent-DrinkShamblersJuiceCan = lata de Shambler's Juice
+    .desc = ~Me prepara aí um pouco daquele Shambler's Juice!~
+
+ent-DrinkPwrGameCan = lata de PWR Game
+    .desc = A única bebida com o PWR que os verdadeiros gamers desejam. Quando um gamer fala de combustível gamer, é literalmente disso que ele está falando.
+
+ent-DrinkBeerCan = lata de cerveja
+    .desc = Pequena alegria, grande sabor, zero preocupação!
+
+ent-DrinkWineCan = lata de vinho
+    .desc = Seu caminho para esquecer todas as preocupações e se divertir!

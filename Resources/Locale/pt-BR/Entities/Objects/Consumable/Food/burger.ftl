@@ -93,3 +93,24 @@ ent-FoodBurgerHuman = hambúrguer de humano
 
 ent-FoodBurgerPlain = hambúrguer
     .desc = Um hambúrguer simples, seco e sem graça..
+
+ent-FoodBreadBunBottom = pão de baixo
+    .desc = Hora de começar a montar a torre de hambúrguer.
+
+ent-FoodBreadBunTop = pão de cima
+    .desc = O acabamento perfeito para sua torre de hambúrguer.
+
+ent-FoodBurgerChud = hambúrguer de nada
+    .desc = Um hambúrguer para quando nada acontece.
+
+ent-FoodBurgerMustard = hambúrguer de baratamariposa
+    .desc = A última lâmpada que ela viu foi a de dentro do micro-ondas.
+
+ent-FoodBurgerleopard = hambúrguer de baratamariposa
+    .desc = A última lâmpada que ela viu foi a de dentro do micro-ondas.
+
+ent-FoodBurgerlunar = hambúrguer de baratamariposa
+    .desc = A última lâmpada que ela viu foi a de dentro do micro-ondas.
+
+ent-FoodBurgerCecropia = hambúrguer de baratamariposa
+    .desc = A última lâmpada que ela viu foi a de dentro do micro-ondas.

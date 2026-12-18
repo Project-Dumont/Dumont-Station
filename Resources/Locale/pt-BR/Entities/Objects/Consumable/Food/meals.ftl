@@ -72,3 +72,6 @@ ent-FoodMealEnchiladas = enchiladas
 
 ent-FoodSaladWatermelonFruitBowl = vasilha de melancia
      .desc = A única salada que você pode comer em uma vasilha.
+
+ent-FoodMealCornInButter = milho na manteiga
+    .desc = Amanteigado.
