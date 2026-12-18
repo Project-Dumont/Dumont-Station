@@ -16,3 +16,6 @@ ent-SuperchargedLightning = supercharged lightning
 ent-HyperchargedLightning = hypercharged lightning
     .desc = { "" }
 
+ent-VampireLightning = relâmpago
+
+ent-Spark = relâmpago

@@ -1,0 +1,1 @@
+ent-CryoPortal = portal criogênico

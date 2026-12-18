@@ -1,0 +1,1 @@
+ent-EnchantUnslippable = Antiderrapante
