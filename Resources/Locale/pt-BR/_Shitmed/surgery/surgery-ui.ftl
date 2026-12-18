@@ -1,0 +1,14 @@
+surgery-verb-text = Começar cirurgia
+surgery-verb-message = Começar uma cirurgia nesta entidade.
+surgery-ui-window-title = Cirurgia
+surgery-ui-window-require = Requer
+surgery-ui-window-parts = < Partes
+surgery-ui-window-surgeries = < Cirurgias
+surgery-ui-window-steps = < Etapas
+surgery-ui-window-steps-error-skills = Você não tem habilidades cirúrgicas.
+surgery-ui-window-steps-error-table = Você precisa de uma mesa de operação para isso.
+surgery-ui-window-steps-error-armor = Você precisa tirar a armadura do paciente!
+surgery-ui-window-steps-error-tools = Faltam ferramentas.
+surgery-error-laying = O paciente precisa estar deitado!
+surgery-error-self-surgery = Você não pode operar a si mesmo!
+surgery-part-damage-evaded = {$user} desviou por pouco!
