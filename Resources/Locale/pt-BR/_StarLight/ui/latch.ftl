@@ -1,10 +1,10 @@
-latch-title = IMOBILIZAÇÃO
+latch-title = Imobilizando
 latch-label-timeremaining = Tempo
 latch-label-timemax = Máximo
 latch-bite-harder-button = Morder com mais força
 
-latch-instruction-latcher = Morda com mais força para causar mais dano
-    e prolongar a imobilização!
+latch-instruction-latcher = Morda com mais força para causar
+    mais danoe prolongar a imobilização!
 latch-instruction-latchtarget = Ataque quem está mordendo
     para escapar mais rápido!
 latch-instruction-latchtarget-struggle = Debata-se para escapar mais rápido!
