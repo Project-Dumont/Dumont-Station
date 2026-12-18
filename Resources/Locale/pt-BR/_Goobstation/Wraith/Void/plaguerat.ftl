@@ -1,0 +1,19 @@
+wraith-plaguerat-eat-not-satisfy = Você não pode comer isso, não satisfaz seu apetite.
+wraith-plaguerat-eat-interrupt = Você foi interrompido!
+wraith-plaguerat-eat-you-start = Você começa a comer { $target }!
+wraith-plaguerat-eat-you-finish = Você termina de comer { $target }!
+wraith-plaguerat-bite-you-message = Você morde { $target }!
+ghost-role-information-plagurat-name = Rato Doente
+ghost-role-information-plaguerat-description = Invocado pelo Wraith, você é pequeno, fraco e faminto. Cresça comendo lixo e espalhe a praga para todos esses tripulantes chatos que tentarem atrapalhar!
+# Sem uso
+wraith-plaguerat-eat-too-far = Isso está longe demais para comer.
+wraith-plaguerat-eat-nothing = Não há nada para comer aqui.
+wraith-plaguerat-eat-start = [M] começa a comer [current_target]!
+wraith-plaguerat-eat-finish = [P] come [current_target]!
+wraith-plaguerat-bite-nothing = Nada para morder ali.
+wraith-plaguerat-bite-too-far = Isso está longe demais para morder.
+wraith-plaguerat-bite-cant-bite = Você definitivamente não consegue morder através de [P.loc].
+wraith-plaguerat-bite-message = [holder.owner] morde [MT]!
+wraith-plaguerat-spawn-den-new = Você cria uma toca de ratos.
+wraith-plaguerat-spawn-den-destroyed = Você tinha uma toca de ratos antiga; agora ela foi destruída.
+wraith-plaguerat-spawn-den-new-again = Você cria uma nova toca de ratos
