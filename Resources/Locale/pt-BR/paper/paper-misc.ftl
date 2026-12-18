@@ -26,3 +26,9 @@ book-text-ame-scribbles = I don't know if you're trained already, so I hope this
       The golden rule is 2 injection for every 1 core. You can go lower to save fuel.
       Higher will burn the engine out and eventually make it explode. Don't.
       Don't forget to refuel it, it tends to stop at the worst possible time.
+
+book-text-agrichemkit-manual = Obrigado por escolher o kit de química Agroquímica é Diversão! da NanoTrasen, seguro para todas as idades e o melhor brinquedo quase educativo de 2468! Prepare-se para descobrir tudo sobre as maiores inovações da agricultura desde que as pessoas enterravam peixes junto com as sementes de milho.
+book-text-combat-bakery-kit = Obrigado por escolher nosso kit de padaria de combate!
+      Incluímos dois (2) Croissants de Arremesso patenteados pela CyberSun e uma (1) Espada-Baguete com patente pendente.
+      A placa de micro-ondas da Donk Co. incluída permite construir um micro-ondas capaz de assar mais armas.
+      Assim como as armas assadas, não se esqueça de comer este bilhete depois de usá-lo. Boa sorte, agente.

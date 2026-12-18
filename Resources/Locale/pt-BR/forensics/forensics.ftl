@@ -26,3 +26,10 @@ forensic-pad-fingerprint-name = impressões digitais de {$entity}
 forensic-pad-gloves-name = fibras de {$entity}
 
 forensics-cleaning = Você começa a limpar as evidências de {THE($target)}...
+
+forensic-pad-no-access = Não é possível acessar a impressão digital.
+forensic-pad-no-access-due = Não é possível acessar a impressão digital por causa {PREPOSICAO-DE($entity)} {$entity}.
+forensics-dna-unknown = DNA desconhecido
+forensics-verb-text = Remover evidências
+forensics-verb-message = Remove impressões digitais e resíduos de DNA do objeto!
+forensics-cleaning-cannot-clean = Não há nada para limpar {PREPOSICAO-EM($target)} {$target}!

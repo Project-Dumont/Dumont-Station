@@ -25,3 +25,12 @@ fibers-white = branco
 fibers-yellow = amarelo
 fibers-regal-blue = azul forte
 fibers-olive = verde-oliva
+
+fibers-insulative-frayed = isolante desgastado
+fibers-kinetic = cinético
+fibers-gold = dourado
+fibers-silver = prateado
+fibers-pink = rosa
+fibers-light-brown = marrom-claro
+fibers-maroon = bordô
+fibers-teal = azul-petróleo
