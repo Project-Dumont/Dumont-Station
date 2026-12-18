@@ -6,3 +6,5 @@ ent-ChemicalPayload = carga química
 
 ent-FlashPayload = carga flash
     .desc = Uma carga flash de uso único.
+
+ent-ShrapnelPayload = carga de estilhaços
