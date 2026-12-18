@@ -31,3 +31,12 @@ ent-HeatExchangerInline = radiador contínuo
 ent-HeatExchangerInlineBend = radiador contínuo curvado
     .desc = Iguala a temperatura do gás com o do ambiente fora do cano. Sem necessidade de fluxo.
     .suffix = curvado
+
+ent-GasThermoMachineHellfireFreezer = congelador infernal
+    .desc = Uma máquina avançada que resfria o gás nos canos conectados. Tem o efeito colateral de esfriar a área ao redor. Frio pra caramba!
+
+ent-GasThermoMachineHellfireHeater = aquecedor infernal
+    .desc = Uma máquina avançada que aquece o gás nos canos conectados. Tem o efeito colateral de vazar calor para a área ao redor. Quente pra caramba!
+
+ent-BaseGasCondenser = condensador
+    .desc = Condensa gases em líquidos. Agora só falta um encanamento.

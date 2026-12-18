@@ -396,3 +396,124 @@ ent-SignBrigmed = placa de brigmed
 
 ent-SignGenetics = placa de genética
     .desc = Uma placa que indica o laboratório de genética
+
+ent-SignDirectionalAtmos = placa da atmosférica
+    .desc = Uma placa de direção que aponta para que lado fica o departamento de Atmosférica.
+
+ent-SignDirectionalExam = placa da sala de exames
+    .desc = Uma placa de direção que aponta para que lado fica(m) a(s) sala(s) de exames.
+
+ent-SignDirectionalIcu = placa da UTI
+    .desc = Uma placa de direção que aponta para que lado fica a UTI.
+
+ent-SignDirectionalEscapePod = placa das cápsulas de fuga
+    .desc = Uma placa de direção que aponta o caminho até a doca das cápsulas de fuga.
+
+ent-SignAiUpload = placa de upload de IA
+    .desc = Uma placa que indica a presença de uma IA.
+
+ent-SignArcade = placa do fliperama
+    .desc = Uma placa que indica o fliperama.
+
+ent-SignAnomaly2 = placa do laboratório de anomalias
+    .desc = Uma placa que indica o laboratório de pesquisa anômala.
+
+ent-SignBath = placa do banheiro
+    .desc = Uma placa que indica o banheiro.
+
+ent-SignKitchen = placa da cozinha
+    .desc = O coração do lar. E das doenças.
+
+ent-SignTheater = placa do teatro
+    .desc = Seria mesmo Space Station sem drama?
+
+ent-SignBarbershop = placa da barbearia
+    .desc = Uma placa que indica a barbearia.
+
+ent-SignCryo = placa do sono criogênico
+    .desc = Assim, sem mais nem menos? Vai amarelar?
+
+ent-SignRestroom = placa do banheiro
+    .desc = Uma placa que indica aonde você vai para... O que é que se faz aqui mesmo?
+
+ent-SignMaterials = placa dos materiais
+    .desc = Um presságio do suculento cofre de aço, vidro e plástico que está diante de você.
+
+ent-SignJanitor = placa do Zelador
+    .desc = Uma placa que identifica uma área onde o zelador trabalha.
+
+ent-SignLaundromat = placa da lavanderia
+    .desc = Uma placa que indica a lavanderia.
+
+ent-SignLawyer = placa do escritório jurídico
+    .desc = Uma placa que indica a presença do (normalmente ausente) Estado de direito.
+
+ent-SignNews = placa das notícias
+    .desc = Uma placa que indica onde o Repórter trabalha.
+
+ent-SignGenpop = placa da população geral
+    .desc = Uma placa que indica a prisão da população geral.
+
+ent-SignPsychology = placa da psicologia
+    .desc = Uma placa que identifica uma área onde o Psicólogo trabalha.
+
+ent-SignReception = placa da recepção
+    .desc = Uma placa que indica a recepção.
+
+ent-SignSalvage = placa da exploração
+    .desc = Uma placa que indica a área de exploração.
+
+ent-SignServer = placa dos servidores
+    .desc = Já ouviu falar de Big Data? É isto aqui, otário. O maior de todos.
+
+ent-SignCans = placa dos cilindros
+    .desc = Uma placa que indica a auspiciosa presença de cilindros de gás.
+
+ent-SignCansScience = placa dos cilindros
+    .desc = Uma placa que indica a auspiciosa presença de cilindros de gás.
+    .suffix = ciência
+
+ent-SignVault = placa do cofre
+    .desc = Uma placa que indica o cofre. Quem sabe que segredos há lá dentro?
+
+ent-SignVox = placa da área vox
+    .desc = Uma placa que indica que a área à frente é para os tripulantes Vox e não tem atmosfera de oxigênio.
+
+ent-SignDetective = placa do Detetive
+    .desc = Uma placa que indica o escritório do detetive.
+
+ent-SignRedOne = placa um
+    .desc = Uma placa com um dígito: está escrito um.
+
+ent-SignRedTwo = placa dois
+    .desc = Uma placa com um dígito: está escrito dois.
+
+ent-SignRedThree = placa três
+    .desc = Uma placa com um dígito: está escrito três.
+
+ent-SignRedFour = placa quatro
+    .desc = Uma placa com um dígito: está escrito quatro.
+
+ent-SignRedFive = placa cinco
+    .desc = Uma placa com um dígito: está escrito cinco.
+
+ent-SignRedSix = placa seis
+    .desc = Uma placa com um dígito: está escrito seis.
+
+ent-SignRedSeven = placa sete
+    .desc = Uma placa com um dígito: está escrito sete.
+
+ent-SignRedEight = placa oito
+    .desc = Uma placa com um dígito: está escrito oito.
+
+ent-SignRedNine = placa nove
+    .desc = Uma placa com um dígito: está escrito nove.
+
+ent-SignRedZero = placa zero
+    .desc = Uma placa com um dígito: está escrito zero.
+
+ent-SignSurvival = placa de sobrevivência
+    .desc = Uma placa. Está escrito "Sobrevivência".
+
+ent-SignNTMine = placa da mina
+    .desc = Uma placa. Está escrito "Mina".

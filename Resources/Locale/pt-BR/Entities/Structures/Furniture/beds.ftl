@@ -7,3 +7,11 @@ ent-MedicalBed = leito
 ent-DogBed = cama de cachorro
     .desc = Uma cama de cachorro bem confortavel para seu amiquinho peludo, ou qualquer com menos vergonha que o normal.
 
+ent-Mattress = colchão
+    .desc = Melhor dormir nisso do que no chão, eu acho.
+
+ent-WebBed = cama de teia
+    .desc = Você foi enteiado.
+
+ent-PsychBed = divã do Psicólogo
+    .desc = Uma cama estofada para o atendimento psicológico de pacientes.

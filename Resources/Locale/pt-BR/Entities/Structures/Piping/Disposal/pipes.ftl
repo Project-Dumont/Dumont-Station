@@ -44,3 +44,7 @@ ent-DisposalSignaller = tubo detector
 
 ent-DisposalBlocker = tubo bloqueador
     .desc = Um tubo que previne o movimento de objetos em um lado e permite no outro.
+
+ent-DisposalSignalRouterFlipped = tubo roteador de sinal
+    .desc = Um tubo que muda sua saída ao receber um sinal.
+    .suffix = invertido

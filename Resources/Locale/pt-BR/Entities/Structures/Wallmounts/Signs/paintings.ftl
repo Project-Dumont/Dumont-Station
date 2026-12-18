@@ -55,3 +55,5 @@ ent-PaintingAmogusTriptych = Amogus Triptych (Untitled.)
 ent-PaintingHelloWorld = Hello World
     .desc = This painting is made up of lots of multicolored squares arranged in a peculiar pattern. Perhaps it means something?
 
+ent-PaintingSadClown = Palhaço Triste
+    .desc = Esta pintura é um palhaço triste! Ela desperta alegria.

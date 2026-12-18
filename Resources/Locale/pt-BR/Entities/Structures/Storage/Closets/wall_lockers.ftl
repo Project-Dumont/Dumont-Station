@@ -39,3 +39,41 @@ ent-ClosetWallAtmospherics = armário de parede atmosférico
 
 ent-LockerWallMedical = armário de parede do médico
     .desc = { "" }
+
+ent-ClosetWallEmergencyN2 = armário de parede de emergência de nitrogênio
+    .desc = Está cheio de equipamentos que salvam vidas. Isto é, se você respira nitrogênio.
+
+ent-LockerWallEvacRepair = armário de parede de emergência da nave de evacuação
+    .desc = É emergência até lá embaixo.
+
+ent-LockerWallBasePrisoner = armário de parede do prisioneiro
+    .desc = É um armário seguro para os pertences pessoais de um detento durante o tempo de prisão.
+    .suffix = 1
+
+ent-LockerWallPrisoner2 = armário de parede do prisioneiro
+    .desc = É um armário seguro para os pertences pessoais de um detento durante o tempo de prisão.
+    .suffix = 2
+
+ent-LockerWallPrisoner3 = armário de parede do prisioneiro
+    .desc = É um armário seguro para os pertences pessoais de um detento durante o tempo de prisão.
+    .suffix = 3
+
+ent-LockerWallPrisoner4 = armário de parede do prisioneiro
+    .desc = É um armário seguro para os pertences pessoais de um detento durante o tempo de prisão.
+    .suffix = 4
+
+ent-LockerWallPrisoner5 = armário de parede do prisioneiro
+    .desc = É um armário seguro para os pertences pessoais de um detento durante o tempo de prisão.
+    .suffix = 5
+
+ent-LockerWallPrisoner6 = armário de parede do prisioneiro
+    .desc = É um armário seguro para os pertences pessoais de um detento durante o tempo de prisão.
+    .suffix = 6
+
+ent-LockerWallPrisoner7 = armário de parede do prisioneiro
+    .desc = É um armário seguro para os pertences pessoais de um detento durante o tempo de prisão.
+    .suffix = 7
+
+ent-LockerWallPrisoner8 = armário de parede do prisioneiro
+    .desc = É um armário seguro para os pertences pessoais de um detento durante o tempo de prisão.
+    .suffix = 8

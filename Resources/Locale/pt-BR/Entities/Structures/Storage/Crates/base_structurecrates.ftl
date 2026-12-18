@@ -4,3 +4,5 @@ ent-CrateGeneric = caixa
 ent-CrateBaseSecure = caixa
     .desc = Um grande recipiente para itens.
 
+ent-CrateBaseWeldable = caixa
+    .desc = Um grande recipiente para itens.

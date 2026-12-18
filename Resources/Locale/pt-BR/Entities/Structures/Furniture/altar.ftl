@@ -55,3 +55,5 @@ ent-AltarHeaven = altar divino
 ent-AltarFangs = altar macabro
     .desc = O Altar dos Deuses
 
+ent-AltarBananium = altar da Mãe Honk
+    .desc = Um altar de bananium dedicado à Mãe Honk.

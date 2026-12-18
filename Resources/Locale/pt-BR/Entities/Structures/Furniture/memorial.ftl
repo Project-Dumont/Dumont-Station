@@ -7,3 +7,6 @@ ent-SS13Memorial = Tumba de um Empregado Desconhecido
     Cujos atos não serão esquecidos
 
 
+ent-Monolith = monólito
+    .desc = Puta merda, arte moderna.
+        Aposto que vale uma fortuna.

@@ -25,3 +25,13 @@ ent-CarpetPurple = tapete roxo
 ent-CarpetChapel = tapete da capela
     .desc = Superfície de caminhada elegante.
 
+ent-CarpetCyan = tapete
+    .desc = Uma superfície chique para caminhar.
+    .suffix = Ciano
+
+ent-CarpetWhite = tapete
+    .desc = Uma superfície chique para caminhar.
+    .suffix = Branco
+
+ent-CarpetCard = "tapete" de papelão
+    .desc = Até linóleo é melhor.
