@@ -45,3 +45,20 @@ ent-Omnitool = omnitool
 
 ent-RollingPin = rolo de massa
      .desc = Usado para amassar massa.
+
+ent-NetworkConfigurator = configurador de rede
+    .desc = Uma ferramenta para conectar dispositivos entre si. Tem dois modos: o modo lista, para conectar vários dispositivos de uma vez, e o modo conexão, para conexões avançadas.
+
+ent-RPD = RPD
+    .desc = O dispositivo de tubulação rápida permite instalar e remover rapidamente estruturas atmosféricas. Precisa de matéria comprimida para funcionar.
+
+ent-RCDRecharging = RCD experimental
+    .desc = Dispositivo de construção rápida montado em ciborgue que cria matéria comprimida na hora com um fabricador interno.
+    .suffix = Autorrecarga
+
+ent-RCDExperimental = RCD experimental
+    .desc = Um dispositivo de construção rápida aprimorado com bluespace que gera sua própria matéria comprimida.
+    .suffix = Admeme
+
+ent-RCDEmpty = RCD
+    .desc = Um dispositivo de construção avançado que pode colocar/remover paredes, pisos e eclusas de ar rapidamente.

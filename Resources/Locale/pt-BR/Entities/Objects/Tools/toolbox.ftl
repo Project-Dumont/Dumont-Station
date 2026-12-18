@@ -15,3 +15,7 @@ ent-ToolboxSyndicate = toolbox suspeita
 
 ent-ToolboxGolden = toolbox dourada
      .desc = Uma caixa de ferramentas de ouro maciço. Um rapper mataria por isso.
+
+ent-ToolboxElectricalTurret = toolbox elétrica
+    .desc = Uma caixa de ferramentas normalmente abastecida com equipamentos elétricos.
+    .suffix = Sindicato, Torreta
