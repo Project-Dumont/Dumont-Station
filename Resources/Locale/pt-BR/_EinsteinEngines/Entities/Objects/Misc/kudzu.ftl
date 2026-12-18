@@ -1,0 +1,1 @@
+ent-ShadowkinShadow = névoa shadowkin

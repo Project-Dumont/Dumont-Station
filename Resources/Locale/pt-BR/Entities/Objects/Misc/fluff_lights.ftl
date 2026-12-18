@@ -15,3 +15,6 @@ ent-Floodlight = holofote
 
 ent-FloodlightBroken = holofote quebrado
      .desc = Um poste com luzes poderosas montadas nele. Está quebrado.
+
+ent-LampInterrogator = lâmpada de interrogatório
+    .desc = Lâmpada ultrabrilhante para o policial mau.
