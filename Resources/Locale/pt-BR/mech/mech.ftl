@@ -31,8 +31,8 @@ ent-MechDurandBattery = { ent-MechDurand }
 mech-verb-enter = Enter
 mech-verb-exit = Exit
 
-mech-equipment-begin-install = Installing the {THE($item)}...
-mech-equipment-finish-install = Finished installing the {THE($item)}
+mech-equipment-begin-install = Instalando { ARTIGO-O($item) } { $item }...
+mech-equipment-finish-install = Instalação { PREPOSICAO-DE($item) } { $item } concluída
 
 mech-equipment-select-popup = {$item} selected
 mech-equipment-select-none-popup = Nothing selected

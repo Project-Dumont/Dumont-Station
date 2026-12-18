@@ -1,90 +1,97 @@
-book-text-demonomicon1 = How To Summon a Demon
-          - by J.G. Wizgerald
+book-text-demonomicon1 =
+    Como Invocar um Demônio
+    - por J.G. Wizgerald
+    
+    1. todo terminar de escrever o guia de invocação de demônios
 
-          1. todo finish writing demon summoning guide
+book-text-demonomicon2 =
+    Como Invocar um Limão
+    - por J.G. Wizgerald
+    
+    1. todo terminar de escrever o guia de invocação de limões
+    2. PERa. Erro de digitação. Puta merda. Foi mal, galera
 
-book-text-demonomicon2 = How To Summon a Lemon
-          - by J.G. Wizgerald
+book-text-demonomicon3 =
+    Nomes Maneiros de Demônios Que Eu Achei
+    - por Sra. Mossrock
+    
+    Abraxas
+    Nephilim
+    Baal
+    Leviatã
+    Gary
+    Moloch
+    Cila
+    Phenex
 
-          1. todo finish writing lemon summoning guide
-          2. WAit. Typo. Oh shit. Sorry guys
+book-text-chemistry-insane =
+    GUIA DE QUÍMICA DO IGOR QUÍMICA SOBRE QUÍMICA
+    
+    TÍTULO: GUIA DE QUÍMICA
+    
+    RESUMO: GUIA DE QUÍMICA
+    
+    SEÇÃO: SÁBIAS PALAVRAS DE IGOR QUÍMICA
+    
+    MINHA DICA NÚMERO UM. É SEMPRE SE DIVERTIR. VOCÊ NUNCA SABE QUANDO TUDO VAI ACABAR.
+    ENTÃO SÓ CONTINUE!!
+    
+    MINHA DICA NÚMERO DOIS. EU SIMPLESMENTE NÃO CONSIGO PARAR DE MOER MACACÕES, PORRA. MEUS "COLEGAS" (agentes) FICAM GRITANDO COMIGO
+    PARA PARAR E QUE 'isso vai sair do nosso salário' MAS O NEGÓCIO É BOM DEMAIS. EU SOU TIPO UM GÊNIO DA DECORAÇÃO DE INTERIORES.
+    SAXOFONES E BATERIAS ME DISTRAEM DISSO MAS EU SEMPRE VOLTO PROS MACACÕES. UHUUU.
+    
+    MINHA DICA NÚMERO TRÊS. OBRIGADO POR LER!! IGOR QUÍMICA
+    
+    CONCLUSÃO: IGOR QUÍMICA
 
-book-text-demonomicon3 = Cool Demon Names I Found
-      - by Ms. Mossrock
+book-text-botanics = ** Aplicações de Espécimes Botânicos Encontrados em Territórios da Nanotrasen **
+    
+    Muitas plantas, quando moídas, produzem substâncias químicas úteis. S. (spessmens) papaver e S. aloe vera
+    são conhecidas por suas propriedades curativas básicas.
+    
+    S. lucidum, ou lingzhi, é conhecido por sua potente capacidade de salvar das toxinas quem está à beira da morte. Comer demais
+    é conhecido por causar efeitos adversos.
+    
+    S. amanita, um espécime fortemente venenoso (Descanse em Paz, Sir Alacaster), e S. galactica, uma
+    antitoxina aparentemente comum, parecem ter algum tipo de relação entre si.
+    
+    Algumas pesquisas estão sendo feitas com combinações das plantas medicinais discutidas, e elas podem ser frutíferas.
+    
+    ----
+    
+    - escrito por James Alacaster e Golzuk Amaranth
 
-      Abraxas
-      Nephilim
-      Baal
-      Leviathan
-      Gary
-      Moloch
-      Scylla
-      Phenex
+book-text-gnome =
+    Salve Nosso Rei Gnomo
+    
+    Aquele que é o grande cartógrafo que colocou nossa espécie no mundo da Ilha!
+    
+    Aquele que ama quem tem os maiores Chapéus!
+    
+    Abatido pelos malfeitores que não sabem apreciar nossa espécie!
+    
+    Nossa vingança será completa! Ele Se Erguerá mais uma vez! hee Hoo!
 
-book-text-chemistry-insane = IGOR CHEMISTRY GUIDE TO CHEMISTRY
+book-text-fishing =
+    Quando eu crescer, quero ser um dos coletores do mar espacial!
+    
+    Acho que antes do fim dos meus dias eu quero pescar o lendário peixe espacial!
+    
+    Eu sou como um ratinho navegando pelos mares de queijo! Os desgraçados vêm acabar comigo, mas eu sou esperto como um gato e sortudo como ninguém!
+    
+    Pressione <L BUMPER> e <R TRIGGER> para ativar o minigame de pesca.
+    
+    - Sgt. John Baker Aclopoly
 
-      TITLE: GUIDE TO CHEMISTRY
-
-      ABSTRACT: GUIDE TO CHEMISTRY
-
-      SECTION: WISE WORDS OF IGOR CHEMISTRY
-
-      MY NUMBER ONE TIP. IS TO ALWAYS HAVE FUN. YOU NEVER KNOW WHEN IT'LL ALL END.
-      SO JUST KEEP AT IT!!
-
-      MY NUMBER TWO TIP. I JUST CAN'T STOP FUCKING GRINDING UP JUMPSUITS. MY "COLLEAGUES" (agents) KEEP YELLING AT ME
-      TO STOP AND THAT 'itll come out of our paychecks' BUT THE STUFF IS SO GOOD. I'M LIKE AN INTERIOR DECORATION GENIUS.
-      SAXOPHONES AND BATTERIES TAKE MY MIND OFF OF IT BUT I'M ALWAYS BACK TO THE JUMPSUITS. HOO WEE.
-
-      MY NUMBER THREE TIP. THANK YOU FOR READING!! IGOR CHEMISTRY
-
-      CONCLUSION: IGOR CHEMISTRY
-
-book-text-botanics = ** Applications of Botanical Specimens Found In Nanotrasen Territories **
-
-      Many plants, when ground, yield useful chemicals. S. (spessmens) papaver and S. aloe vera
-      are known for their basic healing properties.
-
-      S. lucidum, or lingzhi, is known for its potent ability to save those near death from toxins. Eating too much
-      is known to cause adverse effects.
-
-      S. amanita, a powerfully poisonous specimen (Rest In Peace Sir Alacaster), and S. galactica, a
-      seemingly ordinary antitoxin, appear to have some sort of relation to eachother.
-
-      Some research is being done on combinations of the medicinal plants discussed, and they may prove fruitful.
-
-      ----
-
-      - penned by James Alacaster and Golzuk Amaranth
-
-book-text-gnome = All Hail Our Gnome King
-
-      He who is the grand cartographer who placed our kind into the world of the Island!
-
-      He who loves those with the largest of Hats!
-
-      Struck down by the evildoers who cannot appreciate our kind!
-
-      Our revenge will be dealt in full! He will Rise once more! hee Hoo!
-
-book-text-fishing = When I grow up, I want to be one of the harvesters of the space sea!
-
-      I think before my days are done I want to catch the fabled space fish!
-
-      I'm like a little rat sailing the seas of cheese! The bastards come to end me but I am as sly as a cat and as lucky as they come!
-
-      Press the <L BUMPER> and <R TRIGGER> to activate the fishing minigame.
-
-      - Sgt. John Baker Aclopoly
-
-book-text-detective = CHAPTER 1: SMALL ADVENTURES IN A BIG STATION
-
-      This station is filled with crime and grime...
-
-      I was shooting hoops down on Bagel when I heard a cry and a laser shot. I walked under the table nearby to hide, but there wasn't a second shot.
-
-      Outside, the engineerin chief got blasted by two Syndies hooked up with some fierce contraband. There wasn't enough of him for an open casket funeral.
-
-      Things always go wild here.. I'll never look at clowns the same.
-
-      The question is.. Who did it?
+book-text-detective =
+    CAPÍTULO 1: PEQUENAS AVENTURAS NUMA GRANDE ESTAÇÃO
+    
+    Esta estação está cheia de crime e sujeira...
+    
+    Eu estava jogando basquete lá na Bagel quando ouvi um grito e um tiro de laser. Fui para debaixo da mesa ali perto para me esconder, mas não houve um segundo tiro.
+    
+    Lá fora, o Engenheiro chefe tinha sido explodido por dois Sindicalistas equipados com um contrabando pesado. Não sobrou o bastante dele para um velório de caixão aberto.
+    
+    As coisas sempre saem do controle por aqui... Nunca mais vou olhar para palhaços do mesmo jeito.
+    
+    A pergunta é... Quem foi?

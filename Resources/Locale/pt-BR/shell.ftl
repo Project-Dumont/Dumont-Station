@@ -24,7 +24,7 @@ shell-argument-uid = UIDdeEntidade
 
 ## Guards
 
-shell-entity-is-not-mob = Target entity is not a mob!
+shell-entity-is-not-mob = A entidade alvo não é um mob!
 shell-invalid-entity-id = ID de entidade inválido.
 shell-invalid-grid-id = ID de grade inválido.
 shell-invalid-map-id = ID de mapa inválido

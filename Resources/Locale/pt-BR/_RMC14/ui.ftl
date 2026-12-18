@@ -13,12 +13,13 @@ rmc-ui-lobby-message-description = Mostrada para os jogadores no Lobby.
   Tenha certeza que a sua mensagem não quebra as regras.
   Se não tem certeza, mande um ahelp! (F1)
 rmc-ui-shoutout = Round-end shoutout
-rmc-ui-shoutout-nt-title = Name to use for the round-end Nanotrasen shoutout.
+rmc-ui-shoutout-nt-title = Nome a usar no agradecimento da Nanotrasen no fim da rodada.
 rmc-ui-shoutout-nt-description = Displayed at round end as "NanoTrasen financiada por: " then your name.
 rmc-ui-shoutout-example = Exemplo:
-rmc-ui-shoutout-info = Each name is randomly chosen between all the Patrons of this tier.
-  Make sure the names you choose are in-character and don't break the rules.
-  If you aren't sure, ask in AHelp! (F1)
+rmc-ui-shoutout-info =
+    Cada nome é escolhido aleatoriamente entre todos os Patrons deste nível.
+    Garanta que os nomes escolhidos sejam coerentes com o personagem e não quebrem as regras.
+    Se não tiver certeza, pergunte no AHelp! (F1)
 rmc-ui-save = Salvar
 
 rmc-ui-ghost-color = Ghost Color
