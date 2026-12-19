@@ -13,3 +13,12 @@ ent-ClothingHeadHatElf = chapéu de elfo
     .desc = O chapéu do ajudante do Papai Noel.
 ent-ClothingUniformElf = macacão de elfo
     .desc = Uma fantasia de elfo completa, com meias listradas de vermelho e branco.
+
+job-name-santa-claus = Papai Noel
+job-description-santa-claus = Ho! Ho! É natal! Distribua presentes pra tripulação com o seu lançador. Disponível de 24 a 26 de dezembro.
+JobSantaClaus = Papai Noel
+santa-cannon-not-santa = Só o Papai Noel consegue usar isso!
+
+ent-SantaClausPDA = PDA do Papai Noel
+    .desc = Ho! Ho! Ho!
+ent-SantaClausIDCard = ID de Papai Noel

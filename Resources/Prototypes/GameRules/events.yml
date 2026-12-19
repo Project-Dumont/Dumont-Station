@@ -181,7 +181,6 @@
     - id: FloorGoblinMidRound # Goobstation
     - id: ClownGoblinMigration # Goobstation - New Midrounds
     - id: SantaClausSpawn # Goobstation, only during FestiveSeason
-    - id: SantaClausSpawnChristmasDay # Goobstation, only during Christmas
 
 - type: entityTable
   id: BasicAntagEventsTable

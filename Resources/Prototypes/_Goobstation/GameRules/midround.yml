@@ -627,7 +627,8 @@
   components:
   - type: StationEvent
     requiredHoliday: FestiveSeason # Dumont
-    weight: 1
+    excludedHoliday: Christmas # Dumont
+    weight: 5 # Dumont - 1 > 5
     earliestStart: 3
     minimumPlayers: 10
     maxOccurrences: 1
@@ -639,14 +640,6 @@
     max: 0 # Dumont
     table:
       id: SantaClaus
-
-- type: entity
-  id: SantaClausSpawnChristmasDay # higher chance during christmas day
-  parent: SantaClausSpawn
-  components:
-  - type: StationEvent
-    requiredHoliday: Christmas # Dumont
-    weight: 25
 
 #Contractor
 - type: entity

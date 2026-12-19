@@ -367,6 +367,10 @@ public sealed class EventManagerSystem : EntitySystem
         if (stationEvent.RequiredHoliday is { } holiday && !_holiday.IsCurrentlyHoliday(holiday))
             return false;
 
+        // Dumont
+        if (stationEvent.ExcludedHoliday is { } excluded && _holiday.IsCurrentlyHoliday(excluded))
+            return false;
+
         if (stationEvent.MaxOccurrences.HasValue && GetOccurrences(prototype) >= stationEvent.MaxOccurrences.Value)
         {
             return false;

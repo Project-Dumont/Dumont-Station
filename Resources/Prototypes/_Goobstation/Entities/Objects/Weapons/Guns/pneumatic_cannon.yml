@@ -171,3 +171,10 @@
     rechargeCooldown: 5
     rechargeSound:
       path: /Audio/_Goobstation/Weapons/Guns/Gunshots/merrychristmas.ogg
+  # Dumont start
+  - type: RestrictGunshotsByUserTag
+    contains:
+    - SantaClaus
+    messages:
+    - santa-cannon-not-santa
+  # Dumont end

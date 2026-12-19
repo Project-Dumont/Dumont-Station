@@ -208,5 +208,8 @@ public sealed partial class StationEventComponent : Component
     /// </summary>
     [DataField]
     public ProtoId<HolidayPrototype>? RequiredHoliday;
+
+    [DataField]
+    public ProtoId<HolidayPrototype>? ExcludedHoliday;
     // Dumont end
 }

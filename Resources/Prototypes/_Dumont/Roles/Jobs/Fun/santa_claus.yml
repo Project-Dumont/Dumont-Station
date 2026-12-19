@@ -1,0 +1,64 @@
+- type: playTimeTracker
+  id: JobSantaClaus
+
+- type: job # the slot is added by StationJobsSystem during xmas!!
+  id: SantaClaus
+  name: job-name-santa-claus
+  description: job-description-santa-claus
+  playTimeTracker: JobSantaClaus
+  requirements:
+  - !type:DepartmentTimeRequirement
+    department: Civilian
+    time: 18000 # 5 hours
+  startingGear: SantaClausGear
+  icon: "JobIconSantaClaus"
+  joinNotifyCrew: true
+  supervisors: job-supervisors-hop
+  canBeAntag: false
+  access:
+  - Service
+  - Maintenance
+  special:
+  - !type:AddImplantSpecial
+    implants: [ SadTromboneImplant ]
+  - !type:AddComponentSpecial
+    components:
+    - type: Santa
+
+- type: startingGear
+  id: SantaClausGear
+  equipment:
+    jumpsuit: ClothingSimpleUnderwear
+    shoes: ClothingShoesColorBrown
+    head: ClothingHeadHatSantahat
+    eyes: ClothingEyesGlasses
+    gloves: ClothingHandsGlovesColorWhite
+    outerClothing: ClothingOuterSanta
+    id: SantaClausPDA
+    ears: ClothingHeadsetService
+  inhand:
+  - SantaCannonRegenerating
+
+- type: roleLoadout
+  id: JobSantaClaus
+  groups:
+  - GroupTankHarness
+  - CivilianBackpackRequired
+  - Survival
+  - Trinkets
+  - GroupSpeciesBreathTool
+  - PassengerEnvirohelmet
+  - PassengerEnvirosuit
+  - PassengerEnvirogloves
+  - PassengerEnviroboots
+
+- type: chameleonOutfit
+  id: SantaClausChameleonOutfit
+  job: SantaClaus
+  equipment:
+    head: ClothingHeadHatSantahat
+    eyes: ClothingEyesGlasses
+    gloves: ClothingHandsGlovesColorWhite
+    outerClothing: ClothingOuterSanta
+    shoes: ClothingShoesColorBrown
+    id: SantaClausPDA
