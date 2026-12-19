@@ -59,7 +59,33 @@ public sealed partial class DnaModifierSystem
         // Keep the UI synchronized with both the requested state and the
         // components actually applied to the entity.
         return gene.Active && subject.Comp.AppliedGenes.Contains(gene.EnzymesPrototypeId);
+    }
 
+    /// <summary>
+    /// Activates the gene linked to a character trait's genetic deficiency.
+    /// The trait system has already added the trait's own components, so the
+    /// gene does not claim them: if the gene is disabled later the disability
+    /// stays. The gene still becomes active in the DNA console and its
+    /// <see cref="StructuralEnzymesPrototype.CostInstability"/> is counted.
+    /// </summary>
+    public void ActivateTraitGene(Entity<DnaModifierComponent> subject, string geneId)
+    {
+        if (subject.Comp.EnzymesPrototypes == null)
+            return;
+
+        var gene = subject.Comp.EnzymesPrototypes.FirstOrDefault(g => g.EnzymesPrototypeId == geneId);
+        if (gene == null || gene.Dormant)
+            return;
+
+        // Trait genes are part of the character's biology, like intrinsic
+        // genes, so keep them across cloning and form changes.
+        subject.Comp.IntrinsicGenes.Add(geneId);
+        if (gene.Active && subject.Comp.GeneComponents.ContainsKey(geneId))
+            return;
+
+        gene.Active = true;
+        TryChangeStructuralEnzymes(subject);
+        Dirty(subject);
     }
 
     private readonly HashSet<string> _discoveredGenes = new();
