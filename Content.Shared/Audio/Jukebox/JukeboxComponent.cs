@@ -10,6 +10,7 @@ using Content.Shared._Gabystation.Jukebox;
 using Robust.Shared.GameStates;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization;
+using Robust.Shared.Timing;
 
 namespace Content.Shared.Audio.Jukebox;
 
@@ -66,6 +67,23 @@ public sealed partial class JukeboxComponent : Component
     public float MinSlider = 0f;
     public float MaxSlider = 100f;
     // /Estação Pirata
+
+
+    // Note: Both of these are technically mutually exclusive, since Loop just loops one song instead of the playlist.
+    // However, i chose to do it this way in case playlist loop is needed/wanted.
+    /// <summary>
+    /// Whether to shuffle, AKA, play a random song as soon as the current one finishes.
+    /// </summary>
+    [ViewVariables, AutoNetworkedField]
+    public bool DoShuffle = false;
+
+
+    /// <summary>
+    /// Whether to loop the current song.
+    /// </summary>
+    [ViewVariables, AutoNetworkedField]
+    public bool DoLoop = false;
+
 }
 
 [Serializable, NetSerializable]
@@ -96,6 +114,15 @@ public sealed class JukeboxSetVolumeMessage(float volume) : BoundUserInterfaceMe
     public float Volume { get; } = volume;
 }
 // </Estação Pirata>
+
+[Serializable, NetSerializable]
+public sealed class JukeboxToggleLoopMessage : BoundUserInterfaceMessage;
+
+[Serializable, NetSerializable]
+public sealed class JukeboxToggleShuffleMessage : BoundUserInterfaceMessage;
+
+
+public sealed class JukeboxSongFinishedEvent : HandledEntityEventArgs;
 
 [Serializable, NetSerializable]
 public enum JukeboxVisuals : byte
