@@ -233,6 +233,9 @@ public sealed partial class JukeboxMenu : FancyWindow
         }
 
         ShuffleButton.Disabled = isLooped;
-        LoopButton.Disabled = isShuffled;        
+        ShuffleButton.Pressed = isShuffled;
+        
+        LoopButton.Disabled = isShuffled;
+        LoopButton.Pressed = isLooped;
     }
 }
