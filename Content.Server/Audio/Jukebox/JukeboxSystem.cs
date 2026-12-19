@@ -46,9 +46,10 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 using System.ComponentModel;
+using System.Linq;
 using System.Net.Security;
 using System.Reflection.Metadata;
-using System.Runtime.CompilerServices;
+using System.Collections.Generic;
 using Content.Server._Gabystation.Jukebox;
 using Content.Server.Power.Components;
 using Content.Server.Power.EntitySystems;
@@ -65,6 +66,7 @@ using Robust.Shared.Player;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Random;
 using Robust.Shared.Spawners;
+using Robust.Shared.Audio.Systems;
 using JukeboxComponent = Content.Shared.Audio.Jukebox.JukeboxComponent;
 
 namespace Content.Server.Audio.Jukebox;
@@ -78,6 +80,7 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
     [Dependency] private ItemToggleSystem _toggle = default!;
 
     [Dependency] private IRobustRandom _random = default!;
+    [Dependency] private SharedAudioSystem _audio = default!;
 
     public override void Initialize()
     {
@@ -103,30 +106,45 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
         ent.Comp.DoLoop = !ent.Comp.DoLoop;
 
         Dirty(ent);
-        UpdateLoopingBehaviour(ent);
     }
 
-    private void UpdateLoopingBehaviour(Entity<JukeboxComponent> ent)
+    private void OnSongFinished(EntityUid uid, JukeboxComponent component, JukeboxSongFinishedEvent ev)
     {
-        if (!Exists(ent.Comp.AudioStream))
+        if (DoLoop(uid, component))
             return;
 
-        var stream = ent.Comp.AudioStream.Value;
-        if (!TryComp<AudioComponent>(stream, out var audioComp))
+        if (DoShuffle(uid, component))
             return;
+    }
+    private bool DoShuffle(EntityUid ent, JukeboxComponent comp)
+    {
+        if (!comp.DoShuffle)
+            return false;
 
-        audioComp.Looping = ent.Comp.DoLoop;
-        audioComp.Params = audioComp.Params.WithLoop(ent.Comp.DoLoop);
-        DirtyField(stream, audioComp, nameof(AudioComponent.Params));
+        if (comp.DoLoop)
+            return false;
 
-        if (ent.Comp.DoLoop)
-        {
-            RemComp<TimedDespawnComponent>(stream);
-        }
-        else if (audioComp.State == AudioState.Playing)
-        {
-            Audio.SetState(stream, AudioState.Playing, force: true, component: audioComp);
-        }
+        comp.SelectedSongId = SelectRandomSong();
+        Restart(ent, comp);
+        return true;
+    }
+
+    private bool DoLoop(EntityUid uid, JukeboxComponent comp)
+    {
+        if (!comp.DoLoop)
+            return false;
+
+        if (comp.DoShuffle)
+            return false;
+
+        Restart(uid, comp);
+        return true;
+    }
+
+    public void Restart(EntityUid uid, JukeboxComponent comp)
+    {
+        comp.AudioStream = Audio.Stop(comp.AudioStream);
+        JukeboxPlay(uid, comp);
     }
 
     private void OnJukeboxToggleShuffle(Entity<JukeboxComponent> ent, ref JukeboxToggleShuffleMessage msg)
@@ -134,24 +152,9 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
         ent.Comp.DoShuffle = !ent.Comp.DoShuffle;
         Dirty(ent);
     }
-
-    private void OnSongFinished(EntityUid uid, JukeboxComponent component, JukeboxSongFinishedEvent ev)
-    {
-        if (component.DoLoop)
-            return;
-
-        if (!component.DoShuffle)
-            return;
-
-        component.SelectedSongId = SelectRandomSong();
-
-        component.AudioStream = Audio.Stop(component.AudioStream);
-        JukeboxPlay(uid, component);
-    }
-
     private ProtoId<JukeboxPrototype> SelectRandomSong()
     {
-        var protos = EnumeratePrototypes<JukeboxPrototype>();
+        var protos = _protoManager.EnumeratePrototypes<JukeboxPrototype>();
         return _random.Pick(protos.ToList());
     }
 
@@ -200,8 +203,6 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
 
             Dirty(uid, component);
         }
-
-        UpdateLoopingBehaviour(Entity(uid, component));
     }
 
     private void OnJukeboxPause(Entity<JukeboxComponent> ent, ref JukeboxPauseMessage args)
@@ -254,13 +255,10 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
 
     private void OnJukeboxSelected(EntityUid uid, JukeboxComponent component, JukeboxSelectedMessage args)
     {
-        if (!Audio.IsPlaying(component.AudioStream))
-        {
-            component.SelectedSongId = args.SongId;
-            DirectSetVisualState(uid, JukeboxVisualState.Select);
-            component.Selecting = true;
-            component.AudioStream = Audio.Stop(component.AudioStream);
-        }
+        component.SelectedSongId = args.SongId;
+        DirectSetVisualState(uid, JukeboxVisualState.Select);
+        component.Selecting = true;
+        Restart(uid, component);
 
         Dirty(uid, component);
     }
