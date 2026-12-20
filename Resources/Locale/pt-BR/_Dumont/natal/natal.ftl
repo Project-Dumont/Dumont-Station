@@ -22,3 +22,5 @@ santa-cannon-not-santa = Só o Papai Noel consegue usar isso!
 ent-SantaClausPDA = PDA do Papai Noel
     .desc = Ho! Ho! Ho!
 ent-SantaClausIDCard = ID de Papai Noel
+
+xmas-weather-storm-warning = Devido a um milagre metereologico, uma nevasca deve chegar no setor em cerca de { $minutes } minutos. Visibilidade no espaço será comprometida, lembrem-se de se manter aquecidos para que o trabalho possa continuar!

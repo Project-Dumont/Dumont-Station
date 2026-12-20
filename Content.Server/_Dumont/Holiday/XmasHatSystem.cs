@@ -12,14 +12,14 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server._Dumont.Holiday;
 
-public sealed class XmasHatSystem : EntitySystem
+public sealed partial class XmasHatSystem : EntitySystem
 {
-    [Dependency] private readonly HolidaySystem _holiday = default!;
-    [Dependency] private readonly InventorySystem _inventory = default!;
-    [Dependency] private readonly SharedStorageSystem _storage = default!;
-    [Dependency] private readonly SharedHandsSystem _hands = default!;
-    [Dependency] private readonly FoldableSystem _foldable = default!;
-    [Dependency] private readonly EntityWhitelistSystem _whitelist = default!;
+    [Dependency] private HolidaySystem _holiday = default!;
+    [Dependency] private InventorySystem _inventory = default!;
+    [Dependency] private SharedStorageSystem _storage = default!;
+    [Dependency] private SharedHandsSystem _hands = default!;
+    [Dependency] private FoldableSystem _foldable = default!;
+    [Dependency] private EntityWhitelistSystem _whitelist = default!;
 
     private const string HeadSlot = "head";
     private const string BackSlot = "back";
