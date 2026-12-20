@@ -11,3 +11,5 @@ target-interaction-generic-right-hand = the right hand!
 target-interaction-generic-right-leg = the right leg!
 
 target-interaction-generic-torso = the torso!
+
+target-interaction-generic-head = the head!

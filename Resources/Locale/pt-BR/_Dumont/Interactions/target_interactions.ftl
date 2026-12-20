@@ -12,5 +12,4 @@ target-interaction-generic-right-leg = na perna direita!
 
 target-interaction-generic-torso = o torso!
 
-
-target-interaction-syringe-external = {$user} tenta usar a seringa, mas não sabe onde usar.
+target-interaction-generic-head = a cabeça!
