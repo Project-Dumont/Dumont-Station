@@ -62,3 +62,11 @@
     outerClothing: ClothingOuterSanta
     shoes: ClothingShoesColorBrown
     id: SantaClausPDA
+
+- type: weightedRandomEntity
+  id: SantaCannonPresents
+  weights:
+    PresentRandom: 1
+    PresentRandomUnsafe: 0.5
+    PresentRandomInsane: 0.25
+    PresentRandomCoal: 0.15
