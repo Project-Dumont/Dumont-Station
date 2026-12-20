@@ -60,7 +60,9 @@ public sealed partial class SharedTargetInteractionSystem : EntitySystem
         if (_timing.CurTime < comp.LastUsed + comp.Delay)
             return;
 
-        _popup.PopupPredictedCursor(Loc.GetString(comp.FailureMessage), user);
+        _popup.PopupPredictedCursor(
+            Loc.GetString("target-interaction-generic-popup", ("bodyPart", Loc.GetString(comp.FailureMessage))),
+            user);
 
         if (comp.FailureMessageExternal is not { } extMsg)
             return;

@@ -45,5 +45,5 @@ public sealed partial class TargetInteractionComponent : Component
     /// </summary>
     [DataField]
     [ViewVariables(VVAccess.ReadWrite)]
-    public bool DoToSelf = false;
+    public bool DoToSelf = true;
 }
