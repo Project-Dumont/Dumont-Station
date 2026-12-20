@@ -86,7 +86,7 @@ public sealed class TraitSystem : EntitySystem
                 TryComp<DnaModifierComponent>(mob, out var dnaModifier))
             {
                 EntityManager.System<DnaModifierSystem>()
-                    .ActivateTraitGene((mob, dnaModifier), geneticGene.Id);
+                    .ActivateTraitGene((mob, dnaModifier), geneticGene.Id, traitPrototype);
             }
 
             // Einstein Engines - Language begin (remove this if trait system refactor)

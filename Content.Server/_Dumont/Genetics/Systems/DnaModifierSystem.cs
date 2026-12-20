@@ -28,6 +28,7 @@ using Content.Shared.Mobs;
 using Content.Shared.Mobs.Components;
 using Content.Shared.Mobs.Systems;
 using Content.Shared.Popups;
+using Content.Shared.Traits;
 using Robust.Shared.Enums;
 using Robust.Shared.GameObjects.Components.Localization;
 using Robust.Shared.Log;
@@ -1065,6 +1066,15 @@ public sealed partial class DnaModifierSystem : SharedDnaModifierSystem
                     if (!HasComp(ent, entry.Value.Component.GetType()))
                         owned.Add(entry.Value.Component.GetType());
                 EntityManager.AddComponents(ent, prototype.AddComponent, false);
+            }
+            // Trait genes must bring the trait's own components back when
+            // they are re-enabled after a cure. The trait may use components
+            // that differ from the gene prototype (e.g. Deaf vs Deafness).
+            if (ent.Comp.IntrinsicGenes.Contains(id) && TryGetTraitGene(id, out var trait))
+            {
+                foreach (var entry in trait.Components)
+                    owned.Add(entry.Value.Component.GetType());
+                EntityManager.AddComponents(ent, trait.Components, false);
             }
             ent.Comp.GeneComponents[id] = owned;
             ent.Comp.AppliedGenes.Add(id);

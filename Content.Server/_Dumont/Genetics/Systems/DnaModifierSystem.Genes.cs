@@ -2,6 +2,7 @@
 using System.Linq;
 using Content.Shared.Genetics;
 using Content.Shared.Genetics.Systems;
+using Content.Shared.Traits;
 
 namespace Content.Server.Genetics.System;
 
@@ -64,11 +65,12 @@ public sealed partial class DnaModifierSystem
     /// <summary>
     /// Activates the gene linked to a character trait's genetic deficiency.
     /// The trait system has already added the trait's own components, so the
-    /// gene does not claim them: if the gene is disabled later the disability
-    /// stays. The gene still becomes active in the DNA console and its
+    /// gene takes ownership of them: disabling the gene later removes the
+    /// disability, just like disabling an ordinary gene removes its effect.
+    /// The gene also becomes active in the DNA console and its
     /// <see cref="StructuralEnzymesPrototype.CostInstability"/> is counted.
     /// </summary>
-    public void ActivateTraitGene(Entity<DnaModifierComponent> subject, string geneId)
+    public void ActivateTraitGene(Entity<DnaModifierComponent> subject, string geneId, TraitPrototype trait)
     {
         if (subject.Comp.EnzymesPrototypes == null)
             return;
@@ -80,12 +82,52 @@ public sealed partial class DnaModifierSystem
         // Trait genes are part of the character's biology, like intrinsic
         // genes, so keep them across cloning and form changes.
         subject.Comp.IntrinsicGenes.Add(geneId);
-        if (gene.Active && subject.Comp.GeneComponents.ContainsKey(geneId))
-            return;
-
         gene.Active = true;
         TryChangeStructuralEnzymes(subject);
+
+        // Conflicts can deactivate the gene during the refresh above. In that
+        // case leave the trait's components alone and let the other gene win.
+        if (!gene.Active)
+        {
+            Dirty(subject);
+            return;
+        }
+
+        // The trait added these components before the gene existed, so the
+        // normal "missing component" ownership pass did not claim them. Claim
+        // them now: a pure enzyme injection (all genes inactive) will remove
+        // them and visually cure the trait's disability.
+        if (!subject.Comp.GeneComponents.TryGetValue(geneId, out var owned))
+        {
+            owned = new HashSet<Type>();
+            subject.Comp.GeneComponents[geneId] = owned;
+        }
+
+        foreach (var entry in trait.Components)
+            owned.Add(entry.Value.Component.GetType());
+
+        subject.Comp.AppliedGenes.Add(geneId);
         Dirty(subject);
+    }
+
+    /// <summary>
+    /// Finds the trait that declares the given gene as its genetic deficiency.
+    /// Used when a trait gene is re-enabled so the trait's own components
+    /// (which may differ from the gene's prototype components) come back too.
+    /// </summary>
+    private bool TryGetTraitGene(string geneId, out TraitPrototype trait)
+    {
+        foreach (var candidate in _prototype.EnumeratePrototypes<TraitPrototype>())
+        {
+            if (candidate.GeneticGene?.Id != geneId)
+                continue;
+
+            trait = candidate;
+            return true;
+        }
+
+        trait = default!;
+        return false;
     }
 
     private readonly HashSet<string> _discoveredGenes = new();

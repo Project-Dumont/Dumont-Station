@@ -3,9 +3,11 @@
 using System.Linq;
 using Content.Server.Genetics.System;
 using Content.Server.Traits;
+using Content.Shared.Eye.Blinding.Components;
 using Content.Shared.Genetics;
 using Content.Shared.Preferences;
 using Content.Shared.Speech.Muting;
+using Content.Shared.Traits;
 using Content.Shared.Traits.Assorted;
 using Robust.Shared.GameObjects;
 using Robust.Shared.Prototypes;
@@ -86,7 +88,7 @@ public sealed class DnaTraitGeneTest
     }
 
     [Test]
-    public async Task DisablingTraitGeneKeepsTraitDisability()
+    public async Task DisablingTraitGeneCuresTraitDisability()
     {
         await using var pair = await PoolManager.GetServerClient(new PoolSettings { Connected = true });
         var server = pair.Server;
@@ -108,21 +110,27 @@ public sealed class DnaTraitGeneTest
             var gene = comp.EnzymesPrototypes!.Single(g => g.EnzymesPrototypeId == "MutationBlindness");
             Assert.That(dna.IsGeneActive((body, comp), gene), Is.True);
             Assert.That(entMan.HasComponent<PermanentBlindnessComponent>(body), Is.True,
-                "the trait must still apply its own disability component");
+                "the trait must apply its own disability component");
 
             dna.SetGeneActive((body, comp), gene, false);
 
             Assert.That(gene.Active, Is.False, "the gene toggle must turn the gene off");
             Assert.That(comp.Instability, Is.EqualTo(0), "turning the gene off removes its discount");
-            Assert.That(entMan.HasComponent<PermanentBlindnessComponent>(body), Is.True,
-                "turning the gene off must not remove the disability granted by the trait");
+            Assert.That(dna.IsGeneActive((body, comp), gene), Is.False,
+                "the gene must disappear from the active gene list");
+            Assert.That(entMan.HasComponent<PermanentBlindnessComponent>(body), Is.False,
+                "turning the gene off must cure the disability granted by the trait");
+
+            var blindable = entMan.GetComponent<BlindableComponent>(body);
+            Assert.That(blindable.MinDamage, Is.EqualTo(0), "the blindness floor must be reset");
+            Assert.That(blindable.EyeDamage, Is.EqualTo(0), "the eye damage must be reset");
         });
 
         await pair.CleanReturnAsync();
     }
 
     [Test]
-    public async Task TraitGeneComponentsStayWithTheTrait()
+    public async Task TraitGeneClaimsTheTraitComponents()
     {
         await using var pair = await PoolManager.GetServerClient(new PoolSettings { Connected = true });
         var server = pair.Server;
@@ -143,8 +151,82 @@ public sealed class DnaTraitGeneTest
             var comp = entMan.GetComponent<DnaModifierComponent>(body);
             var gene = comp.EnzymesPrototypes!.Single(g => g.EnzymesPrototypeId == "MutationMute");
             Assert.That(gene.Active, Is.True);
-            Assert.That(comp.GeneComponents[gene.EnzymesPrototypeId], Is.Empty,
-                "the gene must not claim ownership of a component already added by the trait");
+            Assert.That(comp.GeneComponents[gene.EnzymesPrototypeId], Does.Contain(typeof(MutedComponent)),
+                "the gene must own the component already added by the trait so it can be removed later");
+        });
+
+        await pair.CleanReturnAsync();
+    }
+
+    [Test]
+    public async Task PureEnzymeInjectionCuresTraitDisabilities()
+    {
+        await using var pair = await PoolManager.GetServerClient(new PoolSettings { Connected = true });
+        var server = pair.Server;
+        var entMan = server.EntMan;
+        var dna = server.System<DnaModifierSystem>();
+        var traits = server.System<TraitSystem>();
+        var prototypes = server.ResolveDependency<IPrototypeManager>();
+        var map = await pair.CreateTestMap();
+
+        await server.WaitAssertion(() =>
+        {
+            dna.ClearDiscoveredGenes();
+
+            foreach (var (traitId, geneId) in TraitGenes)
+            {
+                var body = entMan.Spawn("MobHuman", map.MapCoords);
+                var comp = entMan.GetComponent<DnaModifierComponent>(body);
+                var profile = HumanoidCharacterProfile.DefaultWithSpecies("Human")
+                    .WithTraitPreference(traitId, prototypes);
+                traits.ApplyTraits(body, profile);
+
+                var trait = prototypes.Index<TraitPrototype>(traitId);
+                var gene = comp.EnzymesPrototypes!.Single(g => g.EnzymesPrototypeId == geneId);
+
+                foreach (var entry in trait.Components)
+                {
+                    var type = entry.Value.Component.GetType();
+                    Assert.That(entMan.HasComponent(body, type), Is.True,
+                        $"{traitId} must apply {type.Name}");
+                }
+
+                // Pure EE injection: every non-species gene is turned off.
+                dna.ClearAppliedGenes((body, comp));
+
+                Assert.That(dna.IsGeneActive((body, comp), gene), Is.False,
+                    $"{geneId} must be inactive after pure EE injection");
+                Assert.That(comp.Instability, Is.EqualTo(0),
+                    $"{geneId} must stop discounting instability after pure EE injection");
+
+                foreach (var entry in trait.Components)
+                {
+                    var type = entry.Value.Component.GetType();
+                    Assert.That(entMan.HasComponent(body, type), Is.False,
+                        $"{traitId} must be cured by pure EE injection, but {type.Name} remained");
+                }
+
+                var geneProto = prototypes.Index<StructuralEnzymesPrototype>(geneId);
+                if (geneProto.AddComponent != null)
+                {
+                    foreach (var entry in geneProto.AddComponent)
+                    {
+                        var type = entry.Value.Component.GetType();
+                        Assert.That(entMan.HasComponent(body, type), Is.False,
+                            $"{geneId} must remove {type.Name} when the gene is turned off");
+                    }
+                }
+
+                // Re-enabling the gene must bring the trait disease back.
+                dna.SetGeneActive((body, comp), gene, true);
+
+                foreach (var entry in trait.Components)
+                {
+                    var type = entry.Value.Component.GetType();
+                    Assert.That(entMan.HasComponent(body, type), Is.True,
+                        $"{traitId} must return when {geneId} is re-enabled");
+                }
+            }
         });
 
         await pair.CleanReturnAsync();
