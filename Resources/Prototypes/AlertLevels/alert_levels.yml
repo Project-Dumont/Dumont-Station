@@ -116,14 +116,21 @@
       forceEnableEmergencyLights: true
       emergencyLightColor: DodgerBlue
       shuttleTime: 600
-    orange:
-      announcement: alert-level-orange-announcement
+    # violet:
+    #   announcement: alert-level-violet-announcement
+    #   sound: /Audio/_Gabystation/Misc/violeta_saae.ogg
+    #   color: Violet
+    #   emergencyLightColor: Violet
+    #   forceEnableEmergencyLights: true
+    #   shuttleTime: 600
+    yellow:
+      announcement: alert-level-yellow-announcement
       sound: # Dumont
-        path: /Audio/_Dumont/Announcements/Alerts/orange_alert_saae.ogg
+        path: /Audio/_Dumont/Announcements/Alerts/yellow_alert_saae.ogg
         params:
           volume: -8
-      color: Orange
-      emergencyLightColor: Orange
+      color: Yellow
+      emergencyLightColor: Goldenrod
       forceEnableEmergencyLights: true
       shuttleTime: 600 #No reduction in time as we don't have swiping for red alert like in /tg/. Shuttle times are intended to create friction, so having a way to brainlessly bypass that would be dumb
     red:
@@ -146,24 +153,14 @@
       emergencyLightColor: Pink
       forceEnableEmergencyLights: true
       shuttleTime: 600 #No reduction in time as we don't have swiping for red alert like in /tg/. Shuttle times are intended to create friction, so having a way to brainlessly bypass that would be dumb
-    violet:
-       announcement: alert-level-violet-announcement
-       sound: # Dumont
-        path: /Audio/_Dumont/Announcements/Alerts/violet_alert_saae.ogg
-        params:
-          volume: -8
-       color: Violet
-       emergencyLightColor: Violet
-       forceEnableEmergencyLights: true
-       shuttleTime: 600
-    yellow:
-      announcement: alert-level-yellow-announcement
+    orange:
+      announcement: alert-level-orange-announcement
       sound: # Dumont
-        path: /Audio/_Dumont/Announcements/Alerts/yellow_alert_saae.ogg
+        path: /Audio/_Dumont/Announcements/Alerts/orange_alert_saae.ogg
         params:
           volume: -8
-      color: Yellow
-      emergencyLightColor: Goldenrod
+      color: Orange
+      emergencyLightColor: Orange
       forceEnableEmergencyLights: true
       shuttleTime: 600
     # amber: #Dumont station

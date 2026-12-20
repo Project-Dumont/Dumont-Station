@@ -270,7 +270,7 @@
   id: Nukeops
   components:
   - type: GameRule
-    minPlayers: 40 # Who decided 20 was a safe amount for Nukies?
+    minPlayers: 30 # uh... 40 is too much
   - type: LoadMapRule
     mapPath: /Maps/_Dumont/Nonstations/nukieplanet.yml # Dumont edit with nukedroppod!
   - type: NukieOperation
