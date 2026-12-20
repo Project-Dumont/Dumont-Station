@@ -104,6 +104,7 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
     private void OnJukeboxToggleLoop(Entity<JukeboxComponent> ent, ref JukeboxToggleLoopMessage msg)
     {
         ent.Comp.DoLoop = !ent.Comp.DoLoop;
+        ent.Comp.DoShuffle = ent.Comp.DoLoop ? false : ent.Comp.DoLoop;
 
         Dirty(ent);
     }
@@ -150,6 +151,8 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
     private void OnJukeboxToggleShuffle(Entity<JukeboxComponent> ent, ref JukeboxToggleShuffleMessage msg)
     {
         ent.Comp.DoShuffle = !ent.Comp.DoShuffle;
+        ent.Comp.DoLoop = ent.Comp.DoShuffle ? false : ent.Comp.DoLoop;
+
         Dirty(ent);
     }
     private ProtoId<JukeboxPrototype> SelectRandomSong()
@@ -255,6 +258,9 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
 
     private void OnJukeboxSelected(EntityUid uid, JukeboxComponent component, JukeboxSelectedMessage args)
     {
+        if (!CanPlay(uid, component))
+            return;
+
         component.SelectedSongId = args.SongId;
         DirectSetVisualState(uid, JukeboxVisualState.Select);
         component.Selecting = true;

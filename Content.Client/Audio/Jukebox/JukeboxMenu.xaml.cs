@@ -228,7 +228,10 @@ public sealed partial class JukeboxMenu : FancyWindow
         if (bothEnabled || bothDisabled)
         {
             LoopButton.Disabled = false;
+            LoopButton.Pressed = false;
+
             ShuffleButton.Disabled = false;
+            ShuffleButton.Pressed = false;
             return; 
         }
 
