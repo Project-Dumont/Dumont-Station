@@ -87,6 +87,8 @@
 using System.Diagnostics.CodeAnalysis;
 using System.Linq;
 using Content.Server.GameTicking;
+using Content.Server.Holiday;
+using Content.Server.Shuttles.Components;
 using Content.Server.Station.Components;
 using Content.Shared.CCVar;
 using Content.Goobstation.Maths.FixedPoint;
@@ -113,6 +115,7 @@ public sealed partial class StationJobsSystem : EntitySystem
     [Dependency] private readonly IPlayerManager _player = default!;
     [Dependency] private readonly IRobustRandom _random = default!;
     [Dependency] private readonly GameTicker _gameTicker = default!;
+    [Dependency] private readonly HolidaySystem _holiday = default!; // Dumont
 
     /// <inheritdoc/>
     public override void Initialize()
@@ -156,6 +159,10 @@ public sealed partial class StationJobsSystem : EntitySystem
     {
         if (!TryComp<StationJobsComponent>(msg.Station, out var stationJobs))
             return;
+
+        // Dumont
+        if (_holiday.IsCurrentlyHoliday("Christmas") && HasComp<StationArrivalsComponent>(msg.Station))
+            stationJobs.SetupAvailableJobs.TryAdd("SantaClaus", [1, 1]);
 
         stationJobs.JobList = stationJobs.SetupAvailableJobs.ToDictionary(
             x => x.Key,

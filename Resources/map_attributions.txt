@@ -14,8 +14,10 @@
   authors: pn130, CRISOOOOO  
 
 - files: ["farragus.yml"]
-  authors: S34N, Warriorstar, CRISOOOOO  
+  authors: S34N, Warriorstar, CRISOOOOO
 
+- files: ["novolobster.yml"]
+  authors: CawsForConcern (remake), Starlight Team
 
 #Dumont Lavaland
 #This is located in /_Dumont/Maps/Nonstations/

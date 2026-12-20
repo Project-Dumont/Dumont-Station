@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-3.0",
+  "copyright": "Taken from tg at commit https://github.com/tgstation/tgstation/commit/3b364b1cea497ccf414539719b6b79f39d42cb1b. Vox state made by Flareguy for SS14. Grinch by SarahON. Grinch sprites taken from Goob-Station at commit https://github.com/Goob-Station/Goob-Station/tree/e9ba3ea8d1ce6b4251b781b0428b5c35d03d7951 (Grinch by SarahON), icons cut from the equipped sprite. In-hand sprites from the original rsi.",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "icon"
+    },
+    {
+      "name": "equipped-OUTERCLOTHING",
+      "directions": 4
+    },
+    {
+      "name": "inhand-left",
+      "directions": 4
+    },
+    {
+      "name": "inhand-right",
+      "directions": 4
+    }
+  ]
+}

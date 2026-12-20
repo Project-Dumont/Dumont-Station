@@ -35,6 +35,7 @@
         Blunt: 3
   - type: UseDelay
     delay: 1
+  - type: MovementImpairedCorrection # Dumont whyyy was thisss not a thinggggg
 
 - type: entity
   parent: OffsetCane
