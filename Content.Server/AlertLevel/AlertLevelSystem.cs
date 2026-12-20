@@ -24,6 +24,7 @@
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+using Content.Server._Dumont.Saae;
 using System.Linq;
 using Content.Server.Chat.Systems;
 using Content.Server.Station.Systems;
@@ -34,13 +35,14 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server.AlertLevel;
 
-public sealed class AlertLevelSystem : EntitySystem
+public sealed partial class AlertLevelSystem : EntitySystem // Dumont
 {
     [Dependency] private readonly IConfigurationManager _cfg = default!;
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
     [Dependency] private readonly ChatSystem _chatSystem = default!;
     [Dependency] private readonly SharedAudioSystem _audio = default!;
     [Dependency] private readonly StationSystem _stationSystem = default!;
+    [Dependency] private SaaeAnnouncerSystem _saae = default!; // Dumont
 
 
     // Until stations are a prototype, this is how it's going to have to be.
@@ -60,6 +62,7 @@ public sealed class AlertLevelSystem : EntitySystem
 
     public override void Update(float time)
     {
+        UpdateLevelTimers(); // Dumont
         var query = EntityQueryEnumerator<AlertLevelComponent>();
 
         while (query.MoveNext(out var station, out var alert))
@@ -199,8 +202,13 @@ public sealed class AlertLevelSystem : EntitySystem
             component.ActiveDelay = true;
         }
 
+        // Dumont changes start
+        StopLevelSound(component);
+        playSound = playSound && CanPlayLevelSound(station, level, detail);
+        // Dumont end
         component.CurrentLevel = level;
         component.IsLevelLocked = locked;
+        StartLevelTimer(station, level, playSound && detail.Sound != null); // Dumont
 
         var stationName = dataComponent.EntityName;
 
@@ -228,7 +236,7 @@ public sealed class AlertLevelSystem : EntitySystem
             if (detail.Sound != null)
             {
                 var filter = _stationSystem.GetInOwningStation(station);
-                _audio.PlayGlobal(detail.Sound, filter, true, detail.Sound.Params);
+                _saae.Play(detail.Sound, filter, key: "alert", started: () => OnLevelSoundStarted(station, level)); // Dumont
             }
             else
             {
@@ -239,7 +247,7 @@ public sealed class AlertLevelSystem : EntitySystem
         if (announce)
         {
             _chatSystem.DispatchStationAnnouncement(station, announcementFull, playDefaultSound: playDefault,
-                colorOverride: detail.Color, sender: stationName);
+                colorOverride: detail.Color, sender: Loc.GetString("saae-announcement-sender")); // Dumont
         }
 
         RaiseLocalEvent(new AlertLevelChangedEvent(station, level));

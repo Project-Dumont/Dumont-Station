@@ -23,6 +23,20 @@ public sealed partial class BlobRuleComponent : Component
     [DataField]
     public SoundSpecifier? CriticalAudio = new SoundPathSpecifier("/Audio/StationEvents/blobin_time.ogg");
 
+    // Dumont changes start
+    /// <summary>
+    /// How far into the critical alert level the critical audio starts.
+    /// </summary>
+    [DataField]
+    public TimeSpan CriticalAudioDelay = TimeSpan.FromSeconds(44);
+
+    /// <summary>
+    /// Station waiting for the critical audio to play.
+    /// </summary>
+    [ViewVariables]
+    public EntityUid? CriticalAudioStation;
+    // Dumont end
+
     [ViewVariables]
     public List<(EntityUid mindId, MindComponent mind)> Blobs = new(); //BlobRoleComponent
 
