@@ -115,11 +115,11 @@
 #
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
-- type: lobbyBackground
-  id: amos
-  background: /Textures/LobbyScreens/amos.webp
-  name: Atmos
-  artist: asardonicsailor
+#- type: lobbyBackground
+#  id: amos
+#  background: /Textures/LobbyScreens/amos.webp
+#  name: Atmos
+#  artist: asardonicsailor
 
 # Gaby station - disable Goob screens (ou meios meh)
 #- type: lobbyBackground
@@ -142,11 +142,11 @@
 #  name: Clown Assassin
 #  artist: ka2220
 
-- type: lobbyBackground
-  id: clownhell
-  background: /Textures/LobbyScreens/clownhell.webp
-  name: Clown Hell
-  artist: kA2220
+#- type: lobbyBackground
+#  id: clownhell
+#  background: /Textures/LobbyScreens/clownhell.webp
+#  name: Clown Hell
+#  artist: kA2220
 
 - type: lobbyBackground
   id: cqcm
@@ -154,35 +154,35 @@
   name: CQCM
   artist: blooodyspy
 
-- type: lobbyBackground
-  id: cqcm1
-  background: /Textures/LobbyScreens/cqcm1.webp
-  name: CQCM 1
-  artist: blooodyspy
+# - type: lobbyBackground
+#   id: cqcm1
+#   background: /Textures/LobbyScreens/cqcm1.webp
+#   name: CQCM 1
+#   artist: blooodyspy
 
-- type: lobbyBackground
-  id: cqcm2
-  background: /Textures/LobbyScreens/cqcm2.webp
-  name: CQCM 2
-  artist: blooodyspy
+# - type: lobbyBackground
+#   id: cqcm2
+#   background: /Textures/LobbyScreens/cqcm2.webp
+#   name: CQCM 2
+#   artist: blooodyspy
 
-- type: lobbyBackground
-  id: cqcm3
-  background: /Textures/LobbyScreens/cqcm3.webp
-  name: CQCM 3
-  artist: blooodyspy
+# - type: lobbyBackground
+#   id: cqcm3
+#   background: /Textures/LobbyScreens/cqcm3.webp
+#   name: CQCM 3
+#   artist: blooodyspy
 
-- type: lobbyBackground
-  id: foundinghonkers
-  background: /Textures/LobbyScreens/foundinghonkers.webp
-  name: Founding Honkers
-  artist: Piras314
+#- type: lobbyBackground
+#  id: foundinghonkers
+#  background: /Textures/LobbyScreens/foundinghonkers.webp
+#  name: Founding Honkers
+#  artist: Piras314
 
-- type: lobbyBackground
-  id: goob
-  background: /Textures/LobbyScreens/goob.webp
-  name: Goob
-  artist: Diebeck
+# - type: lobbyBackground
+#   id: goob
+#   background: /Textures/LobbyScreens/goob.webp
+#   name: Goob
+#   artist: Diebeck
 
 # Gaby station - disable Goob screens
 #- type: lobbyBackground
@@ -210,17 +210,17 @@
   name: Heretic
   artist: Cheeki
 
-- type: lobbyBackground
-  id: janishootout
-  background: /Textures/LobbyScreens/janishootout.webp
-  name: Jani Shootout
-  artist: psychpsyo
+#- type: lobbyBackground
+#  id: janishootout
+#  background: /Textures/LobbyScreens/janishootout.webp
+#  name: Jani Shootout
+#  artist: psychpsyo
 
-- type: lobbyBackground
-  id: justaweekaway
-  background: /Textures/LobbyScreens/justaweekaway.webp
-  name: Just A Week Away
-  artist: plantyfern
+#- type: lobbyBackground
+#  id: justaweekaway
+#  background: /Textures/LobbyScreens/justaweekaway.webp
+#  name: Just A Week Away
+#  artist: plantyfern
 
 - type: lobbyBackground
   id: mime
@@ -228,23 +228,23 @@
   name: Mime
   artist: Diebeck
 
-- type: lobbyBackground
-  id: reclaimer-nuke
-  background: /Textures/LobbyScreens/reclaimer-nuke.webp
-  name: Reclaimer Nuke
-  artist: GetOutMarutak
+#- type: lobbyBackground
+#  id: reclaimer-nuke
+#  background: /Textures/LobbyScreens/reclaimer-nuke.webp
+#  name: Reclaimer Nuke
+#  artist: GetOutMarutak
 
-- type: lobbyBackground
-  id: tideractivities
-  background: /Textures/LobbyScreens/tideractivities.webp
-  name: Tider Activities
-  artist: asardonicsailor
+# - type: lobbyBackground
+#   id: tideractivities
+#   background: /Textures/LobbyScreens/tideractivities.webp
+#   name: Tider Activities
+#   artist: asardonicsailor
 
-- type: lobbyBackground
-  id: lostpai
-  background: /Textures/LobbyScreens/lostpai.webp
-  name: Lost pAI
-  artist: Cattom
+#- type: lobbyBackground
+#  id: lostpai
+#  background: /Textures/LobbyScreens/lostpai.webp
+#  name: Lost pAI
+#  artist: Cattom
 
 # Gaby station - disable Goob screens
 #- type: lobbyBackground
@@ -259,11 +259,11 @@
 #  name: GoobWars
 #  artist: Jvne
 
-- type: lobbyBackground
-  id: enlist-lavaland
-  background: /Textures/LobbyScreens/enlist.webp
-  name: Nanotrasen wants YOU.
-  artist: thebiggestbruh
+#- type: lobbyBackground
+#  id: enlist-lavaland
+#  background: /Textures/LobbyScreens/enlist.webp
+#  name: Nanotrasen wants YOU.
+#  artist: thebiggestbruh
 
 - type: lobbyBackground
   id: ling-in-my-vents
@@ -295,31 +295,31 @@
   name: Nukies Bridge!!
   artist: seyriix
 
-- type: lobbyBackground
-  id: etzils-hungry
-  background: /Textures/LobbyScreens/etzilshungry.webp
-  name: Etzil's Hungry
-  artist: IdiotVibes
+# - type: lobbyBackground
+#   id: etzils-hungry
+#   background: /Textures/LobbyScreens/etzilshungry.webp
+#   name: Etzil's Hungry
+#   artist: IdiotVibes
 
 # Gabystation - lobby screens
 
-- type: lobbyBackground
-  id: lavabattle
-  background: /Textures/_Gabystation/LobbyScreens/lavaland.webp
-  name: Batalha em Lavaland
-  artist: Wellnachapa
+# - type: lobbyBackground
+#   id: lavabattle
+#   background: /Textures/_Gabystation/LobbyScreens/lavaland.webp
+#   name: Batalha em Lavaland
+#   artist: Wellnachapa
 
-- type: lobbyBackground
-  id: revolucao
-  background: /Textures/_Gabystation/LobbyScreens/revolucao.webp
-  name: Revolução
-  artist: Wellnachapa
+# - type: lobbyBackground
+#   id: revolucao
+#   background: /Textures/_Gabystation/LobbyScreens/revolucao.webp
+#   name: Revolução
+#   artist: Wellnachapa
 
-- type: lobbyBackground
-  id: syndcouncil
-  background: /Textures/_Gabystation/LobbyScreens/council.webp
-  name: Conselho
-  artist: Wellnachapa
+# - type: lobbyBackground
+#   id: syndcouncil
+#   background: /Textures/_Gabystation/LobbyScreens/council.webp
+#   name: Conselho
+#   artist: Wellnachapa
 
 - type: lobbyBackground
   id: paramedic
@@ -357,17 +357,17 @@
   name: Palhaço vs Nukie
   artist: Exile
 
-- type: lobbyBackground
-  id: nicol
-  background: /Textures/_Gabystation/LobbyScreens/nicol.webp
-  name: Nicol Hilmar
-  artist: Donner4037
+# - type: lobbyBackground
+#   id: nicol
+#   background: /Textures/_Gabystation/LobbyScreens/nicol.webp
+#   name: Nicol Hilmar
+#   artist: Donner4037
 
-- type: lobbyBackground
-  id: selene
-  background: /Textures/_Gabystation/LobbyScreens/selene.webp
-  name: The Selene family
-  artist: Donner4037
+# - type: lobbyBackground
+#   id: selene
+#   background: /Textures/_Gabystation/LobbyScreens/selene.webp
+#   name: The Selene family
+#   artist: Donner4037
 
 - type: lobbyBackground
   id: gabywarsplayers
@@ -375,9 +375,9 @@
   name: Gaby Wars (Players)
   artist: Heartbeat
 
-- type: lobbyBackground
-  id: metamorfosmeta
-  background: /Textures/_Gabystation/LobbyScreens/metamorfosart.webp
-  name: Metamorfos
-  artist: asardonicsailor
+# - type: lobbyBackground
+#   id: metamorfosmeta
+#   background: /Textures/_Gabystation/LobbyScreens/metamorfosart.webp
+#   name: Metamorfos
+#   artist: asardonicsailor
 
