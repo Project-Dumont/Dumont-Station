@@ -3,6 +3,7 @@
 using System.Linq;
 using Content.Server.Genetics.System;
 using Content.Server.Traits;
+using Content.Shared.Buckle.Components;
 using Content.Shared.Eye.Blinding.Components;
 using Content.Shared.Genetics;
 using Content.Shared.Preferences;
@@ -198,6 +199,13 @@ public sealed class DnaTraitGeneTest
                     $"{geneId} must be inactive after pure EE injection");
                 Assert.That(comp.Instability, Is.EqualTo(0),
                     $"{geneId} must stop discounting instability after pure EE injection");
+
+                if (traitId == "WheelchairBound" &&
+                    entMan.TryGetComponent<BuckleComponent>(body, out var buckle))
+                {
+                    Assert.That(buckle.BuckledTo, Is.Null,
+                        "the wheelchair trait must release the player when the gene is cleared");
+                }
 
                 foreach (var entry in trait.Components)
                 {

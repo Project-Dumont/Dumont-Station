@@ -5,7 +5,9 @@ using Content.Server.Administration.Logs;
 using Content.Server.Chat.Systems;
 using Content.Server.Inventory;
 using Content.Server.Prayer;
+using Content.Server.Traits.Assorted;
 using Content.Shared.Buckle;
+using Content.Shared.Buckle.Components;
 using Content.Shared.Chat.Prototypes;
 using Content.Shared.Cloning.Events;
 using Content.Shared.Body.Part;
@@ -1046,7 +1048,15 @@ public sealed partial class DnaModifierSystem : SharedDnaModifierSystem
                     if (other.Value != null)
                         other.Value.Add(type);
                     else if (!ent.Comp.InitialAbilities.Contains(type))
+                    {
+                        // The wheelchair trait buckles the player on map init.
+                        // Removing the component alone would leave them stuck
+                        // in the wheelchair after the paralysis is cured.
+                        if (type == typeof(BuckleOnMapInitComponent))
+                            ReleaseTraitWheelchair(ent.Owner);
+
                         RemComp(ent, type);
+                    }
                 }
             }
             ent.Comp.AppliedGenes.Remove(id);
@@ -1098,6 +1108,25 @@ public sealed partial class DnaModifierSystem : SharedDnaModifierSystem
         var restoringAnimal = species is { Active: false } && HasComp<DnaLowestComponent>(ent);
         if (species is not null && (species.Active || restoringAnimal))
             TryChangeLastBlock(ent, ent.Comp, species);
+    }
+
+    /// <summary>
+    /// Unbuckles a player from the wheelchair spawned by the WheelchairBound
+    /// trait before its component is removed. Only the prototype declared by
+    /// the component is released, so a chair the player found is untouched.
+    /// </summary>
+    private void ReleaseTraitWheelchair(EntityUid uid)
+    {
+        if (!TryComp<BuckleOnMapInitComponent>(uid, out var buckleOnMapInit) ||
+            !TryComp<BuckleComponent>(uid, out var buckle) ||
+            buckle.BuckledTo is not { } strap ||
+            !TryComp<MetaDataComponent>(strap, out var meta) ||
+            meta.EntityPrototype?.ID != buckleOnMapInit.Prototype.Id)
+            return;
+
+        // Unbuckle directly: TryUnbuckle would wait for BuckleComponent.Delay,
+        // and a gene cleared right after the trait was applied must still cure.
+        _buckle.Unbuckle((uid, buckle), uid);
     }
 
     private void TryChangeLastBlock(EntityUid target, DnaModifierComponent component, EnzymesPrototypeInfo enzyme)
