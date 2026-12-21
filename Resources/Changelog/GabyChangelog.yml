@@ -5272,3 +5272,195 @@ Entries:
       message: armas agora travam dez vezes menos
   id: 634
   time: '2026-12-01T01:37:08.0000000+00:00'
+- author: Struater
+  changes:
+    - type: Add
+      message: Adicionado 5 layer de cano.
+    - type: Remove
+      message: Removido sprites do Funky da Atmos
+  id: 635
+  time: '2026-12-08T19:31:05.0000000+00:00'
+- author: Struater, Starlight
+  changes:
+    - type: Add
+      message: Novo item para Engenharia, Refletor!
+  id: 636
+  time: '2026-12-09T23:38:19.0000000+00:00'
+- author: Struater
+  changes:
+    - type: Add
+      message: Diversas novidades para o natal.
+  id: 637
+  time: '2026-12-09T23:38:36.0000000+00:00'
+- author: Redmagician14
+  changes:
+    - type: Remove
+      message: geradores de gravidade não causam mais rad.
+  id: 638
+  time: '2026-12-09T23:40:46.0000000+00:00'
+- author: Heartbeat
+  changes:
+    - type: Fix
+      message: Canes que não são o de madeira funcionam como canes agora.
+  id: 639
+  time: '2026-12-09T23:41:23.0000000+00:00'
+- author: cristalyssd
+  changes:
+    - type: Tweak
+      message: Bebidas agora não pega fogo.
+  id: 640
+  time: '2026-12-09T23:43:06.0000000+00:00'
+- author: supernova
+  changes:
+    - type: Fix
+      message: Corrigido bug one gaguejo da perda de sangue não funcionava
+  id: 641
+  time: '2026-12-09T23:45:49.0000000+00:00'
+- author: isTheSuperN0va
+  changes:
+    - type: Tweak
+      message: Os alertas da estação foram completamente refeitos
+  id: 642
+  time: '2026-12-09T23:48:31.0000000+00:00'
+- author: Janie-Smith
+  changes:
+    - type: Add
+      message: Novo Reagente para Tratar Rad de Corpos Mortos Chronexaline.
+  id: 643
+  time: '2026-12-09T23:54:34.0000000+00:00'
+- author: Heartbeat, Durk
+  changes:
+    - type: Add
+      message: Rework total de modsuit portado do goob.
+    - type: Remove
+      message: Modsuits roundstart. Get working, science.
+    - type: Tweak
+      message: >-
+        Hardsuits de head podem ser usadas como plating para fabricar as
+        modsuits deles.
+  id: 644
+  time: '2026-12-09T23:58:36.0000000+00:00'
+- author: OnFeKion
+  changes:
+    - type: Add
+      message: Agora MedHud pode alterar triagem
+    - type: Add
+      message: Agora o Console de Registros Médicos pode alterar e visualizar a triagem
+  id: 645
+  time: '2026-12-10T17:31:41.0000000+00:00'
+- author: Struater
+  changes:
+    - type: Add
+      message: >-
+        A digitação do chat aparece agora acima do seu personagem (apenas para
+        você)
+  id: 646
+  time: '2026-12-10T17:32:06.0000000+00:00'
+- author: Struater
+  changes:
+    - type: Fix
+      message: >-
+        Corrigido bug de climas surgir em alguns tiles especificos, como os de
+        concretos.
+  id: 647
+  time: '2026-12-14T21:43:25.0000000+00:00'
+- author: Struater, Kion
+  changes:
+    - type: Fix
+      message: >-
+        Corrigido bug de não adicionar mais bombas e derivados pelo menu G de
+        construção
+    - type: Fix
+      message: o RPD agora pode construir 5 layers.
+    - type: Fix
+      message: o Manifold Quintupulo agora pode ser feito pelo RPD
+    - type: Tweak
+      message: Seleção do RPD está maior.
+  id: 648
+  time: '2026-12-14T21:51:25.0000000+00:00'
+- author: supernova
+  changes:
+    - type: Fix
+      message: cartucho jani caller agora spawna corretamente dentro de pdas
+  id: 649
+  time: '2026-12-15T12:25:13.0000000+00:00'
+- author: Caws, Conf, Way, SevenShades, CRISO, Struater
+  changes:
+    - type: Add
+      message: 'Novo mapa foi adicionado à rotação: Novo Lobster.'
+  id: 650
+  time: '2026-12-15T21:08:56.0000000+00:00'
+- author: CRISO
+  changes:
+    - type: Add
+      message: >-
+        Árvore de natal agora está em todos os bares de todos os mapas! Pegue o
+        seu presente. AGORA.
+    - type: Add
+      message: >-
+        Adicionado uma caixa de luzes natalinas em todos os departamentos de
+        todos os mapas!
+  id: 651
+  time: '2026-12-19T22:39:46.0000000+00:00'
+- author: CRISO
+  changes:
+    - type: Add
+      message: >-
+        Novas músicas para lobby/jukebox/vinil: Happy Xmas (War Is Over), Please
+        Come Home For Christmas, Jingle Bell Rock, Feliz Navidad.
+    - type: Add
+      message: Nova lobby art animada em que o host do Dumont vê o Pai Natal chegar.
+  id: 652
+  time: '2026-12-19T22:42:57.0000000+00:00'
+- author: Struater
+  changes:
+    - type: Tweak
+      message: Todos os audios da S.A.A.E. sofreram um rework.
+    - type: Fix
+      message: Corrigido de audios da S.A.A.E. tocando um por cima do outro
+  id: 653
+  time: '2026-12-20T00:37:31.0000000+00:00'
+- author: AgentePanela
+  changes:
+    - type: Add
+      message: Dumonmas!
+    - type: Tweak
+      message: Presentes transformam não-itens em items denovo
+    - type: Add
+      message: O papai noel está de volta!!
+    - type: Add
+      message: está nevando la forá!
+    - type: Tweak
+      message: Tripulantes chegam na estação com gorro de natal.
+    - type: Add
+      message: Neve, presentes, pisca-piscas e outros estão presentes na estação.
+  id: 654
+  time: '2026-12-20T04:27:50.0000000+00:00'
+- author: CRISO
+  changes:
+    - type: Remove
+      message: Herobrine foi removido do jogo.
+  id: 655
+  time: '2026-12-20T04:44:13.0000000+00:00'
+- author: Heartbeat
+  changes:
+    - type: Tweak
+      message: >-
+        Pelo amor de deus olhem os códigos de alerta (que foram atualizados)
+        antes de vocês fazerem coisas idiotas.
+    - type: Fix
+      message: Geneticista não ta na med no POP mais.
+  id: 656
+  time: '2026-12-21T04:56:33.0000000+00:00'
+- author: Kion, slarticodefast e Perry Fraser
+  changes:
+    - type: Add
+      message: Adiciona possibilidade de remover entradas da Smart Fridge!
+  id: 657
+  time: '2026-12-21T17:56:06.0000000+00:00'
+- author: supernova
+  changes:
+    - type: Fix
+      message: admins vasculhando inventários agora não mostram popup para alvos
+  id: 658
+  time: '2026-12-21T18:47:47.0000000+00:00'
