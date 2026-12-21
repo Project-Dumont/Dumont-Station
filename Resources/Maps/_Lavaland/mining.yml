@@ -89,10 +89,10 @@ entities:
         - temperature: 293.15
           volume: 2500
           moles:
-            Oxygen: 21.824879
-            Nitrogen: 82.10312
+          - 21.824879
+          - 82.10312
         - volume: 2500
-          moles: {}
+          moles: []
           immutable: True
         tiles:
           0,0:
