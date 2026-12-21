@@ -91,6 +91,7 @@
 # SPDX-FileCopyrightText: 2025 funkystationbot <funky@funkystation.org>
 #
 # SPDX-License-Identifier: AGPL-3.0-or-later
+#
 
 - type: alertLevels
   id: stationAlerts
@@ -131,14 +132,7 @@
       color: Yellow
       emergencyLightColor: Goldenrod
       forceEnableEmergencyLights: true
-      shuttleTime: 600
-    # amber: #Dumont station
-    #   announcement: alert-level-amber-announcement
-    #   sound: /Audio/Effects/alert.ogg
-    #   color: Orangered
-    #   emergencyLightColor: Orangered
-    #   forceEnableEmergencyLights: true
-    #   shuttleTime: 600
+      shuttleTime: 600 #No reduction in time as we don't have swiping for red alert like in /tg/. Shuttle times are intended to create friction, so having a way to brainlessly bypass that would be dumb
     red:
       announcement: alert-level-red-announcement
       sound: # Dumont
@@ -168,7 +162,14 @@
       color: Orange
       emergencyLightColor: Orange
       forceEnableEmergencyLights: true
-      shuttleTime: 600 #No reduction in time as we don't have swiping for red alert like in /tg/. Shuttle times are intended to create friction, so having a way to brainlessly bypass that would be dumb
+      shuttleTime: 600
+    # amber: #Dumont station
+    #   announcement: alert-level-amber-announcement
+    #   sound: /Audio/Effects/alert.ogg
+    #   color: Orangered
+    #   emergencyLightColor: Orangered
+    #   forceEnableEmergencyLights: true
+    #   shuttleTime: 600
     white:
       announcement: alert-level-white-announcement
       sound: # Dumont
