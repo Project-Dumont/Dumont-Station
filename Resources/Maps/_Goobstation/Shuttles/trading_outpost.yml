@@ -366,21 +366,21 @@ entities:
         - temperature: 293.15
           volume: 2500
           moles:
-            Oxygen: 21.824879
-            Nitrogen: 82.10312
+          - 21.824879
+          - 82.10312
         - volume: 2500
-          moles: {}
+          moles: []
           immutable: True
         - temperature: 293.14975
           volume: 2500
           moles:
-            Oxygen: 20.078888
-            Nitrogen: 75.53487
+          - 20.078888
+          - 75.53487
         - temperature: 293.14975
           volume: 2500
           moles:
-            Oxygen: 21.824879
-            Nitrogen: 82.10312
+          - 21.824879
+          - 82.10312
         tiles:
           0,0:
             0: 61439
@@ -3350,8 +3350,8 @@ entities:
         temperature: 293.14673
         volume: 200
         moles:
-          Oxygen: 1.7459903
-          Nitrogen: 6.568249
+        - 1.7459903
+        - 6.568249
         immutable: False
 - proto: CrateLockBoxEngineering
   entities:

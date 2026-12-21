@@ -38,8 +38,8 @@ entities:
         temperature: 293.15
         volume: 2500
         moles:
-          Oxygen: 21.82478
-          Nitrogen: 82.10312
+        - 21.82478
+        - 82.10312
         immutable: True
   - uid: 2
     components:
