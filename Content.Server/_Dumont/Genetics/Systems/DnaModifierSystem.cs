@@ -6,6 +6,7 @@ using Content.Server.Chat.Systems;
 using Content.Server.Inventory;
 using Content.Server.Prayer;
 using Content.Server.Traits.Assorted;
+using Content.Goobstation.Shared.Traits.Components;
 using Content.Shared.Buckle;
 using Content.Shared.Buckle.Components;
 using Content.Shared.Chat.Prototypes;
@@ -29,6 +30,7 @@ using Content.Shared.Mind;
 using Content.Shared.Mobs;
 using Content.Shared.Mobs.Components;
 using Content.Shared.Mobs.Systems;
+using Content.Shared.Movement.Systems;
 using Content.Shared.Popups;
 using Content.Shared.Traits;
 using Robust.Shared.Enums;
@@ -79,6 +81,7 @@ public sealed partial class DnaModifierSystem : SharedDnaModifierSystem
     [Dependency] private readonly MetaDataSystem _metaData = default!;
     [Dependency] private readonly SharedMindSystem _mindSystem = default!;
     [Dependency] private readonly MobThresholdSystem _mobThreshold = default!;
+    [Dependency] private readonly MovementSpeedModifierSystem _movementSpeed = default!;
     [Dependency] private readonly SharedPopupSystem _popup = default!;
     [Dependency] private readonly PrayerSystem _prayerSystem = default!;
     [Dependency] private readonly IPrototypeManager _prototype = default!;
@@ -1056,6 +1059,12 @@ public sealed partial class DnaModifierSystem : SharedDnaModifierSystem
                             ReleaseTraitWheelchair(ent.Owner);
 
                         RemComp(ent, type);
+
+                        // MovementImpaired only modifies the cached speed when
+                        // it receives a refresh; without this the player keeps
+                        // limping after the gene is cleared.
+                        if (type == typeof(MovementImpairedComponent))
+                            _movementSpeed.RefreshMovementSpeedModifiers(ent);
                     }
                 }
             }

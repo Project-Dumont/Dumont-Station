@@ -18,3 +18,4 @@ genetics-weakness-message = Seus músculos de repente ficam fracos!
 genetics-wingdings-message = Suas palavras se transformam em símbolos estranhos!
 genetics-aphasia-message = Você esquece como coisas simples se chamam!
 genetics-paralyzed-message = Suas pernas de repente param de obedecer!
+genetics-limp-message = Suas pernas ficam pesadas e você começa a andar com dificuldade.

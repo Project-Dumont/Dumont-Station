@@ -1,11 +1,14 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 #nullable enable
 using System.Linq;
+using Content.Goobstation.Shared.Traits.Components;
 using Content.Server.Genetics.System;
 using Content.Server.Traits;
 using Content.Shared.Buckle.Components;
 using Content.Shared.Eye.Blinding.Components;
 using Content.Shared.Genetics;
+using Content.Shared.Hands.EntitySystems;
+using Content.Shared.Movement.Components;
 using Content.Shared.Preferences;
 using Content.Shared.Speech.Muting;
 using Content.Shared.Traits;
@@ -29,6 +32,7 @@ public sealed class DnaTraitGeneTest
         ("Muted", "MutationMute"),
         ("PainNumbness", "GeneticsCongenitalAnalgesiaBasic"),
         ("WheelchairBound", "GeneticsParalyzedDisease"),
+        ("MovementImpaired", "GeneticsLimpDisease"),
         ("DeafTrait", "MutationDeafness"),
     };
 
@@ -192,6 +196,19 @@ public sealed class DnaTraitGeneTest
                         $"{traitId} must apply {type.Name}");
                 }
 
+                if (traitId == "MovementImpaired")
+                {
+                    // The trait hands the character a cane, and holding it is a
+                    // full movement correction. Drop it to observe the limp.
+                    var hands = server.System<SharedHandsSystem>();
+                    Assert.That(hands.TryDrop(body), Is.True,
+                        "the MovementImpaired trait must hand the character a cane");
+
+                    var move = entMan.GetComponent<MovementSpeedModifierComponent>(body);
+                    Assert.That(move.WalkSpeedModifier, Is.LessThan(1f),
+                        "the MovementImpaired trait must slow the character down");
+                }
+
                 // Pure EE injection: every non-species gene is turned off.
                 dna.ClearAppliedGenes((body, comp));
 
@@ -205,6 +222,15 @@ public sealed class DnaTraitGeneTest
                 {
                     Assert.That(buckle.BuckledTo, Is.Null,
                         "the wheelchair trait must release the player when the gene is cleared");
+                }
+
+                if (traitId == "MovementImpaired")
+                {
+                    var move = entMan.GetComponent<MovementSpeedModifierComponent>(body);
+                    Assert.That(move.WalkSpeedModifier, Is.EqualTo(1f).Within(0.001f),
+                        "the cure must restore the character's walking speed");
+                    Assert.That(move.SprintSpeedModifier, Is.EqualTo(1f).Within(0.001f),
+                        "the cure must restore the character's sprint speed");
                 }
 
                 foreach (var entry in trait.Components)
@@ -233,6 +259,13 @@ public sealed class DnaTraitGeneTest
                     var type = entry.Value.Component.GetType();
                     Assert.That(entMan.HasComponent(body, type), Is.True,
                         $"{traitId} must return when {geneId} is re-enabled");
+                }
+
+                if (traitId == "MovementImpaired")
+                {
+                    var move = entMan.GetComponent<MovementSpeedModifierComponent>(body);
+                    Assert.That(move.WalkSpeedModifier, Is.EqualTo(0.6f).Within(0.001f),
+                        "re-enabling the gene must bring the limp back");
                 }
             }
         });

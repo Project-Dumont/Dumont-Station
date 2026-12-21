@@ -26,3 +26,4 @@ genetics-weakness-message = Ваши мышцы внезапно слабеют!
 genetics-wingdings-message = Ваши слова превращаются в странные символы!
 genetics-aphasia-message = Вы забываете, как называются простые вещи!
 genetics-paralyzed-message = Ваши ноги внезапно перестают слушаться!
+genetics-limp-message = Ваши ноги тяжелеют, и вам становится трудно ходить.

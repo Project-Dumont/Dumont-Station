@@ -170,3 +170,14 @@
   costInstability: -15
   addComponent:
   - type: LegsParalyzed
+
+- type: structuralEnzymes
+  id: GeneticsLimpDisease
+  name: Claudicação
+  abbreviation: Claudicação
+  message: genetics-limp-message
+  typeDeviation: Disease
+  costInstability: -10
+  addComponent:
+  - type: MovementImpaired
+    impairedSpeedMultiplier: 0.6

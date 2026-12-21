@@ -38,6 +38,7 @@
   description: trait-movement-impaired-desc
   traitGear: Cane
   category: Disabilities
+  geneticGene: GeneticsLimpDisease
   blacklist:
     components:
     - BorgChassis
