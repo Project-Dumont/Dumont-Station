@@ -21,7 +21,13 @@
     id: RadioHostPDA
   storage:
     back:
-      - RadioHandheldStation # Starlight - Radio host rework
+    - RadioHandheldStation # Starlight - Radio host rework
+    - VinylDiskWarIsOver
+    - VinylDiskJingleBellRock
+    - VinylDiskLastChristmas
+    - VinylDiskFelizNavidad
+    - VinylDiskPleaseComeHomeForChristmas
+    - VinylDiskRockinAroundTheChristmasTree
 
 - type: chameleonOutfit
   id: RadioHostChameleonOutfit

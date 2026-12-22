@@ -125,9 +125,10 @@
       whitelist:
         components:
         - NukeDisk
-    alertLevelOnActivate: delta
+    alertLevelOnActivate: omega
     alertLevelOnDeactivate: green
     alertLevelOnOverride: omicron # Goobstation
+  - type: NukeSaae # Dumont
   - type: InteractionOutline
   - type: ActivatableUI
     key: enum.NukeUiKey.Key

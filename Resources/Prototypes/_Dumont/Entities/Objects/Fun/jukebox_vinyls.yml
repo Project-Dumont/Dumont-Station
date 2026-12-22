@@ -848,3 +848,71 @@
     labelColor: "#32cd32"
     song:
       path: /Audio/_Dumont/Jukebox/island_in_the_sun.ogg
+
+# Músicas natalinas
+
+- type: entity
+  parent: BaseVinylDiskJukebox
+  id: VinylDiskWarIsOver
+  name: "vinyl disk: Happy Xmas (War Is Over)"
+  components:
+  - type: Sprite
+    state: red-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Dumont/Jukebox/war_is_over.ogg
+
+- type: entity
+  parent: BaseVinylDiskJukebox
+  id: VinylDiskJingleBellRock
+  name: "vinyl disk: Jingle Bell Rock"
+  components:
+  - type: Sprite
+    state: green-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Dumont/Jukebox/jingle_bell_rock.ogg
+
+- type: entity
+  parent: BaseVinylDiskJukebox
+  id: VinylDiskLastChristmas
+  name: "vinyl disk: Last Christmas"
+  components:
+  - type: Sprite
+    state: red-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Dumont/Jukebox/last_christmas.ogg
+
+- type: entity
+  parent: BaseVinylDiskJukebox
+  id: VinylDiskFelizNavidad
+  name: "vinyl disk: Feliz Navidad"
+  components:
+  - type: Sprite
+    state: green-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Dumont/Jukebox/feliz_navidad.ogg
+
+- type: entity
+  parent: BaseVinylDiskJukebox
+  id: VinylDiskPleaseComeHomeForChristmas
+  name: "vinyl disk: Please Come Home For Christmas"
+  components:
+  - type: Sprite
+    state: red-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Dumont/Jukebox/please_come_home_for_christmas.ogg
+
+- type: entity
+  parent: BaseVinylDiskJukebox
+  id: VinylDiskRockinAroundTheChristmasTree
+  name: "vinyl disk: Rockin Around The Christmas Tree"
+  components:
+  - type: Sprite
+    state: green-vinyl-disk
+  - type: Vinyl
+    song:
+      path: /Audio/_Dumont/Jukebox/rockin_around_the_christmas_tree.ogg

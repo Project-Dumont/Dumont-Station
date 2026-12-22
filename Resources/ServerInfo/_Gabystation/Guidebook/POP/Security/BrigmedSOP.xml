@@ -1,7 +1,7 @@
 <Document>
   # Clínico Brigadista
 
-  ## Código Verde
+[head=2][color=green]Nenhuma Ameaça (Código Verde)[/color][/head]
 
   [bold]1.[/bold] O Clínico Brigadista pode auxiliar os Oficiais de Segurança em todas as tarefas de patrulha, incluindo paradas, revistas e prisões, conforme o Código de Alerta atual. No entanto, deve priorizar o tratamento médico dos prisioneiros e membros do Departamento de Segurança;
 
@@ -17,24 +17,23 @@
 
   [bold]7.[/bold] O Clínico Brigadista é permitido portar qualquer equipamento médico que um paramédico é permitido portar, incluindo um monitorador de coordenadas portátil e desfibrilador.
 
-  ## Código Azul
+[head=2][color=cyan]Investigação (Código Azul) [/color][/head]
 
-  [bold]1.[/bold] Todas as diretrizes são mantidas do [color=green]código verde[/color];
+  [bold]1.[/bold] Todas as diretrizes são mantidas do [color=green]procedimento normal[/color];
 
-  ## Código Âmbar
-  [bold]1.[/bold] As diretrizes 1, 2, 3, 4, 5 e 7 são mantidas do [color=green]código verde[/color];
+[head=2][color=red]Ameaça Hostil (Código Laranja, Vermelho, Etc.)[/color][/head]
+  [bold]1.[/bold] As diretrizes 1, 2, 3, 4, 5 e 7 são mantidas do [color=green]procedimento normal[/color];
 
   [bold]2.[/bold] O Clínico Brigadista deve se preparar a cuidar dos membros do Departamento de Segurança enquanto lidam com a ameaça.
 
   [bold]3.[/bold] O Clínico Brigadista pode portar qualquer arma ou equipamento disponível no Arsenal, a critério do Carcereiro, mas nunca mais de uma arma por vez.
 
-  ## Código Vermelho
+[head=2][color=pink]Colapso departamental (Código Branco, Gamma, Etc.)[/color][/head]
 
-  [bold]1.[/bold] As diretrizes 1, 2, 3, 4, 5 e 7 são mantidas do [color=green]Código Verde[/color];
+  [bold]1.[/bold] As diretrizes 1, 2, 3, 4, 5 e 7 são mantidas do [color=green]procedimento normal[/color];
 
-  [bold]2.[/bold] As diretriz 2 é mantida do [color=cyan]Código Azul[/color];
+  [bold]2.[/bold] As diretriz 2 é mantida do [color=cyan]procedimento de investigação[/color];
 
   [bold]3.[/bold] O Clínico Brigadista pode portar qualquer arma ou equipamento disponível no Arsenal, a critério do Carcereiro.
-  
+
 </Document>
-  
