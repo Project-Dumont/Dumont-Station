@@ -37,4 +37,9 @@
   - type: EmitSoundOnTrigger
     sound:
       path: /Audio/_DV/Voice/Vulpkanin/dog_snarl2.ogg
+  - type: Clothing
+    quickEquip: false
+    sprite: _Andromeda/Objects/Fun/andromeda_plush.rsi
+    slots:
+     - HEAD
 

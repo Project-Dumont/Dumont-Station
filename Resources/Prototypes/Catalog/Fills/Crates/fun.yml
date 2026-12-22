@@ -175,6 +175,8 @@
     - id: PlushiePenguin
     - id: PlushieIdiosoma # Dumont
     - id: Plushie_Ellen # Dumont
+    - id: PlushieJanie # _Andromeda
+    - id: PlushieVulp # _NF
 
 - type: entityTable
   id: AllPottedPlantsTable
