@@ -107,6 +107,7 @@ using Robust.Shared.Spawners;
 using Robust.Shared.Timing;
 using Robust.Shared.Utility;
 using Content.Server._Dumont.StationTraits; // Dumont
+using Content.Shared.Roles;
 
 namespace Content.Server.Shuttles.Systems;
 
@@ -133,6 +134,7 @@ public sealed class ArrivalsSystem : EntitySystem
     [Dependency] private readonly StationSpawningSystem _stationSpawning = default!;
     [Dependency] private readonly StationSystem _station = default!;
     [Dependency] private ArrivalsSpawnRuleSystem _arrivalsRule = default!; // Dumont
+    private static readonly ProtoId<JobPrototype> SantaJob = "SantaClaus"; // Dumont - always spawns at arrivals
 
     private EntityQuery<PendingClockInComponent> _pendingQuery;
     private EntityQuery<ArrivalsBlacklistComponent> _blacklistQuery;
@@ -410,7 +412,7 @@ public sealed class ArrivalsSystem : EntitySystem
         // We use arrivals as the default spawn so don't check for job prio.
 
         // Only works on latejoin even if enabled.
-        if (!Enabled || _ticker.RunLevel != GameRunLevel.InRound && !_arrivalsRule.IsActive()) // Dumont
+        if (!Enabled || _ticker.RunLevel != GameRunLevel.InRound && !_arrivalsRule.IsActive() && ev.Job != SantaJob) // Dumont
             return;
 
         if (!HasComp<StationArrivalsComponent>(ev.Station))

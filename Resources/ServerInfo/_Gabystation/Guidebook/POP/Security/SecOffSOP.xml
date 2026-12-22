@@ -1,7 +1,8 @@
 <Document>
   # Oficiais de Segurança / Cadetes
 
-  ## Código Verde
+
+[head=2][color=green]Nenhuma Ameaça (Código Verde)[/color][/head]
 
   [bold]1.[/bold] Oficiais de Segurança são incentivados a agir de acordo com as Regras de Conduta da Segurança antes de interagir com qualquer membro do público;
 
@@ -19,11 +20,11 @@
 
   [bold]8.[/bold] Oficiais de Segurança devem usar o uniforme conforme descrito nas Regras de Conduta da Segurança.
 
-  [bold]9.[/bold] Oficiais de Segurança são permitidos portar uma pistola. 
+  [bold]9.[/bold] Oficiais de Segurança são permitidos portar uma pistola.
 
-  ## Código Azul
+[head=2][color=cyan]Investigação (Código Azul) [/color][/head]
 
-  [bold]1.[/bold] As diretrizes 1, 2, 4, 8 e 9 são mantidas do [color=green]Código Verde[/color];
+  [bold]1.[/bold] As diretrizes 1, 2, 4, 8 e 9 são mantidas do [color=green]Procedimento Normal[/color];
 
   [bold]2.[/bold] Oficiais de Segurança podem portar armas em mãos durante patrulhas, embora isso não seja recomendado;
 
@@ -33,21 +34,21 @@
 
   [bold]5.[/bold] Oficiais de Segurança podem manter prisioneiros algemados caso demonstrem comportamento hostil.
 
-  ## Código Âmbar
+[head=2][color=red]Ameaça Hostil (Código Laranja, Vermelho, Etc.) [/color][/head]
 
 
-  [bold]1.[/bold] As diretrizes 3, 4, e 5 são mantidas do [color=cyan]código azul.[/color] As diretrizes 2, 8 e 9 são mantidas do [color=green]Código Verde[/color];
+  [bold]1.[/bold] As diretrizes 3, 4, e 5 são mantidas do [color=cyan]procedimento de investigação.[/color] As diretrizes 2, 8 e 9 são mantidas do [color=green]procedimento normal[/color];
 
   [bold]2.[/bold] Oficiais de Segurança podem realocar à força tripulantes para seus respectivos Departamentos, se necessário.
 
-  [bold]3.[/bold] Oficiais de Segurança podem portar armas do arsenal, porém apenas uma por vez. Cadetes são permitidos se armar.
+  [bold]3.[/bold] Oficiais de Segurança podem portar armas do arsenal, porém apenas uma por vez.
 
-  ## Código Vermelho
+[head=2][color=pink]Colapso departamental (Código Branco, Gamma, Etc.) [/color][/head]
 
-  [bold]1.[/bold] A diretriz 2 é mantida do [color=orangered]código âmbar[/color], as diretrizes 2, 3, 4 e 5 são mantidas do [color=cyan]código azul[/color] As diretrizes 8 e 9 são mantidas do [color=green]Código Verde[/color];
+  [bold]1.[/bold] A diretriz 2 é mantida do [color=red]procedimento de ameaça hostil[/color], as diretrizes 2, 3, 4 e 5 são mantidas do [color=cyan]procedimento de investigação[/color] As diretrizes 8 e 9 são mantidas do [color=green]procedimento normal[/color];
 
   [bold]2.[/bold] Oficiais de Segurança podem prender tripulantes sem declarar motivo, caso haja evidência de envolvimento em atividades criminosas;
 
-  [bold]3.[/bold] Oficiais de Segurança podem portar mais de uma arma do arsenal, embora isso não seja recomendado e eles devem deixar armas para o resto do Departamento de Segurança. Cadetes agora são permitidos portar armas do arsenal.
+  [bold]3.[/bold] Oficiais de Segurança podem portar mais de uma arma do arsenal, embora isso não seja recomendado e eles devem deixar armas para o resto do Departamento de Segurança.
 
 </Document>
