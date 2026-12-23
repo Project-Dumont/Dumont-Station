@@ -5,7 +5,7 @@
   description: "Um analisador portátil que permite consultar informações genéticas sem alterar o alvo."
   components:
   - type: Sprite
-    sprite: _Wega/Objects/Specific/Medical/geneticanalyzer.rsi
+    sprite: _Dumont/Objects/Specific/Medical/geneticanalyzer.rsi
     state: analyzer
   - type: Item
     size: Small
