@@ -48,6 +48,7 @@
       - BluespaceHarvesterRift
       - DefaultStationBeaconNuclear
       - DefaultStationBeaconCentComm
+    launchAnnouncementSound: /Audio/_Dumont/Christmas/Droppod/merry_christmas_droppod.ogg # Dumont // Revert post christmas
   - type: ActivatableUI
     key: enum.DropPodConsoleUiKey.Key
   - type: UserInterface

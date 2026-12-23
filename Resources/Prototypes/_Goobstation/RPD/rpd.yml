@@ -10,7 +10,7 @@
 - type: rcd
   id: FilterInline
   category: AtmosphericUtility
-  sprite: /Textures/_Goobstation/Interface/Radial/RPD/inlineFilter.png
+  sprite: /Textures/_Starlight/Interface/Radial/RPD/gas_filter_inline.png
   mode: ConstructObject
   prototype: GasFilterInline
   cost: 2

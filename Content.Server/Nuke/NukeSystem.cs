@@ -114,6 +114,7 @@
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+using Content.Server._Dumont.Nuke;
 using Content.Server.AlertLevel;
 using Content.Server.Audio;
 using Content.Server.Chat.Systems;
@@ -145,7 +146,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Server.Nuke;
 
-public sealed class NukeSystem : EntitySystem
+public sealed partial class NukeSystem : EntitySystem // Dumont
 {
     [Dependency] private readonly AlertLevelSystem _alertLevel = default!;
     [Dependency] private readonly ChatSystem _chatSystem = default!;
@@ -630,10 +631,13 @@ public sealed class NukeSystem : EntitySystem
         // The nuke may not be on a station, so it's more important to just
         // let people know that a nuclear bomb was armed in their vicinity instead.
         // Otherwise, you could set every station to whatever AlertLevelOnActivate is.
+        // Dumont changes start
+        var alertSound = !SaaeArmed(uid);
         if (stationUid != null && !isOverride)
-            _alertLevel.SetLevel(stationUid.Value, component.AlertLevelOnActivate, true, true, true, true);
+            _alertLevel.SetLevel(stationUid.Value, component.AlertLevelOnActivate, alertSound, true, true, true);
         else if (stationUid != null && isOverride)
-            _alertLevel.SetLevel(stationUid.Value, component.AlertLevelOnOverride, true, true, true, true );
+            _alertLevel.SetLevel(stationUid.Value, component.AlertLevelOnOverride, alertSound, true, true, true );
+        // Dumont end
 
         var pos = _transform.GetMapCoordinates(uid, xform: nukeXform);
         var x = (int) pos.X;
@@ -701,8 +705,12 @@ public sealed class NukeSystem : EntitySystem
             return;
 
         var stationUid = _station.GetOwningStation(uid);
+        // Dumont changes start
         if (stationUid != null)
-            _alertLevel.SetLevel(stationUid.Value, component.AlertLevelOnDeactivate, true, true, true);
+            _alertLevel.SetLevel(stationUid.Value, component.AlertLevelOnDeactivate, !HasComp<NukeSaaeComponent>(uid), true, true);
+
+        SaaeDisarmed(uid);
+        // Dumont end
 
         // warn a crew
         var announcement = Loc.GetString("nuke-component-announcement-unarmed");

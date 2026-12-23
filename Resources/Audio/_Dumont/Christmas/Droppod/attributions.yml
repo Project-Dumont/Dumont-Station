@@ -1,0 +1,16 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- files: ["jingle_hell.ogg"]
+  license: "Custom"
+  copyright: "Tower Defense X"
+  source: "https://www.youtube.com/watch?v=WSYQVic64qY"
+
+- files: ["jingles_hells_rave.ogg"]
+  license: "Custom"
+  copyright: "Tower Defense X"
+  source: "https://www.youtube.com/watch?v=etcjc7giNp8"
+
+- files: ["merry_christmas_droppod.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Made by Struater"
+  source: "https://github.com/Project-Dumont/Dumont-Station"
