@@ -84,6 +84,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
                         <BoxContainer Orientation="Vertical" SeparationOverride="4" Name="VoteContainer"
                                       Access="Public" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="0 8" />
                     </BoxContainer>
+                    <TextureRect MaxHeight="25" TexturePath="/Textures/_Dumont/Interface/Misc/roberto_carlos.png" />
                     <!-- Vertical Padding-->
                     <Control VerticalExpand="True" />
                     <!-- Left Bot Panel -->

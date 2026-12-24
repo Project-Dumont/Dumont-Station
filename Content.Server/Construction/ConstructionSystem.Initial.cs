@@ -69,7 +69,10 @@ using System.Threading.Tasks;
 using Content.Goobstation.Common.Construction; // Goobstation
 using Content.Server.Construction.Components;
 using Content.Shared.ActionBlocker;
+using Content.Shared.Atmos.Components;
 using Content.Shared.Construction;
+using Content.Shared.Construction.Conditions;
+using Content.Shared.Construction.EntitySystems;
 using Content.Shared.Construction.Prototypes;
 using Content.Shared.Construction.Steps;
 using Content.Shared.Coordinates;
@@ -85,6 +88,7 @@ using Content.Shared.Whitelist;
 using Robust.Shared.Containers;
 using Robust.Shared.Map;
 using Robust.Shared.Player;
+using Robust.Shared.Prototypes;
 using Robust.Shared.Timing;
 
 namespace Content.Server.Construction
@@ -96,6 +100,7 @@ namespace Content.Server.Construction
         [Dependency] private readonly ActionBlockerSystem _actionBlocker = default!;
         [Dependency] private readonly SharedHandsSystem _handsSystem = default!;
         [Dependency] private readonly EntityLookupSystem _lookupSystem = default!;
+        [Dependency] private AnchorableSystem _anchorable = default!; // Dumont
         [Dependency] private readonly SharedTransformSystem _transformSystem = default!;
         [Dependency] private readonly EntityWhitelistSystem _whitelistSystem = default!;
 
@@ -562,9 +567,19 @@ namespace Content.Server.Construction
             if (senderSession != null && !TryComp(user, out hands))
                 return false;
 
+            // Dumont changes start
+            AtmosPipeLayer? layer = null;
+            if (targetNode.Entity.GetId(null, user, new GraphNodeEntityArgs(EntityManager)) is { } targetId &&
+                PrototypeManager.TryIndex<EntityPrototype>(targetId, out var targetProto))
+                layer = _anchorable.GetUnstackableLayer(targetProto);
+            // Dumont end
+
             foreach (var condition in constructionPrototype.Conditions)
             {
-                if (!condition.Condition(user, location, angle.GetCardinalDir()))
+                var met = condition is NoUnstackableInTile unstackable // Dumont
+                    ? unstackable.Condition(location, layer)
+                    : condition.Condition(user, location, angle.GetCardinalDir());
+                if (!met) // Dumont
                 {
                     Cleanup();
                     return false;

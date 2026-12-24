@@ -22,6 +22,7 @@
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+using Content.Goobstation.Shared.IllegalItems; // Goobstation
 using Content.Server.Administration.Logs;
 using Content.Server.Hands.Systems;
 using Content.Shared.Database;
@@ -85,6 +86,7 @@ public sealed class RandomGiftSystem : EntitySystem
         var coords = Transform(args.User).Coordinates;
         var handsEnt = Spawn(component.SelectedEntity, coords);
         _adminLogger.Add(LogType.EntitySpawn, LogImpact.Low, $"{ToPrettyString(args.User)} used {ToPrettyString(uid)} which spawned {ToPrettyString(handsEnt)}");
+        EnsureComp<ItemComponent>(handsEnt); // Goobstation - insane mode gifts can always be picked up
         if (component.Wrapper is not null)
             Spawn(component.Wrapper, coords);
 
@@ -94,6 +96,9 @@ public sealed class RandomGiftSystem : EntitySystem
         // We need the free hand for the new item, so we send it to nullspace.
         _transform.DetachEntity(uid, Transform(uid));
         QueueDel(uid);
+
+        if (HasComp<IllegalItemComponent>(handsEnt)) // Goobstation
+            _audio.PlayGlobal("/Audio/_Goobstation/StationEvents/mariah.ogg", Filter.Broadcast(), true, AudioParams.Default.WithVolume(-2f));
 
         _hands.PickupOrDrop(args.User, handsEnt);
 

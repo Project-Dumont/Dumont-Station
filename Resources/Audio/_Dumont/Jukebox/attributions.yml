@@ -302,6 +302,11 @@
   license: "Custom"
   source: "https://youtu.be/m_vBi-Hg-BU?is=axweotKMvjaHnebF"
 
+- files: ["feliz_navidad.ogg"]
+  copyright: "Feliz Navidad. Exported with cobalt.tools"
+  license: "Custom"
+  source: "https://youtu.be/N8NcQzMQN_U?si=glLb5S5N2SIRc5Cg"
+
 - files: ["fernando.ogg"]
   copyright: "Fernando. Exported with cobalt.tools"
   license: "Custom"
@@ -477,6 +482,11 @@
   license: "Custom"
   source: "https://youtu.be/GoLJJRIWCLU?is=X5BqvH9f4lXccyUT"
 
+- files: ["jingle_bell_rock.ogg"]
+  copyright: "Jingle Bell Rock. Exported with y2mate and converted to ogg in Audacity."
+  license: "Custom"
+  source: "https://youtu.be/N_OG8CyKXO0?si=JWGvMX5LbMIKYLTP"
+
 - files: ["johnny_be_goode.ogg"]
   copyright: "Johnny B. Goode. Exported with cobalt.tools"
   license: "Custom"
@@ -631,6 +641,11 @@
   copyright: "Pelados Em Santos. Exported with cobalt.tools"
   license: "Custom"
   source: "https://youtu.be/M0vEPlTv514?si=NZNGHC-_mvlPeXrE"
+
+- files: ["please_come_home_for_christmas.ogg"]
+  copyright: "Please Come Home For Christmas. Exported with cobalt.tools"
+  license: "Custom"
+  source: "https://youtu.be/7Rv3wfwIVBc?si=VdvR5rTo7di-cmFK"
 
 - files: ["purple_rain.ogg"]
   copyright: "Purple Rain. Exported with cobalt.tools"
@@ -861,6 +876,11 @@
   copyright: "Vou Deixar. Exported with cobalt.tools"
   license: "Custom"
   source: "https://youtu.be/EofmoQhm1sw?si=ADndk6Tp65wJeKAV"
+
+- files: ["war_is_over.ogg"]
+  copyright: "War Is Over. Exported with cobalt.tools"
+  license: "Custom"
+  source: "https://youtu.be/8gWHlHWIaRQ?si=ekYUIAe9TINwYy4y"
 
 - files: ["we_like_to_party.ogg"]
   copyright: "We Like To Party!. Exported with cobalt.tools"
