@@ -5464,3 +5464,9 @@ Entries:
       message: admins vasculhando inventários agora não mostram popup para alvos
   id: 658
   time: '2026-12-21T18:47:47.0000000+00:00'
+- author: AgentePanela
+  changes:
+    - type: Tweak
+      message: Antags param de spawnar após 2 horas de turno
+  id: 659
+  time: '2026-12-25T02:41:30.0000000+00:00'
