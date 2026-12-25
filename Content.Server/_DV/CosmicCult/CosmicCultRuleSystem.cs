@@ -39,6 +39,7 @@ using Content.Shared.Mobs.Components;
 using Content.Shared.Mobs.Systems;
 using Content.Shared.Mobs;
 using Content.Shared.Movement.Systems;
+using Content.Shared.Popups;
 using Content.Shared.Radio.Components;
 using Content.Shared.Roles;
 using Content.Shared.StatusEffectNew;
@@ -87,6 +88,7 @@ public sealed partial class CosmicCultRuleSystem : GameRuleSystem<CosmicCultRule
     [Dependency] private StatusEffectsSystem _status = default!;
     [Dependency] private RottingSystem _rotting = default!;
     [Dependency] private RejuvenateSystem _rejuvenate = default!;
+    [Dependency] private SharedPopupSystem _popup = default!; // Dumont
     [Dependency] private EntityQuery<CosmicCultComponent> _cultistQuery = default!;
 
 
@@ -294,11 +296,13 @@ public sealed partial class CosmicCultRuleSystem : GameRuleSystem<CosmicCultRule
         }
     }
 
-    private bool CultistsAlive()
+    private bool CultistsAlive(EntityUid? ignored = null) // Dumont - ignored
     {
         var query = EntityQueryEnumerator<CosmicCultComponent, MobStateComponent>();
         while (query.MoveNext(out var ent, out var comp, out var mob))
         {
+            if (ent == ignored) // Dumont
+                continue;
 
             if (TryComp<CuffableComponent>(ent, out var cuffComp) && _cuffable.IsCuffed((ent, cuffComp)))
                 continue; // dont count restrained cultists as counting towards objectives.
@@ -320,6 +324,8 @@ public sealed partial class CosmicCultRuleSystem : GameRuleSystem<CosmicCultRule
 
         if (CultistsAlive())
             return;
+
+        DeconvertLesserCultists(); // Dumont
 
         var query = QueryActiveRules(); // Everyone is dead or captured, call evac
         while (query.MoveNext(out _, out _, out var ruleComp, out _))
@@ -528,6 +534,10 @@ public sealed partial class CosmicCultRuleSystem : GameRuleSystem<CosmicCultRule
 
         rule.Comp.InitialCult--; // This should only really happen if the cultist is deleted somehow, so we don't count them anymore.
 
+        // Dumont - a gibbed cultist never fires MobStateChanged, so the servants would be left hanging
+        if (!CultistsAlive(ent))
+            DeconvertLesserCultists();
+
         if (TerminatingOrDeleted(ent))
             return;
 
@@ -571,6 +581,20 @@ public sealed partial class CosmicCultRuleSystem : GameRuleSystem<CosmicCultRule
         _movementSpeed.RefreshMovementSpeedModifiers(ent.Owner);
     }
 
+    // Dumont changes start
+    /// <summary>
+    /// Servants are only held by the cultists that converted them, so losing every cultist sets them all free.
+    /// </summary>
+    private void DeconvertLesserCultists()
+    {
+        var query = AllEntityQuery<CosmicLesserCultistComponent>();
+        while (query.MoveNext(out var uid, out _))
+        {
+            RemCompDeferred<CosmicLesserCultistComponent>(uid);
+        }
+    }
+    // Dumont end
+
     [SubscribeLocalEvent]
     private void OnLesserCultistShutdown(Entity<CosmicLesserCultistComponent> ent, ref ComponentShutdown args)
     {
@@ -595,6 +619,7 @@ public sealed partial class CosmicCultRuleSystem : GameRuleSystem<CosmicCultRule
             RemComp<WeakToHolyComponent>(ent);
         }
 
+        _popup.PopupEntity(Loc.GetString("cosmiccult-break-control"), ent, ent, PopupType.Medium); // Dumont
         _antag.SendBriefing(ent, Loc.GetString("cosmiccult-role-deconverted-fluff"), Color.FromHex("#4cabb3"), _deconvertSound);
         _antag.SendBriefing(ent, Loc.GetString("cosmiccult-role-deconverted-briefing"), Color.FromHex("#cae8e8"), null);
         _eye.SetVisibilityMask(ent, 1);
