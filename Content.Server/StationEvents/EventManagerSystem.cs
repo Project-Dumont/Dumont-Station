@@ -83,6 +83,7 @@
 
 using System.Linq;
 using Content.Goobstation.Common.CCVar; // Goobstation
+using Content.Server._Dumont.Antag;
 using Content.Server._Dumont.StationTraits; // Dumont
 using Content.Server.GameTicking;
 using Content.Server.Holiday; // Dumont
@@ -98,7 +99,7 @@ using Content.Shared.EntityTable;
 
 namespace Content.Server.StationEvents;
 
-public sealed class EventManagerSystem : EntitySystem
+public sealed partial class EventManagerSystem : EntitySystem
 {
     [Dependency] private readonly IConfigurationManager _configurationManager = default!;
     [Dependency] private readonly IPlayerManager _playerManager = default!;
@@ -107,6 +108,7 @@ public sealed class EventManagerSystem : EntitySystem
     [Dependency] private readonly EntityTableSystem _entityTable = default!;
     [Dependency] public readonly GameTicker GameTicker = default!;
     [Dependency] private readonly RoundEndSystem _roundEnd = default!;
+    [Dependency] private AntagCutoffSystem _antagCutoff = default!; // Dumont
     [Dependency] private StationEventWeightRuleSystem _eventWeight = default!; // Dumont
     [Dependency] private readonly HolidaySystem _holiday = default!; // Dumont
 
@@ -361,6 +363,10 @@ public sealed class EventManagerSystem : EntitySystem
                        float reoccurrenceMult = 1f) // Goobstation
     {
         if (GameTicker.IsGameRuleActive(prototype.ID))
+            return false;
+
+        // Dumont change
+        if (_antagCutoff.IsBlocked(prototype, stationEvent))
             return false;
 
         // Dumont
