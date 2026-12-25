@@ -1,8 +1,15 @@
 - type: jobIcon
   parent: JobIcon
+  id: JobIconIAA
+  icon:
+    sprite: /Textures/Interface/Misc/job_icons.rsi
+    state: IAA
+  jobName: job-name-iaa
+
+- type: jobIcon
+  parent: JobIcon
   id: JobIconSalvageLead
   icon:
     sprite: /Textures/_Starlight/Interface/Misc/job_icons.rsi
     state: SalvageLead
   jobName: job-name-salvagelead
-  
