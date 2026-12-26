@@ -16,6 +16,11 @@
   license: "Custom"
   source: "https://youtu.be/bAgmGZ9iQ2Y?is=MmuUz4Qk3MDBSpBQ"
 
+- files: ["me_a_god.ogg"]
+  copyright: "Me, A God. Exported with y2mate and converted to ogg in Audacity."
+  license: "Custom"
+  source: "https://youtu.be/UGnoFqjaeMg?is=uU7irHvqiJIlLCWs"
+
 - files: ["nonbreath_oblige.ogg"]
   copyright: "Non-Breath Oblige. Exported with y2mate and converted to ogg in Audacity."
   license: "Custom"
