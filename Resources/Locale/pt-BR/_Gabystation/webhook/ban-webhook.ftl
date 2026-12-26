@@ -1,12 +1,34 @@
-ban-manager-notify-discord = {$admin} baniu **{$player}** por {$time} por **"{$reason}"**
+ban-manager-notify-discord = 
+    | **Alvo:** {$player}
+    | **Administrador:** {$admin}
+    | **Duração:** {$time}
 
-ban-manager-notify-discord-perma = {$admin} baniu **{$player}** *permanentemente* por **"{$reason}"**
+    | **Motivo:** {$reason}
 
-ban-manager-notify-discord-role = {$admin} baniu **{$player}** de {$role} por {$time} por **"{$reason}"**
+ban-manager-notify-discord-perma = 
+    | **Alvo:** {$player}
+    | **Administrador:** {$admin}
+    | **Duração:** Permanente
 
-ban-manager-notify-discord-role-perma = {$admin} baniu **{$player}** de {$role} *permanentemente* por **"{$reason}"**
+    | **Motivo:** {$reason}
 
-ban-manager-notify-discord-footer = -# Round {$round} - Id: {$id}
+ban-manager-notify-discord-role = 
+    | **Alvo:** {$player}
+    | **Administrador:** {$admin}
+    | **Duração:** {$time}
+
+    | **Funções:** {$role}
+    | **Motivo:** {$reason}
+
+ban-manager-notify-discord-role-perma = 
+    | **Alvo:** {$player}
+    | **Administrador:** {$admin}
+    | **Duração:** Permanente
+
+    | **Funções:** {$role}
+    | **Motivo:** {$reason}
+
+ban-manager-notify-discord-footer = # Round {$round} - Id: {$id}
 
 ban-manager-notify-discord-formart-days = {$days} {$days ->
                                         [one] dia
