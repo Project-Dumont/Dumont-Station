@@ -13,6 +13,7 @@
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+using Content.Shared.Genetics;
 using Content.Shared.Whitelist;
 using Robust.Shared.Prototypes;
 using Content.Shared.Humanoid.Prototypes; // Goob: Ported from DeltaV - Species specific trait support.
@@ -58,6 +59,15 @@ public sealed partial class TraitPrototype : IPrototype
     /// </summary>
     [DataField]
     public ComponentRegistry Components { get; private set; } = default!;
+
+    /// <summary>
+    /// Gene that represents this trait's genetic deficiency. When the trait is
+    /// applied the matching gene is activated, so the DNA console shows it as
+    /// an active gene and applies its instability cost (a discount for
+    /// diseases).
+    /// </summary>
+    [DataField]
+    public ProtoId<StructuralEnzymesPrototype>? GeneticGene { get; private set; }
 
     /// <summary>
     /// Gear that is given to the player, when they pick this trait.

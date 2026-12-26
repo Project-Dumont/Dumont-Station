@@ -608,7 +608,7 @@ public abstract partial class SharedBloodstreamSystem : EntitySystem
     /// <summary>
     /// Get the reagent data for blood that a specific entity should have.
     /// </summary>
-    public List<ReagentData> GetEntityBloodData(EntityUid uid)
+    public virtual List<ReagentData> GetEntityBloodData(EntityUid uid)
     {
         var bloodData = new List<ReagentData>();
         var dnaData = new DnaData();

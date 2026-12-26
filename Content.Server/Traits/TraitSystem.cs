@@ -15,7 +15,9 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 using Content.Server._EinsteinEngines.Language;
+using Content.Server.Genetics.System;
 using Content.Shared.GameTicking;
+using Content.Shared.Genetics;
 using Content.Shared.Hands.Components;
 using Content.Shared.Hands.EntitySystems;
 using Content.Shared.Preferences;
@@ -76,6 +78,16 @@ public sealed class TraitSystem : EntitySystem
 
             // Add all components required by the prototype
             EntityManager.AddComponents(mob, traitPrototype.Components, false);
+
+            // Traits that represent genetic deficiencies also activate their
+            // matching gene, so the DNA console counts the trait as an active
+            // gene and applies the corresponding instability discount.
+            if (traitPrototype.GeneticGene is { } geneticGene &&
+                TryComp<DnaModifierComponent>(mob, out var dnaModifier))
+            {
+                EntityManager.System<DnaModifierSystem>()
+                    .ActivateTraitGene((mob, dnaModifier), geneticGene.Id, traitPrototype);
+            }
 
             // Einstein Engines - Language begin (remove this if trait system refactor)
             // Remove/Add Languages required by the prototype

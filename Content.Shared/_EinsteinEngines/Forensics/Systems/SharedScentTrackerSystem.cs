@@ -1,5 +1,8 @@
 using Content.Shared.Popups;
 using Content.Shared.DoAfter;
+using Content.Shared.Actions;
+using Content.Shared.Actions.Components;
+using Content.Shared._EinsteinEngines.Forensics;
 using Content.Shared.Forensics.Components;
 using Content.Shared.Verbs;
 using Content.Shared.Examine;
@@ -11,10 +14,12 @@ public abstract class SharedScentTrackerSystem : EntitySystem
 {
     [Dependency] private readonly SharedPopupSystem _popupSystem = default!;
     [Dependency] private readonly SharedDoAfterSystem _doAfterSystem = default!;
+    [Dependency] private readonly SharedActionsSystem _actionsSystem = default!;
     public override void Initialize()
     {
         SubscribeLocalEvent<ScentTrackerComponent, GetVerbsEvent<InnateVerb>>(AddVerbs);
         SubscribeLocalEvent<ScentTrackerComponent, ScentTrackerDoAfterEvent>(TrackScentDoAfter);
+        SubscribeLocalEvent<ScentTrackerComponent, ScentTrackerActionEvent>(OnScentTrackerAction);
         SubscribeLocalEvent<ForensicsComponent, ExaminedEvent>((uid, _, args) => OnExamine(uid, args));
     }
 
@@ -67,6 +72,28 @@ public abstract class SharedScentTrackerSystem : EntitySystem
         args.Handled = true;
     }
 
+    private void OnScentTrackerAction(Entity<ScentTrackerComponent> entity, ref ScentTrackerActionEvent args)
+    {
+        if (args.Handled)
+            return;
+
+        // The target is selected through the tracking verb. The action itself
+        // only controls whether the already tracked trail is rendered.
+        if (entity.Comp.Scent == string.Empty)
+        {
+            args.Handled = true;
+            return;
+        }
+
+        entity.Comp.VisualsEnabled = !entity.Comp.VisualsEnabled;
+        // Instant actions do not toggle themselves unless requested by the
+        // event. The action system applies this toggle after the event, so do
+        // not call SetToggled here or the state would be flipped twice.
+        args.Toggle = true;
+        Dirty(entity.Owner, entity.Comp);
+        args.Handled = true;
+    }
+
     private void StopTrackScentVerb(EntityUid uid, ScentTrackerComponent component, GetVerbsEvent<InnateVerb> args)
     {
         if (args.User != args.Target
@@ -102,10 +129,15 @@ public abstract class SharedScentTrackerSystem : EntitySystem
         if (forcomp.Scent != string.Empty)
         {
             component.Scent = forcomp.Scent;
+            component.VisualsEnabled = true;
+            SetScentActionToggled(uid, true);
             _popupSystem.PopupPredicted(Loc.GetString("tracking-scent", ("target", Identity.Name(target, EntityManager))), uid, uid);
         }
         else
+        {
+            SetScentActionToggled(uid, false);
             _popupSystem.PopupPredicted(Loc.GetString("no-scent"), uid, uid);
+        }
 
         Dirty(uid, component);
     }
@@ -116,9 +148,28 @@ public abstract class SharedScentTrackerSystem : EntitySystem
             return;
 
         component.Scent = string.Empty;
+        component.VisualsEnabled = false;
+        SetScentActionToggled(uid, false);
         _popupSystem.PopupPredicted(Loc.GetString("stopped-tracking-scent"), uid, uid);
 
         Dirty(uid, component);
+    }
+
+    private void SetScentActionToggled(EntityUid uid, bool toggled)
+    {
+        if (!TryComp<ActionsComponent>(uid, out var actions))
+            return;
+
+        foreach (var action in actions.Actions)
+        {
+            if (!TryComp<ActionComponent>(action, out var actionComp)
+                || !TryComp<InstantActionComponent>(action, out var instantAction)
+                || instantAction.Event is not ScentTrackerActionEvent)
+                continue;
+
+            _actionsSystem.SetToggled((action, actionComp), toggled);
+            break;
+        }
     }
 
     #endregion

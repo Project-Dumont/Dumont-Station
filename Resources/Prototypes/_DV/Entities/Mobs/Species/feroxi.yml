@@ -141,7 +141,7 @@
   # Corvax-Wega-Genetics-start
   - type: DnaModifier
     upper: MobFeroxi
-    lowest: MobSkrellkey
+    lowest: MobCarpGoldfish
   # Corvax-Wega-Genetics-end
   - type: TailDuoEmote # Funky Change
 

@@ -90,6 +90,7 @@
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+using System.Linq;
 using Content.Server._EinsteinEngines.Forensics.Components;
 using Content.Server.Body.Components;
 using Content.Server.Body.Systems;
@@ -98,6 +99,7 @@ using Content.Server.Fluids.EntitySystems;
 using Content.Server.Forensics.Components;
 using Content.Server.Popups;
 using Content.Shared.Body.Events;
+using Content.Shared.Body.Organ;
 using Content.Shared.Chemistry.EntitySystems;
 using Content.Shared.Popups;
 using Content.Shared.Chemistry.Components;
@@ -106,6 +108,8 @@ using Content.Shared.Chemistry.Components.SolutionManager;
 using Content.Shared.DoAfter;
 using Content.Shared.Forensics;
 using Content.Shared.Forensics.Components;
+using Content.Shared.Genetics;
+using Content.Shared.Genetics.Systems;
 using Content.Shared.Forensics.Systems;
 using Content.Shared.Interaction;
 using Content.Shared.Interaction.Events;
@@ -123,6 +127,7 @@ namespace Content.Server.Forensics
 {
     public sealed class ForensicsSystem : SharedForensicsSystem
     {
+        [Dependency] private readonly SharedDnaModifierSystem _dnaModifier = default!;
         [Dependency] private readonly IRobustRandom _random = default!;
         [Dependency] private readonly InventorySystem _inventory = default!;
         [Dependency] private readonly DoAfterSystem _doAfterSystem = default!;
@@ -140,6 +145,7 @@ namespace Content.Server.Forensics
             SubscribeLocalEvent<ScentComponent, MapInitEvent>(OnScentInit, after: new[] { typeof(BloodstreamSystem) }); // Einstein Engines
 
             SubscribeLocalEvent<ForensicsComponent, BeingGibbedEvent>(OnBeingGibbed);
+            SubscribeLocalEvent<OrganComponent, OrganRemovedEvent>(OnOrganRemoved);
             SubscribeLocalEvent<ForensicsComponent, MeleeHitEvent>(OnMeleeHit);
             SubscribeLocalEvent<ForensicsComponent, GotRehydratedEvent>(OnRehydrated);
             SubscribeLocalEvent<CleansForensicsComponent, AfterInteractEvent>(OnAfterInteract, after: new[] { typeof(AbsorbentSystem) });
@@ -160,7 +166,35 @@ namespace Content.Server.Forensics
                 {
                     comp.DNAs.Add(dna);
                 }
+
+                foreach (var reagent in ev.Solution.Contents)
+                foreach (var data in reagent.Reagent.EnsureReagentData().OfType<DnaData>())
+                {
+                    if (string.IsNullOrWhiteSpace(data.DNA))
+                        continue;
+
+                    var sample = data.GeneticSample is { } carriedSample &&
+                                 (carriedSample.Identifier is not null || carriedSample.Info is { Count: > 0 })
+                        ? (EnzymeInfo) carriedSample.Clone()
+                        : GetGeneticSampleByDna(data.DNA);
+                    if (sample is not null)
+                        comp.GeneticSamples[data.DNA] = sample;
+                }
             }
+        }
+
+        private EnzymeInfo? GetGeneticSampleByDna(string dna)
+        {
+            var query = EntityQueryEnumerator<DnaComponent, DnaModifierComponent>();
+            while (query.MoveNext(out var source, out var dnaComponent, out _))
+            {
+                if (dnaComponent.DNA != dna)
+                    continue;
+
+                return _dnaModifier.CreateGeneticSample(source);
+            }
+
+            return null;
         }
 
         private void OnInteract(EntityUid uid, HandsComponent component, ContactInteractionEvent args)
@@ -213,9 +247,25 @@ namespace Content.Server.Forensics
             {
                 var partComp = EnsureComp<ForensicsComponent>(part);
                 partComp.DNAs.Add((dna, TimeSpan.Zero)); // Goobstation
+                if (!string.IsNullOrWhiteSpace(dna) && _dnaModifier.CreateGeneticSample(uid) is { } sample)
+                    partComp.GeneticSamples[dna] = sample;
                 partComp.CanDnaBeCleaned = false;
                 Dirty(part, partComp); // Einstein Engines
             }
+        }
+
+        private void OnOrganRemoved(Entity<OrganComponent> organ, ref OrganRemovedEvent args)
+        {
+            if (args.OldBody is not { } donor ||
+                !TryComp<DnaComponent>(donor, out var dna) ||
+                string.IsNullOrWhiteSpace(dna.DNA) ||
+                _dnaModifier.CreateGeneticSample(donor) is not { } sample)
+                return;
+
+            var forensics = EnsureComp<ForensicsComponent>(organ.Owner);
+            forensics.DNAs.Add((dna.DNA, TimeSpan.Zero));
+            forensics.GeneticSamples[dna.DNA] = sample;
+            Dirty(organ.Owner, forensics);
         }
 
         private void OnMeleeHit(EntityUid uid, ForensicsComponent component, MeleeHitEvent args)
@@ -233,6 +283,8 @@ namespace Content.Server.Forensics
                         component.DNAs.RemoveWhere(x => x.Item1 == hitEntityComp.DNA);
 
                         component.DNAs.Add((hitEntityComp.DNA, _timing.CurTime));
+                        if (_dnaModifier.CreateGeneticSample(hitEntity) is { } sample)
+                            component.GeneticSamples[hitEntityComp.DNA] = sample;
                     } // Goobstation End
                 }
             }
@@ -256,6 +308,9 @@ namespace Content.Server.Forensics
             {
                 dest.DNAs.Add(dna);
             }
+
+            foreach (var (dna, sample) in src.GeneticSamples)
+                dest.GeneticSamples[dna] = (EnzymeInfo) sample.Clone();
 
             foreach (var fiber in src.Fibers)
             {
@@ -420,7 +475,10 @@ namespace Content.Server.Forensics
             targetComp.Scent = string.Empty;
 
             if (targetComp.CanDnaBeCleaned)
+            {
                 targetComp.DNAs = new();
+                targetComp.GeneticSamples.Clear();
+            }
 
             // leave behind evidence it was cleaned
             if (TryComp<FiberComponent>(args.Used, out var fiber))
@@ -527,6 +585,8 @@ namespace Content.Server.Forensics
 
             var recipientComp = EnsureComp<ForensicsComponent>(args.Recipient);
             recipientComp.DNAs.Add((component.DNA, TimeSpan.Zero)); // Goobstation
+            if (_dnaModifier.CreateGeneticSample(uid) is { } sample)
+                recipientComp.GeneticSamples[component.DNA] = sample;
             recipientComp.CanDnaBeCleaned = args.CanDnaBeCleaned;
         }
 
@@ -564,6 +624,8 @@ namespace Content.Server.Forensics
             {
                 EnsureComp<ForensicsComponent>(recipient, out var recipientComp);
                 recipientComp.DNAs.Add((donorComp.DNA, TimeSpan.Zero)); // Goobstation
+                if (_dnaModifier.CreateGeneticSample(donor) is { } sample)
+                    recipientComp.GeneticSamples[donorComp.DNA] = sample;
                 recipientComp.CanDnaBeCleaned = canDnaBeCleaned;
             }
         }
