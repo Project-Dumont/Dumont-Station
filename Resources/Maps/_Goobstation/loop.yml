@@ -93813,7 +93813,7 @@ entities:
     - type: Transform
       pos: -69.5,-6.5
       parent: 2
-- proto: SpawnMobHorseTrevor
+- proto: SpawnPointK9
   entities:
   - uid: 7965
     components:
