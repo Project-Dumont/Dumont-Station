@@ -62,3 +62,12 @@ ghost-teleport-menu-ghosts-label = Fantasmas
 ghost-teleport-menu-left-label = Catatônicos
 ghost-teleport-menu-locations-label = Locais e objetos
 ghost-teleport-menu-count-label = Quantidade
+
+global-antagonist-zombie-name = Zumbi
+global-antagonist-zombie-description = Erguido dos mortos sob a influência de um vírus.
+global-antagonist-inteq-name = Vanguarda da InteQ
+global-antagonist-inteq-description = Esses caras não brincam, e eu não estou brincando.
+global-antagonist-cortical-borer-name = Verme cortical
+global-antagonist-cortical-borer-description = Assassinato na minha mente.
+global-antagonist-devil-name = Diabo
+global-antagonist-devil-description = Һеҙ әһәмиәтһеҙ.

@@ -1,0 +1,33 @@
+supermatter-console-window-title = Console de Monitoramento da Supermatéria
+supermatter-console-window-station-name = [color=white][font size=14]{$stationName}[/font][/color]
+supermatter-console-window-unknown-location = Local desconhecido
+supermatter-console-window-no-supermatters = [font size=16][color=white]Nenhuma supermatéria detectada[/font]
+supermatter-console-window-label-sm = {CAPITALIZE($name)}
+supermatter-console-window-label-alert-types = Estado da supermatéria:
+supermatter-console-window-error-status = Erro
+supermatter-console-window-inactive-status = Inativa
+supermatter-console-window-normal-status = Normal
+supermatter-console-window-caution-status = Cuidado
+supermatter-console-window-warning-status = Aviso
+supermatter-console-window-danger-status = Perigo
+supermatter-console-window-emergency-status = Emergência
+supermatter-console-window-delaminating-status = Delaminando
+supermatter-console-window-label-integrity = Integridade:
+supermatter-console-window-label-integrity-bar = {$integrity}%
+supermatter-console-window-label-power = Energia Interna:
+supermatter-console-window-label-power-bar = {$power} {$prefix}eV
+supermatter-console-window-label-radiation = Emissão de Radiação:
+supermatter-console-window-label-radiation-bar = {$radiation} rads
+supermatter-console-window-label-moles = Mols Absorvidos:
+supermatter-console-window-label-moles-bar = {$moles} Mols
+supermatter-console-window-label-temperature = Temperatura:
+supermatter-console-window-label-temperature-limit = Limite de Temperatura:
+supermatter-console-window-label-temperature-bar = {$temperature} K
+supermatter-console-window-label-waste = Multiplicador de Resíduos:
+supermatter-console-window-label-waste-bar = {$waste} x
+supermatter-console-window-label-absorption = Taxa de Absorção:
+supermatter-console-window-label-absorption-bar = {$absorption}%
+supermatter-console-window-label-gas = Gás desconhecido
+supermatter-console-window-label-gas-bar = {$gas}%
+supermatter-console-window-flavor-left = ⚠ Não se aproxime do cristal
+supermatter-console-window-flavor-right = v1.1

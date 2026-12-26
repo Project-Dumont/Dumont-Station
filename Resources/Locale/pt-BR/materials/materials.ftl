@@ -39,3 +39,6 @@ materials-raw-uranium = urânio bruto
 materials-raw-bananium = bananium bruto
 materials-raw-salt = sal em pedras
 materials-raw-diamond = diamante bruto
+
+materials-uranium-glass = vidro de urânio
+materials-reinforced-uranium-glass = vidro de urânio reforçado

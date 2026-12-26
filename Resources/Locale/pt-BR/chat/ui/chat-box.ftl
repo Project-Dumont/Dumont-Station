@@ -31,3 +31,17 @@ hud-chatbox-channel-Server = Servidor
 hud-chatbox-channel-Visual = Visual
 hud-chatbox-channel-Damage = Dano
 hud-chatbox-channel-Unspecified = Não especificado
+
+hud-chatbox-select-channel-CollectiveMind = Mente coletiva
+hud-chatbox-select-channel-Mentor = Mentor
+hud-chatbox-channel-CollectiveMind = Mente coletiva
+hud-chatbox-highlights = Destaques:
+hud-chatbox-highlights-button = Enviar
+hud-chatbox-highlights-tooltip =
+    As palavras precisam ser separadas por quebra de linha.
+    Se estiverem entre ", só serão destacadas
+    quando separadas por espaços ou pontuação.
+hud-chatbox-highlights-placeholder =
+    McHands
+    "Juiz"
+    Médico

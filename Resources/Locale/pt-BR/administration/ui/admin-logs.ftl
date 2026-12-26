@@ -20,3 +20,5 @@ admin-logs-include-non-player = Incuir não-jogadores
 admin-logs-search-logs-placeholder = Procurar Logs
 admin-logs-refresh = Recarregar
 admin-logs-next = Próximo
+
+admin-logs-export = Exportar

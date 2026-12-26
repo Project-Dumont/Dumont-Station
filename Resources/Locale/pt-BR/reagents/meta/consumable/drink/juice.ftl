@@ -36,3 +36,11 @@ reagent-desc-juice-tomato = Tomates transformados em suco. Que desperdício de t
 
 reagent-name-juice-watermelon = suco de melancia
 reagent-desc-juice-watermelon = O suco deliciosa de uma melancia.
+
+reagent-name-juice-blue-pumpkin = suco de abóbora azul
+reagent-desc-juice-blue-pumpkin = O suco de uma abóbora azul. Tem cheiro de água de piscina.
+
+reagent-name-juice-bungo = suco de bungo
+reagent-desc-juice-bungo = O suco de uma fruta bungo. Exótico!
+
+reagent-name-juice-cherry = suco de cereja

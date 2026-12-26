@@ -10,3 +10,5 @@ species-name-moth = Pessoa Mariposa
 species-name-skeleton = Esqueleto
 species-name-vox = Vox
 species-name-daengati = Daengati
+
+snail-hurt-by-salt-popup = A solução salgada queima como ácido!

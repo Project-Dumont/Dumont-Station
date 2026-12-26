@@ -37,3 +37,6 @@ invalid-possession-target = Você não pode possuir este alvo!
 devil-power-level-increase-weak = Fagulhas de chamas saem de seus dedos. Sua conexão com o inferno se fortaleceu.
 devil-power-level-increase-moderate = Você sente seu poder aumentar. Sua conexão com o inferno se fortaleceu.
 devil-power-level-increase-powerful = Você quase completou suas tarefas aqui. Só mais algumas almas.
+
+objective-condition-weight-title = Fazer acordos lucrativos.
+objective-condition-weight-description = Garanta que os acordos te beneficiem o máximo possível.

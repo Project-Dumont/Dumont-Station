@@ -1,2 +1,2 @@
-ent-GeneticistIDCard = ID do geneticista
+ent-GeneticistIDCard = ID do Geneticista
     .desc = { ent-IDCardStandard.desc }

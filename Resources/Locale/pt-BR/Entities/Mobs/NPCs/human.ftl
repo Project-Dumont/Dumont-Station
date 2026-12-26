@@ -11,3 +11,12 @@ ent-MobCBURNUnit = Agente de Contenção Biológica
 ent-SalvageHumanCorpse = humano desconhecido
      .desc = Mal te conhecíamos.
      .suffix = Morto
+
+ent-MobSalvager = explorador
+
+ent-MobSyndicateFootsoldier = soldado raso do Sindicato
+
+ent-MobSyndicateFootsoldierPilot = piloto de nave do Sindicato
+
+ent-MobCluwne = pessoa
+    .desc = Um infeliz polimorfado.

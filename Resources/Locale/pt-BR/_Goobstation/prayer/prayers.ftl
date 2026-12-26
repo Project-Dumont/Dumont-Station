@@ -1,0 +1,9 @@
+chaplain-recall-verb = Chamar de volta
+chaplain-recall-nullrod-recalled = Você chama { ARTIGO-O($nullrod) } { $nullrod } de volta para as suas mãos.
+chaplain-recall-hands-full = Suas mãos estão ocupadas.
+chaplain-recall-no-nullrod = Vincule seu bastão nulo primeiro.
+chaplain-recall-nullrod-gone = Você não sente mais { ARTIGO-O($nullrod) } { $nullrod }.
+chaplain-recall-nullrod-already-in-hand = { CAPITALIZE(ARTIGO-O($nullrod)) } { $nullrod } já está nas suas mãos.
+chaplain-recall-none = { CAPITALIZE(ARTIGO-O($nullrod)) } { $nullrod } não pode ser chamado de volta.
+nullrod-recall-verb-bind = Vincular
+nullrod-recall-verb-bind-done = Você vincula { ARTIGO-O($nullrod) } { $nullrod } à sua alma.

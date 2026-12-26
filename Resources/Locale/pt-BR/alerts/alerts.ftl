@@ -2,7 +2,7 @@ alerts-low-oxygen-name = [color=red]Baixo Oxigênio[/color]
 alerts-low-oxygen-desc = Não há [color=red]oxigênio suficiente[/color] no ar que você está respirando. Coloque [color=green]internos[/color].
 
 alerts-low-nitrogen-name = [color=red]Baixo Nitrogênio[/color]
-alerts-low-nitrogen-desc = Não há [color=red]nitrogênio suficiente[/color=red] no ar que você está respirando. Coloque [color=green]internos[/color].
+alerts-low-nitrogen-desc = Não há [color=red]nitrogênio suficiente[/color] no ar que você está respirando. Coloque [color=green]internos[/color].
 
 alerts-high-toxin-name = [color=red]Alto Nível de Toxina[/color]
 alerts-high-toxin-desc = Existem [color=red]muitas toxinas[/color] no ar que você está respirando. Coloque [color=green]interno[/color] ou vá embora.
@@ -107,3 +107,15 @@ alerts-revenant-essence-desc = O poder das almas. Ele sustenta você e é usado 
 
 alerts-revenant-corporeal-name = Corpóreo
 alerts-revenant-corporeal-desc = Você se manifestou fisicamente. As pessoas ao seu redor podem ver e machucar você.
+
+alerts-walking-name = Andando
+alerts-walking-desc = Você está andando, movendo-se devagar.
+alerts-magboots-name = Botas magnéticas
+alerts-knockdown-name = [color=yellow]Derrubado[/color]
+alerts-knockdown-desc = Você foi [color=yellow]derrubado[/color]! Você escorregou ou foi empurrado, e isso atrapalha seus movimentos.
+alerts-adrenaline-name = [color=red]Adrenalina[/color]
+alerts-adrenaline-desc = Você está cheio de adrenalina: a dor não vai te atrasar.
+alerts-rooted-name = Enraizado
+alerts-rooted-desc = Você está preso ao chão. Não pode escorregar, mas absorve os líquidos que estão embaixo de você.
+alerts-stealthy-name = Furtando
+alerts-stealthy-desc = Indica se você está furtando bolsos. Clique para ligar ou desligar.

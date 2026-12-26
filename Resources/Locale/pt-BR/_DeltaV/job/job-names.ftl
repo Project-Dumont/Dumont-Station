@@ -1,3 +1,3 @@
-job-name-admin-assistant = assistente administrativo
+job-name-admin-assistant = Assistente administrativo
 
-JobAdminAssistant = assistente administrativo
+JobAdminAssistant = Assistente administrativo

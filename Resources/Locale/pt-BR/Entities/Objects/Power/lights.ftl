@@ -63,3 +63,26 @@ ent-LightBulbCrystalGreen = lâmpada de cristal verde
 
 ent-LightTubeCrystalGreen = tubo de luz de cristal verde
      .desc = Uma lâmpada de alta potência com um pequeno cristal colorido dentro.
+
+ent-LedLightBulb = lâmpada de LED
+    .desc = Uma lâmpada econômica.
+
+ent-DimLightBulb = lâmpada fraca
+    .desc = Uma lâmpada fraca para povoar a escuridão da manutenção.
+
+ent-WarmLightBulb = lâmpada de luz quente
+    .desc = Uma lâmpada de luz quente para um clima mais aconchegante.
+
+ent-LightBulbOld = lâmpada incandescente velha
+    .desc = Uma lâmpada já envelhecida.
+
+ent-LightBulbBroken = lâmpada incandescente
+    .desc = Uma lâmpada.
+    .suffix = Quebrada
+
+ent-LightTubeOld = tubo de luz fluorescente velho
+    .desc = Uma luminária já envelhecida.
+
+ent-LightTubeBroken = tubo de luz fluorescente
+    .desc = Uma luminária.
+    .suffix = Quebrado

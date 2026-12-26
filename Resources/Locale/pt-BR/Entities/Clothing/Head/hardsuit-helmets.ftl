@@ -70,3 +70,40 @@ ent-ClothingHeadHelmetHardsuitERTSecurity = capacete de segurança da ERT
 ent-ClothingHeadHelmetHardsuitERTJanitor = capacete de zelador da ERT
     .desc = Um capacete especialmente planejado para unidades da ERT.
 
+ent-ClothingHeadHelmetHardsuitGoliath = capacete de hardsuit golias
+    .desc = Um capacete de hardsuit resistente, revestido com couro de golias e um olho sinistro, que nunca pisca, arrancado do bicho.
+
+ent-ClothingHeadHelmetHardsuitMaxim = capacete maxim de exploração
+    .desc = Uma predição de decadência toma conta da sua mente.
+
+ent-ClothingHeadHelmetHardsuitBrigmedic = capacete de hardsuit do Clínico brigadista
+    .desc = O capacete leve do hardsuit do clínico brigadista. Protege contra vírus e palhaços.
+
+ent-ClothingHeadHelmetHardsuitWarden = capacete de hardsuit do Carcereiro
+    .desc = Um capacete antimotim modificado. Estranhamente confortável.
+
+ent-ClothingHeadHelmetHardsuitLuxury = capacete de hardsuit de mineração de luxo
+    .desc = Um capacete de hardsuit de mineração reformado, com estofado de cetim e uma antena extra (que não funciona), porque você é desses.
+
+ent-ClothingHeadHelmetHardsuitSyndieMedic = capacete de hardsuit médico vermelho-sangue
+    .desc = Um capacete de hardsuit vermelho avançado, feito especialmente para operações de médico de campo.
+
+ent-ClothingHeadHelmetHardsuitPirateEVA = capacete EVA de espaço profundo
+    .desc = Um capacete EVA de espaço profundo. Muito pesado, mas dá boa proteção.
+    .suffix = Pirata
+
+ent-ClothingHeadHelmetHardsuitPirateCap = capacete de hardsuit do capitão pirata
+    .desc = Um capacete de hardsuit especial, feito para o capitão de um navio pirata.
+    .suffix = Pirata
+
+ent-ClothingHeadHelmetHardsuitERTChaplain = capacete de hardsuit de Capelão da ERT
+    .desc = Um capacete de hardsuit especial usado por membros de uma equipe de resposta a emergências.
+
+ent-ClothingHeadHelmetHardsuitClown = capacete de hardsuit de Palhaço
+    .desc = Um capacete de hardsuit de palhaço.
+
+ent-ClothingHeadHelmetHardsuitMime = capacete de hardsuit de Mímico
+    .desc = Um capacete de hardsuit de mímico.
+
+ent-ClothingHeadHelmetHardsuitSanta = capacete de hardsuit do Papai Noel
+    .desc = Um capacete de hardsuit festivo que protege o alegre distribuidor de presentes de ambientes de baixa pressão.

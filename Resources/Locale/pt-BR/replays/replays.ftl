@@ -41,3 +41,5 @@ replay-verb-spectate = Espectar
 cmd-replay-spectate-help = replay_spectate [optional entity]
 cmd-replay-spectate-desc = Anexa ou desapega o jogador local para uma determinada entidade uid.
 cmd-replay-spectate-hint = EntityUid Opcional
+
+replay-loading-cancel = Cancelar

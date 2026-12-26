@@ -1,0 +1,12 @@
+advertisement-smite-1 = SMITE! Bana a sua sede!
+advertisement-smite-2 = Uma rajada sobrenatural de limão e lima!
+advertisement-smite-3 = Mais de 1 milhão de bebidas vendidas!
+advertisement-smite-4 = SMITE! Role 2d8 de SABOR.
+advertisement-smite-5 = SMITE! Bora terminar essa papelada!
+advertisement-smite-6 = O zelador está de olho em você!
+advertisement-smite-7 = SMITE! Não vai te deixar de porre.
+advertisement-smite-8 = É hora do limão com lima!
+thankyou-smite-1 = Smite é que manda!
+thankyou-smite-2 = Você COM CERTEZA queria limão com lima!
+thankyou-smite-3 = O escritório não vai saber o que o atingiu.
+thankyou-smite-4 = Expulse a sua sede.

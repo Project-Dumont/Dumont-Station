@@ -34,3 +34,5 @@ nukeops-no-one-ready = Nenhum jogador está pronto! Não é possível iniciar ag
 nukeops-role-commander = Comandante
 nukeops-role-agent = Médico
 nukeops-role-operator = Agente
+
+nukeops-roundend-name = operativo nuclear

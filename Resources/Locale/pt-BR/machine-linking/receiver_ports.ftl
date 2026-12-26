@@ -78,3 +78,13 @@ signal-port-description-logic-input-b = Segunda entrada de uma porta lógica.
 
 signal-port-name-logic-input = Entrada
 signal-port-description-logic-input = Entrada no detector de borda, não pode ser um sinal de pulso.
+
+signal-port-name-trigger-receiver = Gatilho
+signal-port-description-trigger-receiver = Aciona algum mecanismo do dispositivo.
+signal-port-name-set-particle-sigma = Definir tipo de partícula: sigma
+signal-port-description-set-particle-sigma = Define o tipo de partícula que este dispositivo emite como sigma.
+signal-port-description-logic-memory-input = Sinal a ser carregado na célula de memória, quando habilitado.
+signal-port-name-logic-enable = Habilitar
+signal-port-description-logic-enable = Só carrega o sinal de entrada na célula de memória quando estiver em ALTO.
+signal-port-name-logic-random-input = Sinal de entrada
+signal-port-description-logic-random-input = Recebe qualquer sinal para acionar uma saída aleatória.

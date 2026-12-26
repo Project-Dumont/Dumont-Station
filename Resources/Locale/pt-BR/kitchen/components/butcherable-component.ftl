@@ -3,3 +3,5 @@ butcherable-different-tool = Você vai precisar de uma ferramenta diferente para
 butcherable-need-knife = Use algo afiado para cortar essa criatura.
 butcherable-mob-isnt-dead = Precisa estar morto.
 butcherable-verb-name = Estilhaça
+
+butcherable-not-in-container = { CAPITALIZE(ARTIGO-O($target)) } { $target } não pode estar dentro de um recipiente.

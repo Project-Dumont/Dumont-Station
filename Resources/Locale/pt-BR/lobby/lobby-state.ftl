@@ -23,3 +23,12 @@ lobby-state-song-text = Tocando: [color=white]{$songTitle}[/color] de [color=whi
 lobby-state-song-no-song-text = Nenhuma música de lobby tocando.
 lobby-state-song-unknown-title = [color=dimgray]Título desconhecido[/color]
 lobby-state-song-unknown-artist = [color=dimgray]Artista desconhecido[/color]
+
+lobby-state-playtime-comment-normal =
+    Você passou { $hours } { $hours ->
+        [1] hora
+       *[other] horas
+    } no jogo hoje. Lembre-se de fazer pausas!
+lobby-state-playtime-comment-concerning = Você jogou { $hours } horas hoje. Faça uma pausa, por favor.
+lobby-state-playtime-comment-grasstouchless = { $hours } horas. Considere sair para cuidar das suas necessidades.
+lobby-state-playtime-comment-selfdestructive = { $hours } horas. Sério?

@@ -7,3 +7,4 @@ thankyou-donut-1 = Aproveite seu donut!
 thankyou-donut-2 = Mais um donut vendido!
 thankyou-donut-3 = Tenha um bom dia, oficial!
 thankyou-donut-4 = Espero que você seja viciado!
+advertisement-donut-6 = Não se preocupe, coma um donut!

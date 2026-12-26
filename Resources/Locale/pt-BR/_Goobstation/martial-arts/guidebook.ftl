@@ -1,0 +1,9 @@
+guide-entry-martial-arts = Combate e Artes Marciais
+guide-entry-cqc = Combate a Curta Distância
+guide-entry-hell-rip = Hell Ripte
+guide-entry-sleeping-carp = Carpa Adormecida
+guide-entry-krav-maga = Krav Maga
+guide-entry-corporate-judo = Judô Corporativo
+guide-entry-capoeira = Capoeira
+guide-entry-ninjutsu = Ninjutsu
+guide-entry-dragon-kung-fu = Kung Fu do Dragão

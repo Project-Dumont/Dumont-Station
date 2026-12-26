@@ -1,0 +1,9 @@
+popup-trauma-BoneDamage-Damaged = Você sente um pouco de dor: {$part}.
+popup-trauma-BoneDamage-Cracked = Você sente uma dor aguda: {$part}!
+popup-trauma-BoneDamage-Broken = Você ouve um estalo alto: {$part}!!
+self-inspect-trauma-BoneDamage = dói por dentro
+self-inspect-trauma-BoneDamage-Large = parece fora do lugar
+inspect-trauma-BoneDamage = parece ter algo deslocado
+popup-trauma-OrganDamage-Damaged = Tem algo muito errado aqui: {$part}...
+popup-trauma-OrganDamage-Destroyed = Você sente uma dor muito aguda: {$part}!
+self-inspect-trauma-OrganDamage = fica estranho toda vez que você respira.

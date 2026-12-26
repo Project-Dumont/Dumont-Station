@@ -1,0 +1,16 @@
+possession-fail-changeling = Não há alma para manipular!
+possession-fail-heretic = O poder do Mansus impede você de possuir esse alvo!
+possession-fail-ghoul = Não há mente para você possuir!
+possession-fail-devil = Você não pode possuir outro diabo!
+possession-fail-ghost = Não há mente para você possuir!
+possession-fail-temporary = Não há mente para você possuir!
+possession-fail-target-dead = Não há mente para você possuir!
+possession-fail-target-shielded = Um escudo irritante impede você de forçar a mente do alvo!
+possession-fail-target-already-possessed = Outra pessoa já tomou conta desta mente...
+possession-fail-target-chaplain = Uma força sagrada impede você de possuir este alvo!
+possession-fail-target-immune = Uma barreira incomum bloqueia sua tentativa de possessão!
+possession-fail-target-polymorphed = Esta forma é instável demais para ser possuída!
+possession-popup-others = Os membros de { $target } se contorcem de um jeito estranho, com os olhos revirando.
+possession-popup-self = Sua alma é forçada para fora do corpo!
+possession-end-popup = { $target } trava e cai mole no chão.
+possessed-component-examined = Você tem { $timeremaining } segundos restantes neste corpo.

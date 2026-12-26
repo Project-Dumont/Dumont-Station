@@ -12,3 +12,9 @@ ent-SpoonPlastic = colher de plástico
 
 ent-KnifePlastic = faca de plástico
      .desc = Isso não é uma faca. Isto é uma faca.
+
+ent-Spoon = colher
+    .desc = Colher não existe.
+
+ent-BarSpoon = colher de bar
+    .desc = Sua ajudante pessoal para misturar drinques e mudar vidas.

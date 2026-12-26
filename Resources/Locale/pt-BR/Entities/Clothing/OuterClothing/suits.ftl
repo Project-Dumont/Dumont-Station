@@ -27,3 +27,22 @@ ent-ClothingOuterSuitAtmosFire = traje de bombeiro da atmos
 
 ent-ClothingOuterSuitIan = traje de ian
     .desc = Quem é um bom garoto?
+
+ent-ClothingOuterSuitJanitorBomb = traje anti-bombas de Zelador
+    .desc = Uma armadura corporal pesada, feita para aguentar explosões causadas por reações entre químicos.
+
+ent-ClothingOuterSuitSpaceNinja = traje de ninja espacial
+    .desc = Este traje preto, tecnologicamente avançado e ciberneticamente aprimorado, dá várias habilidades, como invisibilidade e teletransporte.
+
+ent-ClothingOuterSuitWitchRobes = vestes de bruxa
+    .desc = A magia é toda questão de poder de feitiço, ZE!
+
+ent-ClothingOuterSuitCarp = fantasia de carpa
+    .desc = Uma fantasia especial que faz você parecer uma carpa espacial, se a pessoa enxergar mal.
+
+ent-ClothingOuterHardsuitCarp = fantasia de carpa
+    .desc = Uma fantasia especial que faz você parecer uma carpa espacial, se a pessoa enxergar mal.
+    .suffix = Hardsuit, NÃO MAPEAR
+
+ent-ClothingOuterSuitRobocop = traje de robô policial
+    .desc = Um humano fantástico com poderes titânicos! - M. A.

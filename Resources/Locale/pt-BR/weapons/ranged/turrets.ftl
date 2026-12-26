@@ -1,0 +1,10 @@
+deployable-turret-component-activating = Implantando...
+deployable-turret-component-deactivating = Desativando...
+deployable-turret-component-activate = Ativar
+deployable-turret-component-deactivate = Desativar
+deployable-turret-component-access-denied = Acesso negado
+deployable-turret-component-no-ammo = Sistemas de armas esgotados
+deployable-turret-component-is-broken = A torreta está muito danificada e precisa ser consertada
+deployable-turret-component-cannot-access-wires = Você não alcança o painel de manutenção com a torreta ativa
+station-ai-turret-component-name = { $name } ({ $address })
+station-ai-turret-component-is-attacking-warning = { CAPITALIZE($source) } atacou um alvo hostil.

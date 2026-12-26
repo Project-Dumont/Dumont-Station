@@ -1,3 +1,6 @@
+ent-ClothingHeadHelmetRaid = capacete de ataque do Sindicato
+    .desc = Um capacete blindado para usar com o traje de ataque do Sindicato. Muito estiloso.
+
 ent-ClothingHeadHelmetBombSuit = capacete anti-bombas
     .desc = Um capacete pesado, criado para suportar a pressão gerada por explosivos e absorver os impactos dos fragmentos.
 
@@ -90,3 +93,6 @@ ent-ClothingHeadHelmetJustice = capacete de justiça
 
 ent-ClothingHeadHelmetJusticeEmpty = capacete de justiça
     .desc = Weewoo weewoo weewoo!
+
+ent-ActionToggleJusticeHelm = Ligar/desligar capacete de justiça
+    .desc = Liga e desliga o capacete de justiça.

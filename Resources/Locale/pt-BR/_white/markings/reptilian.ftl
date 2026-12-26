@@ -18,7 +18,7 @@ marking-LizardShoutEasternDragonUsiki-eastern_dragon = Outer
 marking-LizardShoutEasternDragonUsiki-eastern_dragon_overlay = Inner
 marking-LizardShoutEasternDragonUsiki-eastern_dragon_usiki = Mustache
 
-marking-LizardHeadCobraHood = Lizard, hood with ears (Cobra)
+marking-LizardHeadCobraHood = Lagarto, capuz com orelhas (Cobra)
 marking-LizardHeadCobraHood-cobra_hood_with_ears = Outer
 marking-LizardHeadCobraHood-cobra_hood_with_ears_overlay = Inner
 
@@ -79,3 +79,6 @@ marking-LizardChestSpinesShortMembrane = Lizard, chest, spines (Short, Membrane)
 marking-LizardChestSpinesShortMembrane-spines_short = Spikes
 marking-LizardChestSpinesShortMembraneWithoutTail = Lizard, chest, spines (Short, Membrane, without tail)
 marking-LizardChestSpinesShortMembraneWithoutTail-spines_short = Spikes
+
+marking-SnakeLargeTail-snake_large = Interno
+marking-SnakeLargeTail-snake_large_overlay = Externo

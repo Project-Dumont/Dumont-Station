@@ -9,3 +9,5 @@ votekick-webhook-description = Initiator: { $initiator }; Target: { $target }
 votekick-webhook-cancelled-admin-online = **Votacao cancelada devido administradores online**
 votekick-webhook-cancelled-admin-target = **Votacao cancelada devido o alvo ser um administrador**
 votekick-webhook-cancelled-antag-target = **Votacao cancelada devido o alvo ser um antagonista**
+
+votekick-ban-reason = "Votekick: { $reason }"

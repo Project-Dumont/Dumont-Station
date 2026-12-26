@@ -44,3 +44,19 @@ ent-MobHumanSyndicateAgent = Agente Sindicato
 
 ent-MobHumanNukeOp = Agente Nuclear
      .desc = { "" }
+
+ent-MobHumanSyndicateAgentBase = agente do Sindicato
+    .desc = { "" }
+    .suffix = Humano, Base
+
+ent-MobHumanSyndicateAgentMedic = médico do Sindicato
+
+ent-MobHumanSyndicateAgentSpy = espião do Sindicato
+
+ent-MobHumanSyndicateAgentThief = ladrão do Sindicato
+
+ent-MobHumanSyndicateAgentNukeops = agente do Sindicato
+    .desc = { "" }
+    .suffix = Humano, Operativos Nucleares
+
+ent-MobHumanLoneNuclearOperative = Operativo Solitário

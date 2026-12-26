@@ -6,3 +6,5 @@ rotate-verb-get-data-text = Girar no sentido horário
 
 # RotateCounterVerb
 rotate-counter-verb-get-data-text = Girar no sentido anti-horário
+
+rotate-reset-verb-get-data-text = Restaurar

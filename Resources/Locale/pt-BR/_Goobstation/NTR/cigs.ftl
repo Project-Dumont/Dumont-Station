@@ -1,0 +1,12 @@
+advertisement-cigs-deluxe-1 = FILTROS SMOKE KING!!
+advertisement-cigs-deluxe-2 = ACENDA UM LUCKY STRIKE!!
+advertisement-cigs-deluxe-3 = SATISFAÇÃO NANOTRASEN!
+advertisement-cigs-deluxe-4 = O PRAZER DE UM PALL MALL!!
+advertisement-cigs-deluxe-5 = PEGUE SEU NANOLBORO AZUL!!
+advertisement-cigs-deluxe-6 = CHEGARAM OS FILTROS SPACE CAMEL!!
+advertisement-cigs-deluxe-7 = APROVEITE O SABOR DE KROMBACH!!
+advertisement-cigs-deluxe-8 = EXPERIMENTE O EXECUTIVE FINESS!!
+advertisement-cigs-deluxe-9 = QUALIDADE CHESTERFILLED!!
+advertisement-cigs-deluxe-10 = A SUAVIDADE DO OLD GOLD!!
+advertisement-cigs-deluxe-11 = O FRESCOR DE N&T!!
+advertisement-cigs-deluxe-12 = MOSTRE A TODOS QUE VOCÊ É RICO!!

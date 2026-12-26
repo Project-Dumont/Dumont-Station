@@ -1,1 +1,1 @@
-station-event-vent-clog-start-announcement = The scrubbers network is experiencing a backpressure surge. Some ejection of contents may occur.
+station-event-vent-clog-start-announcement = A rede de purificadores está passando por um pico de contrapressão. Pode ocorrer ejeção de conteúdo.

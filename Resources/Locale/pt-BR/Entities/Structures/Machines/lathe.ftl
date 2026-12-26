@@ -39,3 +39,21 @@ ent-ScienceTechFab = fabricador de pesquisa e desenvolvimento
 
 ent-ExosuitFabricator = fabricador de exosuit
  .desc = Imprime partes para todas suas necessidades robóticas.
+
+ent-CircuitImprinterHyperConvection = impressora de circuitos de hiperconvecção
+    .desc = Uma impressora de circuitos altamente experimental que usa o poder do calor extremo para criar objetos devagar, mas com melhor custo-benefício.
+
+ent-Biofabricator = fabricador de biocubos
+    .desc = Produz cubos de animais usando biomassa.
+
+ent-AmmoTechFab = techfab de munição
+    .desc = Imprime o mínimo de balas que qualquer exército ou arsenal com pouco orçamento poderia precisar. Nada chique.
+
+ent-Biogenerator = biogerador
+    .desc = Converte plantas em biomassa, que pode ser usada para fabricar itens úteis.
+
+ent-Sheetifier = sheet-meister 2000
+    .desc = Uma máquina muito chapeante.
+
+ent-CutterMachine = máquina cortadora
+    .desc = Isto é uma cortadora. Ela corta. Dê variedade ao chão da sua estação com padrões agradáveis aos olhos! Não enfie os dedos.

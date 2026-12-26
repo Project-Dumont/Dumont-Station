@@ -48,3 +48,14 @@ ent-SteelBench = banco de aço
 
 ent-WoodenBench = banco de madeira
  .desc = Uma lasca espetou você? Bem, pelo menos é bom para o ambiente.
+
+ent-ChairGreyscale = cadeira
+    .desc = Sente-se ou seja sentado.
+    .suffix = Branco
+
+ent-ChairWeb = cadeira de teia
+    .desc = Para verdadeiros desenvolvedores web.
+
+ent-ChairFoldingSpawnFolded = cadeira dobrável
+    .desc = Perfeita para trapacear em lutas.
+    .suffix = dobrado

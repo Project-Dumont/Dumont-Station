@@ -14,3 +14,8 @@ sandbox-window-show-spawns-button = Mostrar Spawns
 sandbox-window-show-bb-button = Mostrar BB
 sandbox-window-show-npc-button = Mostrar NPC
 sandbox-window-link-machines-button = Ligar Máquinas
+
+sandbox-window-map-editing-label = Edição
+sandbox-window-visibility-label = Visibilidade
+sandbox-window-your-character-label = Seu personagem
+sandbox-window-ai-overlay-button = Sobreposição da IA

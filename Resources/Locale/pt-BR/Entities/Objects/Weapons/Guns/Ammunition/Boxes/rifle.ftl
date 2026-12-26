@@ -16,3 +16,6 @@ ent-MagazineBoxRiflePractice = caixa de munição (.20 rifle prática)
 ent-MagazineBoxRifleRubber = caixa de munição (.20 rifle borracha)
     .desc = { "" }
 
+ent-MagazineBoxRifleIncendiary = caixa de munição (.20 rifle incendiária)
+
+ent-MagazineBoxRifleUranium = caixa de munição (.20 rifle urânio)

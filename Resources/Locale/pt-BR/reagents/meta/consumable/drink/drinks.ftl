@@ -90,3 +90,15 @@ reagent-desc-white-gilgamesh = Uma mistura doentia de leite e cerveja. Faz-te se
 
 reagent-name-mopwata = Esfregágua
 reagent-desc-mopwata = Água suja e estagnada do esfregão.
+
+reagent-name-coconut-water = água de coco
+reagent-desc-coconut-water = A favorita de quem sobrevive em ilhas desertas.
+
+reagent-name-cream-of-coconut = creme de coco
+reagent-desc-cream-of-coconut = Uma versão doce e xaroposa do creme de coco, com açúcar.
+
+reagent-name-tea-powder = chá em pó
+reagent-desc-tea-powder = Folhas de chá moídas bem fininho, usadas para fazer chá.
+
+reagent-name-arnold-palmer = Arnold Palmer
+reagent-desc-arnold-palmer = Agora olha essa tacada.

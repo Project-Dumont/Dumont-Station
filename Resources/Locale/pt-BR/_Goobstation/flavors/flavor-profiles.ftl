@@ -1,0 +1,10 @@
+flavor-base-futuristic = futurista
+flavor-base-offensive = ofensivo
+flavor-base-sigma = sigma
+flavor-complex-fentanyl = piche queimando
+flavor-base-tears = lágrimas salgadas
+flavor-base-alienblood = alienígena
+flavor-base-old = velho
+flavor-base-robust = robusto
+flavor-complex-unicorntears = como lágrimas de unicórnio
+flavor-base-chuddy = chuddy

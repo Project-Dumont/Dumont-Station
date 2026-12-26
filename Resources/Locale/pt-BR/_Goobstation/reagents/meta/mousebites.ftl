@@ -1,0 +1,3 @@
+mousebites-effects-vexes = Isso me irrita...
+mousebites-effects-stupid = Será que eu experimentei a droga estúpida?
+mousebites-effects-metoo = Eu também estou neste episódio.

@@ -15,3 +15,6 @@ ent-SoapHomemade = sabonete
 
 ent-SoapOmega = sabonete ômega
     .desc = O sabonete mais avançado conhecido pela humanidade. Cheira a espaço azul.
+
+ent-SoapletSyndie = sabonetinho
+    .desc = Um pedacinho de sabonete do Sindicato.

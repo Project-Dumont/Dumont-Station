@@ -1,5 +1,5 @@
 
-ent-CrateFoodBarSupply = suprimentos de bartender
+ent-CrateFoodBarSupply = suprimentos de Bartender
  .desc = Suprimentos de bar, no caso que o palhaço foi permitido perto dos copos sem supervisão.
 
 ent-CrateFoodPizzaLarge = entrega de pizza de desastre

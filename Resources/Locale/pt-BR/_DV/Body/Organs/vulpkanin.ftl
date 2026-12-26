@@ -1,0 +1,1 @@
+ent-OrganVulpkaninStomach = estômago

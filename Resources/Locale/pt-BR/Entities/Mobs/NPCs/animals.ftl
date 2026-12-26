@@ -106,3 +106,110 @@ ent-MobFox = raposa
 
 ent-MobFoxRenault = Renault
      .desc = A raposa de confiança do capitão.
+
+ent-MobChicken1 = galinha
+    .desc = Vem antes do ovo e é um dinossauro!
+
+ent-MobChicken2 = galinha
+    .desc = Vem antes do ovo e é um dinossauro!
+
+ent-FoodEggChickenFertilized = ovo
+    .desc = Um ovo!
+    .suffix = Fertilizado, Galinha
+
+ent-MobCockroach = barata
+    .desc = Esta estação está infestada de insetos.
+
+ent-MobGlockroach = glockbarata
+    .desc = Esta estação está infestada de inse- AI MEU DEUS AQUELA BARATA TEM UMA ARMA!!!
+    .suffix = Admeme
+
+ent-MobMothroach = baratraça
+    .desc = Este é o subproduto adorável de várias tentativas de misturar geneticamente pessoas-mariposa com baratas.
+
+ent-FoodEggDuckFertilized = ovo
+    .desc = Um ovo!
+    .suffix = Fertilizado, Pato
+
+ent-MobBoxingKangaroo = canguru boxeador
+    .desc = Um grande herbívoro marsupial. Possui patas traseiras poderosas, com unhas que lembram garras longas.
+
+ent-MobBaseSyndicateMonkey = macaco
+    .desc = A nova igreja dos neodarwinistas acredita mesmo que TODO animal evoluiu do macaco. Tem gosto de porco, e matá-los é divertido e relaxante.
+    .suffix = base do Sindicato
+
+ent-MobMonkeySyndicateAgent = macaco
+    .desc = A nova igreja dos neodarwinistas acredita mesmo que TODO animal evoluiu do macaco. Tem gosto de porco, e matá-los é divertido e relaxante.
+    .suffix = agente do Sindicato
+
+ent-MobMonkeySyndicateAgentNukeops = macaco
+    .desc = A nova igreja dos neodarwinistas acredita mesmo que TODO animal evoluiu do macaco. Tem gosto de porco, e matá-los é divertido e relaxante.
+    .suffix = Operativos Nucleares
+
+ent-MobKobold = kobold
+    .desc = Primos da raça senciente dos homens-lagarto, os kobolds se misturam ao habitat natural e são tão terríveis quanto macacos; prontos para arrancar seu cabelo e te esfaquear até a morte.
+
+ent-MobBaseSyndicateKobold = kobold
+    .desc = Primos da raça senciente dos homens-lagarto, os kobolds se misturam ao habitat natural e são tão terríveis quanto macacos; prontos para arrancar seu cabelo e te esfaquear até a morte.
+    .suffix = base do Sindicato
+
+ent-MobKoboldSyndicateAgent = kobold
+    .desc = Primos da raça senciente dos homens-lagarto, os kobolds se misturam ao habitat natural e são tão terríveis quanto macacos; prontos para arrancar seu cabelo e te esfaquear até a morte.
+    .suffix = agente do Sindicato
+
+ent-MobKoboldSyndicateAgentNukeops = kobold
+    .desc = Primos da raça senciente dos homens-lagarto, os kobolds se misturam ao habitat natural e são tão terríveis quanto macacos; prontos para arrancar seu cabelo e te esfaquear até a morte.
+    .suffix = Operativos Nucleares
+
+ent-MobGuidebookMonkey = macaco do guia
+    .desc = Um macaco que, com sorte, é prestativo, cujo único propósito na vida é você clicar nele. Isso conta como ter um macaco te dando um tutorial?
+
+ent-MobMouseDead = rato
+    .desc = Squeak!
+    .suffix = Morto
+
+ent-MobMouseAdmeme = mouse
+    .desc = Squeak!
+    .suffix = Admeme
+
+ent-MobMouseCancer = rato canceroso
+    .desc = Tóxico. Squeak!
+
+ent-MobClownSpider = aranha palhaço
+    .desc = Junta as duas coisas mais aterrorizantes que existem: aranhas e palhaços.
+
+ent-MobGiantSpiderWizard = aranha maga
+    .desc = Esta aranha parece um pouco mágica
+    .suffix = Mago
+
+ent-MobPossumOld = gambá
+    .desc = "Ó gambá! Meu gambá!" - Walt Whitman, 1865.
+    .suffix = Sprite antigo
+
+ent-MobCatSyndy = sindigato
+    .desc = Gatinho explosivo.
+
+ent-MobCatKitten = gatinho
+    .desc = Pequeno e fofinho.
+
+ent-MobHamster = hamster
+    .desc = Um hamster fofo, peludo e robusto.
+
+ent-MobPig = porco
+    .desc = Oinc.
+
+ent-MobDionaNymph = ninfa diona
+    .desc = É tipo um gato, só que... mais galhudo.
+
+ent-MobDionaNymphAccent = ninfa diona
+    .desc = É tipo um gato, só que... mais galhudo.
+    .suffix = Sotaque
+
+ent-MobReindeerBuck = rena macho
+    .desc = Será que ele consegue puxar um trenó?
+
+ent-MobReindeerDoe = rena fêmea
+    .desc = Será que ele consegue puxar um trenó?
+
+ent-MobCorgiSmart = corgi esperto
+    .desc = Um cachorro estranhamente esperto.

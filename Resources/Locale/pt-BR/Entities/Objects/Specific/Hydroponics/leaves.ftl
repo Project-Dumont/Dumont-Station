@@ -19,3 +19,14 @@ ent-LeavesTobaccoDried = folhas secas de tabaco
 ent-GroundTobacco = tabaco moído
      .desc = Tabaco moído, perfeito para cigarros enrolados à mão.
 
+ent-LeavesCannabisRainbow = folhas de cannabis arco-íris
+    .desc = Era para brilhar assim...?
+
+ent-LeavesCannabisRainbowDried = folhas secas de cannabis arco-íris
+    .desc = Folhas secas de cannabis arco-íris, prontas para serem moídas.
+
+ent-LeavesTea = folhas de chá
+    .desc = Podem ser secas para fazer chá.
+
+ent-LeavesTeaDried = folhas secas de chá
+    .desc = Folhas de chá secas, prontas para serem moídas.

@@ -52,3 +52,8 @@ shuttle-console-docks-label = Docas
 
 shuttle-console-undock-fail = Falha ao desatracar
 shuttle-console-dock-fail = Falha ao atracar
+
+shuttle-console-position-value = {$X}, {$Y}
+shuttle-console-orientation-value = {$angle}
+shuttle-console-linear-velocity-value = {$X}, {$Y}
+shuttle-console-angular-velocity-value = {$angularVelocity}

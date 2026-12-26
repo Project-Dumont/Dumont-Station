@@ -56,3 +56,9 @@ baby-jail-account-denied = Este servidor é um servidor novato, destinado a novo
 baby-jail-account-denied-reason = Este servidor é um servidor novato, destinado a novos jogadores e àqueles que desejam ajudá-los. Novas conexões por contas muito antigas ou que não estejam na whitelist não são aceitas. Confira alguns outros servidores e veja tudo o que a Estação Espacial 14 tem a oferecer. Divirta-se! Motivo: "{$reason}"
 baby-jail-account-reason-account = Sua conta de Space Station 14 é muito antiga. Ela deve ser mais nova que {$minutes} minutos
 baby-jail-account-reason-overall = Seu tempo total de jogo no servidor deve ser menor que {$minutes} $minutes
+
+generic-misconfigured = O servidor está mal configurado e não está aceitando jogadores. Contate o dono do servidor e tente de novo mais tarde.
+ipintel-server-ratelimited = Este servidor usa um sistema de segurança com verificação externa, que atingiu o limite máximo de verificações. Contate a equipe de administração do servidor para ajuda e tente de novo mais tarde.
+ipintel-unknown = Este servidor usa um sistema de segurança com verificação externa, mas ele encontrou um erro. Contate a equipe de administração do servidor para ajuda e tente de novo mais tarde.
+ipintel-suspicious = Parece que você está se conectando por um datacenter ou VPN. Por motivos administrativos, não permitimos conexões por VPN. Contate a equipe de administração do servidor se achar que isso é um engano.
+hwid-required = Seu cliente se recusou a enviar um ID de hardware. Contate a equipe de administração para mais ajuda.

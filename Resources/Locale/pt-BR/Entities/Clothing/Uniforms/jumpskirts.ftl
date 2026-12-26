@@ -159,3 +159,123 @@ ent-ClothingUniformJumpskirtLawyerPurple = saia roxa de terno de advogado
 
 ent-ClothingUniformJumpskirtLawyerGood = terno de bom advogado
     .desc = Um terno brega perfeito para um advogado CRIMINAL!
+
+ent-ClothingUniformJumpskirtChiefEngineerTurtle = gola alta do Engenheiro chefe
+    .desc = Uma gola alta amarela feita especialmente para trabalhar nas condições do departamento de engenharia.
+
+ent-ClothingUniformJumpskirtVirology = saia de virologia
+    .desc = É feito de uma fibra especial que dá proteção extra contra riscos biológicos. Tem uma faixa de patente de virologista.
+
+ent-ClothingUniformJumpskirtGenetics = saia de genética
+    .desc = É feito de uma fibra especial que dá proteção extra contra riscos biológicos. Tem uma faixa de patente de geneticista.
+
+ent-ClothingUniformJumpskirtCMOTurtle = saia de gola alta do Médico chefe
+    .desc = É uma gola alta usada por quem tem experiência para ser Médico Chefe. Dá uma pequena proteção biológica.
+
+ent-ClothingUniformJumpskirtCommandGeneric = saia do comando
+    .desc = Um uniforme genérico nas cores do Comando, sem ligação com nenhum departamento específico.
+
+ent-ClothingUniformJumpskirtBrigmedic = saia do Clínico brigadista
+    .desc = Este uniforme é fornecido a pessoal qualificado e treinado. Ninguém liga que o treinamento durou meio dia.
+
+ent-ClothingUniformJumpskirtQMTurtleneck = gola alta do Intendente logístico
+    .desc = Uma gola alta elegante, feita para o ambiente de trabalho pesado da logística.
+
+ent-ClothingUniformJumpskirtRoboticist = saia de Roboticista
+    .desc = É um preto que afina, com costuras reforçadas; ótimo para trabalho industrial.
+
+ent-ClothingUniformJumpskirtLibrarian = saia de Bibliotecário
+    .desc = Um suéter verde aconchegante, digno de um curador de livros.
+
+ent-ClothingUniformJumpskirtCurator = saia sensata
+    .desc = É sensata. Sensata até demais...
+
+ent-ClothingUniformJumpskirtTacticool = saia taticool
+    .desc = Uniforme para LARPers de operativo de segunda que praticam roubo tático de luvas isolantes no espaço profundo.
+
+ent-ClothingUniformJumpskirtJanimaidmini = uniforme de empregada zeladora com minissaia
+    .desc = Serviço de elite, não uns papéis de bala quaisquer.
+
+ent-ClothingUniformJumpskirtSyndieFormalDress = vestido formal do Sindicato
+    .desc = O uniforme do Sindicato tem um estilo elegante; dá até pena fazer trapaça com ele.
+
+ent-ClothingUniformJumpskirtTacticalMaid = terninho com saia de empregada tática
+    .desc = Presume-se que as melhores empregadas devam ter ternos de grife.
+
+ent-ClothingUniformJumpskirtOfLife = saia da vida
+    .desc = Uma saia que simboliza a alegria e a positividade da nossa vida.
+
+ent-ClothingUniformJumpskirtSeniorEngineer = saia de engenheiro sênior
+    .desc = Um sinal de habilidade e prestígio no departamento de engenharia.
+
+ent-ClothingUniformJumpskirtSeniorResearcher = saia de pesquisador sênior
+    .desc = Um sinal de habilidade e prestígio no departamento de ciência.
+
+ent-ClothingUniformJumpskirtSeniorPhysician = saia de Médico sênior
+    .desc = Um sinal de habilidade e prestígio no departamento médico.
+
+ent-ClothingUniformJumpskirtSeniorOfficer = saia de oficial sênior
+    .desc = Um sinal de habilidade e prestígio no departamento de segurança.
+
+ent-ClothingUniformJumpskirtSecGrey = saia de segurança cinza
+    .desc = Uma relíquia tática de outros tempos, antes de a Nanotrasen decidir que era mais barato tingir os uniformes de vermelho do que lavar o sangue.
+
+ent-ClothingUniformJumpskirtWeb = saia de teia
+    .desc = Deixa claro que você é um só com as teias.
+
+ent-ClothingUniformJumpskirtCasualBlue = saia casual azul
+    .desc = Uma camisa azul folgada com saia cinza, perfeita para quem quer relaxar.
+
+ent-ClothingUniformJumpskirtCasualPurple = saia casual roxa
+    .desc = Uma camisa roxa folgada com saia cinza, perfeita para quem quer relaxar.
+
+ent-ClothingUniformJumpskirtCasualRed = saia casual vermelha
+    .desc = Uma camisa vermelha folgada com saia cinza, perfeita para quem quer relaxar.
+
+ent-ClothingUniformJumpskirtCasualGreen = saia casual verde
+    .desc = Uma camisa verde folgada com saia cinza, perfeita para quem quer relaxar.
+
+ent-ClothingUniformJumpskirtOldDress = vestido antigo
+    .desc = Um vestido gasto de muito tempo atrás.
+
+ent-ClothingUniformJumpskirtMusician = saia de Músico
+    .desc = Uma saia chique para quem tem talento musical. Perfeita para qualquer show de lounge!
+
+ent-ClothingUniformJumpskirtPsychologist = terninho com saia de Psicólogo
+    .desc = Eu não perco as coisas. Eu coloco as coisas em lugares que depois me escapam.
+
+ent-ClothingUniformJumpskirtClown = saia de Palhaço
+    .desc = HONK!
+
+ent-ClothingUniformJumpskirtCasualWhite = saia casual branca
+    .desc = Uma camisa branca folgada com saia cinza, perfeita para quem quer relaxar.
+
+ent-ClothingUniformJumpskirtWeddingDress = vestido de noiva
+    .desc = Um vestido fofo para usar em casamentos. Melhor usar com roupa íntima!
+
+ent-ClothingUniformJumpskirtRedDress = vestido vermelho
+    .desc = Um lindo vestido vermelho para uma boa festa. Melhor usar com roupa íntima!
+
+ent-ClothingUniformJumpskirtFormalSuit = terno formal com saia
+    .desc = Uma camisa branca folgada com calça cinza, perfeita para quem quer relaxar.
+
+ent-ClothingUniformJumpskirtColegialUniformBlack = uniforme colegial
+
+ent-ClothingUniformJumpskirtColegialUniformRed = uniforme colegial vermelho
+
+ent-ClothingUniformJumpskirtColegialUniformGreen = uniforme colegial verde
+
+ent-ClothingUniformJumpskirtColegialUniformBlue = uniforme colegial azul
+
+ent-ClothingUniformJumpskirtColegialUniformPurple = uniforme colegial roxo
+
+ent-ClothingUniformJumpskirtColegialUniformJPNRed = uniforme colegial japonês vermelho
+
+ent-ClothingUniformJumpskirtColegialUniformJPNBlue = uniforme colegial japonês azul
+
+ent-ClothingUniformJumpskirtColegialUniformJPNGreen = uniforme colegial japonês verde
+
+ent-ClothingUniformJumpskirtColegialUniformJPNYellow = uniforme colegial japonês amarelo
+
+ent-ClothingUniformJumpskirtTramDriver = saia de motorneiro
+    .desc = Perfeitamente passado, para profissionais bem preparados.

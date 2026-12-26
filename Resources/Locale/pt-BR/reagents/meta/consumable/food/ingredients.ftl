@@ -36,3 +36,6 @@ reagent-desc-oil = Usado por chefs para cozinhar.
 
 reagent-name-capsaicin-oil = Óleo de Capsaicina
 reagent-desc-capsaicin-oil = Capsaicin Oil é o ingrediente encontrado nas pimentas chilli.
+
+reagent-name-frost-oil = óleo gélido
+reagent-desc-frost-oil = O óleo gélido é o ingrediente encontrado nas pimentas frias, uma mutação rara da pimenta.

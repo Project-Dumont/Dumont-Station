@@ -18,3 +18,5 @@ ban-list-guid = GUID: {$guid}
 ban-list-permanent = PERMANENTE
 ban-list-unbanned = Desbanido: {$date}
 ban-list-unbanned-by = Por {$unbanner}
+
+ban-list-view = Ver

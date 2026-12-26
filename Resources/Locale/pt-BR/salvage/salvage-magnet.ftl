@@ -72,3 +72,11 @@ salvage-map-proto-RuinCargoBase = Armazenamento de carga arruinado
 salvage-map-proto-SecurityChunk = Pedaço do Departamento de Segurança
 salvage-map-proto-EngineeringChunk = Pedaço do Departamento de Engenharia
 salvage-map-proto-OutpostArm = Braço do posto avançado ultrapassado
+
+salvage-magnet-debris-ChunkDebris = Detritos espaciais
+
+salvage-map-wreck = Destroço de salvamento
+salvage-map-wreck-desc-size = Tamanho:
+salvage-map-wreck-size-small = [color=lime]Pequeno[/color]
+salvage-map-wreck-size-medium = [color=cornflowerblue]Médio[/color]
+salvage-map-wreck-size-large = [color=orchid]Grande[/color]

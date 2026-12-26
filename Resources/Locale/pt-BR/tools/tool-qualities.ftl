@@ -33,3 +33,8 @@ tool-quality-rolling-tool-name = Rolo de massa
 
 tool-quality-digging-name = Cavando
 tool-quality-digging-tool-name = Pá
+
+tool-quality-ignition-name = Ignição
+tool-quality-ignition-tool-name = Fósforo
+tool-quality-brushing-name = Escovação
+tool-quality-brushing-tool-name = Escova de aço

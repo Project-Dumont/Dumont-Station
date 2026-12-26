@@ -28,52 +28,52 @@ ent-ClothingHandsGlovesEnviroglovesGSO = Luvas herméticas do Oficial Greenshiel
 ent-ClothingHandsGlovesEnviroglovesNTR = Luvas herméticas do Representante da Nanotrasen
     .desc = Um par de luvas de contenção especiais que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Foi modificado para atender os padrões de beleza do Representante.
 
-ent-ClothingHandsGlovesEnviroglovesAtmosV1 = Luvas herméticas de Técnico Atmosférico
+ent-ClothingHandsGlovesEnviroglovesAtmosV1 = Luvas herméticas de Técnico atmosférico
     .desc = Um par de luvas de contenção especiais que protege contra ambientes perigosos. Possui blindagem contra radiação e proteção contra choques elétricos.
 
-ent-ClothingHandsGlovesEnviroglovesAtmosV2 = Luvas herméticas de Técnico Atmosférico
+ent-ClothingHandsGlovesEnviroglovesAtmosV2 = Luvas herméticas de Técnico atmosférico
     .desc = Um par de luvas de contenção especiais que protege contra ambientes perigosos. Possui blindagem contra radiação e proteção contra choques elétricos.
 
-ent-ClothingHandsGlovesEnviroglovesEngineerV1 = Luvas herméticas de Engenheiro da Estação
+ent-ClothingHandsGlovesEnviroglovesEngineerV1 = Luvas herméticas de Engenheiro da estação
     .desc = Um par de luvas de contenção especiais que protege contra ambientes perigosos. Possui blindagem contra radiação e proteção contra choques elétricos.
 
-ent-ClothingHandsGlovesEnviroglovesEngineerV2 = Luvas herméticas de Engenheiro da Estação
+ent-ClothingHandsGlovesEnviroglovesEngineerV2 = Luvas herméticas de Engenheiro da estação
     .desc = Um par de luvas de contenção especiais que protege contra ambientes perigosos. Possui blindagem contra radiação e proteção contra choques elétricos.
 
-ent-ClothingHandsGlovesEnviroglovesEngineerV3 = Luvas herméticas de Engenheiro da Estação
+ent-ClothingHandsGlovesEnviroglovesEngineerV3 = Luvas herméticas de Engenheiro da estação
     .desc = Um par de luvas de contenção especiais que protege contra ambientes perigosos. Possui blindagem contra radiação e proteção contra choques elétricos.
 
-ent-ClothingHandsGlovesEnviroglovesEngineerV4 = Luvas herméticas de Engenheiro da Estação
+ent-ClothingHandsGlovesEnviroglovesEngineerV4 = Luvas herméticas de Engenheiro da estação
     .desc = Um par de luvas de contenção especiais que protege contra ambientes perigosos. Possui blindagem contra radiação e proteção contra choques elétricos.
 
-ent-ClothingHandsGlovesEnviroglovesTechAssistant = Luvas herméticas de Assistente Técnico
+ent-ClothingHandsGlovesEnviroglovesTechAssistant = Luvas herméticas de Assistente técnico
     .desc = Um par de luvas de contenção especiais que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Projetadas para assistentes técnicos.
 
 ent-ClothingHandsGlovesEnviroglovesCap = Luvas herméticas do Capitão
     .desc = Um par de luvas de contenção especiais que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Projetadas para o capitão da estação.
 
-ent-ClothingHandsGlovesEnviroglovesCE = Luvas herméticas do Engenheiro Chefe
+ent-ClothingHandsGlovesEnviroglovesCE = Luvas herméticas do Engenheiro chefe
     .desc = Um par de luvas de contenção de engenharia especial, projetadas para trabalho em ambientes de baixa pressão e alta radioatividade. Desenvolvidas para o engenheiro chefe da estação.
 
 ent-ClothingHandsGlovesEnviroglovesCMO = Luvas herméticas do Chefe Médico
     .desc = Um par de luvas de contenção especiais que permite a formas de vida baseadas em plasma existirem com segurança em um ambiente oxigenado. Projetadas para o oficial médico chefe da estação.
 
-ent-ClothingHandsGlovesEnviroglovesHOP = Luvas herméticas do Chefe dos Funcionários
+ent-ClothingHandsGlovesEnviroglovesHOP = Luvas herméticas do Chefe dos funcionários
     .desc = Um par de luvas de contenção especiais que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Projetadas para o chefe dos funcionários da estação.
 
-ent-ClothingHandsGlovesEnviroglovesHOS = Luvas herméticas do Segurança Chefe
+ent-ClothingHandsGlovesEnviroglovesHOS = Luvas herméticas do Segurança chefe
     .desc = Um par de luvas de contenção blindadas, com placas reforçadas, que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado.  Projetadas para o Pessoa Plasma mais osso duro de roer da estação.
 
 ent-ClothingHandsGlovesEnviroglovesQM = Luvas herméticas do Almoxarife
     .desc = Um par de luvas de contenção projetado para, provavelmente, a pessoa mais rica da estação.
 
-ent-ClothingHandsGlovesEnviroglovesRD = Luvas herméticas do Diretor de Pesquisa
+ent-ClothingHandsGlovesEnviroglovesRD = Luvas herméticas do Diretor de pesquisa
     .desc = Um par de luvas de contenção especiais que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Projetadas para lidar com anomalias e experimentos perigosos.
 
 ent-ClothingHandsGlovesEnviroglovesChemist = Luvas herméticas de Químico
     .desc = Um par de luvas de contenção especiais que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado.
 
-ent-ClothingHandsGlovesEnviroglovesMedicalIntern = Luvas herméticas do Médico em Treinamento
+ent-ClothingHandsGlovesEnviroglovesMedicalIntern = Luvas herméticas do Médico em treinamento
     .desc = Um par de luvas de contenção especiais que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado.
 
 ent-ClothingHandsGlovesEnviroglovesMedic = Luvas herméticas do Médico
@@ -100,7 +100,7 @@ ent-ClothingHandsGlovesEnviroglovesRoboticist = Luvas herméticas do Roboticista
 ent-ClothingHandsGlovesEnviroglovesScientist = Luvas herméticas do Cientista
     .desc = Um par de luvas de contenção especiais que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado.
 
-ent-ClothingHandsGlovesEnviroglovesBrigmedic = Luvas herméticas do Clínico Brigadista
+ent-ClothingHandsGlovesEnviroglovesBrigmedic = Luvas herméticas do Clínico brigadista
     .desc = Um par de luvas de contenção blindadas, com placas reforçadas, que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado.
 
 ent-ClothingHandsGlovesEnviroglovesCadet = Luvas herméticas do Cadete de Segurança
@@ -115,13 +115,13 @@ ent-ClothingHandsGlovesEnviroglovesPrisonGuard = Luvas herméticas do Guarda Pri
 ent-ClothingHandsGlovesEnviroglovesPrisoner = Luvas herméticas do Prisioneiro
     .desc = Um par de luvas de contenção especiais que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Foi modificado para conter prisioneiros que são Pessoa Plasma. Não pode ser removido por conta própria, é necessária assistência externa.
 
-ent-ClothingHandsGlovesEnviroglovesSecurityV1 = Luvas herméticas do Oficial de Segurança
+ent-ClothingHandsGlovesEnviroglovesSecurityV1 = Luvas herméticas do Oficial de segurança
     .desc = Um capacete de contenção e segurança blindado, projetado para lidar com ameaças à estação.
 
-ent-ClothingHandsGlovesEnviroglovesSecurityV2 = Luvas herméticas do Oficial de Segurança
+ent-ClothingHandsGlovesEnviroglovesSecurityV2 = Luvas herméticas do Oficial de segurança
     .desc = Um capacete de contenção e segurança blindado, projetado para lidar com ameaças à estação.
 
-ent-ClothingHandsGlovesEnviroglovesSecurityV3 = Luvas herméticas do Oficial de Segurança
+ent-ClothingHandsGlovesEnviroglovesSecurityV3 = Luvas herméticas do Oficial de segurança
     .desc = Um capacete de contenção e segurança blindado, projetado para lidar com ameaças à estação.
 
 ent-ClothingHandsGlovesEnviroglovesWarden = Luvas herméticas do Carcereiro
@@ -142,7 +142,7 @@ ent-ClothingHandsGlovesEnviroglovesBoxer = Luvas herméticas do Boxeador
 ent-ClothingHandsGlovesEnviroglovesChaplain = Luvas herméticas do Capelão
     .desc = Um par de luvas de contenção especiais que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Foi abençoado para afastar as forças do mal.
 
-ent-ClothingHandsGlovesEnviroglovesChef = Luvas herméticas do Chefe de Cozinha
+ent-ClothingHandsGlovesEnviroglovesChef = Luvas herméticas do Chefe de cozinha
     .desc = Um par de luvas de contenção especiais que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado.
 
 ent-ClothingHandsGlovesEnviroglovesClown = Luvas herméticas do Palhaço
@@ -169,7 +169,7 @@ ent-ClothingHandsGlovesEnviroglovesReporter = Luvas herméticas do Repórter
 ent-ClothingHandsGlovesEnviroglovesServiceWorker = Luvas herméticas do Diarista
     .desc = Um par de luvas de contenção especiais que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado.
 
-ent-ClothingHandsGlovesEnviroglovesZookeeper = Luvas herméticas do Funcionário de Zoológico
+ent-ClothingHandsGlovesEnviroglovesZookeeper = Luvas herméticas do Funcionário de zoológico
     .desc = Um par de luvas de contenção especiais que permite que formas de vida baseadas em plasma existam com segurança em um ambiente oxigenado. Com uma vedação extra para impedir a entrada de abelhas indesejadas no traje.
 
 ent-ClothingHandsGlovesEnviroglovesTacticool = Luvas herméticas Tacticool

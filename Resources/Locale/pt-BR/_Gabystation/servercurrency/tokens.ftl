@@ -39,3 +39,5 @@ gs-balanceui-remark-token-ghost = Comprou um ghost role token. (antagonistas sã
 gs-balanceui-remark-token-admin-rp = Comprou um admin RP token. (tier baixo)
 gs-balanceui-remark-token-hat = Comprou um token de chapéu. (Chapeus cosmeticos)
 gs-balanceui-remark-token-cloth = Comprou um token de roupas. (Roupas cosmeticas) | (1 por peça)
+
+gs-balanceui-token-wraith = Wraith

@@ -1,3 +1,10 @@
+roles-antag-generic-solo-antagonist-name = Antagonista Solo
+roles-antag-generic-free-agent-name = Agente Livre
+roles-antag-generic-team-antagonist-name = Antagonista em Equipe
+roles-antag-generic-silicon-antagonist-name = Antagonista Silício
+roles-antag-paradox-clone-name = Clone Paradoxal
+roles-antag-paradox-clone-objective = Uma anomalia espaço-temporal bizarra teleportou você para outra realidade! Agora você precisa encontrar sua contraparte, matá-la e substituí-la.
+
 ## goob edited
 roles-antag-syndicate-agent-name = Traidor
 roles-antag-syndicate-agent-objective = Complete seus objetivos sem ser pego.

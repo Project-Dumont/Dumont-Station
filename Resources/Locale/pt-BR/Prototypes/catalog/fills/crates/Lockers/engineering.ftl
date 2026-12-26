@@ -5,10 +5,10 @@ ent-LockerEngineerFilledHardsuit = armário de engenheiro
 ent-LockerEngineerFilled = armário de engenheiro
     .desc = Um armário com equipamento para reparos rápidos na estação.
 
-ent-LockerAtmosphericsFilled = armário de técnico atmosférico
+ent-LockerAtmosphericsFilled = armário de Técnico atmosférico
     .desc = Um armário com suprimentos para apagar incêndios e fazer a sala de atmosfera parecer igual a arte abstrata.
 
-ent-LockerAtmosphericsFilledHardsuit = armário de técnico atmosférico
+ent-LockerAtmosphericsFilledHardsuit = armário de Técnico atmosférico
     .desc = Um armário com suprimentos para apagar incêndios e fazer a sala de atmosfera parecer igual a arte abstrata.
 
 ent-ClosetRadiationSuitFilled = armário de traje de radiação

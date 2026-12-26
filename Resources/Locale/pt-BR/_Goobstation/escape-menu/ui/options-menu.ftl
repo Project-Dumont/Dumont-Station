@@ -13,3 +13,5 @@ ui-options-hud-theme-coscult = Culto Cósmico
 
 ui-options-admin-notifications-title = Notificações de Administrador
 ui-options-admin-notifications-volume = Volume de notificações do administrador
+
+ui-options-lock-action-bar-drag = Só permitir arrastar ações na barra de atalhos com o menu de ações aberto

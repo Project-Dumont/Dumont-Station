@@ -6,3 +6,7 @@ ent-SmokingPipeFilledTobacco = cachimbo
 
 ent-SmokingPipeFilledCannabis = cachimbo
      .desc = Assim como o vovô costumava fumar.
+
+ent-SmokingPipeFilledCannabisRainbow = cachimbo
+    .desc = Igualzinho ao que o vovô fumava.
+    .suffix = Cannabis arco-íris

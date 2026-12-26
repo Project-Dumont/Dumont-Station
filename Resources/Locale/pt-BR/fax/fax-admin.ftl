@@ -12,3 +12,6 @@ admin-fax-message-placeholder = Escreva aqui - se eu nao falasse você não sabe
 admin-fax-stamp = Ícone do carimbo:
 admin-fax-stamp-color = Cor do carimbo:
 admin-fax-send = Enviar
+
+admin-fax-lock-page = Travar página
+admin-fax-lock-page-tooltip = Trava o papel para que não possa ser editado, nem mesmo por coisas como canetas da Cybersun.

@@ -1,4 +1,4 @@
-ent-LandMineKick = chute mina
+ent-LandMineKick = mina de chute
      .desc = { "" }
 
 ent-LandMineModular = mina modular
@@ -9,3 +9,7 @@ ent-LandMineModularUnarmed = mina modular
 
 ent-LandMineExplosive = mina explosiva
      .desc = Esse bad boy pode estar trazendo vários perigos. Ou uma buzina de bicicleta.
+
+ent-LandMineKickUnarmed = mina de chute
+
+ent-LandMineExplosiveUnarmed = mina explosiva

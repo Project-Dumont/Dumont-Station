@@ -51,3 +51,6 @@ ent-DrinkLean = magro
 
 ent-DrinkWaterCup = copo de água
      .desc = Um copo d'água de papel.
+
+ent-DrinkGreenTea = chá verde
+    .desc = Uma xícara de chá de porcelana branca lisa.

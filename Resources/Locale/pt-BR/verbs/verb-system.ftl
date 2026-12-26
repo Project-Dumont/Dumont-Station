@@ -34,3 +34,7 @@ verb-common-close = Fechar
 verb-common-open = Abrir
 verb-common-close-ui = Fechar UI
 verb-common-open-ui = Abrir UI
+
+verb-categories-power-level = Nível de potência
+verb-categories-interaction = Interagir
+verb-categories-adjust = Ajustar

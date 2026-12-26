@@ -1,0 +1,9 @@
+obradinn-activate-fail-case = nenhum caso
+obradinn-activate-fail-map = mapa errado
+obradinn-activate-fail-no-distance = não dá para determinar a distância
+obradinn-activate-fail-distance = você está a { $distance } pisos da cena
+obradinn-activate-success = o relógio para
+obradinn-interact-fail-target = alvo inválido
+obradinn-interact-fail-witness = nenhuma testemunha registrada
+obradinn-interact-success = o relógio começa a tiquetaquear
+obradinn-hologram-name = Desconhecido

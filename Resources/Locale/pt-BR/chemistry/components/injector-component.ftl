@@ -1,3 +1,7 @@
+injector-component-cannot-toggle-draw-message = Cheio demais para extrair!
+injector-component-cannot-toggle-inject-message = Nada para injetar!
+injector-component-deny-user = Exoesqueleto grosso demais!
+
 ## UI
 
 injector-draw-text = Puxar

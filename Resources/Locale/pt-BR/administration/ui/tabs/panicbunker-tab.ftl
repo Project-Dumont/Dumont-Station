@@ -22,3 +22,5 @@ admin-ui-panic-bunker-is-enabled = O panic bunker está ativado no momento.
 
 admin-ui-panic-bunker-enabled-admin-alert = O panic bunker foi ativado.
 admin-ui-panic-bunker-disabled-admin-alert = O panic bunker foi desativado.
+
+admin-ui-panic-bunker-min-overall-minutes = Tempo de jogo total mín.

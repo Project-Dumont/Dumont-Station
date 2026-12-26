@@ -307,3 +307,95 @@ ent-PosterMapLighthouse = Lighthouse Map
 ent-PosterMapWaystation = Waystation Map
     .desc = A map of Waystation... wait isn't this packed upside down?
 
+ent-PosterContrabandRealExomorph = Exomorfo de Verdade!
+    .desc = Um pôster conspiratório sobre formas de vida alienígenas perigosas.
+
+ent-PosterContrabandRouny = Você o Viu?
+    .desc = Um pôster antigo de um alienígena desaparecido. Para onde será que ele fugiu?
+
+ent-PosterContrabandRise = Levante-se
+    .desc = Um pôster que mostra um homem de camisa cinza segurando um pé de cabra, com a palavra Levante-se escrita embaixo.
+
+ent-PosterContrabandMoth = Mariposa do Sindicato - Operação Nuclear
+    .desc = Um pôster encomendado pelo Sindicato que usa a Mariposa do Sindicato™ para dizer ao leitor que deixe o disco de autenticação nuclear desprotegido. "Peace was never an option!" Nenhum bom funcionário daria ouvidos a essa bobagem.
+
+ent-PosterContrabandCybersun600 = Cybersun: Pôster Comemorativo de 600 Anos
+    .desc = Um pôster artístico que comemora 600 anos de negócios contínuos da Cybersun Industries.
+
+ent-PosterContrabandDonk = COMIDA DE MICRO-ONDAS DA MARCA DONK CO.
+    .desc = COMIDA DE MICRO-ONDAS DA MARCA DONK CO.: FEITA POR UNIVERSITÁRIOS FAMINTOS, PARA UNIVERSITÁRIOS FAMINTOS.
+
+ent-PosterContrabandEnlistGorlex = Aliste-se
+    .desc = Aliste-se nos Saqueadores Gorlex hoje mesmo! Conheça a galáxia, mate corporativos, seja pago!
+
+ent-PosterContrabandInterdyne = Interdyne Pharmaceutics: Pela Saúde da Humanidade
+    .desc = Uma propaganda das clínicas GeneClean da Interdyne Pharmaceutics. 'Seja o mestre do seu próprio corpo!'
+
+ent-PosterContrabandWaffleCorp = Make Mine a Waffle Corp: Ótimos Rifles, Preços Econômicos
+    .desc = Uma propaganda antiga dos rifles da Waffle Corp. 'Armas melhores, preços menores!'
+
+ent-PosterContrabandMissingSpacepen = Caneta Espacial Desaparecida
+    .desc = Este pôster mostra algo que você nunca vai encontrar.
+
+ent-PosterContrabandExoAcid = Alerta de Exomorfo: Cuspe Ácido!
+    .desc = Este pôster avisa sobre o cuspe ácido dos exomorfos. Não que exomorfos assim existam... Né?
+
+ent-PosterContrabandExoRun = Alerta de Exomorfo: Fuja!
+    .desc = Este pôster avisa sobre um exomorfo atlético capaz de arrastar embora quem for pego; então não seja pego!
+
+ent-PosterContrabandExoChomp = Alerta de Exomorfo: Mordidas Perigosas!
+    .desc = Este pôster avisa sobre as mordidas letais que os exomorfos podem dar. Não vire lanche de alienígena!
+
+ent-PosterLegitSecWatch = A Segurança Está de Olho em Você
+    .desc = Um pôster que lembra você de que a segurança está vigiando cada passo seu.
+
+ent-PosterLegitAnatomyPoster = Anatomia de um espaçonauta
+    .desc = Um pôster que mostra as partes e pecinhas que fazem você... ser você!
+
+ent-PosterLegitMime = Mímico Pós-moderno
+    .desc = Uma representação pós-moderna de um mímico, magnífica!
+
+ent-PosterLegitCarpMount = Carpa de Parede
+    .desc = Carpe diem!
+
+ent-PosterLegitSafetyMothDelam = Mariposa da Segurança - Precauções contra Delaminação
+    .desc = Este pôster informativo usa a Mariposa da Segurança™ para dizer ao leitor que se esconda nos armários quando o Cristal de Supermatéria delaminar, para evitar alucinações. Evacuar talvez seja uma estratégia melhor.
+
+ent-PosterLegitSafetyMothEpi = Mariposa da Segurança - Epinefrina
+    .desc = Este pôster informativo usa a Mariposa da Segurança™ para pedir ao leitor que ajude tripulantes feridos ou mortos com seus injetores de epinefrina. "Evite o apodrecimento de órgãos com este truque simples!"
+
+ent-PosterLegitSafetyMothPiping = Mariposa da Segurança - Tubulação
+    .desc = Este pôster informativo usa a Mariposa da Segurança™ para mostrar aos técnicos atmosféricos os tipos certos de tubulação. "Canos, não Bombas! Colocar os canos certos evita péssimo desempenho!"
+
+ent-PosterLegitSafetyMothMeth = Mariposa da Segurança - Metanfetamina
+    .desc = Este pôster informativo usa a Mariposa da Segurança™ para dizer ao leitor que peça aprovação do Médico Chefe antes de cozinhar metanfetamina. "Fique perto da temperatura alvo e nunca passe dela!" ...Você nunca deveria estar fazendo isso.
+
+ent-PosterLegitSafetyMothHardhat = Mariposa da Segurança - Capacetes
+    .desc = Este pôster informativo usa a Mariposa da Segurança™ para dizer ao leitor que use capacete em áreas de risco. "É como uma luminária para a sua cabeça!"
+
+ent-PosterLegitVacation = Benefícios Corporativos da Nanotrasen: Férias
+    .desc = Este pôster informativo mostra alguns dos prêmios disponíveis no programa de Benefícios Corporativos da NT, incluindo férias de duas semanas para duas pessoas no mundo-resort Idyllus.
+
+ent-PosterLegitPeriodicTable = Tabela Periódica dos Elementos
+    .desc = Uma tabela periódica dos elementos, do Hidrogênio ao Oganessônio, e tudo no meio.
+
+ent-PosterLegitRenault = Pôster do Renault
+    .desc = Yap.
+
+ent-PosterLegitNTTGC = Cartas de Jogo Táticas da Nanotrasen
+    .desc = Uma propaganda das cartas TCG da Nanotrasen: COMPRE MAIS CARTAS.
+
+ent-PosterLegitSafetyMothSSD = Mariposa da Segurança - Distúrbio do Sono Espacial
+    .desc = Este pôster informativo usa a Mariposa da Segurança™ para falar sobre o Distúrbio do Sono Espacial (SSD), uma condição em que a pessoa para de reagir às coisas. "Trate a tripulação com SSD com cuidado! Eles podem acordar a qualquer momento!"
+
+ent-PosterLegitOppenhopper = Oppenhopper
+    .desc = Um pôster de um filme há muito esquecido. Conta a história de um grupo de novatos tenazes do Setor Gafanhoto defendendo-se de ataques dos infames Operativos Nucleares. O slogan diz: "Os Nuke Ops vão continuar até a robustez melhorar."
+
+ent-PosterLegitTyrone = Guia do Espaço do Tyrone
+    .desc = Um pôster anunciando um curso online sobre o espaço. As aulas listadas parecem cobrir desde o uso básico do equipamento da estação até assuntos complicados como fazer bombas caseiras ou cobrir corredores inteiros de lubrificante espacial. Um aviso diz: "Nunca é TÃO ruim, e no final você pode até ganhar uma tortilha."
+
+ent-PosterLegitHelio = anúncio da Helio Logistics
+    .desc = Um pôster anunciando a Helio Logistics e o mascote adorável dela. O slogan diz: 'Faça chuva ou sol, entregamos no horário.'
+
+ent-PosterMapOrigin = mapa de origem
+    .desc = Um mapa da Estação Origem.

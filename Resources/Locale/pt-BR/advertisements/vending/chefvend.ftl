@@ -1,10 +1,10 @@
-﻿advertisement-chefvend-1 = At least sixty percent of our eggs un-broken, guranteed!
+﻿advertisement-chefvend-1 = Pelo menos sessenta por cento dos nossos ovos inteiros, garantido!
 advertisement-chefvend-2 = Rice, rice, baby.
-advertisement-chefvend-3 = Slap some butter on it!
-advertisement-chefvend-4 = Are you worth your salt? We are.
+advertisement-chefvend-3 = Passa uma manteiga nisso!
+advertisement-chefvend-4 = Você vale o sal que come? Nós valemos.
 advertisement-chefvend-5 = Mmm, meat.
-advertisement-chefvend-6 = Harness the power of flour.
-advertisement-chefvend-7 = Show your customers who's the best chef around with our galaxy famous, award winning BBQ sauce.
+advertisement-chefvend-6 = Domine o poder da farinha.
+advertisement-chefvend-7 = Mostre aos seus clientes quem é o melhor chef da área com o nosso molho barbecue premiado e famoso em toda a galáxia.
 advertisement-chefvend-8 = Eu me amo um pouco de comida dos ovos crus.
 advertisement-chefvend-9 = Desfrute de alguns bons e velhos ovos crus!
 thankyou-chefvend-1 = Hora de começar a cozinhar!

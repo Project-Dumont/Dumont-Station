@@ -1,3 +1,28 @@
+ent-ClothingHeadMirror = espelho frontal
+    .desc = Duvido que até o médico chefe saiba usar isso.
+
+ent-ClothingHeadHatCatEarsValid = orelhas de gato
+    .desc = ALERTA DE FURRY!!!!
+    .suffix = Válido, NÃO MAPEAR
+
+ent-ClothingHeadHatDogEars = orelhas de cachorrinho
+    .desc = Só para bons garotos.
+
+ent-ClothingHeadHatSquid = lulinha
+    .desc = Assuste seus amigos com esta máscara sobrenatural.
+
+ent-ClothingHeadHatRedRacoon = chapéu de panda-vermelho
+    .desc = Chapéu fofinho de panda-vermelho!
+
+ent-WaterDropletHat = gotinha d'água
+    .desc = Deixa os amigos de 8 olhos 8 vezes mais fofos!
+
+ent-ClothingHeadHatRobocop = cabeça de robô policial
+    .desc = Um humano fantástico com poderes titânicos! - M. A.
+
+ent-ClothingHeadPerformerWig = peruca de artista
+    .desc = Olhando de perto, parece ser feita de fibra óptica.
+
 ent-ClothingHeadHatBunny = orelhas de coelho
     .desc = Você quer uma cenoura?
 
@@ -39,3 +64,6 @@ ent-ClothingHeadHatCatEars = orelhas de gato
 
 ent-ClothingHeadHatFlowerWreath = guirlanda
     .desc = Uma guirlanda de flores. Pode ser usado na cabeça e no pescoço.
+
+ent-ActionBecomeValid = Virar alvo válido
+    .desc = *percebe sua marca de morte* owo o que é isso

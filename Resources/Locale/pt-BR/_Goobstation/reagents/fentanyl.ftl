@@ -1,0 +1,9 @@
+fentanyl-effect-lostsomething = Cadê?
+fentanyl-effect-fakepresence = Você sente alguém olhando por cima do seu ombro
+fentanyl-effect-skincrawl = Parece que tem algo rastejando na sua pele
+fentanyl-effect-rushing = Tudo está se movendo tão rápido...
+fentanyl-effect-giddy = Você quase começa a rir
+fentanyl-effect-skinworms = Eles estão debaixo da minha pele, rastejando pelos meus ossos!
+fentanyl-effect-breathingrazors = Você sente uma dor aguda nos pulmões
+fentanyl-effect-lungstight = Seus pulmões se recusam a inspirar
+fentanyl-effect-observed = Estão todos encarando você

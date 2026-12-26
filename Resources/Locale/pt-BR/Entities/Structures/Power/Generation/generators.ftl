@@ -34,3 +34,7 @@ ent-GeneratorRTG = GTR
 ent-GeneratorRTGDamaged = GTR danificado
     .desc = Um Gerador Termoelétrico de Radioisótopos para energia de longo prazo. Este danificou a blindagem.
     .suffix = 10kW
+
+ent-GeneratorBasic15kW = gerador
+    .desc = Um gerador termoelétrico de alta eficiência.
+    .suffix = Básico, 15kW

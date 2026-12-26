@@ -1,3 +1,5 @@
+id-card-access-level-basic-xenoborg = Xenoborg
+
 id-card-access-level-command = Comando
 id-card-access-level-captain = Capitão
 id-card-access-level-head-of-personnel = Chefe dos Funcionarios
@@ -43,3 +45,11 @@ id-card-access-level-nuclear-operative = Agente Nuclear
 id-card-access-level-syndicate-agent = Agente do Sindicato
 
 id-card-access-level-central-command = Central de Comando
+
+id-card-access-level-emergency-shuttle-repeal = Revogar nave de emergência
+id-card-access-level-genpop-enter = Entrar no Genpop
+id-card-access-level-genpop-leave = Sair do Genpop
+id-card-access-level-wizard = Mago
+id-card-access-level-station-ai = Inteligência Artificial
+id-card-access-level-borg = Ciborgue
+id-card-access-level-basic-silicon = Robô

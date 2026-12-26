@@ -18,3 +18,9 @@ ent-DrinkLithiumFlask = frasco de lítio
 
 ent-DrinkVacuumFlask = garrafa térmica
      .desc = Mantendo suas bebidas na temperatura perfeita desde 1892.
+
+ent-DrinkHosFlask = cantil do HoS
+    .desc = Um cantil de metal, digno de um HoS trabalhador.
+
+ent-DrinkFlaskBar = cantil do bar
+    .desc = Um cantil de metal que o bartender costuma emprestar. Não se esqueça de devolver!

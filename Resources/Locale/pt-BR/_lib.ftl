@@ -1,3 +1,5 @@
+zzzz-fmt-playtime = { $hours }H { $minutes }M
+
 ### Special messages used by internal localizer stuff.
 
 # Used internally by the PRESSURE() function.
@@ -29,6 +31,16 @@ zzzz-fmt-power-joules = { TOSTRING($divided, "F1") } { $places ->
     [2] MJ
     [3] GJ
     [4] TJ
+    *[5] ???
+}
+
+# Usado internamente pela função ENERGYWATTHOURS().
+zzzz-fmt-energy-watt-hours = { TOSTRING($divided, "F1") } { $places ->
+    [0] Wh
+    [1] kWh
+    [2] MWh
+    [3] GWh
+    [4] TWh
     *[5] ???
 }
 

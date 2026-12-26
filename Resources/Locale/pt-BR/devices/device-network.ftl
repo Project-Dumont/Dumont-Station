@@ -1,3 +1,6 @@
+device-frequency-prototype-name-xenoborg = Xenoborg
+device-frequency-prototype-name-mothership = Nave-mãe
+
 # named frequencies
 device-frequency-prototype-name-atmos = Dispositivos Atmosféricos
 device-frequency-prototype-name-suit-sensors = Sensores de trajes
@@ -49,3 +52,7 @@ device-net-id-wireless = Sem fio
 device-net-id-apc = Apc
 device-net-id-atmos-devices = Dispositivos da Atmosferica
 device-net-id-reserved = Reservado
+
+device-frequency-prototype-name-turret = Torreta sentinela
+device-frequency-prototype-name-turret-control = Controle da torreta sentinela
+device-address-prefix-turret = TRT-

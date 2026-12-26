@@ -4,8 +4,8 @@ role-timer-overall-insufficient = Você precisa de mais [color=yellow]{TOSTRING(
 role-timer-overall-too-high = Você já tem mais de [color=yellow]{TOSTRING($time, "0")}[/color] minutos de tempo de jogo, e tem experiência demais para rebaixar-se a essa função.
 role-timer-role-insufficient = Você precisa de mais [color=yellow]{TOSTRING($time, "0")}[/color] minutos jogados com [color={$departmentColor}]{$job}[/color] para desempenhar essa função.
 role-timer-role-too-high = Você já tem mais de [color=yellow] {TOSTRING($time, "0")}[/color] minutos jogados com [color={$departmentColor}]{$job}[/color] e tem experiência demais para rebaixar-se a essa função.
-role-timer-age-to-old = A idade do seu personagem deve ser no máximo [color=yellow]{$age}[/color] para desempenhar essa função.
-role-timer-age-to-young = A idade do seu personagem deve ser pelo menos [color=yellow]{$age}[/color] para desempenhar essa função.
+role-timer-age-too-old = Seu personagem pode ter no máximo [color=yellow]{$age}[/color] anos para você escolher isto.
+role-timer-age-too-young = Seu personagem precisa ter pelo menos [color=yellow]{$age}[/color] anos para você escolher isto.
 role-timer-whitelisted-species = Seu personagem deve ser de uma das seguintes espécies para desempenhar esta função:
 role-timer-blacklisted-species = Seu personagem não deve ser de uma das seguintes espécies para desempenhar esta função:
 role-timer-whitelisted-traits = Seu personagem deve ter uma das seguintes características:

@@ -29,3 +29,8 @@ chem-master-window-dose-label = Dose (u):
 chem-master-window-create-button = Criar
 chem-master-window-bottles-label = Garrafas:
 chem-master-window-unknown-reagent-text = Reagente desconhecido
+
+chem-master-window-sort-type-none = Ordenar: mais antigos primeiro
+chem-master-window-sort-type-alphabetical = Ordenar: alfabética
+chem-master-window-sort-type-quantity = Ordenar: quantidade
+chem-master-window-sort-type-latest = Ordenar: mais recentes primeiro

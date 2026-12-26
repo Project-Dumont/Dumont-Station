@@ -38,3 +38,5 @@ pneumatic-cannon-component-ejected-all = Você ejeta tudo {PREPOSICAO-DE($cannon
 ## Shown when being stunned by having the power too high.
 
 pneumatic-cannon-component-power-stun = A pura força {PREPOSICAO-DE($cannon)} {$cannon} te derruba!
+
+pneumatic-cannon-component-itemslot-name = Tanque de gás

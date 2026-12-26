@@ -132,3 +132,192 @@ ent-FloorTileItemFlesh = piso de carne
 
 ent-FloorTileItemWoodLarge = piso de madeira grande
  .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemSteelCheckerDark = piso de aço quadriculado escuro
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemSteelCheckerLight = piso de aço quadriculado claro
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemDarkDiagonalMini = piso escuro diagonal pequeno
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemDarkDiagonal = piso escuro diagonal
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemDarkHerringbone = piso escuro espinha de peixe
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemDarkMini = piso escuro pequeno
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemDarkMono = piso escuro mono
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemDarkPavement = pavimento escuro
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemDarkPavementVertical = pavimento escuro vertical
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemDarkOffset = piso escuro deslocado
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemSteelOffset = piso de aço deslocado
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemSteelDiagonalMini = piso de aço diagonal pequeno
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemSteelDiagonal = piso de aço diagonal
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemSteelHerringbone = piso de aço espinha de peixe
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemSteelMini = piso de aço pequeno
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemSteelMono = piso de aço mono
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemSteelPavement = pavimento de aço
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemSteelPavementVertical = pavimento de aço vertical
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemWhiteOffset = piso claro deslocado
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemWhiteDiagonalMini = piso claro diagonal pequeno
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemWhiteDiagonal = piso claro diagonal
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemWhiteHerringbone = piso claro espinha de peixe
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemWhiteMini = piso claro pequeno
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemWhiteMono = piso claro mono
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemWhitePavement = pavimento claro
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemWhitePavementVertical = pavimento claro vertical
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemTechmaintDark = piso de manutenção escuro
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemLime = piso verde-limão
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemMining = piso de mineração
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemMiningDark = piso de mineração escuro
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemMiningLight = piso de mineração claro
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemConcrete = piso de concreto
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemConcreteMono = piso de concreto mono
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemConcreteSmooth = concreto liso
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemGrayConcrete = piso de concreto cinza
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemGrayConcreteMono = piso de concreto cinza mono
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemGrayConcreteSmooth = concreto cinza liso
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemOldConcrete = piso de concreto velho
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemOldConcreteMono = piso de concreto velho mono
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemOldConcreteSmooth = concreto velho liso
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemShuttleGrey = piso de nave cinza
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemShuttleBlack = piso de nave preto
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemRCircuit = piso de circuito vermelho
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemGCircuit4 = piso de circuito verde
+    .desc = Era pro chão segurar isso, não você.
+    .suffix = 4
+
+ent-FloorTileItemBCircuit4 = piso de circuito azul
+    .desc = Era pro chão segurar isso, não você.
+    .suffix = 4
+
+ent-FloorTileItemRCircuit4 = piso de circuito vermelho
+    .desc = Era pro chão segurar isso, não você.
+    .suffix = 4
+
+ent-FloorTileItemWoodPattern = piso de madeira estampado
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemSteelMaint = piso de manutenção de aço
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemGratingMaint = piso de manutenção gradeado
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemWeb = piso de teia
+    .desc = Era pro chão segurar isso, não você.
+
+ent-FloorTileItemAstroGrass = astrograma
+    .desc = Grama falsa que esconde os fios e ainda vem com NanoAparas realistas!
+
+ent-FloorTileItemMowedAstroGrass = astrograma aparada
+    .desc = Grama falsa que esconde os fios e ainda vem com NanoAparas realistas!
+
+ent-FloorTileItemJungleAstroGrass = astrograma de selva
+    .desc = Grama falsa que esconde os fios e ainda vem com NanoAparas realistas!
+
+ent-FloorTileItemAstroSnow = astroneve
+    .desc = Neve falsa, tão fofa quanto a de verdade, mas fácil de remover!
+
+ent-FloorTileItemAstroIce = astrogelo
+    .desc = Gelo falso, tão escorregadio quanto o de verdade, mas fácil de remover!
+
+ent-FloorTileItemAstroAsteroidSand = astroareia de asteroide
+    .desc = Areia falsa. Por sorte, não é tão áspera quanto a de verdade.
+
+ent-FloorTileItemAstroAsteroidSandBorderless = astroareia de asteroide sem borda
+    .desc = Areia falsa. Por sorte, não é tão áspera quanto a de verdade.
+
+ent-FloorTileItemWhiteMarble = piso de mármore branco
+    .desc = Um quadrado lapidado e polido do mais fino Mármore Espacial. Melhor não perder.
+
+ent-FloorTileItemDarkMarble = piso de mármore escuro
+    .desc = Um quadrado lapidado e polido do mais fino Mármore Espacial. Melhor não perder.
+
+ent-FloorTileItemPlasmaMarble = piso de plasmármore
+    .desc = Um quadrado lapidado e polido do mais fino Mármore Espacial. Infundido com plasma para um extra de... alguma coisa.
+
+ent-FloorTileItemUraniumMarble = piso de mármore de urânio
+    .desc = Um quadrado lapidado e polido do mais fino Mármore Espacial. Infundido com urânio para ficar radioativamente irado!
+
+ent-FloorTileItemDarkSquiggly = piso escuro ondulado
+    .desc = Era pro chão segurar isso, não você.

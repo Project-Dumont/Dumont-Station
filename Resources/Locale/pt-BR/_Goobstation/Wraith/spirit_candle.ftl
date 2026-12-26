@@ -1,0 +1,3 @@
+construction-graph-candle = uma vela
+spirit-candle-caught-wraith = Você fez o espírito maligno se manifestar!
+spirit-candle-fail = Não há espíritos malignos por perto...
