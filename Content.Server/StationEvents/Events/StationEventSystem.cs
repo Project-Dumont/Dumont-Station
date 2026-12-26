@@ -72,7 +72,7 @@ public abstract partial class StationEventSystem<T> : GameRuleSystem<T> where T 
         Filter allPlayersInGame = Filter.Empty().AddWhere(GameTicker.UserHasJoinedGame);
         // Dumont begin - Pda notification
         if (stationEvent.StartAnnouncement != null) {
-            var ev = new PdaNotificationEvent(Loc.GetString(stationEvent.StartAnnouncement), "StationAlerts", true, StationSystem.GetOwningStation(uid));
+            var ev = new NotificationEvent(Loc.GetString(stationEvent.StartAnnouncement), "StationAlerts", true, StationSystem.GetOwningStation(uid));
             RaiseLocalEvent(ev);
         }
         // Dumont end
