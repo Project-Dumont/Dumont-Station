@@ -5478,3 +5478,11 @@ Entries:
       message: Plushies de Vulp e da Janie em caixas de pelúcia.
   id: 660
   time: '2026-12-26T21:17:36.0000000+00:00'
+- author: supernova
+  changes:
+    - type: Add
+      message: Jukebox agora pode tocar com shuffle ou loop
+    - type: Tweak
+      message: Selecionar uma música na jukebox agora irá automaticamente tocá-la
+  id: 661
+  time: '2026-12-26T21:40:17.0000000+00:00'
