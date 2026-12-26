@@ -212,6 +212,18 @@ public sealed partial class SpeciesPrototype : IPrototype
     [DataField]
     public float AverageWidth = 40f;
 
+    /// <summary>
+    /// The weight in kilograms at the species' default size.
+    /// </summary>
+    [DataField]
+    public int StandardWeight = 70;
+
+    /// <summary>
+    /// How much weight changes with body size, in kilograms per unit of volume.
+    /// </summary>
+    [DataField]
+    public int StandardDensity = 110;
+
     // end Goobstation: port EE height/width sliders
 }
 

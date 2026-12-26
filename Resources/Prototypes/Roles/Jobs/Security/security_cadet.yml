@@ -106,6 +106,7 @@
       department: Security
       time: 36000 #10 hrs
       inverted: true # stop playing intern if you're good at security!
+  displayWeight: 2
   startingGear: SecurityCadetGear
   icon: "JobIconSecurityCadet"
   supervisors: job-supervisors-security

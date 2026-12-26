@@ -150442,7 +150442,7 @@ entities:
       parent: 2
       rot: -1.5707963267948966 rad
       pos: 25.5,-28.5
-- proto: SpawnMobHorseTrevor
+- proto: SpawnPointK9
   entities:
   - uid: 21948
     components:

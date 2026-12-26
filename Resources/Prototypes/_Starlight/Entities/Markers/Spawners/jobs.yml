@@ -1,0 +1,25 @@
+- type: entity
+  id: SpawnPointK9
+  parent: SpawnPointJobBase
+  name: security K9
+  components:
+  - type: SpawnPoint
+    job_id: K9
+  - type: Sprite
+    layers:
+    - state: green
+    - sprite: _Starlight/Mobs/Pets/k9.rsi
+      state: k9-brown
+
+- type: entity
+  id: SpawnPointSalvageLead
+  parent: SpawnPointJobBase
+  name: salvage lead
+  components:
+  - type: SpawnPoint
+    job_id: SalvageLead
+  - type: Sprite
+    sprite: _Starlight/Markers/jobs.rsi
+    layers:
+    - state: green
+    - state: salvagelead

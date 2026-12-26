@@ -9,6 +9,7 @@
     - !type:RoleTimeRequirement
       role: JobClown
       time: 3600 #1 hr
+  displayWeight: 4
   startingGear: SecurityClownGear
   icon: "JobIconSecurityClown"
   supervisors: job-supervisors-security

@@ -85,6 +85,7 @@
   blacklist:
     components:
     - BorgChassis
+    - DogEmotes # Starlight
   chatMessages: [growls.]
   chatTriggers:
     - growl
