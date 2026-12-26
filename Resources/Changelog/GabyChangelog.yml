@@ -5486,3 +5486,9 @@ Entries:
       message: Selecionar uma música na jukebox agora irá automaticamente tocá-la
   id: 661
   time: '2026-12-26T21:40:17.0000000+00:00'
+- author: GIZDCERA
+  changes:
+    - type: Add
+      message: Port do bloco de multas pra sec
+  id: 662
+  time: '2026-12-26T21:49:01.0000000+00:00'
