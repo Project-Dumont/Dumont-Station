@@ -13,7 +13,7 @@
 - type: rcd
   id: PipeFourway
   category: Piping
-  sprite: /Textures/Interface/Radial/RPD/fourway.png
+  sprite: /Textures/_Starlight/Interface/Radial/RPD/fourway.png
   mode: ConstructObject
   prototype: GasPipeFourway
   cost: 1
@@ -24,7 +24,7 @@
 - type: rcd
   id: PipeStraight
   category: Piping
-  sprite: /Textures/Interface/Radial/RPD/straight.png
+  sprite: /Textures/_Starlight/Interface/Radial/RPD/straight.png
   mode: ConstructObject
   prototype: GasPipeStraight
   cost: 1
@@ -35,7 +35,7 @@
 - type: rcd
   id: PipeBend
   category: Piping
-  sprite: /Textures/Interface/Radial/RPD/bend.png
+  sprite: /Textures/_Starlight/Interface/Radial/RPD/bend.png
   mode: ConstructObject
   prototype: GasPipeBend
   cost: 1
@@ -46,7 +46,7 @@
 - type: rcd
   id: PipeTJunction
   category: Piping
-  sprite: /Textures/Interface/Radial/RPD/tjunction.png
+  sprite: /Textures/_Starlight/Interface/Radial/RPD/tjunction.png
   mode: ConstructObject
   prototype: GasPipeTJunction
   cost: 1
@@ -58,7 +58,7 @@
 - type: rcd
   id: PressurePump
   category: PumpsValves
-  sprite: /Textures/Interface/Radial/RPD/pump_pressure.png
+  sprite: /Textures/_Starlight/Interface/Radial/RPD/pump_pressure.png
   mode: ConstructObject
   prototype: GasPressurePump
   cost: 2
@@ -70,7 +70,7 @@
 - type: rcd
   id: VolumetricPump
   category: PumpsValves
-  sprite: /Textures/Interface/Radial/RPD/pump_volume.png
+  sprite: /Textures/_Starlight/Interface/Radial/RPD/pump_volume.png
   mode: ConstructObject
   prototype: GasVolumePump
   cost: 2
@@ -82,7 +82,7 @@
 - type: rcd
   id: ManualValve
   category: PumpsValves
-  sprite: /Textures/Interface/Radial/RPD/pump_manual_valve.png
+  sprite: /Textures/_Starlight/Interface/Radial/RPD/pump_manual_valve.png
   mode: ConstructObject
   prototype: GasValve
   cost: 2
@@ -94,7 +94,7 @@
 - type: rcd
   id: SignalValve
   category: PumpsValves
-  sprite: /Textures/Interface/Radial/RPD/pump_signal_valve.png
+  sprite: /Textures/_Starlight/Interface/Radial/RPD/pump_signal_valve.png
   mode: ConstructObject
   prototype: SignalControlledValve
   cost: 2
@@ -118,7 +118,7 @@
 - type: rcd
   id: PressureValve
   category: PumpsValves
-  sprite: /Textures/Interface/Radial/RPD/pneumatic_valve.png
+  sprite: /Textures/_Starlight/Interface/Radial/RPD/pneumatic_valve.png
   mode: ConstructObject
   prototype: PressureControlledValve
   cost: 2
@@ -130,7 +130,7 @@
 - type: rcd
   id: PressureRegulator
   category: PumpsValves
-  sprite: /Textures/Interface/Radial/RPD/pressure_regulator.png
+  sprite: /Textures/_Starlight/Interface/Radial/RPD/pressure_regulator.png
   mode: ConstructObject
   prototype: GasPressureRegulator
   cost: 2
@@ -142,7 +142,7 @@
 - type: rcd
   id: OutletInjector
   category: Vents
-  sprite: /Textures/Interface/Radial/RPD/injector.png
+  sprite: /Textures/_Starlight/Interface/Radial/RPD/injector.png
   mode: ConstructObject
   prototype: GasOutletInjector
   cost: 2
@@ -154,7 +154,7 @@
 - type: rcd
   id: VentScrubber
   category: Vents
-  sprite: /Textures/Interface/Radial/RPD/scrub_off.png
+  sprite: /Textures/_Starlight/Interface/Radial/RPD/scrub_off.png
   mode: ConstructObject
   prototype: GasVentScrubber
   cost: 2
@@ -166,7 +166,7 @@
 - type: rcd
   id: VentGas
   category: Vents
-  sprite: /Textures/Interface/Radial/RPD/vent_off.png
+  sprite: /Textures/_Starlight/Interface/Radial/RPD/vent_off.png
   mode: ConstructObject
   prototype: GasVentPump
   cost: 2
@@ -178,7 +178,7 @@
 - type: rcd
   id: DualPortVent
   category: Vents
-  sprite: /Textures/Interface/Radial/RPD/dual_port.png
+  sprite: /Textures/_Starlight/Interface/Radial/RPD/dual_port.png
   mode: ConstructObject
   prototype: GasDualPortVentPump
   cost: 2
@@ -190,7 +190,7 @@
 - type: rcd
   id: VentPassive
   category: Vents
-  sprite: /Textures/Interface/Radial/RPD/vent_passive.png
+  sprite: /Textures/_Starlight/Interface/Radial/RPD/vent_passive.png
   mode: ConstructObject
   prototype: GasPassiveVent
   cost: 2
@@ -202,7 +202,7 @@
 - type: rcd
   id: Radiator
   category: AtmosphericUtility
-  sprite: /Textures/Interface/Radial/RPD/radiator.png
+  sprite: /Textures/_Starlight/Interface/Radial/RPD/radiator.png
   mode: ConstructObject
   prototype: HeatExchanger
   cost: 2
@@ -214,7 +214,7 @@
 - type: rcd
   id: RadiatorBend
   category: AtmosphericUtility
-  sprite: /Textures/Interface/Radial/RPD/radiator_bend.png
+  sprite: /Textures/_Starlight/Interface/Radial/RPD/radiator_bend.png
   mode: ConstructObject
   prototype: HeatExchangerBend
   cost: 2
@@ -226,7 +226,7 @@
 - type: rcd
   id: MixerGas
   category: AtmosphericUtility
-  sprite: /Textures/Interface/Radial/RPD/gas_mixer.png
+  sprite: /Textures/_Starlight/Interface/Radial/RPD/v_gas_mixer.png
   mode: ConstructObject
   prototype: GasMixer
   mirrorPrototype: GasMixerFlipped
@@ -239,7 +239,7 @@
 - type: rcd
   id: FilterGas
   category: AtmosphericUtility
-  sprite: /Textures/Interface/Radial/RPD/gas_filter.png
+  sprite: /Textures/_Starlight/Interface/Radial/RPD/gas_filter.png
   mode: ConstructObject
   prototype: GasFilter
   mirrorPrototype: GasFilterFlipped
@@ -252,7 +252,7 @@
 - type: rcd
   id: CanisterPort
   category: AtmosphericUtility
-  sprite: /Textures/Interface/Radial/RPD/port.png
+  sprite: /Textures/_Starlight/Interface/Radial/RPD/port.png
   mode: ConstructObject
   prototype: GasPort
   cost: 2

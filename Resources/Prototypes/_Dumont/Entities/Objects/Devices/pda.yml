@@ -20,3 +20,21 @@
   - type: Sprite
     sprite: _Dumont/Objects/Devices/pda.rsi
     state: pda-bitrunner
+
+- type: entity
+  parent: BasePDA
+  id: SantaClausPDA
+  name: Santa Claus PDA
+  description: Ho! Ho! Ho!
+  components:
+  - type: Pda
+    id: SantaClausIDCard
+  - type: Appearance
+    appearanceDataInit:
+      enum.PdaVisuals.PdaType:
+        !type:String
+        pda-security
+  - type: PdaBorderColor
+    borderColor: "#880808"
+  - type: Icon
+    state: pda-security
