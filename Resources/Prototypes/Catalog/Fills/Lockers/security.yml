@@ -110,6 +110,7 @@
   id: FillLockerWarden
   table: !type:AllSelector
     children:
+    - id: TicketPad
     - id: FlashlightSeclite
     #- id: WeaponDisabler # Goobstation (Disablers in belts)
     - id: ClothingBeltSecurityFilled
@@ -170,6 +171,7 @@
   id: FillLockerSecurity
   table: !type:AllSelector
     children:
+    - id: TicketPad
     - id: FlashlightSeclite
       prob: 0.8
     #- id: WeaponDisabler # Goobstation (Disablers in belts)
