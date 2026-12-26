@@ -5470,3 +5470,11 @@ Entries:
       message: Antags param de spawnar após 2 horas de turno
   id: 659
   time: '2026-12-25T02:41:30.0000000+00:00'
+- author: SukitaBR
+  changes:
+    - type: Tweak
+      message: Plushie da Janie agora pode ser equipado na cabeça.
+    - type: Add
+      message: Plushies de Vulp e da Janie em caixas de pelúcia.
+  id: 660
+  time: '2026-12-26T21:17:36.0000000+00:00'
