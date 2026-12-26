@@ -782,6 +782,13 @@
   - type: GuideHelp
     guides:
     - Radiators
+  - type: PipeAppearance
+    sprite:
+    - { sprite: _Dumont/Structures/Piping/Atmospherics/heatexchanger.rsi, state: pipeConnector }
+    - { sprite: _Dumont/Structures/Piping/Atmospherics/heatexchanger_alt1.rsi, state: pipeConnector }
+    - { sprite: _Dumont/Structures/Piping/Atmospherics/heatexchanger_alt2.rsi, state: pipeConnector }
+    - { sprite: _Dumont/Structures/Piping/Atmospherics/heatexchanger_alt3.rsi, state: pipeConnector }
+    - { sprite: _Dumont/Structures/Piping/Atmospherics/heatexchanger_alt4.rsi, state: pipeConnector }
 
 - type: entity
   parent: HeatExchanger
