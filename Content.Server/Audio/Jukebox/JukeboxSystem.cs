@@ -45,6 +45,11 @@
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+using System.ComponentModel;
+using System.Linq;
+using System.Net.Security;
+using System.Reflection.Metadata;
+using System.Collections.Generic;
 using Content.Server._Gabystation.Jukebox;
 using Content.Server.Power.Components;
 using Content.Server.Power.EntitySystems;
@@ -53,11 +58,15 @@ using Content.Shared.Audio.Jukebox;
 using Content.Shared.Item.ItemToggle;
 using Content.Shared.Item.ItemToggle.Components;
 using Content.Shared.Power;
+using Microsoft.VisualBasic.FileIO;
 using Robust.Server.GameObjects;
 using Robust.Shared.Audio;
 using Robust.Shared.Audio.Components;
 using Robust.Shared.Player;
 using Robust.Shared.Prototypes;
+using Robust.Shared.Random;
+using Robust.Shared.Spawners;
+using Robust.Shared.Audio.Systems;
 using JukeboxComponent = Content.Shared.Audio.Jukebox.JukeboxComponent;
 
 namespace Content.Server.Audio.Jukebox;
@@ -65,10 +74,13 @@ namespace Content.Server.Audio.Jukebox;
 
 public sealed class JukeboxSystem : SharedJukeboxSystem
 {
-    [Dependency] private readonly IPrototypeManager _protoManager = default!;
-    [Dependency] private readonly AppearanceSystem _appearanceSystem = default!;
-    [Dependency] private readonly PowerCellSystem _powerCell = default!;
-    [Dependency] private readonly ItemToggleSystem _toggle = default!;
+    [Dependency] private IPrototypeManager _protoManager = default!;
+    [Dependency] private AppearanceSystem _appearanceSystem = default!;
+    [Dependency] private PowerCellSystem _powerCell = default!;
+    [Dependency] private ItemToggleSystem _toggle = default!;
+
+    [Dependency] private IRobustRandom _random = default!;
+    [Dependency] private SharedAudioSystem _audio = default!;
 
     public override void Initialize()
     {
@@ -83,6 +95,70 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
         SubscribeLocalEvent<JukeboxComponent, ComponentShutdown>(OnComponentShutdown);
         SubscribeLocalEvent<JukeboxComponent, PowerChangedEvent>(OnPowerChanged);
         SubscribeLocalEvent<JukeboxComponent, ItemToggledEvent>(OnToggled);
+
+        SubscribeLocalEvent<JukeboxComponent, JukeboxToggleLoopMessage>(OnJukeboxToggleLoop);
+        SubscribeLocalEvent<JukeboxComponent, JukeboxToggleShuffleMessage>(OnJukeboxToggleShuffle);
+        SubscribeLocalEvent<JukeboxComponent, JukeboxSongFinishedEvent>(OnSongFinished);
+    }
+
+    private void OnJukeboxToggleLoop(Entity<JukeboxComponent> ent, ref JukeboxToggleLoopMessage msg)
+    {
+        ent.Comp.DoLoop = !ent.Comp.DoLoop;
+        ent.Comp.DoShuffle = ent.Comp.DoLoop ? false : ent.Comp.DoLoop;
+
+        Dirty(ent);
+    }
+
+    private void OnSongFinished(EntityUid uid, JukeboxComponent component, JukeboxSongFinishedEvent ev)
+    {
+        if (DoLoop(uid, component))
+            return;
+
+        if (DoShuffle(uid, component))
+            return;
+    }
+    private bool DoShuffle(EntityUid ent, JukeboxComponent comp)
+    {
+        if (!comp.DoShuffle)
+            return false;
+
+        if (comp.DoLoop)
+            return false;
+
+        comp.SelectedSongId = SelectRandomSong();
+        Restart(ent, comp);
+        return true;
+    }
+
+    private bool DoLoop(EntityUid uid, JukeboxComponent comp)
+    {
+        if (!comp.DoLoop)
+            return false;
+
+        if (comp.DoShuffle)
+            return false;
+
+        Restart(uid, comp);
+        return true;
+    }
+
+    public void Restart(EntityUid uid, JukeboxComponent comp)
+    {
+        comp.AudioStream = Audio.Stop(comp.AudioStream);
+        JukeboxPlay(uid, comp);
+    }
+
+    private void OnJukeboxToggleShuffle(Entity<JukeboxComponent> ent, ref JukeboxToggleShuffleMessage msg)
+    {
+        ent.Comp.DoShuffle = !ent.Comp.DoShuffle;
+        ent.Comp.DoLoop = ent.Comp.DoShuffle ? false : ent.Comp.DoLoop;
+
+        Dirty(ent);
+    }
+    private ProtoId<JukeboxPrototype> SelectRandomSong()
+    {
+        var protos = _protoManager.EnumeratePrototypes<JukeboxPrototype>();
+        return _random.Pick(protos.ToList());
     }
 
     private void OnComponentInit(EntityUid uid, JukeboxComponent component, ComponentInit args)
@@ -98,6 +174,11 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
         if (!CanPlay(uid, component))
             return;
 
+        JukeboxPlay(uid, component);
+    }
+
+    private void JukeboxPlay(EntityUid uid, JukeboxComponent component)
+    {
         if (Exists(component.AudioStream))
         {
             Audio.SetState(component.AudioStream, AudioState.Playing);
@@ -115,10 +196,13 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
             // Gabystation - begin jukebox fix
             var music = Audio.PlayPvs(jukeboxProto.Path, uid, AudioParams.Default.WithMaxDistance(component.Range).WithVolume(MapToRange(component.Volume, component.MinSlider, component.MaxSlider, component.MinVolume, component.MaxVolume)))?.Entity; // Estação Pirata
 
+            
+
             component.AudioStream = music;
             if (music is not null)
                 EnsureComp<JukeboxMusicComponent>(music.Value).Jukebox = uid;
             // Gabystation - end jukebox fix
+
 
             Dirty(uid, component);
         }
@@ -168,18 +252,19 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
     private void Stop(Entity<JukeboxComponent> entity)
     {
         Audio.SetState(entity.Comp.AudioStream, AudioState.Stopped);
+
         Dirty(entity);
     }
 
     private void OnJukeboxSelected(EntityUid uid, JukeboxComponent component, JukeboxSelectedMessage args)
     {
-        if (!Audio.IsPlaying(component.AudioStream))
-        {
-            component.SelectedSongId = args.SongId;
-            DirectSetVisualState(uid, JukeboxVisualState.Select);
-            component.Selecting = true;
-            component.AudioStream = Audio.Stop(component.AudioStream);
-        }
+        if (!CanPlay(uid, component))
+            return;
+
+        component.SelectedSongId = args.SongId;
+        DirectSetVisualState(uid, JukeboxVisualState.Select);
+        component.Selecting = true;
+        Restart(uid, component);
 
         Dirty(uid, component);
     }

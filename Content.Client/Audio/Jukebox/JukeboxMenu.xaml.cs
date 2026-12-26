@@ -39,6 +39,10 @@ public sealed partial class JukeboxMenu : FancyWindow
     public event Action<float>? SetTime;
     public event Action? OnSearchChanged;
 
+    public event Action? OnToggleLoop;
+    public event Action? OnToggleShuffle;
+
+
     public event Action<float>? SetVolume; // Estação Pirata volume slider
 
 
@@ -82,6 +86,9 @@ public sealed partial class JukeboxMenu : FancyWindow
         {
             OnSearchChanged?.Invoke();
         };
+
+        ShuffleButton.OnPressed += _ => OnToggleShuffle?.Invoke();
+        LoopButton.OnPressed += _ => OnToggleLoop?.Invoke();
 
         SetPlayPauseButton(_audioSystem.IsPlaying(_audio), force: true);
     }
@@ -211,5 +218,27 @@ public sealed partial class JukeboxMenu : FancyWindow
         {
             SongName.Text = "---";
         }
+    }
+
+    public void UpdateButtons(bool isLooped, bool isShuffled)
+    {
+        var bothEnabled = isLooped && isShuffled;
+        var bothDisabled = !isLooped && !isShuffled;
+
+        if (bothEnabled || bothDisabled)
+        {
+            LoopButton.Disabled = false;
+            LoopButton.Pressed = false;
+
+            ShuffleButton.Disabled = false;
+            ShuffleButton.Pressed = false;
+            return; 
+        }
+
+        ShuffleButton.Disabled = isLooped;
+        ShuffleButton.Pressed = isShuffled;
+        
+        LoopButton.Disabled = isShuffled;
+        LoopButton.Pressed = isLooped;
     }
 }

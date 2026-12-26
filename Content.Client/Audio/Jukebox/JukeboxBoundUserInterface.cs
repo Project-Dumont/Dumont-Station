@@ -55,8 +55,22 @@ public sealed class JukeboxBoundUserInterface : BoundUserInterface
 
         _menu.SetTime += SetTime;
         _menu.SetVolume += SetVolume; // <Estação Pirata volume slider>
+
+        _menu.OnToggleLoop += ToggleLoop;
+        _menu.OnToggleShuffle += ToggleShuffle;
+
         PopulateMusic();
         Reload();
+    }
+
+    private void ToggleLoop()
+    {
+        SendMessage(new JukeboxToggleLoopMessage());
+    }
+
+    private void ToggleShuffle()
+    {
+        SendMessage(new JukeboxToggleShuffleMessage());
     }
 
     /// <summary>
@@ -69,7 +83,7 @@ public sealed class JukeboxBoundUserInterface : BoundUserInterface
 
         _menu.SetAudioStream(jukebox.AudioStream);
         _menu.SetVolumeSlider(jukebox.Volume); // <Estação Pirata volume slider>
-
+        _menu.UpdateButtons(jukebox.DoLoop, jukebox.DoShuffle);
 
         if (_protoManager.TryIndex(jukebox.SelectedSongId, out var songProto))
         {
