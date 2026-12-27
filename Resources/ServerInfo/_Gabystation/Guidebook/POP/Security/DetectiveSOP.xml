@@ -2,7 +2,7 @@
 
   # Detetive
 
-  ## Código Verde
+[head=2][color=green]Nenhuma Ameaça (Código Verde)[/color][/head]
 
   [bold]1.[/bold] O Detetive pode auxiliar os Oficiais de Segurança em todas as tarefas de patrulha, incluindo paradas, revistas e prisões, conforme o Código de Alerta atual. No entanto, deve priorizar investigações e coleta de evidências forenses;
 
@@ -16,20 +16,20 @@
 
   [bold]6.[/bold] Quando não estiver disfarçado, o Detetive deve seguir as mesmas diretrizes de uniforme dos Oficiais de Segurança, sendo seu uniforme designado igualmente aceitável.
 
-  ## Código Azul
+[head=2][color=cyan]Investigação (Código Azul) [/color][/head]
 
-  [bold]1.[/bold] Todas as diretrizes são mantidas do [color=green]Código Verde[/color];
+  [bold]1.[/bold] Todas as diretrizes são mantidas do [color=green]procedimento normal[/color];
 
   [bold]2.[/bold] O Detetive pode interrogar qualquer suspeito durante seu tempo de processamento. Nenhum detido deve permanecer em processamento por mais de dez (10) minutos sem evidências concretas;
 
-  ## Código Âmbar
-  [bold]1.[/bold] Todas as diretrizes são mantidas do [color=green]código verde[/color] e [color=cyan]código azul.[/color]
+[head=2][color=red]Ameaça Hostil (Código Laranja, Vermelho, Etc.)[/color][/head]
+  [bold]1.[/bold] Todas as diretrizes são mantidas do [color=green]procedimento normal[/color] e [color=cyan]procedimento de investigação.[/color]
 
   [bold]2.[/bold] O Detetive pode portar qualquer arma ou equipamento disponível no Arsenal, a critério do Carcereiro, mas nunca mais de um por vez.
-  
-  ## Código Vermelho
 
-  [bold]1.[/bold] As diretrizes 1, 2, 3, 4 e 5 são mantidas do [color=green]Código Verde[/color], a diretriz 2 é mantida do [color=cyan]código azul
+[head=2][color=pink]Colapso departamental (Código Branco, Gamma, Etc.)[/color][/head]
+
+  [bold]1.[/bold] As diretrizes 1, 2, 3, 4 e 5 são mantidas do [color=green]procedimento normal[/color], a diretriz 2 é mantida do [color=cyan]procedimento de investigação[/color];
 
   [bold]2.[/bold] O Detetive pode portar qualquer arma ou equipamento disponível no Arsenal, a critério do Carcereiro.
 

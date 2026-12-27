@@ -241,4 +241,22 @@ public abstract partial class SharedJobSystem : EntitySystem
 
         return prototype.CanBeAntag;
     }
+
+    public bool IsHead(JobPrototype? proto)
+    {
+        if (proto is not { } job)
+            return false;
+
+        var id = job.ID;
+        return 
+        id == "Captain" || 
+        id == "ChiefEngineer" || 
+        id == "HeadOfSecurity" || 
+        id == "ResearchDirector" || 
+        id == "HeadOfPersonnel" || 
+        id == "ChiefMedicalOfficer" ||
+        id == "Quartermaster";
+
+        // could probably put all of these in a prototype, but i'm tired. i'll do it if a maint asks me
+    }
 }

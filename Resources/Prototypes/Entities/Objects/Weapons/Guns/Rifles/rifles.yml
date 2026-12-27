@@ -176,8 +176,7 @@
   - type: Gun
     soundGunshot:
       path: /Audio/Weapons/Guns/Gunshots/rifle2.ogg
-    quality: 890 # # Dumont Change: Weapon Jamming - Its an AK
-    timeToUnjam: 7
+    quality: 8900 # # Dumont Change: Weapon Jamming - Its an AK
   - type: ChamberMagazineAmmoProvider
     boltClosed: null # Goobstation
     soundRack:
@@ -268,7 +267,7 @@
   - type: Appearance
   - type: Gun
     fireRate: 6
-    quality: 700 # Dumont Change: Weapon Jamming - Made by a s syndie corpo
+    quality: 7000 # Dumont Change: Weapon Jamming - Made by a s syndie corpo
 
 
 - type: entity
@@ -290,7 +289,7 @@
     fireRate: 5
     soundGunshot:
       path: /Audio/Weapons/Guns/Gunshots/ltrifle.ogg
-    quality: 570 # Dumont Change: Weapon Jamming - Military grade
+    quality: 5700 # Dumont Change: Weapon Jamming - Military grade
     timeToUnjam: 4
   - type: ItemSlots
     slots:

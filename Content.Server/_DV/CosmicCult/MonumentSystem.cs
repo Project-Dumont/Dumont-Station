@@ -50,7 +50,7 @@ public sealed partial class MonumentSystem : SharedMonumentSystem
     [Dependency] private StationSystem _station = default!;
 
     private const string BlueAlert = "blue";
-    private const string OctarineAlert = "octarine";
+    private const string OctarineAlert = "omega"; // Dumont - was octarine
 
     private HashSet<Entity<HumanoidAppearanceComponent>> _targets = [];
 

@@ -755,7 +755,7 @@
   description: A festive hat worn by Santa Claus. Now with a foldable beard.
   components:
   - type: Clothing
-    sprite: Clothing/Head/Hats/santahat.rsi
+    sprite: _Impstation/Clothing/Head/Hats/santahat.rsi # Impstation: Christmas Resprite
   - type: Appearance
   - type: HideLayerClothing
     layers:
@@ -769,7 +769,7 @@
     foldedEquippedPrefix: nobeard
     foldedHeldPrefix: nobeard
   - type: Sprite
-    sprite: Clothing/Head/Hats/santahat.rsi
+    sprite: _Impstation/Clothing/Head/Hats/santahat.rsi # Impstation: Christmas Resprite
     layers:
     - state: icon
       map: ["unfoldedLayer"]
