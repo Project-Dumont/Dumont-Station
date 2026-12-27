@@ -363,6 +363,12 @@
     path: /Audio/_Dumont/Jukebox/far_from_any_road.ogg
 
 - type: jukebox
+  id: FelizNavidad
+  name: José Feliciano - Feliz Navidad
+  path:
+    path: /Audio/_Dumont/Jukebox/feliz_navidad.ogg
+
+- type: jukebox
   id: Fernando
   name: ABBA - Fernando
   path:
@@ -573,6 +579,12 @@
     path: /Audio/_Dumont/Jukebox/jigsaw_falling_into_place.ogg
 
 - type: jukebox
+  id: JingleBellRock
+  name: Bobby Helms - Jingle Bell Rock
+  path:
+    path: /Audio/_Dumont/Jukebox/jingle_bell_rock.ogg
+
+- type: jukebox
   id: JohnnyBeGoode
   name: Chuck Berry - Johnny B. Goode
   path:
@@ -757,6 +769,12 @@
   name: Mamonas Assassinas - Pelados Em Santos
   path:
     path: /Audio/_Dumont/Jukebox/pelados_em_santos.ogg
+
+- type: jukebox
+  id: PleaseComeHomeForChristmas
+  name: Eagles - Please Come Home For Christmas
+  path:
+    path: /Audio/_Dumont/Jukebox/please_come_home_for_christmas.ogg
 
 - type: jukebox
   id: PurpleRain
@@ -1028,6 +1046,12 @@
   name: Skank - Vou Deixar
   path:
     path: /Audio/_Dumont/Jukebox/vou_deixar.ogg
+
+- type: jukebox
+  id: WarIsOver
+  name: John Lennon - Happy Xmas (War Is Over)
+  path:
+    path: /Audio/_Dumont/Jukebox/war_is_over.ogg
 
 - type: jukebox
   id: WeLikeToParty

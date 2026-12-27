@@ -34,7 +34,7 @@ using Robust.Shared.Player;
 
 namespace Content.Goobstation.Server.Blob.GameTicking;
 
-public sealed class BlobRuleSystem : GameRuleSystem<BlobRuleComponent>
+public sealed partial class BlobRuleSystem : GameRuleSystem<BlobRuleComponent> // Dumont
 {
     [Dependency] private readonly MindSystem _mindSystem = default!;
     [Dependency] private readonly RoundEndSystem _roundEndSystem = default!;
@@ -70,6 +70,7 @@ public sealed class BlobRuleSystem : GameRuleSystem<BlobRuleComponent>
 
     protected override void ActiveTick(EntityUid uid, BlobRuleComponent component, GameRuleComponent gameRule, float frameTime)
     {
+        UpdateCriticalAudio(component); // Dumont
         component.Accumulator += frameTime;
 
         if(component.Accumulator < 10)
@@ -114,7 +115,7 @@ public sealed class BlobRuleSystem : GameRuleSystem<BlobRuleComponent>
     }
 
     private const string StationAlertCritical = "omega";
-    private const string StationAlertDetected = "red";
+    private const string StationAlertDetected = "orange"; // Dumont - was red
 
     private void CheckChangeStage(
         Entity<StationBlobConfigComponent?> stationUid,
@@ -178,7 +179,7 @@ public sealed class BlobRuleSystem : GameRuleSystem<BlobRuleComponent>
                     _chatSystem.DispatchGlobalAnnouncement(
                     Loc.GetString("blob-alert-critical"),
                     stationName,
-                    true,
+                    false, // Dumont
                     blobRuleComp.CriticalAudio,
                     Color.Red);
                 }
@@ -188,12 +189,13 @@ public sealed class BlobRuleSystem : GameRuleSystem<BlobRuleComponent>
                     _chatSystem.DispatchGlobalAnnouncement(
                     Loc.GetString("blob-alert-critical-NoNukeCode"),
                     stationName,
-                    true,
+                    false, // Dumont
                     blobRuleComp.CriticalAudio,
                     Color.Red);
                 }
 
                 _alertLevelSystem.SetLevel(stationUid, StationAlertCritical, true, true, true, true);
+                blobRuleComp.CriticalAudioStation = stationUid; // Dumont
 
                 RaiseLocalEvent(stationUid,
                     new BlobChangeLevelEvent

@@ -178,6 +178,14 @@
         amount: 2
         doAfter: 1
 
+    # Dumont changes start
+    - to: manifoldQuintuple
+      steps:
+      - material: Steel
+        amount: 3
+        doAfter: 1
+    # Dumont end
+
   - node: half
     entity: GasPipeHalf
     edges:
@@ -619,3 +627,21 @@
       steps:
       - tool: Welding
         doAfter: 1
+
+  # Dumont changes start
+  - node: manifoldQuintuple
+    entity: GasPipeManifoldQuintuple
+    edges:
+    - to: start
+      conditions:
+      - !type:EntityAnchored
+        anchored: false
+      completed:
+      - !type:SpawnPrototype
+        prototype: SheetSteel1
+        amount: 3
+      - !type:DeleteEntity
+      steps:
+      - tool: Welding
+        doAfter: 1
+  # Dumont end

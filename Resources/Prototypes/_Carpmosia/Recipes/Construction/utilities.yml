@@ -601,8 +601,6 @@
   category: construction-category-atmospherics # Starlight
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
-  conditions:
-    - !type:NoUnstackableInTile
   alternativePrototypes:
   - GasDualPortVentPump
   - GasDualPortVentPumpAlt1
@@ -619,8 +617,6 @@
   category: construction-category-atmospherics # Starlight
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
-  conditions:
-    - !type:NoUnstackableInTile
   alternativePrototypes:
   - GasDualPortVentPump
   - GasDualPortVentPumpAlt1

@@ -20,7 +20,7 @@
   id: GasFilterInline
   graph: GasTrinary
   targetNode: inline_filter
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -40,7 +40,7 @@
   graph: GasTrinary
   startNode: start
   targetNode: inline_filterAlt1
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -60,7 +60,7 @@
   graph: GasTrinary
   startNode: start
   targetNode: inline_filterAlt2
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -78,7 +78,7 @@
   id: HeatExchangerInline
   graph: GasBinary
   targetNode: inlineradiator
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: SnapgridCenter
   canBuildInImpassable: false
 
@@ -86,6 +86,6 @@
   id: HeatExchangerInlineBend
   graph: GasBinary
   targetNode: bendinlineradiator
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: SnapgridCenter
   canBuildInImpassable: false

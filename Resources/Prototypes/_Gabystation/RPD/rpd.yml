@@ -10,7 +10,7 @@
   category: Piping
   sprite: /Textures/_Starlight/Interface/Radial/RPD/manifold.png
   mode: ConstructObject
-  prototype: GasPipeManifold
+  prototype: GasPipeManifoldQuintuple # Dumont
   cost: 1
   delay: 0
   collisionMask: Impassable

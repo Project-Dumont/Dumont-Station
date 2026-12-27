@@ -19,6 +19,12 @@
 - files: ["emergency_cobblestone.yml"]
   authors: fuinha7
 
+- files: ["cargo_novolobster"]
+  authors: CawsForConcern (remake), Starlight Team
+
+- files: ["emergency_silica"]
+  authors: CawsForConcern
+
 #Harmony Shuttles
 
 - files: ["emergency_tottality.yml"]
