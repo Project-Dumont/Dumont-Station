@@ -5492,3 +5492,9 @@ Entries:
       message: Port do bloco de multas pra sec
   id: 662
   time: '2026-12-26T21:49:01.0000000+00:00'
+- author: cristalyssd
+  changes:
+    - type: Add
+      message: Nova categoria de construção com apenas itens de atmo.
+  id: 663
+  time: '2026-12-27T00:22:52.0000000+00:00'
