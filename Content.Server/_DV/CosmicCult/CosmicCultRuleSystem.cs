@@ -296,13 +296,11 @@ public sealed partial class CosmicCultRuleSystem : GameRuleSystem<CosmicCultRule
         }
     }
 
-    private bool CultistsAlive(EntityUid? ignored = null) // Dumont - ignored
+    private bool CultistsAlive()
     {
         var query = EntityQueryEnumerator<CosmicCultComponent, MobStateComponent>();
         while (query.MoveNext(out var ent, out var comp, out var mob))
         {
-            if (ent == ignored) // Dumont
-                continue;
 
             if (TryComp<CuffableComponent>(ent, out var cuffComp) && _cuffable.IsCuffed((ent, cuffComp)))
                 continue; // dont count restrained cultists as counting towards objectives.
@@ -317,15 +315,34 @@ public sealed partial class CosmicCultRuleSystem : GameRuleSystem<CosmicCultRule
         return false;
     }
 
+    // Dumont changes start
+    private bool CultHoldsServants(EntityUid? ignored = null)
+    {
+        var query = EntityQueryEnumerator<CosmicCultComponent, MobStateComponent>();
+        while (query.MoveNext(out var ent, out _, out var mob))
+        {
+            if (ent == ignored ||
+                mob.CurrentState is MobState.Dead or MobState.Invalid)
+                continue;
+
+            return true;
+        }
+
+        return false;
+    }
+    // Dumont end
+
     [SubscribeLocalEvent]
     private void OnMobStateChanged(Entity<CosmicCultComponent> ent, ref MobStateChangedEvent args)
     {
         UpdateCultData(ent); // Dead cultists don't count for levelup, recalculate the requirements
 
+        // Dumont
+        if (!CultHoldsServants())
+            DeconvertLesserCultists();
+
         if (CultistsAlive())
             return;
-
-        DeconvertLesserCultists(); // Dumont
 
         var query = QueryActiveRules(); // Everyone is dead or captured, call evac
         while (query.MoveNext(out _, out _, out var ruleComp, out _))
@@ -535,7 +552,7 @@ public sealed partial class CosmicCultRuleSystem : GameRuleSystem<CosmicCultRule
         rule.Comp.InitialCult--; // This should only really happen if the cultist is deleted somehow, so we don't count them anymore.
 
         // Dumont - a gibbed cultist never fires MobStateChanged, so the servants would be left hanging
-        if (!CultistsAlive(ent))
+        if (!CultHoldsServants(ent))
             DeconvertLesserCultists();
 
         if (TerminatingOrDeleted(ent))
