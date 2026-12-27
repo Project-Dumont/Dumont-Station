@@ -9,6 +9,7 @@
 //
 // SPDX-License-Identifier: MIT
 
+using Content.Shared.Atmos.Components;
 using Content.Shared.Construction.EntitySystems;
 using JetBrains.Annotations;
 using Robust.Shared.Map;
@@ -31,6 +32,17 @@ public sealed partial class NoUnstackableInTile : IConstructionCondition
 
         return !anchorable.AnyUnstackablesAnchoredAt(location);
     }
+
+    // Dumont changes start
+    /// <summary>
+    /// Only checks unstackables on the same pipe layer as the thing being built.
+    /// </summary>
+    public bool Condition(EntityCoordinates location, AtmosPipeLayer? layer)
+    {
+        var anchorable = IoCManager.Resolve<IEntitySystemManager>().GetEntitySystem<AnchorableSystem>();
+        return !anchorable.AnyUnstackablesAnchoredAt(location, layer);
+    }
+    // Dumont end
 
     public ConstructionGuideEntry GenerateGuideEntry()
     {

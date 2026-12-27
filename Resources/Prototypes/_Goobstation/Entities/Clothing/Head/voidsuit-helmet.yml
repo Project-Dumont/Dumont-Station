@@ -113,9 +113,9 @@
   description: A helmet with photo-reactive plating for stealth operations.
   components:
   - type: Sprite
-    sprite: _Goobstation/Clothing/Head/Hardsuits/cybersunstealth.rsi
+    sprite: _Dumont/Christmas/Clothing/Head/Hardsuits/cybersunstealth.rsi # Dumont // Revert post christmas
   - type: Clothing
-    sprite: _Goobstation/Clothing/Head/Hardsuits/cybersunstealth.rsi
+    sprite: _Dumont/Christmas/Clothing/Head/Hardsuits/cybersunstealth.rsi # Dumont // Revert post christmas
   - type: PointLight
     color: green
   - type: PressureProtection
@@ -154,9 +154,9 @@
   description: A helmet, looking at this you wonder if there anyone alive.
   components:
   - type: Sprite
-    sprite: _Goobstation/Clothing/Head/Hardsuits/dreadnought.rsi
+    sprite: _Dumont/Christmas/Clothing/Head/Hardsuits/dreadnought.rsi # Dumont // Revert post christmas
   - type: Clothing
-    sprite: _Goobstation/Clothing/Head/Hardsuits/dreadnought.rsi
+    sprite: _Dumont/Christmas/Clothing/Head/Hardsuits/dreadnought.rsi # Dumont // Revert post christmas
   - type: PointLight
     color: red # Starlight
     radius: 7

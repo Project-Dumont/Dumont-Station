@@ -24,6 +24,7 @@
     board: ElectrolyzerMachineCircuitboard
   - type: WiresPanel
   - type: OverheatMachine  #Dumont - Start
+    temperatureShutdown: null
     heatDamageTemperature: 20000
     damage:
       types:

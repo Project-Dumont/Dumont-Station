@@ -126,8 +126,11 @@
     tags:
     - Structure
     - IgnoreImmovableRod
-  - type: RadiationSource # Dumont
+  - type: RadiationSource # Dumont - Start
     intensity: 0
+  - type: OverheatMachine  
+    temperatureShutdown: null
+    heatDamageTemperature: null # Dumont - End
 
 - type: entity
   id: GravityGeneratorMini
@@ -186,7 +189,7 @@
   - type: GravityGenerator
     lightRadiusMin: 0.75
     lightRadiusMax: 2.5
-    activeRadiation: 0.2 # Dumont
+    activeRadiation: 0 # Dumont
   - type: StaticPrice
     price: 2000
   - type: Tag # Goobstation

@@ -19,6 +19,14 @@
     belt: ClothingBeltStorageWaistbag
     #shoes: ClothingShoesColorBlack - Dumont, moved to loadouts
     id: RadioHostPDA
+  storage:
+    back:
+    - VinylDiskWarIsOver
+    - VinylDiskJingleBellRock
+    - VinylDiskLastChristmas
+    - VinylDiskFelizNavidad
+    - VinylDiskPleaseComeHomeForChristmas
+    - VinylDiskRockinAroundTheChristmasTree
 
 - type: chameleonOutfit
   id: RadioHostChameleonOutfit

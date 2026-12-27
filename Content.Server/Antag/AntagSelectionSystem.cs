@@ -95,6 +95,7 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 using System.Linq;
+using Content.Server._Dumont.Antag;
 using Content.Server._Funkystation.GameTicking;
 using Content.Server._Goobstation.Antag;
 using Content.Server.Antag.Components;
@@ -157,6 +158,7 @@ public sealed partial class AntagSelectionSystem : GameRuleSystem<AntagSelection
     [Dependency] private readonly LastRolledAntagManager _lastRolled = default!; // Goobstation
     [Dependency] private readonly PlayTimeTrackingManager _playTime = default!; // Goobstation
     [Dependency] private readonly ISharedAdminLogManager _adminLogger = default!;
+    [Dependency] private AntagCutoffSystem _antagCutoff = default!; // Dumont
 
     // arbitrary random number to give late joining some mild interest.
     public const float LateJoinRandomChance = 0.5f;
@@ -269,6 +271,10 @@ public sealed partial class AntagSelectionSystem : GameRuleSystem<AntagSelection
     private void OnSpawnComplete(PlayerSpawnCompleteEvent args)
     {
         if (!args.LateJoin)
+            return;
+
+        // Dumont change
+        if (_antagCutoff.Reached)
             return;
 
         // TODO: this really doesn't handle multiple latejoin definitions well

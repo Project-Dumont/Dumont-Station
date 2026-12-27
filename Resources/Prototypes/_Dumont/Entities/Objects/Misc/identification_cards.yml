@@ -1,0 +1,13 @@
+- type: entity
+  parent: IDCardStandard
+  id: SantaClausIDCard
+  name: Santa Claus ID card
+  components:
+  - type: Sprite
+    sprite: Objects/Misc/id_cards.rsi
+    layers:
+    - state: default
+    - sprite: _Dumont/Objects/Misc/id_cards.rsi
+      state: idsantaclaus
+  - type: PresetIdCard
+    job: SantaClaus

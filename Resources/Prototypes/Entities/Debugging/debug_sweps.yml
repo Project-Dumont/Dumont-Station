@@ -73,6 +73,7 @@
         whitelist:
           tags:
             - CartridgePistol
+  - type: IllegalItem # Goobstation
 
 - type: entity
   id: MagazinePistolDebug
@@ -136,6 +137,7 @@
   - type: Item
     size: Tiny
     sprite: Objects/Weapons/Melee/debug.rsi
+  - type: IllegalItem # Goobstation
 
 - type: entity
   name: goob stick 100dmg # Goobstation edit

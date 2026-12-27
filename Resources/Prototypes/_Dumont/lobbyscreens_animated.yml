@@ -1,11 +1,17 @@
-- type: animatedLobbyScreen
-  id: Alert
-  background: /Textures/_Dumont/LobbyScreens/AnimatedScreens/Alert.rsi
-  name: Alerta
-  artist: Ascart
+#- type: animatedLobbyScreen
+#  id: Alert
+#  background: /Textures/_Dumont/LobbyScreens/AnimatedScreens/Alert.rsi
+#  name: Alerta
+#  artist: Ascart
+
+#- type: animatedLobbyScreen
+#  id: Maintenance
+#  background: /Textures/_Dumont/LobbyScreens/AnimatedScreens/Maintenance.rsi
+#  name: Manutenções
+#  artist: Lorathor6
 
 - type: animatedLobbyScreen
-  id: Maintenance
-  background: /Textures/_Dumont/LobbyScreens/AnimatedScreens/Maintenance.rsi
-  name: Manutenções
-  artist: Lorathor6
+  id: WalterChristmas
+  background: /Textures/_Dumont/LobbyScreens/AnimatedScreens/WalterChristmas.rsi
+  name: White vê Pai Natal
+  artist: Desconhecido
