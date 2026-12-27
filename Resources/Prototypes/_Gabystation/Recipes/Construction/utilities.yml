@@ -7,7 +7,7 @@
   graph: GBStorageCanister
   startNode: start
   targetNode: storagecanister
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   objectType: Structure
   placementMode: SnapgridCenter
   canBuildInImpassable: false
