@@ -6,7 +6,7 @@
   graph: GasBinary
   startNode: start
   targetNode: heatpumpAlt3
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -24,7 +24,7 @@
   graph: GasBinary
   startNode: start
   targetNode: heatpumpAlt4
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -42,7 +42,7 @@
   graph: GasTrinary
   startNode: start
   targetNode: inline_filterAlt3
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -60,7 +60,7 @@
   graph: GasTrinary
   startNode: start
   targetNode: inline_filterAlt4
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:

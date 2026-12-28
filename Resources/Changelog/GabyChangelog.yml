@@ -5464,3 +5464,37 @@ Entries:
       message: admins vasculhando inventários agora não mostram popup para alvos
   id: 658
   time: '2026-12-21T18:47:47.0000000+00:00'
+- author: AgentePanela
+  changes:
+    - type: Tweak
+      message: Antags param de spawnar após 2 horas de turno
+  id: 659
+  time: '2026-12-25T02:41:30.0000000+00:00'
+- author: SukitaBR
+  changes:
+    - type: Tweak
+      message: Plushie da Janie agora pode ser equipado na cabeça.
+    - type: Add
+      message: Plushies de Vulp e da Janie em caixas de pelúcia.
+  id: 660
+  time: '2026-12-26T21:17:36.0000000+00:00'
+- author: supernova
+  changes:
+    - type: Add
+      message: Jukebox agora pode tocar com shuffle ou loop
+    - type: Tweak
+      message: Selecionar uma música na jukebox agora irá automaticamente tocá-la
+  id: 661
+  time: '2026-12-26T21:40:17.0000000+00:00'
+- author: GIZDCERA
+  changes:
+    - type: Add
+      message: Port do bloco de multas pra sec
+  id: 662
+  time: '2026-12-26T21:49:01.0000000+00:00'
+- author: cristalyssd
+  changes:
+    - type: Add
+      message: Nova categoria de construção com apenas itens de atmo.
+  id: 663
+  time: '2026-12-27T00:22:52.0000000+00:00'
