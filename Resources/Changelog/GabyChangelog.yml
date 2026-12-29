@@ -5498,3 +5498,9 @@ Entries:
       message: Nova categoria de construção com apenas itens de atmo.
   id: 663
   time: '2026-12-27T00:22:52.0000000+00:00'
+- author: SukitaBR
+  changes:
+    - type: Tweak
+      message: Textura do plushie da janie
+  id: 664
+  time: '2026-12-29T17:18:13.0000000+00:00'
