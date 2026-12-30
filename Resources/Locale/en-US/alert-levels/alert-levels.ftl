@@ -68,6 +68,9 @@ alert-level-gamma = Gamma
 alert-level-gamma-announcement = Central Command has ordered the Gamma security level on the station. 
 alert-level-gamma-instructions = Security is to have weapons equipped at all times, all civilians are allowed to help the security department and must immediately seek their nearest head for transportation to a secure location.
 
+alert-level-deltacult = Delta
+alert-level-deltacult-instructions = Crewmembers are advised to arm themselves and follow the guidance of the nearest Chaplain.
+
 alert-level-omicron = Omicron
 alert-level-omicron-announcement = Station override activated. 
 alert-level-omicron-instructions = Await further orders.

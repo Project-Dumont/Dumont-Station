@@ -27,6 +27,12 @@ alert-level-pink = Rosa
 alert-level-pink-announcement = Foi confirmado que um grupo de individuos estão indo contra os interesses da estação.
 alert-level-pink-instructions = Tripulantes devem se manter fora de lugares isolados, e reportar qualquer atividade suspeita. Nenhuma organização em grupo é permitida.
 
+alert-level-delta = Delta
+alert-level-delta-announcement = Ameaça de destruição em massa. Os tripulantes são aconselhados a ouvir os chefes de departamento para obter ordens e mais informações sobre o ocorrido.
+alert-level-delta-instructions = Crewmembers are advised to listen to heads of staff for more information.
+alert-level-deltacult = Delta
+alert-level-deltacult-instructions = Tripulantes devem se armar e seguir as orientações do Padre mais próximo.
+
 alert-level-orange = Laranja
 alert-level-orange-announcement = Uma ameaça hostil perigosa foi declarada na estação.
 alert-level-orange-instructions = Tripulantes devem se abrigar. Segurança deve caçar a ameaça com força letal.

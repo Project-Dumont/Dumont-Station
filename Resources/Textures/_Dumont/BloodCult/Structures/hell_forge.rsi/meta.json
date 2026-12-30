@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "license": "CC-BY-SA-3.0",
+  "copyright": "Adapted from ParadiseSS13/Paradise at acd1dedcd61f4b2137a4a7e641334e45c8b1d5de, icons/obj/cult.dmi (hell_altar, hell_forge and hell_pylon).",
+  "states": [
+    {
+      "name": "icon",
+      "delays": [
+        [
+          0.5,
+          0.2,
+          0.2,
+          0.2
+        ]
+      ]
+    },
+    {
+      "name": "icon_off"
+    }
+  ]
+}
