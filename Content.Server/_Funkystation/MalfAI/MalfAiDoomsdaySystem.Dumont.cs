@@ -17,7 +17,7 @@ public sealed partial class MalfAiDoomsdaySystem
 
     private static readonly SoundSpecifier SaaeHackedFirst = new SoundPathSpecifier("/Audio/_Dumont/Announcements/hacked_saae_1.ogg", AudioParams.Default.WithVolume(-4f));
     private static readonly SoundSpecifier SaaeHackedSecond = new SoundPathSpecifier("/Audio/_Dumont/Announcements/hacked_saae_2.ogg", AudioParams.Default.WithVolume(-4f));
-    private static readonly SoundSpecifier SaaeTakeoverMusic = new SoundPathSpecifier("/Audio/_Dumont/MalfAI/parabellum.ogg");
+    private static readonly SoundSpecifier SaaeTakeoverMusic = new SoundPathSpecifier("/Audio/_Dumont/MalfAI/empty.ogg"); // its empty cuz i wanna add the cool 7 minute music our composer composed.
     private static readonly LocId SaaeSender = "saae-announcement-sender";
     private static readonly TimeSpan SaaeHoldPadding = TimeSpan.FromSeconds(5);
     private static readonly TimeSpan SaaeHackedSecondTime = TimeSpan.FromSeconds(86);
