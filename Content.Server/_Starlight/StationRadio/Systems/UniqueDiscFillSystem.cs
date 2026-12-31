@@ -3,6 +3,7 @@ using Content.Shared.EntityTable;
 using Robust.Shared.Containers;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Random;
+using Robust.Shared.Map;
 
 namespace Content.Server._Starlight.StationRadio.Systems;
 
@@ -39,26 +40,41 @@ public sealed partial class UniqueDiscFillSystem : EntitySystem
         var coords = Transform(uid).Coordinates;
         foreach (var discId in picked)
         {
-            var item = SpawnAtPosition(discId, coords);
-            if (comp.Wrapper is { } wrapperId)
-            {
-                var wrapper = SpawnAtPosition(wrapperId, coords);
-                if (TryComp<DiscCoverComponent>(wrapper, out var cover)
-                    && _container.TryGetContainer(wrapper, cover.Slot, out var slot)
-                    && _container.Insert(item, slot))
-                {
-                    item = wrapper;
-                }
-                else
-                {
-                    Del(wrapper);
-                }
-            }
-
+            var item = Wrap(SpawnAtPosition(discId, coords), comp, coords);
             if (!_container.Insert(item, target))
                 Del(item);
         }
 
         RemCompDeferred<UniqueDiscFillComponent>(uid);
+    }
+
+    private EntityUid Wrap(EntityUid item, UniqueDiscFillComponent comp, EntityCoordinates coords)
+    {
+        var wrapper = comp.Wrapper;
+        if (wrapper is null && comp.WrapperTable is { } table)
+        {
+            foreach (var spawn in _entityTable.GetSpawns(_proto.Index(table)))
+            {
+                wrapper = spawn;
+                break;
+            }
+        }
+
+        if (wrapper is not { } id)
+            return item;
+
+        var wrap = SpawnAtPosition(id, coords);
+        var slotId = TryComp<DiscCoverComponent>(wrap, out var cover) ? cover.Slot : "vinyl";
+        if (_container.TryGetContainer(wrap, slotId, out var slot))
+        {
+            if (slot.ContainedEntities.Count > 0)
+                _container.CleanContainer(slot);
+
+            if (_container.Insert(item, slot))
+                return wrap;
+        }
+
+        Del(wrap);
+        return item;
     }
 }

@@ -78,7 +78,7 @@
     table: RandomVinylDisk
     min: 8
     max: 8
-    wrapper: VinylSleeve
+    wrapperTable: RandomVinylSleeve
     container: records
 
 - type: entityTable

@@ -67,7 +67,7 @@
   id: RadioVinylCrateCargo
   icon:
     sprite: _Goobstation/Objects/Misc/RadioStation/vinyls.rsi
-    state: default # Starlight - Radio host rework
+    state: red-vinyl-disk
   product: CrateRadioStationVinyls
   cost: 750 # Dumont edit, was 3000 before
   category: cargoproduct-category-name-service

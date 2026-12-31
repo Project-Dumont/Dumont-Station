@@ -11,11 +11,7 @@
   name: "vinyl disk: A Flock Of Seagulls - I Ran"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#add8e6"
+    state: lightblue-vinyl-disk
   - type: Vinyl
     labelColor: "#add8e6"
     song:
@@ -27,7 +23,7 @@
   name: "vinyl disk: Adoniran Barbosa - Trem das Onze"
   components:
   - type: Sprite
-    state: glossy-vinyl-disc
+    state: glossy-vinyl-disk
   - type: Vinyl
     labelColor: "#d37610"
     song:
@@ -39,11 +35,7 @@
   name: "vinyl disk: B.J. Thomas - Raindrops Keep Fallin' On My Head"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#00ffff"
+    state: cyan-vinyl-disk
   - type: Vinyl
     labelColor: "#00ffff"
     song:
@@ -55,11 +47,7 @@
   name: "vinyl disk: Badfinger - Baby Blue"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#add8e6"
+    state: lightblue-vinyl-disk
   - type: Vinyl
     labelColor: "#add8e6"
     song:
@@ -71,11 +59,7 @@
   name: "vinyl disk: Baitaca - Do Fundo da Grota"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#90ee90"
+    state: greenish-vinyl-disk
   - type: Vinyl
     labelColor: "#90ee90"
     song:
@@ -87,11 +71,7 @@
   name: "vinyl disk: Bambee - Bumble Bee"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#ffff00"
+    state: yellow-vinyl-disk
   - type: Vinyl
     labelColor: "#ffff00"
     song:
@@ -103,11 +83,7 @@
   name: "vinyl disk: Basshunter - DotA"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#00008b"
+    state: darkblue-vinyl-disk
   - type: Vinyl
     labelColor: "#00008b"
     song:
@@ -119,11 +95,7 @@
   name: "vinyl disk: Billy Idol - Dancing With Myself"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#800080"
+    state: purple-vinyl-disk
   - type: Vinyl
     labelColor: "#800080"
     song:
@@ -135,11 +107,7 @@
   name: "vinyl disk: Chitãozinho & Xororó - Evidencias"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#ffa500"
+    state: orange-vinyl-disk
   - type: Vinyl
     labelColor: "#ffa500"
     song:
@@ -151,7 +119,7 @@
   name: "vinyl disk: Chris Remo - Space Asshole"
   components:
   - type: Sprite
-    state: earth-vinyl-disc
+    state: earth-vinyl-disk
   - type: Vinyl
     labelColor: "#6c71c4"
     song:
@@ -163,11 +131,7 @@
   name: "vinyl disk: Creedence Clearwater Revival - Have You Ever Seen The Rain"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#00ffff"
+    state: cyan-vinyl-disk
   - type: Vinyl
     labelColor: "#00ffff"
     song:
@@ -179,11 +143,7 @@
   name: "vinyl disk: Crowded House - Don't Dream It's Over"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#00008b"
+    state: darkblue-vinyl-disk
   - type: Vinyl
     labelColor: "#00008b"
     song:
@@ -195,7 +155,7 @@
   name: "vinyl disk: David Bowie - Starman"
   components:
   - type: Sprite
-    state: floaty-vinyl-disc
+    state: floaty-vinyl-disk
   - type: Vinyl
     labelColor: "#77faff"
     song:
@@ -207,7 +167,7 @@
   name: "vinyl disk: Dire Straits - Sultans Of Swing"
   components:
   - type: Sprite
-    state: glossy-vinyl-disc
+    state: glossy-vinyl-disk
   - type: Vinyl
     labelColor: "#d37610"
     song:
@@ -219,11 +179,7 @@
   name: "vinyl disk: Eagles - Hotel California"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#ffa500"
+    state: orange-vinyl-disk
   - type: Vinyl
     labelColor: "#ffa500"
     song:
@@ -235,11 +191,7 @@
   name: "vinyl disk: Eiffel 65 - Blue"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#0000ff"
+    state: blue-vinyl-disk
   - type: Vinyl
     labelColor: "#0000ff"
     song:
@@ -251,7 +203,7 @@
   name: "vinyl disk: Frank Sinatra - My Way"
   components:
   - type: Sprite
-    state: glossy-vinyl-disc
+    state: glossy-vinyl-disk
   - type: Vinyl
     labelColor: "#d37610"
     song:
@@ -263,11 +215,7 @@
   name: "vinyl disk: Franz Ferdinand - Take Me Out"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#ff0000"
+    state: red-vinyl-disk
   - type: Vinyl
     labelColor: "#ff0000"
     song:
@@ -279,11 +227,7 @@
   name: "vinyl disk: George Michael - Careless Whisper"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#ffc0cb"
+    state: pink-vinyl-disk
   - type: Vinyl
     labelColor: "#ffc0cb"
     song:
@@ -295,11 +239,7 @@
   name: "vinyl disk: Gigi D'Agostino - L'Amour Toujours"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#ffc0cb"
+    state: pink-vinyl-disk
   - type: Vinyl
     labelColor: "#ffc0cb"
     song:
@@ -311,11 +251,7 @@
   name: "vinyl disk: Green Day - American Idiot"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#00ff00"
+    state: green-vinyl-disk
   - type: Vinyl
     labelColor: "#00ff00"
     song:
@@ -327,11 +263,7 @@
   name: "vinyl disk: Guns N' Roses - Paradise City"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#32cd32"
+    state: lime-vinyl-disk
   - type: Vinyl
     labelColor: "#32cd32"
     song:
@@ -343,11 +275,7 @@
   name: "vinyl disk: HALCALI - おつかれSUMMER"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#ffff00"
+    state: yellow-vinyl-disk
   - type: Vinyl
     labelColor: "#ffff00"
     song:
@@ -359,11 +287,7 @@
   name: "vinyl disk: KASINO - Can't Get Over"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#800080"
+    state: purple-vinyl-disk
   - type: Vinyl
     labelColor: "#800080"
     song:
@@ -375,11 +299,7 @@
   name: "vinyl disk: Legião Urbana - Tempo Perdido"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#00008b"
+    state: darkblue-vinyl-disk
   - type: Vinyl
     labelColor: "#00008b"
     song:
@@ -391,11 +311,7 @@
   name: "vinyl disk: Mamonas Assassinas - Pelados Em Santos"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#90ee90"
+    state: greenish-vinyl-disk
   - type: Vinyl
     labelColor: "#90ee90"
     song:
@@ -407,11 +323,7 @@
   name: "vinyl disk: Matthew Wilder - Break My Stride"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#32cd32"
+    state: lime-vinyl-disk
   - type: Vinyl
     labelColor: "#32cd32"
     song:
@@ -423,7 +335,7 @@
   name: "vinyl disk: Men At Work - Down Under"
   components:
   - type: Sprite
-    state: earth-vinyl-disc
+    state: earth-vinyl-disk
   - type: Vinyl
     labelColor: "#6c71c4"
     song:
@@ -435,11 +347,7 @@
   name: "vinyl disk: Michael Jackson - Beat It"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#ff0000"
+    state: red-vinyl-disk
   - type: Vinyl
     labelColor: "#ff0000"
     song:
@@ -451,11 +359,7 @@
   name: "vinyl disk: Michael Jackson - Billie Jean"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#ff0000"
+    state: red-vinyl-disk
   - type: Vinyl
     labelColor: "#ff0000"
     song:
@@ -467,11 +371,7 @@
   name: "vinyl disk: Modjo - Lady"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#ffc0cb"
+    state: pink-vinyl-disk
   - type: Vinyl
     labelColor: "#ffc0cb"
     song:
@@ -483,7 +383,7 @@
   name: "vinyl disk: Mrjajkes - The Greytide Song"
   components:
   - type: Sprite
-    state: glossy-vinyl-disc
+    state: glossy-vinyl-disk
   - type: Vinyl
     labelColor: "#d37610"
     song:
@@ -495,7 +395,7 @@
   name: "vinyl disk: Nenhum De Nós - O Astronauta De Mármore"
   components:
   - type: Sprite
-    state: floaty-vinyl-disc
+    state: floaty-vinyl-disk
   - type: Vinyl
     labelColor: "#77faff"
     song:
@@ -507,11 +407,7 @@
   name: "vinyl disk: O-Zone - Dragostea Din Tei"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#00ff00"
+    state: green-vinyl-disk
   - type: Vinyl
     labelColor: "#00ff00"
     song:
@@ -523,11 +419,7 @@
   name: "vinyl disk: Pearl Jam - Just Breathe"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#add8e6"
+    state: lightblue-vinyl-disk
   - type: Vinyl
     labelColor: "#add8e6"
     song:
@@ -539,11 +431,7 @@
   name: "vinyl disk: Queen - Don't Stop Me Now"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#800080"
+    state: purple-vinyl-disk
   - type: Vinyl
     labelColor: "#800080"
     song:
@@ -555,11 +443,7 @@
   name: "vinyl disk: Queen - Killer Queen"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#800080"
+    state: purple-vinyl-disk
   - type: Vinyl
     labelColor: "#800080"
     song:
@@ -571,11 +455,7 @@
   name: "vinyl disk: Red Hot Chilli Peppers - Californication"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#ff0000"
+    state: red-vinyl-disk
   - type: Vinyl
     labelColor: "#ff0000"
     song:
@@ -587,11 +467,7 @@
   name: "vinyl disk: Ruppert Holmes - Escape"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#ffff00"
+    state: yellow-vinyl-disk
   - type: Vinyl
     labelColor: "#ffff00"
     song:
@@ -603,11 +479,7 @@
   name: "vinyl disk: Seu Jorge - Amiga da Minha Mulher"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#00ff00"
+    state: green-vinyl-disk
   - type: Vinyl
     labelColor: "#00ff00"
     song:
@@ -619,11 +491,7 @@
   name: "vinyl disk: Seu Jorge - Burguesinha"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#00ff00"
+    state: green-vinyl-disk
   - type: Vinyl
     labelColor: "#00ff00"
     song:
@@ -635,11 +503,7 @@
   name: "vinyl disk: Smash Mouth - All Star"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#ffff00"
+    state: yellow-vinyl-disk
   - type: Vinyl
     labelColor: "#ffff00"
     song:
@@ -651,11 +515,7 @@
   name: "vinyl disk: Smash Mouth - I'm A Believer"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#32cd32"
+    state: lime-vinyl-disk
   - type: Vinyl
     labelColor: "#32cd32"
     song:
@@ -667,11 +527,7 @@
   name: "vinyl disk: Spectrum - F L Y"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#add8e6"
+    state: lightblue-vinyl-disk
   - type: Vinyl
     labelColor: "#add8e6"
     song:
@@ -683,11 +539,7 @@
   name: "vinyl disk: Survivor - Eye Of The Tiger"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#ffa500"
+    state: orange-vinyl-disk
   - type: Vinyl
     labelColor: "#ffa500"
     song:
@@ -699,7 +551,7 @@
   name: "vinyl disk: Tears For Fears - Everybody Wants To Rule The World"
   components:
   - type: Sprite
-    state: earth-vinyl-disc
+    state: earth-vinyl-disk
   - type: Vinyl
     labelColor: "#6c71c4"
     song:
@@ -711,11 +563,7 @@
   name: "vinyl disk: The Archies - Sugar Sugar"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#ffc0cb"
+    state: pink-vinyl-disk
   - type: Vinyl
     labelColor: "#ffc0cb"
     song:
@@ -727,11 +575,7 @@
   name: "vinyl disk: The Beatles - Help!"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#0000ff"
+    state: blue-vinyl-disk
   - type: Vinyl
     labelColor: "#0000ff"
     song:
@@ -743,11 +587,7 @@
   name: "vinyl disk: The Clash - Should I Stay Or Should I Go"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#ff6666"
+    state: lightishred-vinyl-disk
   - type: Vinyl
     labelColor: "#ff6666"
     song:
@@ -759,11 +599,7 @@
   name: "vinyl disk: The Police - Every Breath You Take"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#00ffff"
+    state: cyan-vinyl-disk
   - type: Vinyl
     labelColor: "#00ffff"
     song:
@@ -775,11 +611,7 @@
   name: "vinyl disk: The Rolling Stones - Start Me Up"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#ff6666"
+    state: lightishred-vinyl-disk
   - type: Vinyl
     labelColor: "#ff6666"
     song:
@@ -791,11 +623,7 @@
   name: "vinyl disk: Tim Maia - O Descobridor dos Sete Mares"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#00ffff"
+    state: cyan-vinyl-disk
   - type: Vinyl
     labelColor: "#00ffff"
     song:
@@ -807,11 +635,7 @@
   name: "vinyl disk: Vitroles - Gatinha Comunista"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#ff0000"
+    state: red-vinyl-disk
   - type: Vinyl
     labelColor: "#ff0000"
     song:
@@ -823,11 +647,7 @@
   name: "vinyl disk: Ween - Ocean Man"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#00ffff"
+    state: cyan-vinyl-disk
   - type: Vinyl
     labelColor: "#00ffff"
     song:
@@ -839,11 +659,7 @@
   name: "vinyl disk: Weezer - Island In The Sun"
   components:
   - type: Sprite
-    state: default
-    layers:
-    - state: default
-    - state: label
-      color: "#32cd32"
+    state: lime-vinyl-disk
   - type: Vinyl
     labelColor: "#32cd32"
     song:

@@ -39,11 +39,12 @@ public sealed partial class DiscSpinesSystem : EntitySystem
 
     private Color SpineColor(EntityUid item, Color bare)
     {
-        if (!TryComp<DiscCoverComponent>(item, out var cover))
-            return bare;
+        if (TryComp<DiscCoverComponent>(item, out var cover))
+            return _cover.GetDisc((item, cover)) is { } disc ? _cover.GetCover(disc, cover.Patterns).Main : cover.EmptyColor;
 
-        return _cover.GetDisc((item, cover)) is { } disc
-            ? _cover.GetCover(disc, cover.Patterns).Main
-            : cover.EmptyColor;
+        if (_container.TryGetContainer(item, "vinyl", out var vinylSlot) && vinylSlot.ContainedEntities.Count > 0)
+            item = vinylSlot.ContainedEntities[0];
+
+        return TryComp<VinylComponent>(item, out var vinyl) ? vinyl.CoverColor ?? vinyl.LabelColor : bare;
     }
 }

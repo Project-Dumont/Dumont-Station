@@ -129,11 +129,11 @@
   suffix: Filled
   parent: RecordMilkCrate
   components:
-  - type: UniqueDiscFill # Every record different, each in its own sleeve.
+  - type: UniqueDiscFill
     table: RandomVinylDisk
     min: 6
     max: 8
-    wrapper: VinylSleeve
+    wrapperTable: RandomVinylSleeve
     container: records
 
 - type: entity

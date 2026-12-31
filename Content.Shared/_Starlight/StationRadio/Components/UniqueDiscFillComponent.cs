@@ -22,6 +22,12 @@ public sealed partial class UniqueDiscFillComponent : Component
     public EntProtoId? Wrapper;
 
     /// <summary>
+    /// Entity table used to pick a random wrapper.
+    /// </summary>
+    [DataField]
+    public ProtoId<EntityTablePrototype>? WrapperTable;
+
+    /// <summary>
     /// Container the wrapped discs go into.
     /// </summary>
     [DataField(required: true)]
