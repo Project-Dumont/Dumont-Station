@@ -5539,3 +5539,9 @@ Entries:
         forem mortos
   id: 668
   time: '2026-12-31T09:03:09.0000000+00:00'
+- author: Kion
+  changes:
+    - type: Add
+      message: Adiciona a Música Me, A God de Seb Lowe para a Jukebox e para o Lobby
+  id: 669
+  time: '2026-12-31T09:05:20.0000000+00:00'
