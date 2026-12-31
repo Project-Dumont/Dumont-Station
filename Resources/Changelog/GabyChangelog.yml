@@ -5559,3 +5559,9 @@ Entries:
       message: Núcleos de modsuit autorecarregaveis agora autorecarregam.
   id: 671
   time: '2026-12-31T18:18:51.0000000+00:00'
+- author: Kion
+  changes:
+    - type: Fix
+      message: Desativa a radiação do gerador de gravidade das CentComms
+  id: 672
+  time: '2026-12-31T22:28:28.0000000+00:00'
