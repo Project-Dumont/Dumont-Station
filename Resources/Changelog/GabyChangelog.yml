@@ -5551,3 +5551,11 @@ Entries:
       message: Nova música pra malf. Cuidado com a Blue Screen of DOOMSDAY!
   id: 670
   time: '2026-12-31T17:18:18.0000000+00:00'
+- author: Heartbeat
+  changes:
+    - type: Fix
+      message: Corrige munição incêndiaria, de urânio e de treino das espingardas.
+    - type: Fix
+      message: Núcleos de modsuit autorecarregaveis agora autorecarregam.
+  id: 671
+  time: '2026-12-31T18:18:51.0000000+00:00'
