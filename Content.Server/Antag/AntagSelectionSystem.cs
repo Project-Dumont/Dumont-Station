@@ -95,6 +95,7 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 using System.Linq;
+using Content.Server._Dumont.Antag;
 using Content.Server._Funkystation.GameTicking;
 using Content.Server._Goobstation.Antag;
 using Content.Server.Antag.Components;
@@ -157,6 +158,7 @@ public sealed partial class AntagSelectionSystem : GameRuleSystem<AntagSelection
     [Dependency] private readonly LastRolledAntagManager _lastRolled = default!; // Goobstation
     [Dependency] private readonly PlayTimeTrackingManager _playTime = default!; // Goobstation
     [Dependency] private readonly ISharedAdminLogManager _adminLogger = default!;
+    [Dependency] private AntagCutoffSystem _antagCutoff = default!; // Dumont
 
     // arbitrary random number to give late joining some mild interest.
     public const float LateJoinRandomChance = 0.5f;
@@ -269,6 +271,10 @@ public sealed partial class AntagSelectionSystem : GameRuleSystem<AntagSelection
     private void OnSpawnComplete(PlayerSpawnCompleteEvent args)
     {
         if (!args.LateJoin)
+            return;
+
+        // Dumont change
+        if (_antagCutoff.Reached)
             return;
 
         // TODO: this really doesn't handle multiple latejoin definitions well
@@ -532,7 +538,7 @@ public sealed partial class AntagSelectionSystem : GameRuleSystem<AntagSelection
 
         if (!antagEnt.HasValue)
         {
-            var getEntEv = new AntagSelectEntityEvent(session, ent);
+            var getEntEv = new AntagSelectEntityEvent(session, ent, def); // Dumont
             RaiseLocalEvent(ent, ref getEntEv, true);
             antagEnt = getEntEv.Entity;
         }
@@ -566,13 +572,24 @@ public sealed partial class AntagSelectionSystem : GameRuleSystem<AntagSelection
         // Therefore any component subscribing to this has to make sure both subscriptions return the same value
         // or the ghost role raffle location preview will be wrong.
 
-        var getPosEv = new AntagSelectLocationEvent(session, ent);
+        var getPosEv = new AntagSelectLocationEvent(session, ent, def); // Dumont
         RaiseLocalEvent(ent, ref getPosEv, true);
         if (getPosEv.Handled)
         {
             var playerXform = Transform(player);
             var pos = RobustRandom.Pick(getPosEv.Coordinates);
             _transform.SetMapCoordinates((player, playerXform), pos);
+
+            // Dumont changes start
+            if (!playerXform.Anchored
+                && playerXform.GridUid != null
+                && MetaData(player).EntityPrototype is { } antagProto
+                && antagProto.TryGetComponent<TransformComponent>(out var protoXform, EntityManager.ComponentFactory)
+                && protoXform.Anchored)
+            {
+                _transform.AnchorEntity((player, playerXform));
+            }
+            // Dumont end
         }
 
         // If we want to just do a ghost role spawner, set up data here and then return early.
@@ -770,9 +787,13 @@ public sealed partial class AntagSelectionSystem : GameRuleSystem<AntagSelection
 /// Only raised if the selected player's current entity is invalid.
 /// </summary>
 [ByRefEvent]
-public record struct AntagSelectEntityEvent(ICommonSession? Session, Entity<AntagSelectionComponent> GameRule)
+public record struct AntagSelectEntityEvent(ICommonSession? Session, Entity<AntagSelectionComponent> GameRule, AntagSelectionDefinition Definition) // Dumont
 {
     public readonly ICommonSession? Session = Session;
+
+    // Dumont changes start
+    public readonly AntagSelectionDefinition Definition = Definition;
+    // Dumont end
 
     public bool Handled => Entity != null;
 
@@ -783,9 +804,13 @@ public record struct AntagSelectEntityEvent(ICommonSession? Session, Entity<Anta
 /// Event raised on a game rule entity to determine the location for the antagonist.
 /// </summary>
 [ByRefEvent]
-public record struct AntagSelectLocationEvent(ICommonSession? Session, Entity<AntagSelectionComponent> GameRule)
+public record struct AntagSelectLocationEvent(ICommonSession? Session, Entity<AntagSelectionComponent> GameRule, AntagSelectionDefinition Definition) // Dumont
 {
     public readonly ICommonSession? Session = Session;
+
+    // Dumont changes start
+    public readonly AntagSelectionDefinition Definition = Definition;
+    // Dumont end
 
     public bool Handled => Coordinates.Any();
 

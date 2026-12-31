@@ -294,7 +294,7 @@
   graph: AirAlarm
   startNode: start
   targetNode: air_alarm
-  category: construction-category-structures
+  category: construction-category-atmospherics #Dumont
   placementMode: SnapgridCenter
   objectType: Structure
   canRotate: true
@@ -307,7 +307,7 @@
   graph: FireAlarm
   startNode: start
   targetNode: fire_alarm
-  category: construction-category-structures
+  category: construction-category-atmospherics #Dumont
   placementMode: SnapgridCenter
   objectType: Structure
   canRotate: true
@@ -320,7 +320,7 @@
   graph: AirSensor
   startNode: start
   targetNode: sensor
-  category: construction-category-structures
+  category: construction-category-atmospherics #Dumont
   placementMode: SnapgridCenter
   objectType: Structure
   canRotate: true
@@ -330,7 +330,7 @@
   graph: GasPipeSensor
   startNode: start
   targetNode: sensor
-  category: construction-category-structures
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   objectType: Structure
   canRotate: true
@@ -338,6 +338,10 @@
   - GasPipeSensor
   - GasPipeSensorAlt1
   - GasPipeSensorAlt2
+  # Dumont changes start
+  - GasPipeSensorAlt3
+  - GasPipeSensorAlt4
+  # Dumont end
 
 - type: construction
   id: GasPipeSensorAlt1
@@ -345,7 +349,7 @@
   graph: GasPipeSensor
   startNode: start
   targetNode: sensorAlt1
-  category: construction-category-structures
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   objectType: Structure
   canRotate: true
@@ -353,6 +357,10 @@
   - GasPipeSensor
   - GasPipeSensorAlt1
   - GasPipeSensorAlt2
+  # Dumont changes start
+  - GasPipeSensorAlt3
+  - GasPipeSensorAlt4
+  # Dumont end
 
 - type: construction
   id: GasPipeSensorAlt2
@@ -360,7 +368,7 @@
   graph: GasPipeSensor
   startNode: start
   targetNode: sensorAlt2
-  category: construction-category-structures
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   objectType: Structure
   canRotate: true
@@ -368,6 +376,10 @@
   - GasPipeSensor
   - GasPipeSensorAlt1
   - GasPipeSensorAlt2
+  # Dumont changes start
+  - GasPipeSensorAlt3
+  - GasPipeSensorAlt4
+  # Dumont end
 
 # ATMOS PIPES
 - type: construction
@@ -376,13 +388,17 @@
   graph: GasPipe
   startNode: start
   targetNode: half
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: true
   alternativePrototypes:
   - GasPipeHalf
   - GasPipeHalfAlt1
   - GasPipeHalfAlt2
+  # Dumont changes start
+  - GasPipeHalfAlt3
+  - GasPipeHalfAlt4
+  # Dumont end
 
 - type: construction
   id: GasPipeHalfAlt1
@@ -390,13 +406,17 @@
   graph: GasPipe
   startNode: start
   targetNode: halfAlt1
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: true
   alternativePrototypes:
   - GasPipeHalf
   - GasPipeHalfAlt1
   - GasPipeHalfAlt2
+  # Dumont changes start
+  - GasPipeHalfAlt3
+  - GasPipeHalfAlt4
+  # Dumont end
 
 - type: construction
   id: GasPipeHalfAlt2
@@ -404,26 +424,34 @@
   graph: GasPipe
   startNode: start
   targetNode: halfAlt2
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: true
   alternativePrototypes:
   - GasPipeHalf
   - GasPipeHalfAlt1
   - GasPipeHalfAlt2
+  # Dumont changes start
+  - GasPipeHalfAlt3
+  - GasPipeHalfAlt4
+  # Dumont end
 
 - type: construction
   id: GasPipeStraight
   graph: GasPipe
   startNode: start
   targetNode: straight
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: true
   alternativePrototypes:
   - GasPipeStraight
   - GasPipeStraightAlt1
   - GasPipeStraightAlt2
+  # Dumont changes start
+  - GasPipeStraightAlt3
+  - GasPipeStraightAlt4
+  # Dumont end
 
 - type: construction
   id: GasPipeStraightAlt1
@@ -431,13 +459,17 @@
   graph: GasPipe
   startNode: start
   targetNode: straightAlt1
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: true
   alternativePrototypes:
   - GasPipeStraight
   - GasPipeStraightAlt1
   - GasPipeStraightAlt2
+  # Dumont changes start
+  - GasPipeStraightAlt3
+  - GasPipeStraightAlt4
+  # Dumont end
 
 - type: construction
   id: GasPipeStraightAlt2
@@ -445,13 +477,17 @@
   graph: GasPipe
   startNode: start
   targetNode: straightAlt2
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: true
   alternativePrototypes:
   - GasPipeStraight
   - GasPipeStraightAlt1
   - GasPipeStraightAlt2
+  # Dumont changes start
+  - GasPipeStraightAlt3
+  - GasPipeStraightAlt4
+  # Dumont end
 
 - type: construction
   id: GasPipeBend
@@ -459,13 +495,17 @@
   graph: GasPipe
   startNode: start
   targetNode: bend
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: true
   alternativePrototypes:
   - GasPipeBend
   - GasPipeBendAlt1
   - GasPipeBendAlt2
+  # Dumont changes start
+  - GasPipeBendAlt3
+  - GasPipeBendAlt4
+  # Dumont end
 
 - type: construction
   id: GasPipeBendAlt1
@@ -473,13 +513,17 @@
   graph: GasPipe
   startNode: start
   targetNode: bendAlt1
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: true
   alternativePrototypes:
   - GasPipeBend
   - GasPipeBendAlt1
   - GasPipeBendAlt2
+  # Dumont changes start
+  - GasPipeBendAlt3
+  - GasPipeBendAlt4
+  # Dumont end
 
 - type: construction
   id: GasPipeBendAlt2
@@ -487,13 +531,17 @@
   graph: GasPipe
   startNode: start
   targetNode: bendAlt2
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: true
   alternativePrototypes:
   - GasPipeBend
   - GasPipeBendAlt1
   - GasPipeBendAlt2
+  # Dumont changes start
+  - GasPipeBendAlt3
+  - GasPipeBendAlt4
+  # Dumont end
 
 - type: construction
   id: GasPipeTJunction
@@ -501,13 +549,17 @@
   graph: GasPipe
   startNode: start
   targetNode: tjunction
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: true
   alternativePrototypes:
   - GasPipeTJunction
   - GasPipeTJunctionAlt1
   - GasPipeTJunctionAlt2
+  # Dumont changes start
+  - GasPipeTJunctionAlt3
+  - GasPipeTJunctionAlt4
+  # Dumont end
 
 - type: construction
   id: GasPipeTJunctionAlt1
@@ -515,13 +567,17 @@
   graph: GasPipe
   startNode: start
   targetNode: tjunctionAlt1
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: true
   alternativePrototypes:
   - GasPipeTJunction
   - GasPipeTJunctionAlt1
   - GasPipeTJunctionAlt2
+  # Dumont changes start
+  - GasPipeTJunctionAlt3
+  - GasPipeTJunctionAlt4
+  # Dumont end
 
 - type: construction
   id: GasPipeTJunctionAlt2
@@ -529,13 +585,17 @@
   graph: GasPipe
   startNode: start
   targetNode: tjunctionAlt2
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: true
   alternativePrototypes:
   - GasPipeTJunction
   - GasPipeTJunctionAlt1
   - GasPipeTJunctionAlt2
+  # Dumont changes start
+  - GasPipeTJunctionAlt3
+  - GasPipeTJunctionAlt4
+  # Dumont end
 
 - type: construction
   id: GasPipeFourway
@@ -543,13 +603,17 @@
   graph: GasPipe
   startNode: start
   targetNode: fourway
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: true
   alternativePrototypes:
   - GasPipeFourway
   - GasPipeFourwayAlt1
   - GasPipeFourwayAlt2
+  # Dumont changes start
+  - GasPipeFourwayAlt3
+  - GasPipeFourwayAlt4
+  # Dumont end
 
 - type: construction
   id: GasPipeFourwayAlt1
@@ -557,13 +621,17 @@
   graph: GasPipe
   startNode: start
   targetNode: fourwayAlt1
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: true
   alternativePrototypes:
   - GasPipeFourway
   - GasPipeFourwayAlt1
   - GasPipeFourwayAlt2
+  # Dumont changes start
+  - GasPipeFourwayAlt3
+  - GasPipeFourwayAlt4
+  # Dumont end
 
 - type: construction
   id: GasPipeFourwayAlt2
@@ -571,22 +639,37 @@
   graph: GasPipe
   startNode: start
   targetNode: fourwayAlt2
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: true
   alternativePrototypes:
   - GasPipeFourway
   - GasPipeFourwayAlt1
   - GasPipeFourwayAlt2
+  # Dumont changes start
+  - GasPipeFourwayAlt3
+  - GasPipeFourwayAlt4
+  # Dumont end
 
 - type: construction
   id: GasPipeManifold
   graph: GasPipe
   startNode: start
   targetNode: manifold
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: SnapgridCenter
   canBuildInImpassable: true
+
+# Dumont changes start
+- type: construction
+  id: GasPipeManifoldQuintuple
+  graph: GasPipe
+  startNode: start
+  targetNode: manifoldQuintuple
+  category: construction-category-atmospherics #Dumont
+  placementMode: SnapgridCenter
+  canBuildInImpassable: true
+# Dumont end
 
 # ATMOS UNARY
 
@@ -596,7 +679,7 @@
   graph: GasUnary
   startNode: start
   targetNode: ventpump
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -605,6 +688,10 @@
   - GasVentPump
   - GasVentPumpAlt1
   - GasVentPumpAlt2
+  # Dumont changes start
+  - GasVentPumpAlt3
+  - GasVentPumpAlt4
+  # Dumont end
 
 - type: construction
   id: GasVentPumpAlt1
@@ -612,7 +699,7 @@
   graph: GasUnary
   startNode: start
   targetNode: ventpumpAlt1
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -621,6 +708,10 @@
   - GasVentPump
   - GasVentPumpAlt1
   - GasVentPumpAlt2
+  # Dumont changes start
+  - GasVentPumpAlt3
+  - GasVentPumpAlt4
+  # Dumont end
 
 - type: construction
   id: GasVentPumpAlt2
@@ -628,7 +719,7 @@
   graph: GasUnary
   startNode: start
   targetNode: ventpumpAlt2
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -637,6 +728,10 @@
   - GasVentPump
   - GasVentPumpAlt1
   - GasVentPumpAlt2
+  # Dumont changes start
+  - GasVentPumpAlt3
+  - GasVentPumpAlt4
+  # Dumont end
 
 # GasPassiveVent
 - type: construction
@@ -644,7 +739,7 @@
   graph: GasUnary
   startNode: start
   targetNode: passivevent
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -653,6 +748,10 @@
   - GasPassiveVent
   - GasPassiveVentAlt1
   - GasPassiveVentAlt2
+  # Dumont changes start
+  - GasPassiveVentAlt3
+  - GasPassiveVentAlt4
+  # Dumont end
 
 - type: construction
   id: GasPassiveVentAlt1
@@ -660,7 +759,7 @@
   graph: GasUnary
   startNode: start
   targetNode: passiveventAlt1
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -669,6 +768,10 @@
   - GasPassiveVent
   - GasPassiveVentAlt1
   - GasPassiveVentAlt2
+  # Dumont changes start
+  - GasPassiveVentAlt3
+  - GasPassiveVentAlt4
+  # Dumont end
 
 - type: construction
   id: GasPassiveVentAlt2
@@ -676,7 +779,7 @@
   graph: GasUnary
   startNode: start
   targetNode: passiveventAlt2
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -685,6 +788,10 @@
   - GasPassiveVent
   - GasPassiveVentAlt1
   - GasPassiveVentAlt2
+  # Dumont changes start
+  - GasPassiveVentAlt3
+  - GasPassiveVentAlt4
+  # Dumont end
 
 # GasVentScrubber
 - type: construction
@@ -692,7 +799,7 @@
   graph: GasUnary
   startNode: start
   targetNode: ventscrubber
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -701,6 +808,10 @@
   - GasVentScrubber
   - GasVentScrubberAlt1
   - GasVentScrubberAlt2
+  # Dumont changes start
+  - GasVentScrubberAlt3
+  - GasVentScrubberAlt4
+  # Dumont end
 
 - type: construction
   id: GasVentScrubberAlt1
@@ -708,7 +819,7 @@
   graph: GasUnary
   startNode: start
   targetNode: ventscrubberAlt1
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -717,6 +828,10 @@
   - GasVentScrubber
   - GasVentScrubberAlt1
   - GasVentScrubberAlt2
+  # Dumont changes start
+  - GasVentScrubberAlt3
+  - GasVentScrubberAlt4
+  # Dumont end
 
 - type: construction
   id: GasVentScrubberAlt2
@@ -724,7 +839,7 @@
   graph: GasUnary
   startNode: start
   targetNode: ventscrubberAlt2
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -733,13 +848,17 @@
   - GasVentScrubber
   - GasVentScrubberAlt1
   - GasVentScrubberAlt2
+  # Dumont changes start
+  - GasVentScrubberAlt3
+  - GasVentScrubberAlt4
+  # Dumont end
 
 - type: construction
   id: GasOutletInjector
   graph: GasUnary
   startNode: start
   targetNode: outletinjector
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -748,6 +867,10 @@
   - GasOutletInjector
   - GasOutletInjectorAlt1
   - GasOutletInjectorAlt2
+  # Dumont changes start
+  - GasOutletInjectorAlt3
+  - GasOutletInjectorAlt4
+  # Dumont end
 
 - type: construction
   id: GasOutletInjectorAlt1
@@ -755,7 +878,7 @@
   graph: GasUnary
   startNode: start
   targetNode: outletinjectorAlt1
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -764,6 +887,10 @@
   - GasOutletInjector
   - GasOutletInjectorAlt1
   - GasOutletInjectorAlt2
+  # Dumont changes start
+  - GasOutletInjectorAlt3
+  - GasOutletInjectorAlt4
+  # Dumont end
 
 - type: construction
   id: GasOutletInjectorAlt2
@@ -771,7 +898,7 @@
   graph: GasUnary
   startNode: start
   targetNode: outletinjectorAlt2
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -780,6 +907,10 @@
   - GasOutletInjector
   - GasOutletInjectorAlt1
   - GasOutletInjectorAlt2
+  # Dumont changes start
+  - GasOutletInjectorAlt3
+  - GasOutletInjectorAlt4
+  # Dumont end
 
 # ATMOS BINARY
 
@@ -789,7 +920,7 @@
   graph: GasBinary
   startNode: start
   targetNode: pressurepump
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -798,6 +929,10 @@
   - GasPressurePump
   - GasPressurePumpAlt1
   - GasPressurePumpAlt2
+  # Dumont changes start
+  - GasPressurePumpAlt3
+  - GasPressurePumpAlt4
+  # Dumont end
 
 - type: construction
   id: GasPressurePumpAlt1
@@ -805,7 +940,7 @@
   graph: GasBinary
   startNode: start
   targetNode: pressurepumpAlt1
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -814,6 +949,10 @@
   - GasPressurePump
   - GasPressurePumpAlt1
   - GasPressurePumpAlt2
+  # Dumont changes start
+  - GasPressurePumpAlt3
+  - GasPressurePumpAlt4
+  # Dumont end
 
 - type: construction
   id: GasPressurePumpAlt2
@@ -821,7 +960,7 @@
   graph: GasBinary
   startNode: start
   targetNode: pressurepumpAlt2
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -830,6 +969,10 @@
   - GasPressurePump
   - GasPressurePumpAlt1
   - GasPressurePumpAlt2
+  # Dumont changes start
+  - GasPressurePumpAlt3
+  - GasPressurePumpAlt4
+  # Dumont end
 
 # volume pump
 
@@ -838,7 +981,7 @@
   graph: GasBinary
   startNode: start
   targetNode: volumepump
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -847,6 +990,10 @@
   - GasVolumePump
   - GasVolumePumpAlt1
   - GasVolumePumpAlt2
+  # Dumont changes start
+  - GasVolumePumpAlt3
+  - GasVolumePumpAlt4
+  # Dumont end
 
 - type: construction
   id: GasVolumePumpAlt1
@@ -854,7 +1001,7 @@
   graph: GasBinary
   startNode: start
   targetNode: volumepumpAlt1
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -863,6 +1010,10 @@
   - GasVolumePump
   - GasVolumePumpAlt1
   - GasVolumePumpAlt2
+  # Dumont changes start
+  - GasVolumePumpAlt3
+  - GasVolumePumpAlt4
+  # Dumont end
 
 - type: construction
   id: GasVolumePumpAlt2
@@ -870,7 +1021,7 @@
   graph: GasBinary
   startNode: start
   targetNode: volumepumpAlt2
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -879,6 +1030,10 @@
   - GasVolumePump
   - GasVolumePumpAlt1
   - GasVolumePumpAlt2
+  # Dumont changes start
+  - GasVolumePumpAlt3
+  - GasVolumePumpAlt4
+  # Dumont end
 
 # passive gate
 
@@ -887,7 +1042,7 @@
   graph: GasBinary
   startNode: start
   targetNode: passivegate
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -896,6 +1051,10 @@
   - GasPassiveGate
   - GasPassiveGateAlt1
   - GasPassiveGateAlt2
+  # Dumont changes start
+  - GasPassiveGateAlt3
+  - GasPassiveGateAlt4
+  # Dumont end
 
 - type: construction
   id: GasPassiveGateAlt1
@@ -903,7 +1062,7 @@
   graph: GasBinary
   startNode: start
   targetNode: passivegateAlt1
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -912,6 +1071,10 @@
   - GasPassiveGate
   - GasPassiveGateAlt1
   - GasPassiveGateAlt2
+  # Dumont changes start
+  - GasPassiveGateAlt3
+  - GasPassiveGateAlt4
+  # Dumont end
 
 - type: construction
   id: GasPassiveGateAlt2
@@ -919,7 +1082,7 @@
   graph: GasBinary
   startNode: start
   targetNode: passivegateAlt2
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -928,6 +1091,10 @@
   - GasPassiveGate
   - GasPassiveGateAlt1
   - GasPassiveGateAlt2
+  # Dumont changes start
+  - GasPassiveGateAlt3
+  - GasPassiveGateAlt4
+  # Dumont end
 
 # valve
 
@@ -936,7 +1103,7 @@
   graph: GasBinary
   startNode: start
   targetNode: valve
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -945,6 +1112,10 @@
   - GasValve
   - GasValveAlt1
   - GasValveAlt2
+  # Dumont changes start
+  - GasValveAlt3
+  - GasValveAlt4
+  # Dumont end
 
 - type: construction
   id: GasValveAlt1
@@ -952,7 +1123,7 @@
   graph: GasBinary
   startNode: start
   targetNode: valveAlt1
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -961,6 +1132,10 @@
   - GasValve
   - GasValveAlt1
   - GasValveAlt2
+  # Dumont changes start
+  - GasValveAlt3
+  - GasValveAlt4
+  # Dumont end
 
 - type: construction
   id: GasValveAlt2
@@ -968,7 +1143,7 @@
   graph: GasBinary
   startNode: start
   targetNode: valveAlt2
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -977,6 +1152,10 @@
   - GasValve
   - GasValveAlt1
   - GasValveAlt2
+  # Dumont changes start
+  - GasValveAlt3
+  - GasValveAlt4
+  # Dumont end
 
 # signal valve
 
@@ -985,7 +1164,7 @@
   graph: GasBinary
   startNode: start
   targetNode: signalvalve
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -994,6 +1173,10 @@
   - SignalControlledValve
   - SignalControlledValveAlt1
   - SignalControlledValveAlt2
+  # Dumont changes start
+  - SignalControlledValveAlt3
+  - SignalControlledValveAlt4
+  # Dumont end
 
 - type: construction
   id: SignalControlledValveAlt1
@@ -1001,7 +1184,7 @@
   graph: GasBinary
   startNode: start
   targetNode: signalvalveAlt1
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -1010,6 +1193,10 @@
   - SignalControlledValve
   - SignalControlledValveAlt1
   - SignalControlledValveAlt2
+  # Dumont changes start
+  - SignalControlledValveAlt3
+  - SignalControlledValveAlt4
+  # Dumont end
 
 - type: construction
   id: SignalControlledValveAlt2
@@ -1017,7 +1204,7 @@
   graph: GasBinary
   startNode: start
   targetNode: signalvalveAlt2
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -1026,6 +1213,10 @@
   - SignalControlledValve
   - SignalControlledValveAlt1
   - SignalControlledValveAlt2
+  # Dumont changes start
+  - SignalControlledValveAlt3
+  - SignalControlledValveAlt4
+  # Dumont end
 
 # connector
 
@@ -1034,7 +1225,7 @@
   graph: GasBinary
   startNode: start
   targetNode: port
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -1043,6 +1234,10 @@
   - GasPort
   - GasPortAlt1
   - GasPortAlt2
+  # Dumont changes start
+  - GasPortAlt3
+  - GasPortAlt4
+  # Dumont end
 
 - type: construction
   id: GasPortAlt1
@@ -1050,7 +1245,7 @@
   graph: GasBinary
   startNode: start
   targetNode: portAlt1
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -1059,6 +1254,10 @@
   - GasPort
   - GasPortAlt1
   - GasPortAlt2
+  # Dumont changes start
+  - GasPortAlt3
+  - GasPortAlt4
+  # Dumont end
 
 - type: construction
   id: GasPortAlt2
@@ -1066,7 +1265,7 @@
   graph: GasBinary
   startNode: start
   targetNode: portAlt2
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -1075,6 +1274,10 @@
   - GasPort
   - GasPortAlt1
   - GasPortAlt2
+  # Dumont changes start
+  - GasPortAlt3
+  - GasPortAlt4
+  # Dumont end
 
 # dual port vent
 
@@ -1083,13 +1286,17 @@
   graph: GasBinary
   startNode: start
   targetNode: dualportventpump
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   alternativePrototypes:
   - GasDualPortVentPump
   - GasDualPortVentPumpAlt1
   - GasDualPortVentPumpAlt2
+  # Dumont changes start
+  - GasDualPortVentPumpAlt3
+  - GasDualPortVentPumpAlt4
+  # Dumont end
 
 - type: construction
   id: GasDualPortVentPumpAlt1
@@ -1097,13 +1304,17 @@
   graph: GasBinary
   startNode: start
   targetNode: dualportventpumpAlt1
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   alternativePrototypes:
   - GasDualPortVentPump
   - GasDualPortVentPumpAlt1
   - GasDualPortVentPumpAlt2
+  # Dumont changes start
+  - GasDualPortVentPumpAlt3
+  - GasDualPortVentPumpAlt4
+  # Dumont end
 
 - type: construction
   id: GasDualPortVentPumpAlt2
@@ -1111,13 +1322,17 @@
   graph: GasBinary
   startNode: start
   targetNode: dualportventpumpAlt2
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   alternativePrototypes:
   - GasDualPortVentPump
   - GasDualPortVentPumpAlt1
   - GasDualPortVentPumpAlt2
+  # Dumont changes start
+  - GasDualPortVentPumpAlt3
+  - GasDualPortVentPumpAlt4
+  # Dumont end
 
 # radiator
 
@@ -1126,7 +1341,7 @@
   graph: GasBinary
   startNode: start
   targetNode: radiator
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
 
@@ -1136,7 +1351,7 @@
   graph: GasBinary
   startNode: start
   targetNode: radiatorAlt1
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
 
@@ -1146,7 +1361,7 @@
   graph: GasBinary
   startNode: start
   targetNode: radiatorAlt2
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
 
@@ -1158,7 +1373,7 @@
   graph: GasBinary
   startNode: start
   targetNode: bendradiator
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
 
@@ -1169,7 +1384,7 @@
   graph: GasBinary
   startNode: start
   targetNode: bendradiatorAlt1
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
 
@@ -1180,7 +1395,7 @@
   graph: GasBinary
   startNode: start
   targetNode: bendradiatorAlt2
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
 
@@ -1191,7 +1406,7 @@
   graph: GasBinary
   startNode: start
   targetNode: heatpump
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -1200,6 +1415,10 @@
   - HeatPump
   - HeatPumpAlt1
   - HeatPumpAlt2
+  # Dumont changes start
+  - HeatPumpAlt3
+  - HeatPumpAlt4
+  # Dumont end
 
 - type: construction
   id: HeatPumpAlt1
@@ -1207,7 +1426,7 @@
   graph: GasBinary
   startNode: start
   targetNode: heatpumpAlt1
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -1216,6 +1435,10 @@
   - HeatPump
   - HeatPumpAlt1
   - HeatPumpAlt2
+  # Dumont changes start
+  - HeatPumpAlt3
+  - HeatPumpAlt4
+  # Dumont end
 
 - type: construction
   id: HeatPumpAlt2
@@ -1223,7 +1446,7 @@
   graph: GasBinary
   startNode: start
   targetNode: heatpumpAlt2
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -1232,6 +1455,10 @@
   - HeatPump
   - HeatPumpAlt1
   - HeatPumpAlt2
+  # Dumont changes start
+  - HeatPumpAlt3
+  - HeatPumpAlt4
+  # Dumont end
 
 # pressure regulator
 
@@ -1240,7 +1467,7 @@
   graph: GasBinary
   startNode: start
   targetNode: pressureregulator
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -1249,6 +1476,10 @@
   - GasPressureRegulator
   - GasPressureRegulatorAlt1
   - GasPressureRegulatorAlt2
+  # Dumont changes start
+  - GasPressureRegulatorAlt3
+  - GasPressureRegulatorAlt4
+  # Dumont end
 
 - type: construction
   id: GasPressureRegulatorAlt1
@@ -1256,7 +1487,7 @@
   graph: GasBinary
   startNode: start
   targetNode: pressureregulatorAlt1
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -1265,6 +1496,10 @@
   - GasPressureRegulator
   - GasPressureRegulatorAlt1
   - GasPressureRegulatorAlt2
+  # Dumont changes start
+  - GasPressureRegulatorAlt3
+  - GasPressureRegulatorAlt4
+  # Dumont end
 
 - type: construction
   id: GasPressureRegulatorAlt2
@@ -1272,7 +1507,7 @@
   graph: GasBinary
   startNode: start
   targetNode: pressureregulatorAlt2
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -1281,6 +1516,10 @@
   - GasPressureRegulator
   - GasPressureRegulatorAlt1
   - GasPressureRegulatorAlt2
+  # Dumont changes start
+  - GasPressureRegulatorAlt3
+  - GasPressureRegulatorAlt4
+  # Dumont end
 
 # ATMOS TRINARY
 
@@ -1291,7 +1530,7 @@
   graph: GasTrinary
   startNode: start
   targetNode: filter
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   mirror: GasFilterFlipped
@@ -1301,6 +1540,10 @@
   - GasFilter
   - GasFilterAlt1
   - GasFilterAlt2
+  # Dumont changes start
+  - GasFilterAlt3
+  - GasFilterAlt4
+  # Dumont end
 
 - type: construction
   id: GasFilterAlt1
@@ -1308,7 +1551,7 @@
   graph: GasTrinary
   startNode: start
   targetNode: filterAlt1
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   mirror: GasFilterFlipped
@@ -1318,6 +1561,10 @@
   - GasFilter
   - GasFilterAlt1
   - GasFilterAlt2
+  # Dumont changes start
+  - GasFilterAlt3
+  - GasFilterAlt4
+  # Dumont end
 
 - type: construction
   id: GasFilterAlt2
@@ -1325,7 +1572,7 @@
   graph: GasTrinary
   startNode: start
   targetNode: filterAlt2
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   mirror: GasFilterFlipped
@@ -1335,6 +1582,10 @@
   - GasFilter
   - GasFilterAlt1
   - GasFilterAlt2
+  # Dumont changes start
+  - GasFilterAlt3
+  - GasFilterAlt4
+  # Dumont end
 
 - type: construction
   id: GasFilterFlipped
@@ -1342,7 +1593,7 @@
   graph: GasTrinary
   startNode: start
   targetNode: filterflipped
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   mirror: GasFilter
@@ -1352,6 +1603,10 @@
   - GasFilterFlipped
   - GasFilterFlippedAlt1
   - GasFilterFlippedAlt2
+  # Dumont changes start
+  - GasFilterFlippedAlt3
+  - GasFilterFlippedAlt4
+  # Dumont end
 
 - type: construction
   id: GasFilterFlippedAlt1
@@ -1359,7 +1614,7 @@
   graph: GasTrinary
   startNode: start
   targetNode: filterflippedAlt1
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   mirror: GasFilter
@@ -1369,6 +1624,10 @@
   - GasFilterFlipped
   - GasFilterFlippedAlt1
   - GasFilterFlippedAlt2
+  # Dumont changes start
+  - GasFilterFlippedAlt3
+  - GasFilterFlippedAlt4
+  # Dumont end
 
 - type: construction
   id: GasFilterFlippedAlt2
@@ -1376,7 +1635,7 @@
   graph: GasTrinary
   startNode: start
   targetNode: filterflippedAlt2
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   mirror: GasFilter
@@ -1386,6 +1645,10 @@
   - GasFilterFlipped
   - GasFilterFlippedAlt1
   - GasFilterFlippedAlt2
+  # Dumont changes start
+  - GasFilterFlippedAlt3
+  - GasFilterFlippedAlt4
+  # Dumont end
 
 # mixer
 
@@ -1394,7 +1657,7 @@
   graph: GasTrinary
   startNode: start
   targetNode: mixer
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   mirror: GasMixerFlipped
@@ -1404,6 +1667,10 @@
   - GasMixer
   - GasMixerAlt1
   - GasMixerAlt2
+  # Dumont changes start
+  - GasMixerAlt3
+  - GasMixerAlt4
+  # Dumont end
 
 - type: construction
   id: GasMixerAlt1
@@ -1411,7 +1678,7 @@
   graph: GasTrinary
   startNode: start
   targetNode: mixerAlt1
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   mirror: GasMixerFlippedAlt1
@@ -1421,6 +1688,10 @@
   - GasMixer
   - GasMixerAlt1
   - GasMixerAlt2
+  # Dumont changes start
+  - GasMixerAlt3
+  - GasMixerAlt4
+  # Dumont end
 
 - type: construction
   id: GasMixerAlt2
@@ -1428,7 +1699,7 @@
   graph: GasTrinary
   startNode: start
   targetNode: mixerAlt2
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   mirror: GasMixerFlippedAlt2
@@ -1438,6 +1709,10 @@
   - GasMixer
   - GasMixerAlt1
   - GasMixerAlt2
+  # Dumont changes start
+  - GasMixerAlt3
+  - GasMixerAlt4
+  # Dumont end
 
 - type: construction
   id: GasMixerFlipped
@@ -1445,7 +1720,7 @@
   graph: GasTrinary
   startNode: start
   targetNode: mixerflipped
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   mirror: GasMixer
@@ -1455,6 +1730,10 @@
   - GasMixerFlipped
   - GasMixerFlippedAlt1
   - GasMixerFlippedAlt2
+  # Dumont changes start
+  - GasMixerFlippedAlt3
+  - GasMixerFlippedAlt4
+  # Dumont end
 
 - type: construction
   id: GasMixerFlippedAlt1
@@ -1462,7 +1741,7 @@
   graph: GasTrinary
   startNode: start
   targetNode: mixerflippedAlt1
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   mirror: GasMixerAlt1
@@ -1472,6 +1751,10 @@
   - GasMixerFlipped
   - GasMixerFlippedAlt1
   - GasMixerFlippedAlt2
+  # Dumont changes start
+  - GasMixerFlippedAlt3
+  - GasMixerFlippedAlt4
+  # Dumont end
 
 - type: construction
   id: GasMixerFlippedAlt2
@@ -1479,7 +1762,7 @@
   graph: GasTrinary
   startNode: start
   targetNode: mixerflippedAlt2
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   mirror: GasMixerAlt2
@@ -1489,6 +1772,10 @@
   - GasMixerFlipped
   - GasMixerFlippedAlt1
   - GasMixerFlippedAlt2
+  # Dumont changes start
+  - GasMixerFlippedAlt3
+  - GasMixerFlippedAlt4
+  # Dumont end
 
 # pneumatic valve
 
@@ -1497,7 +1784,7 @@
   graph: GasTrinary
   startNode: start
   targetNode: pneumaticvalve
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -1506,6 +1793,10 @@
   - PressureControlledValve
   - PressureControlledValveAlt1
   - PressureControlledValveAlt2
+  # Dumont changes start
+  - PressureControlledValveAlt3
+  - PressureControlledValveAlt4
+  # Dumont end
 
 - type: construction
   id: PressureControlledValveAlt1
@@ -1513,7 +1804,7 @@
   graph: GasTrinary
   startNode: start
   targetNode: pneumaticvalveAlt1
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -1522,6 +1813,10 @@
   - PressureControlledValve
   - PressureControlledValveAlt1
   - PressureControlledValveAlt2
+  # Dumont changes start
+  - PressureControlledValveAlt3
+  - PressureControlledValveAlt4
+  # Dumont end
 
 - type: construction
   id: PressureControlledValveAlt2
@@ -1529,7 +1824,7 @@
   graph: GasTrinary
   startNode: start
   targetNode: pneumaticvalveAlt2
-  category: construction-category-utilities
+  category: construction-category-atmospherics #Dumont
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: false
   conditions:
@@ -1538,6 +1833,10 @@
   - PressureControlledValve
   - PressureControlledValveAlt1
   - PressureControlledValveAlt2
+  # Dumont changes start
+  - PressureControlledValveAlt3
+  - PressureControlledValveAlt4
+  # Dumont end
 
 # INTERCOM
 - type: construction

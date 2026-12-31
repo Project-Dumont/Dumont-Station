@@ -11,7 +11,7 @@ SPDX-License-Identifier: MIT
 
   # Chefe de Segurança
 
-  ## Código Verde
+[head=2][color=green]Nenhuma Ameaça (Código Verde)[/color][/head]
 
   [bold]1.[/bold] O Chefe de Segurança tem permissão para realizar prisões e revistas sob as mesmas condições que seus Oficiais de Segurança;
 
@@ -33,12 +33,12 @@ SPDX-License-Identifier: MIT
 
   [bold]10.[/bold] O Chefe de Segurança deve garantir que o resto do departamento de segurança está seguindo as regras de conduta e agindo com razão, e é incentivado a rebaixar ou demitir oficiais que mancham a reputação do Departamento de Segurança;
 
-  ## Código Azul
-  [bold]1.[/bold] Todas as diretrizes são mantidas do [color=green]código verde.[/color] Em relação à Diretriz 2, o Chefe de Segurança agora é incentivado a portar sua arma exclusiva escolhida;
+[head=2][color=cyan]Investigação (Código Azul) [/color][/head]
+  [bold]1.[/bold] Todas as diretrizes são mantidas do [color=green]procedimento normal.[/color] Em relação à Diretriz 2, o Chefe de Segurança agora é incentivado a portar sua arma exclusiva escolhida;
 
-  ## Código âmbar
+[head=2][color=red]Ameaça Hostil (Código Laranja, Vermelho, Etc.)[/color][/head]
 
-  [bold]1.[/bold] As diretrizes 1, 2, 3, 5, 6, 7, 8 9 e 10 são mantidas do [color=green]Código Verde[/color], e o Chefe de Segurança ainda é incentivado a portar sua arma exclusiva;
+  [bold]1.[/bold] As diretrizes 1, 2, 3, 5, 6, 7, 8 9 e 10 são mantidas do [color=green]procedimento normal[/color], e o Chefe de Segurança ainda é incentivado a portar sua arma exclusiva;
 
   [bold]2.[/bold] O Chefe de Segurança não é obrigado a permitir julgamentos durante estados de emergência.
 
@@ -47,9 +47,9 @@ SPDX-License-Identifier: MIT
   [bold]4.[/bold] O Chefe de Segurança é obrigado a fazer um Anúncio de Estação informando a natureza da ameaça confirmada que causou o alerta.
 
 
-  ## Código Vermelho 
+[head=2][color=pink]Colapso departamental (Código Branco, Gamma, Etc.)[/color][/head]
 
-  [bold]1.[/bold] Todas as diretrizes são mantidas do [color=orangered]Código âmbar[/color];
+  [bold]1.[/bold] Todas as diretrizes são mantidas do [color=red]procedimento de ameaça hostil[/color];
 
   [bold]2.[/bold] O Chefe de Segurança é permitido formalmente alistar qualquer tripulante para ajudar a combater a ameaça;
 

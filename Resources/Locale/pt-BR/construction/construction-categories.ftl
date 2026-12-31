@@ -10,3 +10,4 @@ construction-category-tiles = Pisos
 construction-category-utilities = Utilidades
 construction-category-misc = Misc
 construction-category-clothing = Roupas
+construction-category-atmospherics = Atmos

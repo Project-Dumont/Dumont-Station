@@ -42,7 +42,10 @@
 using System.Diagnostics.CodeAnalysis;
 using System.Linq;
 using Content.Client.Popups;
+using Content.Shared.Atmos.Components;
 using Content.Shared.Construction;
+using Content.Shared.Construction.Conditions;
+using Content.Shared.Construction.EntitySystems;
 using Content.Shared.Construction.Prototypes;
 using Content.Shared.Examine;
 using Content.Shared.Input;
@@ -70,6 +73,7 @@ namespace Content.Client.Construction
         [Dependency] private readonly SharedTransformSystem _transformSystem = default!;
         [Dependency] private readonly SpriteSystem _sprite = default!;
         [Dependency] private readonly PopupSystem _popupSystem = default!;
+        [Dependency] private AnchorableSystem _anchorable = default!; // Dumont
 
         private readonly Dictionary<int, EntityUid> _ghosts = new();
         private readonly Dictionary<string, ConstructionGuide> _guideCache = new();
@@ -317,7 +321,7 @@ namespace Content.Client.Construction
             if (!TryGetRecipePrototype(prototype.ID, out var targetProtoId) || !PrototypeManager.TryIndex(targetProtoId, out EntityPrototype? targetProto))
                 return false;
 
-            if (GhostPresent(loc))
+            if (GhostPresent(loc, _anchorable.GetUnstackableLayer(targetProto))) // Dumont
                 return false;
 
             var predicate = GetPredicate(prototype.CanBuildInImpassable, _transformSystem.ToMapCoordinates(loc));
@@ -372,9 +376,14 @@ namespace Content.Client.Construction
         private bool CheckConstructionConditions(ConstructionPrototype prototype, EntityCoordinates loc, Direction dir,
             EntityUid user, bool showPopup = false)
         {
+            var layer = GetConstructionLayer(prototype); // Dumont
+
             foreach (var condition in prototype.Conditions)
             {
-                if (!condition.Condition(user, loc, dir))
+                var met = condition is NoUnstackableInTile unstackable // Dumont
+                    ? unstackable.Condition(loc, layer)
+                    : condition.Condition(user, loc, dir);
+                if (!met) // Dumont
                 {
                     if (showPopup)
                     {
@@ -396,16 +405,40 @@ namespace Content.Client.Construction
         /// <summary>
         /// Checks if any construction ghosts are present at the given position
         /// </summary>
-        private bool GhostPresent(EntityCoordinates loc)
+        private bool GhostPresent(EntityCoordinates loc, AtmosPipeLayer? layer) // Dumont
         {
             foreach (var ghost in _ghosts)
             {
-                if (Comp<TransformComponent>(ghost.Value).Coordinates.Equals(loc))
-                    return true;
+                if (!Comp<TransformComponent>(ghost.Value).Coordinates.Equals(loc))
+                    continue;
+
+                // Dumont changes start
+                if (layer != null &&
+                    Comp<ConstructionGhostComponent>(ghost.Value).Prototype is { } other &&
+                    GetConstructionLayer(other) is { } otherLayer &&
+                    otherLayer != layer)
+                    continue;
+                // Dumont end
+
+                return true;
             }
 
             return false;
         }
+
+        // Dumont changes start
+        /// <summary>
+        /// Pipe layer of what a recipe builds, null if it takes up the whole tile.
+        /// </summary>
+        private AtmosPipeLayer? GetConstructionLayer(ConstructionPrototype prototype)
+        {
+            if (!TryGetRecipePrototype(prototype.ID, out var targetProtoId) ||
+                !PrototypeManager.TryIndex(targetProtoId, out EntityPrototype? targetProto))
+                return null;
+
+            return _anchorable.GetUnstackableLayer(targetProto);
+        }
+        // Dumont end
 
         public void TryStartConstruction(EntityUid ghostId, ConstructionGhostComponent? ghostComp = null,
                                          EntityUid? with = null) // Goobstation

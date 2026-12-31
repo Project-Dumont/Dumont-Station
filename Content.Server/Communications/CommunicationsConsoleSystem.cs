@@ -88,6 +88,7 @@ using Content.Server.Chat.Managers; //pra falar com centcom
 using Robust.Shared.Timing;
 using System.Reflection.Metadata;
 using Robust.Shared.Prototypes; // para checar se o console é sindicato ou não
+using Content.Server._Dumont.Communications; // Dumont
 
 
 namespace Content.Server.Communications
@@ -111,6 +112,7 @@ namespace Content.Server.Communications
         [Dependency] private readonly IChatManager _chatManager = default!; // avbiso admin
         [Dependency] private readonly IGameTiming _timing = default!; // cooldown
 
+        [Dependency] private IPrototypeManager _proto = default!;
 
         private const float UIUpdateInterval = 5.0f;
 
@@ -256,9 +258,11 @@ namespace Content.Server.Communications
             var stationName = stationUid != null ? MetaData(stationUid.Value).EntityName : string.Empty;
             var renameOnCooldown = (_timing.CurTime.TotalSeconds - comp.RenameTimer) < comp.RenameDelay;
 
+            var hasSignal = HasSignal(uid); // Dumont
+
             _uiSystem.SetUiState(uid, CommunicationsConsoleUiKey.Key, new CommunicationsConsoleInterfaceState(
                 isSyndie,
-                CanAnnounce(comp),
+                CanAnnounce(comp) && hasSignal, // Dumont
                 CanCallOrRecall(comp),
                 levels,
                 currentLevel,
@@ -268,13 +272,27 @@ namespace Content.Server.Communications
                 renameOnCooldown,
                 comp.CanShuttle, // Dumont
                 EscapePodsUnlocked // Dumont
-            ));
+            )
+            // Dumont changes start
+            {
+                NoSignal = !hasSignal,
+            });
+            // Dumont end
         }
 
         private static bool CanAnnounce(CommunicationsConsoleComponent comp)
         {
             return comp.AnnouncementCooldownRemaining <= 0f;
         }
+
+        // Dumont changes start
+        private bool HasSignal(EntityUid uid)
+        {
+            var ev = new CommunicationsConsoleAnnounceAttemptEvent(uid);
+            RaiseLocalEvent(ref ev);
+            return !ev.Cancelled;
+        }
+        // Dumont end
 
         private bool CanUse(EntityUid user, EntityUid console)
         {
@@ -326,15 +344,25 @@ namespace Content.Server.Communications
                 return;
             }
 
-            var stationUid = _stationSystem.GetOwningStation(uid);
-            if (stationUid != null)
+            if (_stationSystem.GetOwningStation(uid) is not { } stationUid)
+                return;
+
+            if (!_proto.TryIndex<AlertLevelPrototype>("stationAlerts", out var proto))
+                return;
+
+            if (!proto.Levels.TryGetValue(message.Level, out var alertLevel))
+                return;
+
+            if (!AreEnoughHeadsDead(stationUid, alertLevel))
             {
-                _alertLevelSystem.SetLevel(stationUid.Value, message.Level, true, true);
-                // Goob
-                _adminLogger.Add(LogType.Chat,
-                                 LogImpact.Medium,
-                                 $"{ToPrettyString(message.Actor):actor} set alert level to {message.Level:level} with {ToPrettyString(uid):subject}");
+                return;
             }
+
+            _alertLevelSystem.SetLevel(stationUid, message.Level, true, true);
+            // Goob
+            _adminLogger.Add(LogType.Chat,
+                                LogImpact.Medium,
+                                $"{ToPrettyString(message.Actor):actor} set alert level to {message.Level:level} with {ToPrettyString(uid):subject}");
         }
 
         private void OnAnnounceMessage(EntityUid uid, CommunicationsConsoleComponent comp,
@@ -349,6 +377,14 @@ namespace Content.Server.Communications
                 {
                     return;
                 }
+
+                // Dumont changes start
+                if (!HasSignal(uid))
+                {
+                    _popupSystem.PopupEntity(Loc.GetString("comms-console-no-signal"), uid, message.Actor);
+                    return;
+                }
+                // Dumont end
 
                 if (!CanUse(mob, uid))
                 {

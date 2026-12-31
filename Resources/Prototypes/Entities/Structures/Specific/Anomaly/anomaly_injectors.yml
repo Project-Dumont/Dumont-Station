@@ -365,7 +365,7 @@
   - type: Sprite
     layers:
     - state: pink
-    - sprite: Structures/Specific/Anomalies/santa_anom.rsi
+    - sprite: _Impstation/Structures/Specific/Anomalies/santa_anom.rsi # Impstation: Christmas Resprite
       state: pulse
     - sprite: Mobs/Species/Human/parts.rsi
       state: full

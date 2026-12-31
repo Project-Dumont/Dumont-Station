@@ -41,5 +41,12 @@ namespace Content.Server.Speech.Components
         [DataField("cutRandomProb")]
         [ViewVariables(VVAccess.ReadWrite)]
         public float CutRandomProb = 0.05f;
+
+        /// <summary>
+        /// Whether this component was added as part of a trait and is thus intrinsic to the entity.
+        /// </summary>
+        [DataField("isIntrinsic")]
+        [ViewVariables(VVAccess.ReadWrite)]
+        public bool IsIntrinsic = false;
     }
 }

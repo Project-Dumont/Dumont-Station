@@ -204,6 +204,9 @@
       - ActionCritSuccumb
       - ActionCritLastWords
   - type: Deathgasp
+  # funky start
+  - type: Patdownable
+  # funky end
   - type: HealthExaminable
     examinableTypes:
     - Blunt
