@@ -191,7 +191,7 @@
         map: [ "enum.AmmoVisualLayers.Base" ]
   - type: CartridgeAmmo
     proto: PelletShotgunSpread
-#
+
 - type: entity
   id: ShellShotgunIncendiary
   name: shell (12 Gauge incendiary) # Goobstation
