@@ -5527,3 +5527,15 @@ Entries:
         resistência é inútil.
   id: 667
   time: '2026-12-31T08:58:54.0000000+00:00'
+- author: Struater
+  changes:
+    - type: Fix
+      message: >-
+        Corrigido cultistas cósmicos não estarem sendo desconvertidos com
+        mindshield
+    - type: Add
+      message: >-
+        Servos cósmicos são automaticamente desconvertidos se todos os líderes
+        forem mortos
+  id: 668
+  time: '2026-12-31T09:03:09.0000000+00:00'
