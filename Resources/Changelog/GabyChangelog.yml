@@ -5510,3 +5510,52 @@ Entries:
       message: Removido spawn de plague rat
   id: 665
   time: '2026-12-30T21:47:42.0000000+00:00'
+- author: Kion
+  changes:
+    - type: Fix
+      message: >-
+        Corrigido bug de compras do uplink não aparecerem no manifest de
+        endround
+  id: 666
+  time: '2026-12-31T08:57:17.0000000+00:00'
+- author: Struater
+  changes:
+    - type: Add
+      message: >-
+        Irrelevante. Você será assimilado. Adicionaremos sua distinção biológica
+        e tecnológica à nossa. Sua cultura se adaptará para nos atender. A
+        resistência é inútil.
+  id: 667
+  time: '2026-12-31T08:58:54.0000000+00:00'
+- author: Struater
+  changes:
+    - type: Fix
+      message: >-
+        Corrigido cultistas cósmicos não estarem sendo desconvertidos com
+        mindshield
+    - type: Add
+      message: >-
+        Servos cósmicos são automaticamente desconvertidos se todos os líderes
+        forem mortos
+  id: 668
+  time: '2026-12-31T09:03:09.0000000+00:00'
+- author: Kion
+  changes:
+    - type: Add
+      message: Adiciona a Música Me, A God de Seb Lowe para a Jukebox e para o Lobby
+  id: 669
+  time: '2026-12-31T09:05:20.0000000+00:00'
+- author: Heartbeat, bogopablogames
+  changes:
+    - type: Add
+      message: Nova música pra malf. Cuidado com a Blue Screen of DOOMSDAY!
+  id: 670
+  time: '2026-12-31T17:18:18.0000000+00:00'
+- author: Heartbeat
+  changes:
+    - type: Fix
+      message: Corrige munição incêndiaria, de urânio e de treino das espingardas.
+    - type: Fix
+      message: Núcleos de modsuit autorecarregaveis agora autorecarregam.
+  id: 671
+  time: '2026-12-31T18:18:51.0000000+00:00'

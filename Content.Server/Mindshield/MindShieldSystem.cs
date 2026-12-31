@@ -20,6 +20,7 @@ using Content.Server.Roles;
 using Content.Shared.Database;
 using Content.Shared.Implants;
 using Content.Shared.Mindshield.Components;
+using Content.Shared._DV.CosmicCult.Components; // Dumont
 using Content.Shared.Revolutionary; // GoobStation
 using Content.Shared.Revolutionary.Components;
 using Robust.Shared.Containers;
@@ -66,6 +67,9 @@ public sealed class MindShieldSystem : EntitySystem
     /// </summary>
     private void MindShieldRemovalCheck(EntityUid implanted, EntityUid implant)
     {
+        // Dumont - cosmic servants are only brainwashed, the shield snaps them out of it. Real cultists just fry the implant.
+        RemComp<CosmicLesserCultistComponent>(implanted);
+
         if (TryComp<HeadRevolutionaryComponent>(implanted, out var headRevComp)) // GoobStation - headRevComp
         {
             _popupSystem.PopupEntity(Loc.GetString("head-rev-break-mindshield"), implanted);
