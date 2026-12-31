@@ -109,9 +109,9 @@
     id: SalvagePDA
 ## Goob comment out - jumpsuit: ClothingUniformJumpsuitSalvageSpecialist
     ears: ClothingHeadsetCargo
-  storage: # DeltaV: Add mining voucher
-    back:
-    - MiningVoucher
+#  storage: # Dumont: remove mining voucher
+#    back:
+#    - MiningVoucher
 - type: chameleonOutfit
   id: SalvageSpecialistChameleonOutfit
   job: SalvageSpecialist
