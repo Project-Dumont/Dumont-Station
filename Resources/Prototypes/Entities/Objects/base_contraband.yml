@@ -215,7 +215,7 @@
   components:
   - type: Contraband
     allowedDepartments: [ Security ]
-    allowedJobs: [ SalvageSpecialist, BlueshieldOfficer ]
+    allowedJobs: [ SalvageSpecialist, SalvageLead ]
     criminalPoints: 2.5
 
 - type: entity
@@ -286,3 +286,12 @@
     severity: Honkraband
     allowedJobs: [ Clown ]
     criminalPoints: 2
+
+# Dumont
+- type: entity
+  id: BaseSalvageContraband
+  parent: BaseRestrictedContraband
+  abstract: true
+  components:
+  - type: Contraband
+    allowedJobs: [ SalvageSpecialist, SalvageLead ]
