@@ -78,6 +78,8 @@ cosmiccult-role-conversion-briefing =
     Your objectives are listed in the character menu.
     Read more about your role in the guidebook entry.
 
+cosmiccult-break-control = You feel the malign energy inside you fading away...
+
 cosmiccult-role-deconverted-fluff =
     A great emptiness washes across your mind. A comforting, yet unfamiliar emptiness...
     All the thoughts and memories of your time in the cult begin to fade and blur.

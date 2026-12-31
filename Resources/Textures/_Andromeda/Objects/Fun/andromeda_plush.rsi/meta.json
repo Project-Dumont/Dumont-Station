@@ -1,7 +1,7 @@
 {
     "version": 1,
     "license": "CC-BY-NC-SA-3.0",
-    "copyright": "Cosmos, sprites inhand by VictorJob",
+    "copyright": "Cosmos, sprites inhand by VictorJob, sprites in helmet by SukitaBR",
     "size": {
         "x": 32,
         "y": 32
@@ -9,6 +9,10 @@
     "states": [
         {
             "name": "janie"
+        },
+        {
+            "name": "equipped-HELMET",
+            "directions": 4
         },
         {
         "name": "inhand-left",

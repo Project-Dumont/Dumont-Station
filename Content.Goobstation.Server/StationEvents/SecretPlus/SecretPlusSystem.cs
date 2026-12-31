@@ -31,6 +31,7 @@ using Robust.Shared.Player;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Random;
 using Robust.Shared.Timing;
+using Content.Server._Dumont.Antag;
 using Content.Server._Gabystation;
 
 namespace Content.Goobstation.Server.StationEvents.SecretPlus;
@@ -64,8 +65,9 @@ public sealed class PlayerCount
 ///   A scheduler which keeps track of a 'chaos score' which it tries to get closer to 0.
 /// </summary>
 [UsedImplicitly]
-public sealed class SecretPlusSystem : GameRuleSystem<SecretPlusComponent>
+public sealed partial class SecretPlusSystem : GameRuleSystem<SecretPlusComponent>
 {
+    [Dependency] private AntagCutoffSystem _antagCutoff = default!; // Dumont
     [Dependency] private readonly AntagSelectionSystem _antagSelection = default!;
     [Dependency] private readonly EventManagerSystem _event = default!;
     [Dependency] private readonly IAdminLogManager _adminLogger = default!;
@@ -147,6 +149,7 @@ public sealed class SecretPlusSystem : GameRuleSystem<SecretPlusComponent>
                 continue;
 
             if (scheduler.Comp.DisallowedEvents.Contains(stationEvent.EventType)
+                || _antagCutoff.IsBlocked(proto, stationEvent) // Dumont change
                 || (!scheduler.Comp.IgnoreTimings
                     && !_event.CanRun(proto, stationEvent, count.Players, _ticker.RoundDuration(), 1f / GetRamping(scheduler)))
             )

@@ -5464,3 +5464,84 @@ Entries:
       message: admins vasculhando inventários agora não mostram popup para alvos
   id: 658
   time: '2026-12-21T18:47:47.0000000+00:00'
+- author: AgentePanela
+  changes:
+    - type: Tweak
+      message: Antags param de spawnar após 2 horas de turno
+  id: 659
+  time: '2026-12-25T02:41:30.0000000+00:00'
+- author: SukitaBR
+  changes:
+    - type: Tweak
+      message: Plushie da Janie agora pode ser equipado na cabeça.
+    - type: Add
+      message: Plushies de Vulp e da Janie em caixas de pelúcia.
+  id: 660
+  time: '2026-12-26T21:17:36.0000000+00:00'
+- author: supernova
+  changes:
+    - type: Add
+      message: Jukebox agora pode tocar com shuffle ou loop
+    - type: Tweak
+      message: Selecionar uma música na jukebox agora irá automaticamente tocá-la
+  id: 661
+  time: '2026-12-26T21:40:17.0000000+00:00'
+- author: GIZDCERA
+  changes:
+    - type: Add
+      message: Port do bloco de multas pra sec
+  id: 662
+  time: '2026-12-26T21:49:01.0000000+00:00'
+- author: cristalyssd
+  changes:
+    - type: Add
+      message: Nova categoria de construção com apenas itens de atmo.
+  id: 663
+  time: '2026-12-27T00:22:52.0000000+00:00'
+- author: SukitaBR
+  changes:
+    - type: Tweak
+      message: Textura do plushie da janie
+  id: 664
+  time: '2026-12-29T17:18:13.0000000+00:00'
+- author: Kion
+  changes:
+    - type: Remove
+      message: Removido spawn de plague rat
+  id: 665
+  time: '2026-12-30T21:47:42.0000000+00:00'
+- author: Kion
+  changes:
+    - type: Fix
+      message: >-
+        Corrigido bug de compras do uplink não aparecerem no manifest de
+        endround
+  id: 666
+  time: '2026-12-31T08:57:17.0000000+00:00'
+- author: Struater
+  changes:
+    - type: Add
+      message: >-
+        Irrelevante. Você será assimilado. Adicionaremos sua distinção biológica
+        e tecnológica à nossa. Sua cultura se adaptará para nos atender. A
+        resistência é inútil.
+  id: 667
+  time: '2026-12-31T08:58:54.0000000+00:00'
+- author: Struater
+  changes:
+    - type: Fix
+      message: >-
+        Corrigido cultistas cósmicos não estarem sendo desconvertidos com
+        mindshield
+    - type: Add
+      message: >-
+        Servos cósmicos são automaticamente desconvertidos se todos os líderes
+        forem mortos
+  id: 668
+  time: '2026-12-31T09:03:09.0000000+00:00'
+- author: Kion
+  changes:
+    - type: Add
+      message: Adiciona a Música Me, A God de Seb Lowe para a Jukebox e para o Lobby
+  id: 669
+  time: '2026-12-31T09:05:20.0000000+00:00'
