@@ -215,7 +215,7 @@
   components:
   - type: Contraband
     allowedDepartments: [ Security ]
-    allowedJobs: [ SalvageSpecialist, SalvageLead ]
+    allowedJobs: [ SalvageSpecialist, SalvageLead, BlueshieldOfficer ]
     criminalPoints: 2.5
 
 - type: entity
@@ -287,11 +287,3 @@
     allowedJobs: [ Clown ]
     criminalPoints: 2
 
-# Dumont
-- type: entity
-  id: BaseSalvageContraband
-  parent: BaseRestrictedContraband
-  abstract: true
-  components:
-  - type: Contraband
-    allowedJobs: [ SalvageSpecialist, SalvageLead ]
