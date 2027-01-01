@@ -261,6 +261,7 @@
   blacklist:
    components:
    - BorgChassis
+   - DogEmotes # Starlight
   chatMessages: ["chat-emote-msg-gulp"]
   chatTriggers:
     - gulps
@@ -275,6 +276,9 @@
   whitelist:
     components:
     - Vocal
+  blacklist:
+    tags:
+    - DogEmotes # Starlight
   chatMessages: ["chat-emote-msg-surprised"]
   chatTriggers:
     - looks surprised

@@ -150,6 +150,7 @@
             PermaPrisoner: [ 4, 4 ] # Dumont
             PrisonGuard: [ 1, 1 ] # Dumont
             Brigmedic: [ 1, 1 ]
+            K9: [ 1, 1 ]
             #supply
             Quartermaster: [ 1, 1 ]
             SalvageSpecialist: [ 3, 3 ]

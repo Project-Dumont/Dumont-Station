@@ -180,6 +180,8 @@
     - Adrenaline
   - type: Bloodstream
     bloodMaxVolume: 150
+  - type: Scent # Einstein Engines
+  - type: ScentSource # Starlight scent emission
   - type: MobPrice
     price: 150
   - type: FloatingVisuals

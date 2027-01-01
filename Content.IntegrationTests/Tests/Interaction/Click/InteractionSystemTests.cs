@@ -63,6 +63,11 @@ namespace Content.IntegrationTests.Tests.Interaction.Click
         - MobMask
         mask:
         - MobMask
+- type: entity
+  id: PickupDisabledHandsUser
+  components:
+  - type: Hands
+  - type: ComplexInteraction
 ";
 
         [Test]
@@ -126,6 +131,51 @@ namespace Content.IntegrationTests.Tests.Interaction.Click
 
                 interactionSystem.UserInteraction(user, sEntities.GetComponent<TransformComponent>(target).Coordinates, target);
                 Assert.That(interactUsing);
+            });
+
+            testInteractionSystem.ClearHandlers();
+            await pair.CleanReturnAsync();
+        }
+
+        [Test]
+        public async Task HandInteractionActivatesItemWhenPickupIsDisabled()
+        {
+            await using var pair = await PoolManager.GetServerClient();
+            var server = pair.Server;
+
+            var entities = server.ResolveDependency<IEntityManager>();
+            var hands = server.System<SharedHandsSystem>();
+            var map = await pair.CreateTestMap();
+            EntityUid user = default;
+            EntityUid item = default;
+
+            await server.WaitAssertion(() =>
+            {
+                user = entities.SpawnEntity("PickupDisabledHandsUser", map.MapCoords);
+                hands.AddHand(user, "hand", HandLocation.Left);
+                item = entities.SpawnEntity(null, map.MapCoords);
+                entities.EnsureComponent<ItemComponent>(item);
+            });
+
+            await server.WaitRunTicks(1);
+
+            var interactionSystem = server.System<InteractionSystem>();
+            var testInteractionSystem = server.System<TestInteractionSystem>();
+            var activated = false;
+
+            await server.WaitAssertion(() =>
+            {
+                testInteractionSystem.ActivateInWorldEvent = ev =>
+                {
+                    Assert.That(ev.Target, Is.EqualTo(item));
+                    activated = true;
+                    ev.Handled = true;
+                };
+
+                interactionSystem.UserInteraction(user, entities.GetComponent<TransformComponent>(item).Coordinates, item);
+
+                Assert.That(activated, Is.True);
+                Assert.That(hands.GetActiveItem((user, entities.GetComponent<HandsComponent>(user))), Is.Null);
             });
 
             testInteractionSystem.ClearHandlers();
@@ -423,18 +473,21 @@ namespace Content.IntegrationTests.Tests.Interaction.Click
         {
             public EntityEventHandler<InteractUsingEvent>? InteractUsingEvent;
             public EntityEventHandler<InteractHandEvent>? InteractHandEvent;
+            public EntityEventHandler<ActivateInWorldEvent>? ActivateInWorldEvent;
 
             public override void Initialize()
             {
                 base.Initialize();
                 SubscribeLocalEvent<InteractUsingEvent>((e) => InteractUsingEvent?.Invoke(e));
                 SubscribeLocalEvent<InteractHandEvent>((e) => InteractHandEvent?.Invoke(e));
+                SubscribeLocalEvent<ActivateInWorldEvent>((e) => ActivateInWorldEvent?.Invoke(e));
             }
 
             public void ClearHandlers()
             {
                 InteractUsingEvent = null;
                 InteractHandEvent = null;
+                ActivateInWorldEvent = null;
             }
         }
 

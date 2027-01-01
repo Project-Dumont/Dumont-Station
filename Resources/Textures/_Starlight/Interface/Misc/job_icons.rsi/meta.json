@@ -9,6 +9,10 @@
   "states": [
     {
       "name": "SalvageLead"
+    },
+    {
+        "name": "K9",
+        "copyright": "Made by Swonkus (GitHub)"
     }
   ]
 }

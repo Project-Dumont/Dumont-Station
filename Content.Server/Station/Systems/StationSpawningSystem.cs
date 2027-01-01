@@ -102,6 +102,7 @@ using Content.Server.IdentityManagement;
 using Content.Server.Mind;
 using Content.Server.PDA;
 using Content.Server.Station.Components;
+using Content.Shared._Starlight.Roles;
 using Content.Shared.Access.Components;
 using Content.Shared.Access.Systems;
 using Content.Shared.CCVar;
@@ -118,6 +119,7 @@ using Content.Shared.Roles;
 using Content.Shared.Station;
 using JetBrains.Annotations;
 using Robust.Shared.Configuration;
+using Robust.Shared.GameObjects.Components.Localization;
 using Robust.Shared.Map;
 using Robust.Shared.Player;
 using Robust.Shared.Prototypes;
@@ -142,6 +144,7 @@ public sealed class StationSpawningSystem : SharedStationSpawningSystem
     [Dependency] private readonly PdaSystem _pdaSystem = default!;
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
     [Dependency] private readonly MindSystem _mindSystem = default!;
+    [Dependency] private readonly GrammarSystem _grammarSystem = default!;
 
     /// <summary>
     /// Attempts to spawn a player character onto the given station.
@@ -213,10 +216,16 @@ public sealed class StationSpawningSystem : SharedStationSpawningSystem
             var jobEntity = Spawn(prototype.JobEntity, coordinates);
             _mindSystem.MakeSentient(jobEntity);
 
+            // Starlight - match Grammar gender to profile for jobEntity roles that have it (K9)
+            if (profile != null && TryComp<GrammarComponent>(jobEntity, out var jobEntityGrammar))
+                _grammarSystem.SetGender((jobEntity, jobEntityGrammar), profile.Gender);
+
             // Make sure custom names get handled, what is gameticker control flow whoopy.
             if (loadout != null)
             {
-                EquipRoleName(jobEntity, loadout, roleProto!);
+                // Job entities skip the humanoid equipment/name pipeline.
+                EquipRoleLoadout(jobEntity, loadout, roleProto!);
+                RaiseLocalEvent(jobEntity, new RoleLoadoutAppliedEvent(loadout));
             }
 
             DoJobSpecials(job, jobEntity);

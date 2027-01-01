@@ -87,6 +87,7 @@
             PermaPrisoner: [ 3, 3 ] # HARMONY
             PrisonGuard: [ 1, 1 ] # Dumont
             Brigmedic: [ 1, 1 ] # Dumont
+            K9: [ 1, 1 ]
             #supply
             CargoTechnician: [ 3, 3 ]
             Quartermaster: [ 1, 1 ]

@@ -11,6 +11,7 @@
   blacklist:
     tags:
     - SiliconEmotes
+    - DogEmotes # Starlight
   chatMessages: ["chat-emote-msg-growl"]
   chatTriggers:
    - rosna

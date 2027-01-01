@@ -84,6 +84,9 @@
   whitelist:
     components:
     - Vocal
+  blacklist:
+    tags:
+    - DogEmotes
   chatMessages: ["chat-emote-msg-scream"]
   chatTriggers:
     - scream
@@ -112,6 +115,9 @@
   whitelist:
     components:
     - Vocal
+  blacklist:
+    tags:
+    - DogEmotes # Starlight
   chatMessages: ["chat-emote-msg-laugh"]
   chatTriggers:
     - laugh
@@ -161,6 +167,7 @@
   blacklist:
     tags:
     - SiliconEmotes
+    - DogEmotes
   chatMessages: ["chat-emote-msg-sigh"]
   chatTriggers:
     - sigh
@@ -176,6 +183,9 @@
   whitelist:
     components:
     - Vocal
+  blacklist:
+     tags:
+     - DogEmotes # Starlight
   chatMessages: ["chat-emote-msg-whistle"]
   chatTriggers:
     - whistle
@@ -192,6 +202,9 @@
   whitelist:
     components:
     - Vocal
+  blacklist:
+    tags:
+    - DogEmotes # Starlight
   chatMessages: ["chat-emote-msg-crying"]
   chatTriggers:
     - cry
@@ -215,6 +228,7 @@
   blacklist:
     tags:
     - SiliconEmotes
+    - DogEmotes # Starlight
   chatMessages: ["chat-emote-msg-squish"]
   chatTriggers:
     - squish
@@ -233,6 +247,7 @@
   blacklist:
     tags:
     - SiliconEmotes
+    - DogEmotes # Starlight
   chatMessages: ["chat-emote-msg-chitter"]
   chatTriggers:
    - chitter
@@ -251,6 +266,7 @@
   blacklist:
     tags:
     - SiliconEmotes
+    - DogEmotes # Starlight
   chatMessages: ["chat-emote-msg-squeak"]
   chatTriggers:
    - squeak
@@ -269,6 +285,7 @@
   blacklist:
     tags:
     - SiliconEmotes
+    - DogEmotes # Starlight
   chatMessages: ["chat-emote-msg-click"]
   chatTriggers:
    - click
@@ -283,6 +300,9 @@
   whitelist:
     components:
     - Hands
+  blacklist:
+    tags:
+    - DogEmotes # Starlight
   chatMessages: ["chat-emote-msg-clap"]
   chatTriggers:
     - claps
@@ -298,6 +318,9 @@
   whitelist:
     components:
     - Hands
+  blacklist:
+    tags:
+    - DogEmotes # Starlight
   chatMessages: ["chat-emote-msg-snap"] # snaps <{THEIR($ent)}> fingers?
   chatTriggers:
     - snap
@@ -327,6 +350,7 @@
   blacklist:
     tags:
     - SiliconEmotes
+    - DogEmotes # Starlight
   chatMessages: ["chat-emote-msg-thump"]
   chatTriggers:
     - thump
@@ -348,6 +372,9 @@
   whitelist:
     components:
     - Hands
+  blacklist:
+    tags:
+    - DogEmotes # Starlight
   chatMessages: ["chat-emote-msg-salute"]
   chatTriggers:
     - salute
@@ -405,6 +432,9 @@
     - Silicon
     tags:
     - SiliconEmotes
+  blacklist:
+    tags:
+    - DogEmotes # Starlight
   chatTriggers:
     - buzzing
     - buzz
@@ -423,6 +453,7 @@
   blacklist:
     tags:
     - SiliconEmotes
+    - DogEmotes # Starlight
   chatTriggers: # Floof - you can weh now
     - weh
     - wehs
@@ -447,6 +478,7 @@
   blacklist:
     tags:
     - SiliconEmotes
+    - DogEmotes # Starlight
   chatMessages: ["chat-emote-msg-chirp"]
   chatTriggers:
     - chirp
@@ -485,6 +517,9 @@
     - Silicon
     tags:
     - SiliconEmotes
+  blacklist:
+    tags:
+    - DogEmotes # Starlight
   chatTriggers:
     - chime
     - chimes
@@ -502,6 +537,9 @@
     - Silicon
     tags:
     - SiliconEmotes
+  blacklist:
+    tags:
+    - DogEmotes # Starlight
   chatTriggers:
     - buzztwice
     - buzzstwice
@@ -525,6 +563,9 @@
     - Silicon
     tags:
     - SiliconEmotes
+  blacklist:
+    tags:
+    - DogEmotes # Starlight
   chatTriggers:
     - ping
     - pings

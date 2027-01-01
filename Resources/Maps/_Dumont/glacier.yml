@@ -116153,7 +116153,7 @@ entities:
     - type: Transform
       parent: 2
       pos: 40.5,47.5
-- proto: SpawnMobHorseTrevor
+- proto: SpawnPointK9
   entities:
   - uid: 6816
     components:

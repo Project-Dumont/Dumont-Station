@@ -157,6 +157,7 @@
       species:
       - Felinid
   weight: 5
+  displayWeight: 9
   startingGear: WardenGear
   icon: "JobIconWarden"
   supervisors: job-supervisors-hos

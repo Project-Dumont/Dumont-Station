@@ -65475,7 +65475,7 @@ entities:
     - type: Transform
       parent: 2
       pos: 8.5,26.5
-- proto: SpawnMobHorseTrevor
+- proto: SpawnPointK9
   entities:
   - uid: 9901
     components:

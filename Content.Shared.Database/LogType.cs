@@ -622,4 +622,9 @@ public enum LogType
     /// Silicon law changes.
     /// </summary>
     SiliconLaws = 10005, // Goobstation
+
+    /// <summary>
+    /// Scent tracking interactions.
+    /// </summary>
+    Scent = 10006, // Starlight
 }

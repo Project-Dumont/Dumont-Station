@@ -118,6 +118,7 @@ using Content.Shared.Hands.Components;
 using Content.Shared.Inventory.Events;
 using Robust.Shared.Timing; // Goobstation
 using Content.Shared.BloodCult.Components;
+using Content.Server._Starlight.Scent.Components;
 
 namespace Content.Server.Forensics
 {
@@ -311,7 +312,8 @@ namespace Content.Server.Forensics
 
         private void OnUtilityVerb(Entity<CleansForensicsComponent> entity, ref GetVerbsEvent<UtilityVerb> args)
         {
-            if (!args.CanInteract || !args.CanAccess)
+            if (!args.CanInteract || !args.CanAccess
+                || HasComp<CleansScentComponent>(entity.Owner)) // Starlight - prevent scent system conflict
                 return;
 
             // Check if target is a cleanable rune or has forensics

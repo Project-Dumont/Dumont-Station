@@ -9,6 +9,9 @@
   id: WaddlerEmotes
 
 - type: Tag
+  id: DogEmotes
+
+- type: Tag
   id: WeaponPistolLawbringerSkinKit
 
 - type: Tag

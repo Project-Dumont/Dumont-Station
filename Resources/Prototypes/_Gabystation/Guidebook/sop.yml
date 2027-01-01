@@ -106,6 +106,7 @@
   - POPWarden
   - POPDetective
   - POPBrigmed
+  - POPK9
 #  - POPMulta Dumont spacelaw 2.0
 
 - type: guideEntry
@@ -137,6 +138,12 @@
   name: guide-entry-pop-hos
   text: "/ServerInfo/_Gabystation/Guidebook/POP/Security/HosSOP.xml"
   priority: 8
+
+- type: guideEntry
+  id: POPK9
+  name: guide-entry-sl-security-sop-k9
+  text: "/ServerInfo/Guidebook/StarlightSOP/SecuritySOP/K9.xml"
+  priority: 9
 
 - type: guideEntry
   id: POPCargo
