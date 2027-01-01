@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-3.0",
+  "copyright": "State based copyright. Taken from ss14Starlight/space-station-14.",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "clipboard",
+      "copyright": "SevenShades"
+    },
+    {
+      "name": "clipboard_over",
+      "copyright": "SevenShades"
+    },
+    {
+      "name": "clipboard_paper",
+      "copyright": "SevenShades"
+    },
+    {
+      "name": "clipboard_pen",
+      "copyright": "SevenShades"
+    },
+    {
+      "name": "equipped-BELT",
+      "copyright": "SevenShades"
+    },
+    {
+      "name": "inhand-left",
+      "copyright": "SevenShades"
+    },
+    {
+      "name": "inhand-right",
+      "copyright": "SevenShades"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+- type: entity
+  id: PrinterCyber
+  parent: BaseItem
+  name: cybernetic printer
+  description: The dream of every paperwork afficionado.
+  components:
+  - type: Sprite
+    sprite: _Starlight/Objects/Tools/cyberling.rsi
+    layers:
+    - state: printer
+      map: ["enum.LatheVisualLayers.IsRunning"]
+    - state: printer_inserting
+      map: ["enum.MaterialStorageVisualLayers.Inserting"]
+  - type: Lathe
+    producingSound: /Audio/Machines/scanning.ogg
+    idleState: printer
+    runningState: printer_printing
+    staticPacks:
+    - docPrinterRecipePack
+  - type: MaterialStorage
+    whitelist:
+      tags:
+      - Document
+    storage:
+      SheetPrinter: 2000
+  - type: ActivatableUI
+    key: enum.LatheUiKey.Key
+  - type: UserInterface
+    interfaces:
+      enum.LatheUiKey.Key:
+        type: LatheBoundUserInterface
+      enum.ResearchClientUiKey.Key:
+        type: ResearchClientBoundUserInterface
+  - type: Appearance

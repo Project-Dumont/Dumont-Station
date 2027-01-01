@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "license": "CC0-1.0",
+  "copyright": "State based copyright. Taken from ss14Starlight/space-station-14.",
+  "size": { "x": 32, "y": 32 },
+  "states": [
+    { "name": "icon-paperwork", "copyright": "SevenShades" },
+    { "name": "command", "copyright": "SevenShades" }
+  ]
+}

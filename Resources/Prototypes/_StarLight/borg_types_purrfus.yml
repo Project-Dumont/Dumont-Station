@@ -1,0 +1,38 @@
+- type: borgType
+  id: purrfus
+
+  # Description
+  dummyPrototype: BorgChassisPurrfus
+
+  # Functional
+  extraModuleCount: 3
+  moduleWhitelist:
+    tags:
+    - BorgModuleGeneric
+    - BorgModulePurrfus
+
+  defaultModules:
+  - BorgModuleTool
+  - BorgModulePaperwork
+  - BorgModulePaperworkPrinting
+
+  radioChannels:
+  - Common
+  - Command
+  - Science
+
+  # Access
+  addComponents:
+  - type: Access
+    groups:
+    - AllAccess
+    tags:
+    - Borg
+    - HeadOfPersonnel
+
+  # Visual
+  inventoryTemplateId: borgTall
+
+  # Pet
+  petSuccessString: petting-success-generic-cyborg
+  petFailureString: petting-failure-generic-cyborg

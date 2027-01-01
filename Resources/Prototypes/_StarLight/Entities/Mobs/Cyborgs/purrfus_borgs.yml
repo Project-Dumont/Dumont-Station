@@ -1,0 +1,99 @@
+- type: entity
+  id: BorgChassisPurrfus
+  parent: BorgChassisSelectable
+  name: purrfus cyborg
+  components:
+  - type: BorgSwitchableType
+    selectedBorgType: purrfus
+  - type: BorgSwitchableSubtype
+    borgSubtype: purrfus_default
+
+- type: inventoryTemplate
+  id: borgHeadPurrfus
+  slots:
+  - name: head
+    slotTexture: head
+    slotFlags: HEAD
+    uiWindowPos: 1,0
+    strippingWindowPos: 0,0
+    displayName: Head
+    offset: 0, 0.0625
+
+- type: borgSubtype
+  id: purrfus_default
+  parentBorgType: purrfus
+  spritePath: _Starlight/Mobs/Silicon/Chassis/purrfus_default.rsi
+  dummyPrototype: BorgChassisPurrfus
+  inventoryTemplateId: borgHeadPurrfus
+  headDisplacement:
+    shaderOverride: BorgHeadwearDisplacedDraw
+    sizeMaps:
+      32:
+        sprite: _Starlight/Mobs/Silicon/purrfus_headwear.rsi
+        state: purrfus
+
+- type: borgSubtype
+  id: purrfus_green
+  parentBorgType: purrfus
+  spritePath: _Starlight/Mobs/Silicon/Chassis/purrfus_green.rsi
+  dummyPrototype: BorgChassisPurrfusGreen
+  inventoryTemplateId: borgHeadPurrfus
+  headDisplacement:
+    shaderOverride: BorgHeadwearDisplacedDraw
+    sizeMaps:
+      32:
+        sprite: _Starlight/Mobs/Silicon/purrfus_headwear.rsi
+        state: purrfus
+
+- type: entity
+  id: BorgChassisPurrfusGreen
+  parent: BorgChassisPurrfus
+  name: Green Purrfus
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: BorgSwitchableSubtype
+    borgSubtype: purrfus_green
+
+- type: borgSubtype
+  id: purrfus_orange
+  parentBorgType: purrfus
+  spritePath: _Starlight/Mobs/Silicon/Chassis/purrfus_orange.rsi
+  dummyPrototype: BorgChassisPurrfusOrange
+  inventoryTemplateId: borgHeadPurrfus
+  headDisplacement:
+    shaderOverride: BorgHeadwearDisplacedDraw
+    sizeMaps:
+      32:
+        sprite: _Starlight/Mobs/Silicon/purrfus_headwear.rsi
+        state: purrfus
+
+- type: entity
+  id: BorgChassisPurrfusOrange
+  parent: BorgChassisPurrfus
+  name: Orange Purrfus
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: BorgSwitchableSubtype
+    borgSubtype: purrfus_orange
+
+- type: borgSubtype
+  id: purrfus_pink
+  parentBorgType: purrfus
+  spritePath: _Starlight/Mobs/Silicon/Chassis/purrfus_pink.rsi
+  dummyPrototype: BorgChassisPurrfusPink
+  inventoryTemplateId: borgHeadPurrfus
+  headDisplacement:
+    shaderOverride: BorgHeadwearDisplacedDraw
+    sizeMaps:
+      32:
+        sprite: _Starlight/Mobs/Silicon/purrfus_headwear.rsi
+        state: purrfus
+
+- type: entity
+  id: BorgChassisPurrfusPink
+  parent: BorgChassisPurrfus
+  name: Pink Purrfus
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: BorgSwitchableSubtype
+    borgSubtype: purrfus_pink

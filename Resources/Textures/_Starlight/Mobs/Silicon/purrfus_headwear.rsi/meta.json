@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "license": "CC-BY-SA-3.0",
+  "copyright": "By Rescue for Starlight Taken from ss14Starlight/space-station-14.",
+  "load": {
+    "srgb": false
+  },
+  "states": [
+    {
+      "name": "purrfus",
+      "directions": 4
+    }
+  ]
+}

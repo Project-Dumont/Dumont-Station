@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-3.0",
+  "copyright": "State based copyright. Taken from ss14Starlight/space-station-14.",
+  "size": { "x": 32, "y": 32 },
+  "states": [
+    { "name": "stamp-paper-borg", "copyright": "SevenShades" }
+  ]
+}

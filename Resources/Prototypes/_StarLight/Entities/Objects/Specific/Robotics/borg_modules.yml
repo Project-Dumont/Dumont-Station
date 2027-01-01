@@ -1,0 +1,143 @@
+- type: entity
+  id: BaseBorgModulePurrfus
+  parent: BaseBorgModule
+  abstract: true
+  components:
+  - type: Tag
+    tags:
+    - BorgModulePurrfus
+  - type: Sprite
+    sprite: Objects/Specific/Robotics/borgmodule.rsi
+  - type: Item
+    sprite: Objects/Specific/Robotics/borgmodule.rsi # Dumont - the module Sprite uses a _Starlight rsi without inhand states
+    inhandVisuals:
+      left:
+      - state: base-icon-inhand-left
+        color: "#616161"
+      - state: base-module-inhand-left
+        color: "#067aa8"
+      - state: base-part-inhand-left
+      - state: base-stripes-inhand-left
+        color: "#ffffff"
+      right:
+      - state: base-icon-inhand-right
+        color: "#616161"
+      - state: base-module-inhand-right
+        color: "#067aa8"
+      - state: base-part-inhand-right
+      - state: base-stripes-inhand-right
+        color: "#ffffff"
+
+- type: entity
+  id: BorgModulePaperStampPlaceholder
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _Starlight/Objects/Misc/stamp-paper-borg.rsi
+    state: stamp-paper-borg
+
+- type: entity
+  id: BorgModulePaperwork
+  parent: [ BaseBorgModulePurrfus, BaseProviderBorgModule ]
+  name: paperwork cyborg module
+  components:
+  - type: Sprite
+    sprite: _Starlight/Objects/Specific/Robotics/borgmodule.rsi
+    layers:
+    - state: command
+    - state: icon-paperwork
+  - type: ItemBorgModule
+    hands:
+    - item: LuxuryPen
+    - item: HandLabeler
+    - item: RubberStampApproved
+    - item: RubberStampDenied
+    - hand:
+        emptyLabel: borg-slot-papers-empty
+        emptyRepresentative: BorgModulePaperStampPlaceholder
+        whitelist:
+          tags:
+          - Document
+          components:
+          - Stamp
+    - hand:
+        emptyLabel: borg-slot-idstamps-empty
+        emptyRepresentative: BorgModulePaperStampPlaceholder
+        whitelist:
+          components:
+          - Pda
+          - IdCard
+          - Stamp
+  - type: BorgModuleIcon
+    icon: { sprite: _Starlight/Interface/Actions/actions_borg.rsi, state: paperwork-module }
+
+- type: entity
+  id: FaxMachineBorg
+  parent: BaseItem
+  name: integrated fax transmitter
+  description: A miniaturised bluespace fax array. It can send documents anywhere on the network.
+  components:
+  - type: Sprite
+    sprite: Structures/Machines/fax_machine.rsi
+    layers:
+    - state: idle
+      map: [ "enum.FaxMachineVisuals.VisualState" ]
+  - type: Appearance
+  - type: GenericVisualizer
+    visuals:
+      enum.FaxMachineVisuals.VisualState:
+        enum.FaxMachineVisuals.VisualState:
+          Printing: { state: printing }
+          Normal: { state: idle }
+  - type: ActivatableUI
+    key: enum.FaxUiKey.Key
+  - type: UserInterface
+    interfaces:
+      enum.FaxUiKey.Key:
+        type: FaxBoundUi
+  - type: ApcPowerReceiver
+    needsPower: false
+  - type: FaxMachine
+    name: "Cyborg"
+    paperSlot:
+      insertSound: /Audio/Machines/scanning.ogg
+      ejectSound: /Audio/Machines/tray_eject.ogg
+      whitelist:
+        components:
+        - FaxableObject
+  - type: ItemSlots
+  - type: ItemSlotQuickInsert
+    slot: Paper
+  - type: BorgFax # Dumont
+  - type: ContainerContainer
+    containers:
+      Paper: !type:ContainerSlot
+  - type: DeviceNetwork
+    deviceNetId: Wireless
+    receiveFrequencyId: Fax
+    transmitFrequencyId: Fax
+
+- type: entity
+  id: BorgModulePaperworkPrinting
+  parent: [ BaseBorgModulePurrfus, BaseProviderBorgModule ]
+  name: paperwork printing module
+  description: A complete bureaucracy suite. Prints standard station forms, files them away, and faxes them out.
+  components:
+  - type: Sprite
+    sprite: _Starlight/Objects/Specific/Robotics/borgmodule.rsi
+    layers:
+    - state: command
+    - state: icon-paperwork
+  - type: ItemBorgModule
+    hands:
+    - item: PrinterCyber
+    - item: FaxMachineBorg
+    - item: BoxFolderCyborgClipboard
+    - hand:
+        emptyLabel: borg-slot-papers-empty
+        emptyRepresentative: BorgModulePaperStampPlaceholder
+        whitelist:
+          tags:
+          - Document
+  - type: BorgModuleIcon
+    icon: { sprite: _Starlight/Interface/Actions/actions_borg.rsi, state: paperwork-module }
