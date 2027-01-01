@@ -13,6 +13,7 @@
   - type: Sprite
     state: lightblue-vinyl-disk
   - type: Vinyl
+    labelColor: "#47c3de"
     song:
       path: /Audio/_Dumont/Jukebox/i_ran_so_far_away.ogg
 
@@ -24,6 +25,7 @@
   - type: Sprite
     state: glossy-vinyl-disk
   - type: Vinyl
+    labelColor: "#d37610"
     song:
       path: /Audio/_Gabystation/Lobby/Trem_das_Onze.ogg
 
@@ -35,6 +37,7 @@
   - type: Sprite
     state: cyan-vinyl-disk
   - type: Vinyl
+    labelColor: "#48dfce"
     song:
       path: /Audio/_Dumont/Jukebox/raindrops_keep_falling_on_my_head.ogg
 
@@ -46,6 +49,7 @@
   - type: Sprite
     state: lightblue-vinyl-disk
   - type: Vinyl
+    labelColor: "#47c3de"
     song:
       path: /Audio/_Gabystation/Jukebox/baby_blue.ogg
 
@@ -57,6 +61,7 @@
   - type: Sprite
     state: greenish-vinyl-disk
   - type: Vinyl
+    labelColor: "#c7e500"
     song:
       path: /Audio/_Gabystation/Lobby/do_fundo_da_grota.ogg
 
@@ -68,6 +73,7 @@
   - type: Sprite
     state: yellow-vinyl-disk
   - type: Vinyl
+    labelColor: "#d4ad00"
     song:
       path: /Audio/_Dumont/Jukebox/bumble_bee.ogg
 
@@ -79,6 +85,7 @@
   - type: Sprite
     state: darkblue-vinyl-disk
   - type: Vinyl
+    labelColor: "#5b6ee1"
     song:
       path: /Audio/_Dumont/Jukebox/dota.ogg
 
@@ -90,6 +97,7 @@
   - type: Sprite
     state: purple-vinyl-disk
   - type: Vinyl
+    labelColor: "#a226df"
     song:
       path: /Audio/_Dumont/Jukebox/dancing_with_myself.ogg
 
@@ -101,6 +109,7 @@
   - type: Sprite
     state: orange-vinyl-disk
   - type: Vinyl
+    labelColor: "#df7126"
     song:
       path: /Audio/_Gabystation/Jukebox/evidencias.ogg
 
@@ -112,6 +121,7 @@
   - type: Sprite
     state: earth-vinyl-disk
   - type: Vinyl
+    labelColor: "#6c71c4"
     song:
       path: /Audio/Lobby/space_asshole.ogg
 
@@ -123,6 +133,7 @@
   - type: Sprite
     state: cyan-vinyl-disk
   - type: Vinyl
+    labelColor: "#48dfce"
     song:
       path: /Audio/_Dumont/Jukebox/have_you_ever_seen_the_rain.ogg
 
@@ -134,6 +145,7 @@
   - type: Sprite
     state: darkblue-vinyl-disk
   - type: Vinyl
+    labelColor: "#5b6ee1"
     song:
       path: /Audio/_Dumont/Jukebox/dont_dream_its_over.ogg
 
@@ -145,6 +157,7 @@
   - type: Sprite
     state: floaty-vinyl-disk
   - type: Vinyl
+    labelColor: "#77faff"
     song:
       path: /Audio/_Dumont/Jukebox/starman.ogg
 
@@ -156,6 +169,7 @@
   - type: Sprite
     state: glossy-vinyl-disk
   - type: Vinyl
+    labelColor: "#d37610"
     song:
       path: /Audio/_Dumont/Jukebox/sultans_of_swing.ogg
 
@@ -167,6 +181,7 @@
   - type: Sprite
     state: orange-vinyl-disk
   - type: Vinyl
+    labelColor: "#df7126"
     song:
       path: /Audio/_Dumont/Jukebox/hotel_california.ogg
 
@@ -178,6 +193,7 @@
   - type: Sprite
     state: blue-vinyl-disk
   - type: Vinyl
+    labelColor: "#5b6ee1"
     song:
       path: /Audio/_Dumont/Jukebox/blue.ogg
 
@@ -189,6 +205,7 @@
   - type: Sprite
     state: glossy-vinyl-disk
   - type: Vinyl
+    labelColor: "#d37610"
     song:
       path: /Audio/_Dumont/Jukebox/my_way.ogg
 
@@ -200,6 +217,7 @@
   - type: Sprite
     state: red-vinyl-disk
   - type: Vinyl
+    labelColor: "#e63434"
     song:
       path: /Audio/_Dumont/Jukebox/take_me_out.ogg
 
@@ -211,6 +229,7 @@
   - type: Sprite
     state: pink-vinyl-disk
   - type: Vinyl
+    labelColor: "#ff39c4"
     song:
       path: /Audio/_Dumont/Jukebox/careless_whisper.ogg
 
@@ -222,6 +241,7 @@
   - type: Sprite
     state: pink-vinyl-disk
   - type: Vinyl
+    labelColor: "#ff39c4"
     song:
       path: /Audio/_Dumont/Jukebox/lamour_toujours.ogg
 
@@ -233,6 +253,7 @@
   - type: Sprite
     state: green-vinyl-disk
   - type: Vinyl
+    labelColor: "#21c260"
     song:
       path: /Audio/_Dumont/Jukebox/american_idiot.ogg
 
@@ -244,6 +265,7 @@
   - type: Sprite
     state: lime-vinyl-disk
   - type: Vinyl
+    labelColor: "#74e925"
     song:
       path: /Audio/_Dumont/Jukebox/paradise_city.ogg
 
@@ -255,6 +277,7 @@
   - type: Sprite
     state: yellow-vinyl-disk
   - type: Vinyl
+    labelColor: "#d4ad00"
     song:
       path: /Audio/_Gabystation/Jukebox/summer.ogg
 
@@ -266,6 +289,7 @@
   - type: Sprite
     state: purple-vinyl-disk
   - type: Vinyl
+    labelColor: "#a226df"
     song:
       path: /Audio/_Gabystation/Jukebox/cant_get_over.ogg
 
@@ -277,6 +301,7 @@
   - type: Sprite
     state: darkblue-vinyl-disk
   - type: Vinyl
+    labelColor: "#5b6ee1"
     song:
       path: /Audio/_Dumont/Jukebox/tempo_perdido.ogg
 
@@ -288,6 +313,7 @@
   - type: Sprite
     state: greenish-vinyl-disk
   - type: Vinyl
+    labelColor: "#c7e500"
     song:
       path: /Audio/_Dumont/Jukebox/pelados_em_santos.ogg
 
@@ -299,6 +325,7 @@
   - type: Sprite
     state: lime-vinyl-disk
   - type: Vinyl
+    labelColor: "#74e925"
     song:
       path: /Audio/_Dumont/Jukebox/break_my_stride.ogg
 
@@ -310,6 +337,7 @@
   - type: Sprite
     state: earth-vinyl-disk
   - type: Vinyl
+    labelColor: "#6c71c4"
     song:
       path: /Audio/_Dumont/Jukebox/down_under.ogg
 
@@ -321,6 +349,7 @@
   - type: Sprite
     state: red-vinyl-disk
   - type: Vinyl
+    labelColor: "#e63434"
     song:
       path: /Audio/_Dumont/Jukebox/beat_it.ogg
 
@@ -332,6 +361,7 @@
   - type: Sprite
     state: red-vinyl-disk
   - type: Vinyl
+    labelColor: "#e63434"
     song:
       path: /Audio/_Dumont/Jukebox/billie_jean.ogg
 
@@ -343,6 +373,7 @@
   - type: Sprite
     state: pink-vinyl-disk
   - type: Vinyl
+    labelColor: "#ff39c4"
     song:
       path: /Audio/_Gabystation/Jukebox/lady.ogg
 
@@ -354,6 +385,7 @@
   - type: Sprite
     state: glossy-vinyl-disk
   - type: Vinyl
+    labelColor: "#d37610"
     song:
       path: /Audio/_Goobstation/Music/the_gray_tide_song.ogg
 
@@ -365,6 +397,7 @@
   - type: Sprite
     state: floaty-vinyl-disk
   - type: Vinyl
+    labelColor: "#77faff"
     song:
       path: /Audio/_Gabystation/Lobby/marmore.ogg
 
@@ -376,6 +409,7 @@
   - type: Sprite
     state: green-vinyl-disk
   - type: Vinyl
+    labelColor: "#21c260"
     song:
       path: /Audio/_Dumont/Jukebox/dragostea_din_tei.ogg
 
@@ -387,6 +421,7 @@
   - type: Sprite
     state: lightblue-vinyl-disk
   - type: Vinyl
+    labelColor: "#47c3de"
     song:
       path: /Audio/_Gabystation/Jukebox/just_breathe.ogg
 
@@ -398,6 +433,7 @@
   - type: Sprite
     state: purple-vinyl-disk
   - type: Vinyl
+    labelColor: "#a226df"
     song:
       path: /Audio/_Dumont/Jukebox/dont_stop_me_now.ogg
 
@@ -409,6 +445,7 @@
   - type: Sprite
     state: purple-vinyl-disk
   - type: Vinyl
+    labelColor: "#a226df"
     song:
       path: /Audio/_Dumont/Jukebox/killer_queen.ogg
 
@@ -420,6 +457,7 @@
   - type: Sprite
     state: red-vinyl-disk
   - type: Vinyl
+    labelColor: "#e63434"
     song:
       path: /Audio/_Dumont/Jukebox/californication.ogg
 
@@ -431,6 +469,7 @@
   - type: Sprite
     state: yellow-vinyl-disk
   - type: Vinyl
+    labelColor: "#d4ad00"
     song:
       path: /Audio/_Dumont/Jukebox/escape.ogg
 
@@ -442,6 +481,7 @@
   - type: Sprite
     state: green-vinyl-disk
   - type: Vinyl
+    labelColor: "#21c260"
     song:
       path: /Audio/_Gabystation/Jukebox/amiga_da_minha_mulher.ogg
 
@@ -453,6 +493,7 @@
   - type: Sprite
     state: green-vinyl-disk
   - type: Vinyl
+    labelColor: "#21c260"
     song:
       path: /Audio/_Gabystation/Jukebox/burguesinha.ogg
 
@@ -464,6 +505,7 @@
   - type: Sprite
     state: yellow-vinyl-disk
   - type: Vinyl
+    labelColor: "#d4ad00"
     song:
       path: /Audio/_Dumont/Jukebox/all_star.ogg
 
@@ -475,6 +517,7 @@
   - type: Sprite
     state: lime-vinyl-disk
   - type: Vinyl
+    labelColor: "#74e925"
     song:
       path: /Audio/_Dumont/Jukebox/im_a_believer.ogg
 
@@ -486,6 +529,7 @@
   - type: Sprite
     state: lightblue-vinyl-disk
   - type: Vinyl
+    labelColor: "#47c3de"
     song:
       path: /Audio/_Gabystation/Jukebox/fly.ogg
 
@@ -497,6 +541,7 @@
   - type: Sprite
     state: orange-vinyl-disk
   - type: Vinyl
+    labelColor: "#df7126"
     song:
       path: /Audio/_Dumont/Jukebox/eye_of_the_tiger.ogg
 
@@ -508,6 +553,7 @@
   - type: Sprite
     state: earth-vinyl-disk
   - type: Vinyl
+    labelColor: "#6c71c4"
     song:
       path: /Audio/_Dumont/Jukebox/everybody_wants_to_rule_the_world.ogg
 
@@ -519,6 +565,7 @@
   - type: Sprite
     state: pink-vinyl-disk
   - type: Vinyl
+    labelColor: "#ff39c4"
     song:
       path: /Audio/_Dumont/Jukebox/sugar_sugar.ogg
 
@@ -530,6 +577,7 @@
   - type: Sprite
     state: blue-vinyl-disk
   - type: Vinyl
+    labelColor: "#5b6ee1"
     song:
       path: /Audio/_Dumont/Jukebox/help.ogg
 
@@ -541,6 +589,7 @@
   - type: Sprite
     state: lightishred-vinyl-disk
   - type: Vinyl
+    labelColor: "#d95763"
     song:
       path: /Audio/_Dumont/Jukebox/should_i_stay_or_should_i_go.ogg
 
@@ -552,6 +601,7 @@
   - type: Sprite
     state: cyan-vinyl-disk
   - type: Vinyl
+    labelColor: "#48dfce"
     song:
       path: /Audio/_Dumont/Jukebox/every_breath_you_take.ogg
 
@@ -563,6 +613,7 @@
   - type: Sprite
     state: lightishred-vinyl-disk
   - type: Vinyl
+    labelColor: "#d95763"
     song:
       path: /Audio/_Dumont/Jukebox/start_me_up.ogg
 
@@ -574,6 +625,7 @@
   - type: Sprite
     state: cyan-vinyl-disk
   - type: Vinyl
+    labelColor: "#48dfce"
     song:
       path: /Audio/_Gabystation/Lobby/sete_mares.ogg
 
@@ -585,6 +637,7 @@
   - type: Sprite
     state: red-vinyl-disk
   - type: Vinyl
+    labelColor: "#e63434"
     song:
       path: /Audio/_Gabystation/Lobby/Gatinha_Comunista.ogg
 
@@ -596,6 +649,7 @@
   - type: Sprite
     state: cyan-vinyl-disk
   - type: Vinyl
+    labelColor: "#48dfce"
     song:
       path: /Audio/_Dumont/Jukebox/ocean_man.ogg
 
@@ -607,6 +661,7 @@
   - type: Sprite
     state: lime-vinyl-disk
   - type: Vinyl
+    labelColor: "#74e925"
     song:
       path: /Audio/_Dumont/Jukebox/island_in_the_sun.ogg
 
@@ -620,6 +675,7 @@
   - type: Sprite
     state: red-vinyl-disk
   - type: Vinyl
+    labelColor: "#e63434"
     song:
       path: /Audio/_Dumont/Jukebox/war_is_over.ogg
 
@@ -631,6 +687,7 @@
   - type: Sprite
     state: green-vinyl-disk
   - type: Vinyl
+    labelColor: "#21c260"
     song:
       path: /Audio/_Dumont/Jukebox/jingle_bell_rock.ogg
 
@@ -642,6 +699,7 @@
   - type: Sprite
     state: red-vinyl-disk
   - type: Vinyl
+    labelColor: "#e63434"
     song:
       path: /Audio/_Dumont/Jukebox/last_christmas.ogg
 
@@ -653,6 +711,7 @@
   - type: Sprite
     state: green-vinyl-disk
   - type: Vinyl
+    labelColor: "#21c260"
     song:
       path: /Audio/_Dumont/Jukebox/feliz_navidad.ogg
 
@@ -664,6 +723,7 @@
   - type: Sprite
     state: red-vinyl-disk
   - type: Vinyl
+    labelColor: "#e63434"
     song:
       path: /Audio/_Dumont/Jukebox/please_come_home_for_christmas.ogg
 
@@ -675,5 +735,6 @@
   - type: Sprite
     state: green-vinyl-disk
   - type: Vinyl
+    labelColor: "#21c260"
     song:
       path: /Audio/_Dumont/Jukebox/rockin_around_the_christmas_tree.ogg

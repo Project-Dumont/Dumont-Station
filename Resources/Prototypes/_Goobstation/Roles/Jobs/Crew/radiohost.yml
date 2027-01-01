@@ -21,6 +21,7 @@
     id: RadioHostPDA
   storage:
     back:
+    - RadioHandheldStation # Starlight - Radio host rework
     - VinylDiskWarIsOver
     - VinylDiskJingleBellRock
     - VinylDiskLastChristmas
