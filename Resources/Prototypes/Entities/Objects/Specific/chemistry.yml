@@ -641,6 +641,9 @@
     tags:
     - Syringe
     - SyringeGunAmmo # GoobStation
+  - type: TargetInteraction
+    bodyPart: Arms
+    failureMessage: target-interaction-generic-arms
 
 - type: entity
   parent: BaseSyringe

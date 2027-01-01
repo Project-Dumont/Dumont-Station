@@ -43,6 +43,8 @@ using Content.Shared.Nutrition.EntitySystems;
 using Robust.Shared.Timing; // Goobstation
 using System.Linq; // Goobstation
 using Content.Shared.Chemistry.Reagent; // Goobstation
+using Content.Shared._Shitmed.Targeting;
+using Content.Shared.Humanoid; // Dumont
 
 namespace Content.Server.Chemistry.EntitySystems;
 
@@ -138,6 +140,7 @@ public sealed class InjectorSystem : SharedInjectorSystem
     /// </summary>
     private void InjectDoAfter(Entity<InjectorComponent> injector, EntityUid target, EntityUid user)
     {
+
         if (HasComp<BlockInjectionComponent>(target)) // DeltaV
         {
             Popup.PopupEntity(Loc.GetString("injector-component-deny-user"), target, user);
@@ -459,4 +462,6 @@ public sealed class InjectorSystem : SharedInjectorSystem
         Dirty(injector);
         AfterDraw(injector, target);
     }
+
+    
 }
