@@ -40,6 +40,8 @@
   mapName: Dev
   mapPath: /Maps/_Dumont/Test/dev_map.yml
   minPlayers: 0
+  # Desativa as exigências de horas enquanto o mapa de dev estiver ativo.
+  ignoreRoleTimers: true
   stations:
     Dev:
       stationProto: StandardNanotrasenStation

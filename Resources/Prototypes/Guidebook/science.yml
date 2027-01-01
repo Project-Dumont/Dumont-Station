@@ -17,6 +17,25 @@
   - Xenoarchaeology
   - Xenobiology # Goobstation
   - Robotics
+  - Genetics # Dumont
+
+- type: guideEntry
+  id: Genetics
+  name: guide-entry-genetics
+  text: "/ServerInfo/_Dumont/Guidebook/Science/Genetics.xml"
+  children:
+  - GeneticsScanners
+  - GeneticsGenes
+
+- type: guideEntry
+  id: GeneticsScanners
+  name: guide-entry-genetics-scanners
+  text: "/ServerInfo/_Dumont/Guidebook/Science/GeneticsScanners.xml"
+
+- type: guideEntry
+  id: GeneticsGenes
+  name: guide-entry-genetics-genes
+  text: "/ServerInfo/_Dumont/Guidebook/Science/GeneticsGenes.xml"
 
 - type: guideEntry
   id: Technologies

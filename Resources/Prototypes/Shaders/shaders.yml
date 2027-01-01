@@ -154,3 +154,8 @@
   id: Colourblindness
   kind: source
   path: "/Textures/_Wega/Shaders/colourblindness.swsl"
+
+- type: shader
+  id: AntiGlowAura
+  kind: source
+  path: "/Textures/Shaders/anti_glow_aura.swsl"

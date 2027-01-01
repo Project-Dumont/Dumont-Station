@@ -1,0 +1,21 @@
+# Aptidões / 8 0 2
+- type: structuralEnzymes
+  id: GeneticsSoberMinor
+  name: Sóbrio
+  abbreviation: Sóbrio
+  message: genetics-sober-message
+  typeDeviation: Aptidao
+  costInstability: 5
+  addComponent:
+  - type: SoberGen
+
+- type: structuralEnzymes
+  id: GeneticsStrongMinor
+  name: Forte
+  abbreviation: Forte
+  message: genetics-strong-message
+  typeDeviation: Aptidao
+  costInstability: 15
+  # Soma +6 de dano flat DEPOIS dos multiplicadores de força (não é
+  # escalado por eles), apenas nos socos do portador.
+  flatMeleeDamage: 6

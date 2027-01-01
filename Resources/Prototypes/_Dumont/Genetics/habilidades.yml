@@ -1,0 +1,175 @@
+# Intermediate / B E A
+- type: structuralEnzymes
+  id: GeneticsCloakOfDarknessIntermediate
+  name: Translucitose
+  abbreviation: Translucitose
+  message: genetics-cloak-of-darkness-message
+  typeDeviation: Habilidade
+  chanceAssimilation: 0.25
+  costInstability: 15
+  addComponent:
+  - type: CloakOfDarknessGen
+
+- type: structuralEnzymes
+  id: GeneticsFlashImmunityIntermediate
+  name: Imunidade a Flashs
+  abbreviation: Imunidade a Flashs
+  message: genetics-flash-immunity-message
+  typeDeviation: Aptidao
+  costInstability: 5
+  addComponent:
+  - type: FlashImmunity
+
+- type: structuralEnzymes
+  id: GeneticsNightVisionIntermediate
+  name: Visão Noturna
+  abbreviation: Visão Noturna
+  message: genetics-night-vision-message
+  typeDeviation: Habilidade
+  costInstability: 10
+  addComponent:
+  - type: NightVision
+
+- type: structuralEnzymes
+  id: GeneticsPolymorphismIntermediate
+  name: Metamorfismo
+  abbreviation: Metamorfismo
+  message: genetics-polymorphism-message
+  typeDeviation: Poder
+  costInstability: 20
+  addComponent:
+  - type: PolymorphismGen
+
+- type: structuralEnzymes
+  id: GeneticsRegenerationIntermediate
+  name: Regeneração
+  abbreviation: Regeneração
+  message: genetics-regenerate-message
+  typeDeviation: Habilidade
+  costInstability: 10
+  addComponent:
+  - type: RegenerationGen
+
+- type: structuralEnzymes
+  id: GeneticsSpeedUpIntermediate
+  name: Velocidade 1
+  abbreviation: Velocidade 1
+  message: genetics-super-speed-message
+  typeDeviation: Aptidao
+  costInstability: 5
+  # Só um multiplicador de velocidade vale: a Velocidade 1 não pode
+  # ativar quando a Velocidade 2 (o maior) ou o Supersoldado estão ativos.
+  conflicts:
+  - GeneticsSpeedUp2Intermediate
+  - MutationSuperSoldier
+  addComponent:
+  - type: SpeedUpGen
+    speedModifier: 1.15
+    damageBonus: 0.2
+
+# Velocidade 2: impulso maior que o da Velocidade 1, pelo mesmo
+# preço de fadiga oculta (+20% de dano recebido por golpe sofrido).
+# Substitui a Velocidade 1: o maior multiplicador vence.
+- type: structuralEnzymes
+  id: GeneticsSpeedUp2Intermediate
+  name: Velocidade 2
+  abbreviation: Velocidade 2
+  message: genetics-super-speed-message
+  typeDeviation: Habilidade
+  costInstability: 15
+  removes:
+  - GeneticsSpeedUpIntermediate
+  conflicts:
+  - MutationSuperSoldier
+  addComponent:
+  - type: SpeedUpGen
+    speedModifier: 1.35
+    damageBonus: 0.2
+
+# Força 2: multiplicador de dano melee mais forte que o da Força 1.
+# Vale para todo ataque corpo a corpo: armas, punhos, garras e afins.
+# Substitui a Força 1: o maior multiplicador vence.
+- type: structuralEnzymes
+  id: GeneticsStrength2Intermediate
+  name: Força 2
+  abbreviation: Força 2
+  message: genetics-strong-message
+  typeDeviation: Habilidade
+  costInstability: 15
+  removes:
+  - MutationStrength
+  conflicts:
+  - MutationSuperSoldier
+  meleeMultiplier: 1.3
+
+# Neotenia: membros perdidos voltam a crescer idênticos aos originais.
+- type: structuralEnzymes
+  id: GeneticsNeotenyIntermediate
+  name: Neotenia
+  abbreviation: Neotenia
+  message: genetics-neoteny-message
+  typeDeviation: Habilidade
+  costInstability: 10
+  addComponent:
+  - type: NeoteniaGen
+
+- type: structuralEnzymes
+  id: GeneticsMindCommunicationIntermediate
+  name: Telepatia
+  abbreviation: Telepatia
+  message: genetics-mind-communication-message
+  typeDeviation: Poder
+  costInstability: 5
+  addComponent:
+  - type: MindCommunicationGen
+
+- type: structuralEnzymes
+  id: GeneticsThermalVisionIntermediate
+  name: Visão Térmica
+  abbreviation: Visão Térmica
+  message: genetics-thermal-vision-message
+  typeDeviation: Habilidade
+  chanceAssimilation: 0.25
+  costInstability: 10
+  addComponent:
+  - type: ThermalVision
+
+- type: structuralEnzymes
+  id: GeneticsRemoteViewingIntermediate
+  name: Mente Colmeia
+  abbreviation: Mente Colmeia
+  message: genetics-remote-viewing-message
+  typeDeviation: Aptidao
+  costInstability: 5
+  addComponent:
+  - type: RemoteViewingGen
+
+- type: structuralEnzymes
+  id: GeneticsMorphismIntermediate
+  name: Morfocitose
+  abbreviation: Morfocitose
+  message: genetics-morphism-message
+  typeDeviation: Habilidade
+  costInstability: 5
+  addComponent:
+  - type: MorphismGen
+
+- type: structuralEnzymes
+  id: GeneticsCryokinesisIntermediate
+  name: Criocinese
+  abbreviation: Criocinese
+  message: genetics-cryokinesis-message
+  typeDeviation: Poder
+  costInstability: 10
+  addComponent:
+  - type: CryokinesisGen 
+
+- type: structuralEnzymes
+  id: GeneticsSuperTelekinesisRecipe
+  name: Super Telecinese
+  abbreviation: Super Telecinese
+  message: genetics-super-telekinesis-message
+  typeDeviation: Poder
+  costInstability: 20
+  addComponent:
+  - type: SuperTelekinesisGen

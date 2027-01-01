@@ -1,0 +1,28 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Didactic categories for structural enzymes. They do not change gameplay;
+# they exist so the future guide book can group genes in a stable order.
+
+- type: geneticCategory
+  id: Disease
+  name: genetics-category-disease-name
+  description: genetics-category-disease-desc
+  order: 0
+  harmful: true
+
+- type: geneticCategory
+  id: Aptidao
+  name: genetics-category-aptitude-name
+  description: genetics-category-aptitude-desc
+  order: 1
+
+- type: geneticCategory
+  id: Habilidade
+  name: genetics-category-ability-name
+  description: genetics-category-ability-desc
+  order: 2
+
+- type: geneticCategory
+  id: Poder
+  name: genetics-category-power-name
+  description: genetics-category-power-desc
+  order: 3

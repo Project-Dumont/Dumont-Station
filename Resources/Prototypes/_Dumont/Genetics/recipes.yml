@@ -1,0 +1,54 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Recipes from Trauma Station.
+# Força 2: Gigantismo + Força 1.
+- type: geneticRecipe
+  id: Strength2
+  result: GeneticsStrength2Intermediate
+  required:
+  - MutationGigantism
+  - MutationStrength
+# Velocidade 2: Velocidade 1 + Salto (o "super pulo").
+- type: geneticRecipe
+  id: SpeedUp2
+  result: GeneticsSpeedUp2Intermediate
+  required:
+  - GeneticsSpeedUpIntermediate
+  - GeneticsJumpBasic
+- type: geneticRecipe
+  id: Hulk
+  result: GeneticsHulkBasic
+  required:
+  - MutationRadioactivity
+  - GeneticsStrength2Intermediate
+- type: geneticRecipe
+  id: Ork
+  result: MutationOrk
+  required:
+  - GeneticsHulkBasic
+  - MutationClumsiness
+- type: geneticRecipe
+  id: ThermalAdaptation
+  result: MutationThermalAdaptation
+  required:
+  - MutationColdAdaptation
+  - MutationHeatAdaptation
+- type: geneticRecipe
+  id: ThermalWeakness
+  result: MutationThermalWeakness
+  required:
+  - MutationColdWeakness
+  - MutationHeatWeakness
+
+- type: geneticRecipe
+  id: SuperTelekinesis
+  result: GeneticsSuperTelekinesisRecipe
+  required:
+  - GeneticsTelekinesisBasic
+  - GeneticsMindCommunicationIntermediate
+
+- type: geneticRecipe
+  id: SuperSoldier
+  result: MutationSuperSoldier
+  required:
+  - GeneticsSpeedUp2Intermediate
+  - GeneticsStrength2Intermediate

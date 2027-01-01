@@ -33,6 +33,7 @@ using Content.Shared.Humanoid.Markings;
 using Content.Shared.Humanoid.Prototypes;
 using Content.Shared.Inventory;
 using Content.Shared.Preferences;
+using Content.Shared.Sprite;
 using Robust.Client.GameObjects;
 using Robust.Shared.Configuration;
 using Robust.Shared.Prototypes;
@@ -47,6 +48,7 @@ public sealed class HumanoidAppearanceSystem : SharedHumanoidAppearanceSystem
     [Dependency] private readonly IConfigurationManager _configurationManager = default!;
     [Dependency] private readonly DisplacementMapSystem _displacement = default!;
     [Dependency] private readonly SpriteSystem _sprite = default!;
+    [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
 
     public override void Initialize()
     {
@@ -58,6 +60,7 @@ public sealed class HumanoidAppearanceSystem : SharedHumanoidAppearanceSystem
     private void OnHandleState(EntityUid uid, HumanoidAppearanceComponent component, ref AfterAutoHandleStateEvent args)
     {
         UpdateSprite((uid, component, Comp<SpriteComponent>(uid)));
+        RaiseLocalEvent(uid, new HumanoidAppearanceUpdatedEvent());
     }
 
     private void OnCvarChanged(bool value)
@@ -85,7 +88,14 @@ public sealed class HumanoidAppearanceSystem : SharedHumanoidAppearanceSystem
         humanoidAppearance.Height = height;
         humanoidAppearance.Width = width;
 
-        _sprite.SetScale((entity, sprite), new Vector2(width, height));
+        // Compose the height/width slider scale with any genetics/mutation
+        // sprite scale (ScaleVisuals) instead of letting one overwrite the
+        // other — the last system to touch the sprite would otherwise win.
+        var mutationScale = Vector2.One;
+        if (_appearance.TryGetData<Vector2>(entity.Owner, ScaleVisuals.Scale, out var scaleData, CompOrNull<AppearanceComponent>(entity)))
+            mutationScale = scaleData;
+
+        _sprite.SetScale((entity, sprite), new Vector2(width, height) * mutationScale);
         // end Goobstation: port EE height/width sliders
 
         sprite[_sprite.LayerMapReserve((entity.Owner, sprite), HumanoidVisualLayers.Eyes)].Color = humanoidAppearance.EyeColor;
@@ -480,3 +490,8 @@ public sealed class HumanoidAppearanceSystem : SharedHumanoidAppearanceSystem
         }
     }
 }
+
+/// <summary>
+/// Raised after the humanoid sprite layers have been rebuilt from replicated appearance state.
+/// </summary>
+public readonly record struct HumanoidAppearanceUpdatedEvent;

@@ -40,6 +40,7 @@
   description: trait-blindness-desc
   traitGear: WhiteCane
   category: Disabilities
+  geneticGene: MutationBlindness
   whitelist:
     components:
       - Blindable
@@ -52,6 +53,7 @@
   description: trait-poor-vision-desc
   traitGear: ClothingEyesPrescriptionGlasses # Goobstation
   category: Disabilities
+  geneticGene: MutationNearSightedness
   whitelist:
     components:
       - Blindable
@@ -83,6 +85,7 @@
   name: trait-monochromacy-name
   description: trait-monochromacy-desc
   category: Disabilities
+  geneticGene: GeneticsColourblindnessDisease
   components:
   - type: BlackAndWhiteOverlay
 
@@ -91,6 +94,7 @@
   name: trait-muted-name
   description: trait-muted-desc
   category: Disabilities
+  geneticGene: MutationMute
   blacklist:
     components:
       - BorgChassis
@@ -115,5 +119,6 @@
   name: trait-painnumbness-name
   description: trait-painnumbness-desc
   category: Disabilities
+  geneticGene: GeneticsCongenitalAnalgesiaBasic
   components:
   - type: PainNumbness

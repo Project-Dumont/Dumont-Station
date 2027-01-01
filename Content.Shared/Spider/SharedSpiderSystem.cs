@@ -22,10 +22,18 @@ public abstract class SharedSpiderSystem : EntitySystem
         base.Initialize();
 
         SubscribeLocalEvent<SpiderComponent, MapInitEvent>(OnInit);
+        SubscribeLocalEvent<SpiderComponent, ComponentShutdown>(OnShutdown);
     }
 
     private void OnInit(EntityUid uid, SpiderComponent component, MapInitEvent args)
     {
         _action.AddAction(uid, ref component.Action, component.WebAction, uid);
+    }
+
+    private void OnShutdown(EntityUid uid, SpiderComponent component, ComponentShutdown args)
+    {
+        // Runtime genes can add and later remove this component; clean up the
+        // action so it does not linger forever.
+        _action.RemoveAction(uid, component.Action);
     }
 }

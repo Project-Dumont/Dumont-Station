@@ -395,6 +395,8 @@
   - type: DnaModifier
     upper: MobFeroxi
     lowest: MobSkrellkey
+    intrinsicGenes:
+    - MutationClumsiness
   - type: Reactive
     groups:
       Flammable: [ Touch ]
@@ -482,6 +484,8 @@
   - type: DnaModifier
     upper: MobResomi
     lowest: MobStokkey
+    intrinsicGenes:
+    - MutationClumsiness
 
 - type: entity
   id: MobStokkeyVox
@@ -551,6 +555,8 @@
   - type: DnaModifier
     upper: MobVulpkanin
     lowest: MobWolfling
+    intrinsicGenes:
+    - MutationClumsiness
 
 - type: entity
   name: farwa

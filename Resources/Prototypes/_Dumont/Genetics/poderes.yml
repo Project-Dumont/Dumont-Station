@@ -1,0 +1,180 @@
+# Private gun entities keep the two genetic abilities from sharing ammo
+# providers when both genes are active on the same character.
+- type: entity
+  id: GeneticLaserEyesGun
+  save: false
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Gun
+    # Slower than the raptor so the recharge chirp fits between shots (2s).
+    fireRate: 0.5
+    useKey: false
+    clumsyProof: true
+    selectedMode: SemiAuto
+    availableModes:
+    - SemiAuto
+    # Played by LaserEyesReloadSound; the generic SMG sound never reaches the
+    # shooter because this hidden gun is not predicted.
+    soundGunshot: null
+  - type: BasicHitscanAmmoProvider
+    proto: RedLightLaser
+  # Beam sound plus the recharge chirp, played after the beam is over.
+  - type: LaserEyesReloadSound
+
+- type: entity
+  id: GeneticAcidSpitGun
+  save: false
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Gun
+    fireRate: 0.5
+    useKey: false
+    selectedMode: SemiAuto
+    availableModes:
+    - SemiAuto
+    # Reuse the Xenomorph acid spit sound instead of the generic spray effect.
+    soundGunshot: /Audio/Weapons/Xeno/alien_spitacid.ogg
+  - type: RechargeBasicEntityAmmo
+    # Keep the gun's internal recharge in sync with the action cooldown.
+    rechargeCooldown: 5
+    # Do not use RechargeBasicEntityAmmo's default forcewall/magic sound.
+    # The shot itself supplies the acid-spit sound below.
+    rechargeSound: null
+  - type: BasicEntityAmmoProvider
+    proto: BulletAcid
+    capacity: 1
+    count: 1
+
+# Basic / D A C
+- type: structuralEnzymes
+  id: GeneticsAcidSpitBasic
+  name: Cuspe Ácido
+  abbreviation: Cuspe Ácido
+  message: genetics-acid-spit-message
+  typeDeviation: Poder
+  costInstability: 20
+  addComponent:
+  - type: AcidSpitGen
+
+- type: structuralEnzymes
+  id: GeneticsLaserEyesBasic
+  name: Olhos Laser
+  abbreviation: Olhos Laser
+  message: genetics-laser-eyes-message
+  typeDeviation: Poder
+  costInstability: 20
+  addComponent:
+  - type: LaserEyesGen
+
+- type: structuralEnzymes
+  id: GeneticsEmpatheticThoughtBasic
+  name: Empatia
+  abbreviation: Empatia
+  message: genetics-empathetic-thought-message
+  typeDeviation: Aptidao
+  costInstability: 5
+  addComponent:
+  - type: EmpatheticThoughtGen
+
+- type: structuralEnzymes
+  id: GeneticsCongenitalAnalgesiaBasic
+  name: Analgesia Congênita
+  abbreviation: Analgesia Congênita
+  message: genetics-congenital-analgesia-message
+  typeDeviation: Disease
+  costInstability: -15
+  addComponent:
+  - type: PainNumbness
+
+- type: structuralEnzymes
+  id: GeneticsMegacephalyBasic
+  name: Megacefalia
+  abbreviation: Megacefalia
+  message: genetics-megacephaly-message
+  typeDeviation: Disease
+  costInstability: -5
+  addComponent:
+  - type: Megacephaly
+
+- type: structuralEnzymes
+  id: GeneticsHulkBasic
+  name: Hulk
+  abbreviation: Hulk
+  message: genetics-hulk-message
+  typeDeviation: Poder
+  chanceAssimilation: 0.15
+  costInstability: 20
+  addComponent:
+  - type: WegaHulkGen
+
+- type: structuralEnzymes
+  id: GeneticsMatterEaterBasic
+  name: Comedor de Matéria
+  abbreviation: Comedor de Matéria
+  message: genetics-matter-eater-message
+  typeDeviation: Habilidade
+  costInstability: 5
+  addComponent:
+  - type: MatterEaterGen
+
+- type: structuralEnzymes
+  id: GeneticsNoBreathingBasic
+  name: Respirar no Vácuo
+  abbreviation: Respirar no Vácuo
+  message: genetics-no-breathing-message
+  typeDeviation: Habilidade
+  chanceAssimilation: 0.25
+  costInstability: 10
+  addComponent:
+  - type: NoBreathingGen
+
+- type: structuralEnzymes
+  id: GeneticsNoPrintsBasic
+  name: Sem Impressões
+  abbreviation: Sem Impressões
+  message: genetics-no-prints-message
+  typeDeviation: Aptidao
+  costInstability: 5
+  addComponent:
+  - type: NoPrintsGen
+
+- type: structuralEnzymes
+  id: GeneticsPsyResistBasic
+  name: Resistência Psíquica
+  abbreviation: Resistência Psíquica
+  message: genetics-psy-resist-message
+  typeDeviation: Aptidao
+  costInstability: 5
+  addComponent:
+  - type: PsyResistGen
+
+- type: structuralEnzymes
+  id: GeneticsTelekinesisBasic
+  name: Telecinese
+  abbreviation: Telecinese
+  message: genetics-telekinesis-message
+  typeDeviation: Poder
+  chanceAssimilation: 0.15
+  costInstability: 10
+  addComponent:
+  - type: TelekinesisGen
+
+- type: structuralEnzymes
+  id: GeneticsLongVisionBasic
+  name: Visão Longa
+  abbreviation: Visão Longa
+  message: genetics-long-vision-message
+  typeDeviation: Aptidao
+  costInstability: 5
+  addComponent:
+  - type: FarVisionGen
+
+- type: structuralEnzymes
+  id: GeneticsJumpBasic
+  name: Salto
+  abbreviation: Salto
+  message: genetics-jump-message
+  typeDeviation: Habilidade
+  costInstability: 5
+  addComponent:
+  - type: JumpGen
