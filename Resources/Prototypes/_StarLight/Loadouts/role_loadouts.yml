@@ -14,3 +14,13 @@
     - SalvageLeadEnvirosuit
     - SalvageLeadEnvirogloves
     - SalvageLeadEnviroboots # Dumont end
+
+- type: roleLoadout
+  id: JobIAA
+  groups:
+  - LawyerNeck
+  - LawyerJumpsuit
+  - CommonBackpack
+  - Trinkets
+  - Survival
+  - GroupSpeciesBreathTool

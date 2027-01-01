@@ -176,6 +176,7 @@
   - SpecialOperationsOfficer
   - Diplomat
   - GovernmentMan # Goobstation - End
+  - IAA
 #  editorHidden: true # Orion-Edit: true > false
 #  weight: 120 # Orion-Edit: Moved
 
@@ -211,6 +212,7 @@
   - HecuOperative
   - AdministrativeAssistant # Delta V
   - CommandMaid # event-restricted, Goobstation
+  - IAA
   primary: false
 #  weight: 100 # Orion-Edit: Moved
 
