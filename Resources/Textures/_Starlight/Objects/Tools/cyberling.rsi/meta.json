@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-3.0",
+  "copyright": "Printer by Citrea. Taken from ss14Starlight/space-station-14 (tools rsi: Mechwright tools taken from tgstation, other tools by Maitake).",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "printer",
+      "delays": [
+        [
+          0.1,
+          0.1
+        ]
+      ],
+      "copyright": "Citrea"
+    },
+    {
+      "name": "printer_printing",
+      "delays": [
+        [
+          0.1,
+          0.1,
+          0.1,
+          0.1
+        ]
+      ],
+      "copyright": "Citrea"
+    },
+    {
+      "name": "printer_inserting",
+      "delays": [
+        [
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ]
+      ],
+      "copyright": "Citrea"
+    }
+  ]
+}

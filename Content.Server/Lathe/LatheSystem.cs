@@ -272,7 +272,7 @@ namespace Content.Server.Lathe
                 return false;
 
             // <Trauma> no using powerless lathes if they are unanchored
-            if (!Transform(uid).Anchored)
+            if (!Transform(uid).Anchored && !HasComp<Content.Shared.Item.ItemComponent>(uid)) // Dumont - handheld lathes (cyborg printer) are items and are never anchored
                 return false;
             // </Trauma>
 
