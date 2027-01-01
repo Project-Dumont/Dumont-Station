@@ -318,7 +318,8 @@ public sealed partial class BanManager : IBanManager, IPostInjectInit
         {
             var ids = await _db.GetServerRoleBansAsync(null, target, null, null);
             ids.TryGetValue(ids.Count, out var id);
-            SendRoleBanWebhook(banDef, targetUsername, adminName, minutes, id.Id);
+            _rolebans.Add(role.Remove(0, 4));
+            SendRoleBanWebhook(banDef, targetUsername, adminName, minutes, id?.Id);
         } // Gabystation - ban webhook end
 
         if (target != null && _playerManager.TryGetSessionById(target.Value, out var session))
