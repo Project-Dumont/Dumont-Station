@@ -5565,3 +5565,9 @@ Entries:
       message: Desativa a radiação do gerador de gravidade das CentComms
   id: 672
   time: '2026-12-31T22:28:28.0000000+00:00'
+- author: Kion
+  changes:
+    - type: Add
+      message: Novas skins de DinoBorgs! Rawr.
+  id: 673
+  time: '2027-01-01T12:18:09.0000000+00:00'
