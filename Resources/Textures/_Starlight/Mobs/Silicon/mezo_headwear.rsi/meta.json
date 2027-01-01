@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "license": "CC-BY-SA-3.0",
+  "copyright": "By Rescue for Starlight Taken from ss14Starlight/space-station-14.",
+  "load": {
+    "srgb": false
+  },
+  "states": [
+    {
+      "name": "mezoEngineering",
+      "directions": 4
+    },
+    {
+      "name": "mezoGeneric",
+      "directions": 4
+    },
+    {
+      "name": "mezoJanitor",
+      "directions": 4
+    },
+    {
+      "name": "mezoMedical",
+      "directions": 4
+    },
+    {
+      "name": "mezoMining",
+      "directions": 4
+    },
+    {
+      "name": "mezoService",
+      "directions": 4
+    },
+    {
+      "name": "mezoCargo",
+      "directions": 4
+    }
+  ]
+}

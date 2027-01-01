@@ -1,0 +1,239 @@
+# Ported from ss14Starlight/space-station-14
+
+- type: borgSubtype
+  id: mezo_generic
+  parentBorgType: generic
+  spritePath: _Starlight/Mobs/Silicon/Chassis/mezo_generic.rsi
+  dummyPrototype: BorgChassisMezoGeneric
+  inventoryTemplateId: borgHeadMezoGeneric
+  headDisplacement:
+    shaderOverride: BorgHeadwearDisplacedDraw
+    sizeMaps:
+      32:
+        sprite: _Starlight/Mobs/Silicon/mezo_headwear.rsi
+        state: mezoGeneric
+
+- type: entity
+  id: BorgChassisMezoGeneric
+  parent: BorgChassisSelectable
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: BorgSwitchableType
+    selectedBorgType: generic
+  - type: BorgSwitchableSubtype
+    borgSubtype: mezo_generic
+
+- type: inventoryTemplate
+  id: borgHeadMezoGeneric
+  slots:
+  - name: head
+    slotTexture: head
+    slotFlags: HEAD
+    uiWindowPos: 1,0
+    strippingWindowPos: 0,0
+    displayName: Head
+    offset: 0.015625, 0.125
+
+- type: borgSubtype
+  id: mezo_engineering
+  parentBorgType: engineering
+  spritePath: _Starlight/Mobs/Silicon/Chassis/mezo_engineering.rsi
+  dummyPrototype: BorgChassisMezoEngineering
+  inventoryTemplateId: borgHeadMezoEngineering
+  headDisplacement:
+    shaderOverride: BorgHeadwearDisplacedDraw
+    sizeMaps:
+      32:
+        sprite: _Starlight/Mobs/Silicon/mezo_headwear.rsi
+        state: mezoEngineering
+
+- type: entity
+  id: BorgChassisMezoEngineering
+  parent: BorgChassisSelectable
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: BorgSwitchableType
+    selectedBorgType: engineering
+  - type: BorgSwitchableSubtype
+    borgSubtype: mezo_engineering
+
+- type: inventoryTemplate
+  id: borgHeadMezoEngineering
+  slots:
+  - name: head
+    slotTexture: head
+    slotFlags: HEAD
+    uiWindowPos: 1,0
+    strippingWindowPos: 0,0
+    displayName: Head
+    offset: 0.015625, -0.46875
+
+- type: borgSubtype
+  id: mezo_mining
+  parentBorgType: mining
+  spritePath: _Starlight/Mobs/Silicon/Chassis/mezo_mining.rsi
+  dummyPrototype: BorgChassisMezoMining
+  inventoryTemplateId: borgHeadMezoMining
+  headDisplacement:
+    shaderOverride: BorgHeadwearDisplacedDraw
+    sizeMaps:
+      32:
+        sprite: _Starlight/Mobs/Silicon/mezo_headwear.rsi
+        state: mezoMining
+
+- type: entity
+  id: BorgChassisMezoMining
+  parent: BorgChassisSelectable
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: BorgSwitchableType
+    selectedBorgType: mining
+  - type: BorgSwitchableSubtype
+    borgSubtype: mezo_mining
+
+- type: inventoryTemplate
+  id: borgHeadMezoMining
+  slots:
+  - name: head
+    slotTexture: head
+    slotFlags: HEAD
+    uiWindowPos: 1,0
+    strippingWindowPos: 0,0
+    displayName: Head
+    offset: 0.015625, -0.34375
+
+- type: borgSubtype
+  id: mezo_cargo
+  parentBorgType: mining
+  spritePath: _Starlight/Mobs/Silicon/Chassis/mezo_cargo.rsi
+  dummyPrototype: BorgChassisMezoCargo
+  inventoryTemplateId: borgHeadMezoCargo
+  headDisplacement:
+    shaderOverride: BorgHeadwearDisplacedDraw
+    sizeMaps:
+      32:
+        sprite: _Starlight/Mobs/Silicon/mezo_headwear.rsi
+        state: mezoCargo
+
+- type: entity
+  id: BorgChassisMezoCargo
+  parent: BorgChassisSelectable
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: BorgSwitchableType
+    selectedBorgType: mining
+  - type: BorgSwitchableSubtype
+    borgSubtype: mezo_cargo
+
+- type: inventoryTemplate
+  id: borgHeadMezoCargo
+  slots:
+  - name: head
+    slotTexture: head
+    slotFlags: HEAD
+    uiWindowPos: 1,0
+    strippingWindowPos: 0,0
+    displayName: Head
+    offset: -0.015625, -0.03125
+
+- type: borgSubtype
+  id: mezo_janitor
+  parentBorgType: janitor
+  spritePath: _Starlight/Mobs/Silicon/Chassis/mezo_janitor.rsi
+  dummyPrototype: BorgChassisMezoJanitor
+  inventoryTemplateId: borgHeadMezoJanitor
+  headDisplacement:
+    shaderOverride: BorgHeadwearDisplacedDraw
+    sizeMaps:
+      32:
+        sprite: _Starlight/Mobs/Silicon/mezo_headwear.rsi
+        state: mezoJanitor
+
+- type: entity
+  id: BorgChassisMezoJanitor
+  parent: BorgChassisSelectable
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: BorgSwitchableType
+    selectedBorgType: janitor
+  - type: BorgSwitchableSubtype
+    borgSubtype: mezo_janitor
+
+- type: inventoryTemplate
+  id: borgHeadMezoJanitor
+  slots:
+  - name: head
+    slotTexture: head
+    slotFlags: HEAD
+    uiWindowPos: 1,0
+    strippingWindowPos: 0,0
+    displayName: Head
+    offset: 0.015625, 0.03125
+
+- type: borgSubtype
+  id: mezo_medical
+  parentBorgType: medical
+  spritePath: _Starlight/Mobs/Silicon/Chassis/mezo_medical.rsi
+  dummyPrototype: BorgChassisMezoMedical
+  inventoryTemplateId: borgHeadMezoMedical
+  headDisplacement:
+    shaderOverride: BorgHeadwearDisplacedDraw
+    sizeMaps:
+      32:
+        sprite: _Starlight/Mobs/Silicon/mezo_headwear.rsi
+        state: mezoMedical
+
+- type: entity
+  id: BorgChassisMezoMedical
+  parent: BorgChassisSelectable
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: BorgSwitchableType
+    selectedBorgType: medical
+  - type: BorgSwitchableSubtype
+    borgSubtype: mezo_medical
+
+- type: inventoryTemplate
+  id: borgHeadMezoMedical
+  slots:
+  - name: head
+    slotTexture: head
+    slotFlags: HEAD
+    uiWindowPos: 1,0
+    strippingWindowPos: 0,0
+    displayName: Head
+    offset: 0.015625, 0.125
+
+- type: borgSubtype
+  id: mezo_service
+  parentBorgType: service
+  spritePath: _Starlight/Mobs/Silicon/Chassis/mezo_service.rsi
+  dummyPrototype: BorgChassisMezoService
+  inventoryTemplateId: borgHeadMezoService
+  headDisplacement:
+    shaderOverride: BorgHeadwearDisplacedDraw
+    sizeMaps:
+      32:
+        sprite: _Starlight/Mobs/Silicon/mezo_headwear.rsi
+        state: mezoService
+
+- type: entity
+  id: BorgChassisMezoService
+  parent: BorgChassisSelectable
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: BorgSwitchableType
+    selectedBorgType: service
+  - type: BorgSwitchableSubtype
+    borgSubtype: mezo_service
+
+- type: inventoryTemplate
+  id: borgHeadMezoService
+  slots:
+  - name: head
+    slotTexture: head
+    slotFlags: HEAD
+    uiWindowPos: 1,0
+    strippingWindowPos: 0,0
+    displayName: Head
+    offset: 0.015625, 0.15625

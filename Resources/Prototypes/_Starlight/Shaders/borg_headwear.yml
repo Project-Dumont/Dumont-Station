@@ -1,0 +1,7 @@
+# Ported from ss14Starlight/space-station-14
+- type: shader
+  id: BorgHeadwearDisplacedDraw
+  kind: source
+  path: /Textures/Shaders/displacement.swsl
+  params:
+    displacementSize: 63.5
