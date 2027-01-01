@@ -87,4 +87,18 @@
     <GuideEntityEmbed Entity="Syringe" Caption=""/>
   </Box>
 
+  # Nomenclatura da espécie
+
+  - Devem utilizar nomes de elementos químicos reais ou inventados
+  - No caso de um elemento inventado devem utilizar o sufixo -ium
+  - Todos os nomes devem ter números romanos(I, II, IV, CCI, XIV)
+
+  Exemplos
+  - [color=#449944]Bom:[/color] Manganese IV
+  - [color=#449944]Bom:[/color] Prata III
+  - [color=#449944]Bom:[/color] Nintium XX
+  - [color=#994444]Ruim:[/color] Ouro
+  - [color=#994444]Ruim:[/color] João Plasma
+  - [color=#994444]Ruim:[/color] HyperNobelium II
+
 </Document>
