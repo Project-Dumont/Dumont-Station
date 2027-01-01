@@ -26,6 +26,7 @@ public sealed class BorgFaxSystem : EntitySystem
         SubscribeLocalEvent<BorgFaxComponent, EntParentChangedMessage>(OnParentChanged);
         SubscribeLocalEvent<BorgFaxComponent, ActivatableUIOpenAttemptEvent>(OnUiOpenAttempt);
         SubscribeLocalEvent<EntityRenamedEvent>(OnRenamed);
+        SubscribeLocalEvent<BorgModuleComponent, EntParentChangedMessage>(OnModuleParentChanged);
     }
 
     private void OnMapInit(Entity<BorgFaxComponent> ent, ref MapInitEvent args)
@@ -53,6 +54,17 @@ public sealed class BorgFaxSystem : EntitySystem
         while (query.MoveNext(out var uid, out var comp))
         {
             if (GetChassis(uid) == args.Uid)
+                UpdateFax((uid, comp));
+        }
+    }
+
+    // Removing a module only changes the module's parent, so the fax inside it is not notified.
+    private void OnModuleParentChanged(Entity<BorgModuleComponent> module, ref EntParentChangedMessage args)
+    {
+        var query = EntityQueryEnumerator<BorgFaxComponent>();
+        while (query.MoveNext(out var uid, out var comp))
+        {
+            if (Transform(uid).ParentUid == module.Owner)
                 UpdateFax((uid, comp));
         }
     }
