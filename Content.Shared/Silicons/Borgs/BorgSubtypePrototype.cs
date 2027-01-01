@@ -34,4 +34,17 @@ public sealed partial class BorgSubtypePrototype : IPrototype
     /// </summary>
     [DataField]
     public required ProtoId<BorgTypePrototype> ParentBorgType = "generic";
+
+    // Dumont - per-subtype hat adjustments
+    /// <summary>
+    /// Overrides the borg type's inventory template.
+    /// </summary>
+    [DataField]
+    public ProtoId<Content.Shared.Inventory.InventoryTemplatePrototype>? InventoryTemplateId;
+
+    /// <summary>
+    /// Displacement map applied to hats.
+    /// </summary>
+    [DataField]
+    public Content.Shared.DisplacementMap.DisplacementData? HeadDisplacement;
 }
