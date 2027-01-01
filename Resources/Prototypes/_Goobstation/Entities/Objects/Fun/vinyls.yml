@@ -144,7 +144,7 @@
   - type: Sprite
     state: red-vinyl-disk
   - type: Vinyl
-    labelColor: "#ff0000" # Starlight - Radio host rework
+    labelColor: "#e63434" # Starlight - Radio host rework
     song:
       path: /Audio/_Goobstation/RadioStation/music/NightInVenice.ogg
 
@@ -156,7 +156,7 @@
   - type: Sprite
     state: lightblue-vinyl-disk
   - type: Vinyl
-    labelColor: "#add8e6" # Starlight - Radio host rework
+    labelColor: "#47c3de" # Starlight - Radio host rework
     song:
       path: /Audio/_Goobstation/RadioStation/music/goonstation/distant_star.ogg
 
@@ -187,7 +187,7 @@
         layer:
         - SlipLayer
   - type: Vinyl
-    labelColor: "#ffff00" # Starlight - Radio host rework
+    labelColor: "#dcde47" # Starlight - Radio host rework
     song:
       path: /Audio/_Goobstation/RadioStation/music/goonstation/honkmas.ogg
 
@@ -212,7 +212,7 @@
   - type: Sprite
     state: cyan-vinyl-disk
   - type: Vinyl
-    labelColor: "#00ffff" # Starlight - Radio host rework
+    labelColor: "#48dfce" # Starlight - Radio host rework
     song:
       path: /Audio/_Goobstation/RadioStation/music/goonstation/beaches.ogg
 
@@ -224,7 +224,7 @@
   - type: Sprite
     state: blue-vinyl-disk
   - type: Vinyl
-    labelColor: "#0000ff" # Starlight - Radio host rework
+    labelColor: "#5b6ee1" # Starlight - Radio host rework
     song:
       path: /Audio/_Goobstation/RadioStation/music/VibingOverVenus.ogg
 
@@ -236,7 +236,7 @@
   - type: Sprite
     state: yellow-vinyl-disk
   - type: Vinyl
-    labelColor: "#ffff00" # Starlight - Radio host rework
+    labelColor: "#d4ad00" # Starlight - Radio host rework
     song:
       path: /Audio/_Goobstation/RadioStation/music/DeadlyRoulette.ogg
 
@@ -248,7 +248,7 @@
   - type: Sprite
     state: green-vinyl-disk
   - type: Vinyl
-    labelColor: "#00ff00" # Starlight - Radio host rework
+    labelColor: "#21c260" # Starlight - Radio host rework
     song:
       path: /Audio/_Goobstation/RadioStation/music/LateNightRadio.ogg
 
@@ -261,7 +261,7 @@
   - type: Sprite
     state: purple-vinyl-disk
   - type: Vinyl
-    labelColor: "#800080" # Starlight - Radio host rework
+    labelColor: "#a226df" # Starlight - Radio host rework
     song:
       path: /Audio/_Goobstation/RadioStation/music/goonstation/adventure_3.ogg
 
@@ -273,7 +273,7 @@
   - type: Sprite
     state: orange-vinyl-disk
   - type: Vinyl
-    labelColor: "#ffa500" # Starlight - Radio host rework
+    labelColor: "#df7126" # Starlight - Radio host rework
     song:
       path: /Audio/_Goobstation/RadioStation/music/goonstation/everyone_is_so_alive.ogg
 
@@ -285,7 +285,7 @@
   - type: Sprite
     state: white-vinyl-disk
   - type: Vinyl
-    labelColor: "#ffffff" # Starlight - Radio host rework
+    labelColor: "#cbdbfc" # Starlight - Radio host rework
     song:
       path: /Audio/_Goobstation/RadioStation/music/goonstation/groovy.ogg
 
@@ -298,7 +298,7 @@
   - type: Sprite
     state: lightishred-vinyl-disk
   - type: Vinyl
-    labelColor: "#ff6666" # Starlight - Radio host rework
+    labelColor: "#d95763" # Starlight - Radio host rework
     song:
       path: /Audio/_Goobstation/RadioStation/music/goonstation/fart_elise.ogg
 
@@ -310,7 +310,7 @@
   - type: Sprite
     state: darkblue-vinyl-disk
   - type: Vinyl
-    labelColor: "#00008b" # Starlight - Radio host rework
+    labelColor: "#5b6ee1" # Starlight - Radio host rework
     song:
       path: /Audio/_Goobstation/RadioStation/music/goonstation/dance_on_a_space_volcano.ogg
 
@@ -334,7 +334,7 @@
   - type: Sprite
     state: lime-vinyl-disk
   - type: Vinyl
-    labelColor: "#32cd32" # Starlight - Radio host rework
+    labelColor: "#74e925" # Starlight - Radio host rework
     song:
       path: /Audio/_Goobstation/RadioStation/music/goonstation/key_lime.ogg
 
@@ -346,7 +346,7 @@
   - type: Sprite
     state: pink-vinyl-disk
   - type: Vinyl
-    labelColor: "#ffc0cb" # Starlight - Radio host rework
+    labelColor: "#ff39c4" # Starlight - Radio host rework
     song:
       path: /Audio/_Goobstation/RadioStation/music/goonstation/christmassong.ogg
 
@@ -358,7 +358,7 @@
   - type: Sprite
     state: red-vinyl-disk
   - type: Vinyl
-    labelColor: "#ff0000" # Starlight - Radio host rework
+    labelColor: "#e63434" # Starlight - Radio host rework
     song:
       path: /Audio/_Goobstation/RadioStation/music/BurnTheWorldWaltz.ogg
 
@@ -370,7 +370,7 @@
   - type: Sprite
     state: darkblue-vinyl-disk
   - type: Vinyl
-    labelColor: "#00008b" # Starlight - Radio host rework
+    labelColor: "#5b6ee1" # Starlight - Radio host rework
     song:
       path: /Audio/_Goobstation/RadioStation/music/FeralAngelWaltz.ogg
 
@@ -382,7 +382,7 @@
   - type: Sprite
     state: white-vinyl-disk
   - type: Vinyl
-    labelColor: "#fd99b8" # Starlight - Radio host rework
+    labelColor: "#cbdbfc" # Starlight - Radio host rework
     song:
       path: /Audio/_Goobstation/RadioStation/music/PMMUSIC/Also-Sprach-Zarathustra-PM-Music.ogg
 
@@ -394,7 +394,7 @@
   - type: Sprite
     state: white-vinyl-disk
   - type: Vinyl
-    labelColor: "#2202c6" # Starlight - Radio host rework
+    labelColor: "#cbdbfc" # Starlight - Radio host rework
     song:
       path: /Audio/_Goobstation/RadioStation/music/PMMUSIC/Ride-of-the-Valkyries-PM-Music.ogg
 
@@ -406,7 +406,7 @@
   - type: Sprite
     state: white-vinyl-disk
   - type: Vinyl
-    labelColor: "#638414" # Starlight - Radio host rework
+    labelColor: "#cbdbfc" # Starlight - Radio host rework
     song:
       path: /Audio/_Goobstation/RadioStation/music/PMMUSIC/Romeo-and-Juliet-PM-Music.ogg
 
@@ -418,7 +418,7 @@
   - type: Sprite
     state: white-vinyl-disk
   - type: Vinyl
-    labelColor: "#393c39" # Starlight - Radio host rework
+    labelColor: "#cbdbfc" # Starlight - Radio host rework
     song:
       path: /Audio/_Goobstation/RadioStation/music/PMMUSIC/Russian-Dance-PM-Music.ogg
 
@@ -430,7 +430,7 @@
   - type: Sprite
     state: white-vinyl-disk
   - type: Vinyl
-    labelColor: "#3383c4" # Starlight - Radio host rework
+    labelColor: "#cbdbfc" # Starlight - Radio host rework
     song:
       path: /Audio/_Goobstation/RadioStation/music/PMMUSIC/The-Flower-Duet-PM-Music.ogg
 
@@ -442,7 +442,7 @@
   - type: Sprite
     state: white-vinyl-disk
   - type: Vinyl
-    labelColor: "#bfd3e2" # Starlight - Radio host rework
+    labelColor: "#cbdbfc" # Starlight - Radio host rework
     song:
       path: /Audio/_Goobstation/RadioStation/music/PMMUSIC/Winter-Vivaldi-PM-Music.ogg
 
@@ -454,7 +454,7 @@
   - type: Sprite
     state: white-vinyl-disk
   - type: Vinyl
-    labelColor: "#07db3c" # Starlight - Radio host rework
+    labelColor: "#cbdbfc" # Starlight - Radio host rework
     song:
       path: /Audio/_Goobstation/RadioStation/music/PMMUSIC/Bach-Cello-Suite-PM-Music.ogg
 
@@ -466,7 +466,7 @@
   - type: Sprite
     state: valid-vinyl-disk
   - type: Vinyl
-    labelColor: "#3b67b1" # Starlight - Radio host rework
+    labelColor: "#e01612" # Starlight - Radio host rework
     song:
       path: /Audio/_Goobstation/RadioStation/music/GetThatAntag!.ogg
 
@@ -490,7 +490,7 @@
   - type: Sprite
     state: aisad-vinyl-disk
   - type: Vinyl
-    labelColor: "#ff4d4d" # Starlight - Radio host rework
+    labelColor: "#4aa5de" # Starlight - Radio host rework
     song:
       path: /Audio/_Goobstation/RadioStation/music/LAW2OPENARMORY.ogg
 
@@ -502,7 +502,7 @@
   - type: Sprite
     state: ephedrine-vinyl-disk
   - type: Vinyl
-    labelColor: "#cd5c04" # Starlight - Radio host rework
+    labelColor: "#ff0400" # Starlight - Radio host rework
     song:
       path: /Audio/_Goobstation/RadioStation/music/EphedrineOverdose.ogg
 
@@ -514,7 +514,7 @@
   - type: Sprite
     state: greenish-vinyl-disk
   - type: Vinyl
-    labelColor: "#a69250" # Starlight - Radio host rework
+    labelColor: "#c7e500" # Starlight - Radio host rework
     song:
       path: /Audio/_Goobstation/RadioStation/music/RunningOutCover.ogg
 
@@ -538,7 +538,7 @@
   - type: Sprite
     state: lightishred-vinyl-disk
   - type: Vinyl
-    labelColor: "#c1f6ed" # Starlight - Radio host rework
+    labelColor: "#d95763" # Starlight - Radio host rework
     song:
       path: /Audio/_Goobstation/RadioStation/music/TraitorousIntent.ogg
 
@@ -550,7 +550,7 @@
   - type: Sprite
     state: purple-vinyl-disk
   - type: Vinyl
-    labelColor: "#8a2be2" # Starlight - Radio host rework
+    labelColor: "#a226df" # Starlight - Radio host rework
     song:
       path: /Audio/_Goobstation/RadioStation/music/violet.ogg
 
@@ -574,7 +574,7 @@
   - type: Sprite
     state: purple-vinyl-disk
   - type: Vinyl
-    labelColor: "#800080" # Starlight - Radio host rework
+    labelColor: "#a226df" # Starlight - Radio host rework
     song:
       path: /Audio/_Goobstation/RadioStation/music/goonstation/we_are_number_two.ogg
 
@@ -586,7 +586,7 @@
   - type: Sprite
     state: green-vinyl-disk
   - type: Vinyl
-    labelColor: "#00ff00" # Starlight - Radio host rework
+    labelColor: "#21c260" # Starlight - Radio host rework
     song:
       path: /Audio/_Goobstation/RadioStation/music/goonstation/xtra.ogg
 
@@ -598,7 +598,7 @@
   - type: Sprite
     state: red-vinyl-disk
   - type: Vinyl
-    labelColor: "#ff0000" # Starlight - Radio host rework
+    labelColor: "#e63434" # Starlight - Radio host rework
     song:
       path: /Audio/_Goobstation/RadioStation/music/NUKIES_TRAP.ogg
 
