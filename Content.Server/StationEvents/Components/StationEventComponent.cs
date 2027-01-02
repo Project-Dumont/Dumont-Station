@@ -86,7 +86,6 @@
 
 using Content.Goobstation.Common.StationEvents.SecretPlus;
 using Content.Goobstation.Server.StationEvents.Metric;
-using Content.Server.Holiday; // Dumont
 using Robust.Shared.Audio;
 using Robust.Shared.Prototypes; // Goobstation
 using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom;
@@ -201,15 +200,4 @@ public sealed partial class StationEventComponent : Component
     [DataField]
     public ProtoId<EventTypePrototype> EventType = "Neutral";
     // Goobstation end
-
-    // Dumont start
-    /// <summary>
-    ///     If set, the event can only run while this holiday is being celebrated.
-    /// </summary>
-    [DataField]
-    public ProtoId<HolidayPrototype>? RequiredHoliday;
-
-    [DataField]
-    public ProtoId<HolidayPrototype>? ExcludedHoliday;
-    // Dumont end
 }
