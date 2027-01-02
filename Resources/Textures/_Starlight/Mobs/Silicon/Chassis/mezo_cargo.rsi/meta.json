@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "size": {
+    "x": 48,
+    "y": 48
+  },
+  "license": "CC-BY-SA-3.0",
+  "copyright": "Created by Mintly-Fresh (GitHub). Taken from ss14Starlight/space-station-14, states renamed for Dumont.",
+  "states": [
+    {
+      "name": "miner",
+      "directions": 4
+    },
+    {
+      "name": "miner_e",
+      "directions": 4
+    },
+    {
+      "name": "miner_e_r",
+      "directions": 4
+    },
+    {
+      "name": "miner_l",
+      "directions": 4
+    },
+    {
+      "name": "miner_moving",
+      "directions": 4
+    }
+  ]
+}

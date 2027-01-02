@@ -110,7 +110,10 @@ public sealed partial class BorgSwitchableTypeSystem : SharedBorgSwitchableTypeS
         // Configure inventory template (used for hat spacing)
         if (TryComp(ent, out InventoryComponent? inventory))
         {
-            _inventorySystem.SetTemplateId((ent.Owner, inventory), prototype.InventoryTemplateId);
+            // Dumont - the subtype may override the template and deform hats
+            var subtypeProto = Prototypes.Index(borgSubtype);
+            _inventorySystem.SetTemplateId((ent.Owner, inventory), subtypeProto.InventoryTemplateId ?? prototype.InventoryTemplateId);
+            _inventorySystem.SetDisplacement((ent.Owner, inventory), "head", subtypeProto.HeadDisplacement);
         }
 
         base.SelectBorgModule(ent, borgType, borgSubtype);

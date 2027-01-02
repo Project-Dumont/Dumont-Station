@@ -715,6 +715,7 @@
         - MilitaryPowerCell # Goobstation
         - EnergyMagAmmo # Goobstation
         - HandGrenade
+        - SecTicket
       components:
         - Stunbaton
         - FlashOnTrigger
