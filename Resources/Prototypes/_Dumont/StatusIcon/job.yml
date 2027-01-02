@@ -1,7 +1,0 @@
-- type: jobIcon
-  parent: JobIcon
-  id: JobIconSantaClaus
-  icon:
-    sprite: /Textures/_Dumont/Interface/Misc/job_icons.rsi
-    state: SantaClaus
-  jobName: job-name-santa-claus

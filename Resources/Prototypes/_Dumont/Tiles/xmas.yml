@@ -1,6 +1,0 @@
-- type: tile
-  id: FloorXmasSnow
-  name: tiles-astro-snow
-  parent: FloorAstroSnow
-  weather: false
-  indestructible: false

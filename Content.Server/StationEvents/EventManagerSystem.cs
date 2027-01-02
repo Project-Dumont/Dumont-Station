@@ -86,7 +86,6 @@ using Content.Goobstation.Common.CCVar; // Goobstation
 using Content.Server._Dumont.Antag;
 using Content.Server._Dumont.StationTraits; // Dumont
 using Content.Server.GameTicking;
-using Content.Server.Holiday; // Dumont
 using Content.Server.RoundEnd;
 using Content.Server.StationEvents.Components;
 using Content.Shared.CCVar;
@@ -110,7 +109,6 @@ public sealed partial class EventManagerSystem : EntitySystem
     [Dependency] private readonly RoundEndSystem _roundEnd = default!;
     [Dependency] private AntagCutoffSystem _antagCutoff = default!; // Dumont
     [Dependency] private StationEventWeightRuleSystem _eventWeight = default!; // Dumont
-    [Dependency] private readonly HolidaySystem _holiday = default!; // Dumont
 
     public bool EventsEnabled { get; private set; }
     private void SetEnabled(bool value) => EventsEnabled = value;
@@ -367,14 +365,6 @@ public sealed partial class EventManagerSystem : EntitySystem
 
         // Dumont change
         if (_antagCutoff.IsBlocked(prototype, stationEvent))
-            return false;
-
-        // Dumont
-        if (stationEvent.RequiredHoliday is { } holiday && !_holiday.IsCurrentlyHoliday(holiday))
-            return false;
-
-        // Dumont
-        if (stationEvent.ExcludedHoliday is { } excluded && _holiday.IsCurrentlyHoliday(excluded))
             return false;
 
         if (stationEvent.MaxOccurrences.HasValue && GetOccurrences(prototype) >= stationEvent.MaxOccurrences.Value)

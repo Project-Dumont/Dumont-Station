@@ -97,7 +97,6 @@
   components:
   - type: Loadout
     prototypes: [ SantaGear ]
-  - type: Santa # Dumont - needed to use his cannon
   - type: GhostTakeoverAvailable
   - type: GhostRole
     makeSentient: true
