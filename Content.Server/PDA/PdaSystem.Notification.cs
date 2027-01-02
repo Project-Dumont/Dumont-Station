@@ -8,6 +8,7 @@ using Content.Shared.Access;
 using Content.Shared.Access.Components;
 using Content.Shared.Popups;
 using Robust.Shared.Prototypes;
+using Robust.Shared.Localization;
 using Content.Shared.Mind;
 using Content.Shared.Notification;
 
@@ -128,12 +129,12 @@ namespace Content.Server.PDA
             }
         }
 
-        public void Notify(Entity<PdaComponent> pda, string message, bool isLoud = false) {
+        public void Notify(Entity<PdaComponent> pda, string message, bool isLoud = false, LocId? notiPopupOverride = null) {
             if (!TryComp<NotificationReceiverComponent>(pda.Owner, out var receiverComp))
                 return;
 
             if (!IsPdaAttachedToPlayer(pda))
-                _popup.PopupEntity(Loc.GetString("pda-new-notification"), pda.Owner, PopupType.Medium);
+                _popup.PopupEntity(Loc.GetString(notiPopupOverride ?? "generic-notification-popup"), pda.Owner, PopupType.Medium);
 
             if (receiverComp.Setting == NotificationSetting.Loud || (receiverComp.Setting == NotificationSetting.Normal && isLoud))
                 _ringer.RingerPlayRingtone(pda.Owner, false);

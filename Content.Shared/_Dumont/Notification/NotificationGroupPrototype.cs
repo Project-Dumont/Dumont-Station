@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 using Robust.Shared.Prototypes;
+using Robust.Shared.Localization;
 using Content.Shared.Access;
 
 namespace Content.Shared.PDA;
@@ -18,6 +19,13 @@ public sealed partial class NotificationGroupPrototype : IPrototype {
     [ViewVariables]
     [IdDataField]
     public string ID { get; private set; } = default!;
+
+    /// <summary>
+    /// Determines the content of the popup when notifying a PDA.
+    /// Default behaviour applies a generic "New Notification"
+    /// </summary>
+    [DataField]
+    public LocId PopupMessage = "generic-notification-popup"; 
 
     [DataField]
     public HashSet<ProtoId<AccessGroupPrototype>>? AccessGroups = null;

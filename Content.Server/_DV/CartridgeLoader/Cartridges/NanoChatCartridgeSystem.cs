@@ -606,7 +606,7 @@ public sealed class NanoChatCartridgeSystem : EntitySystem
             !recipient.Comp.NotificationsMuted &&
             !mutedChats.Contains((uint) senderNumber!)
         )
-            _pda.Notify((pdauid, pdaComp), Loc.GetString("nano-chat-message-recipient-notification"), true);
+            _pda.Notify((pdauid, pdaComp), Loc.GetString("nano-chat-message-recipient-notification"), true, "noti-popup-nanochat-message");
 
         if (recipient.Comp.IsClosed || _nanoChat.GetCurrentChat((recipient, recipient.Comp)) != recipientNumber)
             HandleUnreadNotification(recipient, message, recipientNumber);

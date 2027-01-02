@@ -41,6 +41,6 @@ public sealed partial class PdaSystem : SharedPdaSystem
         if (currentState.Notifications.Count == nextState.Notifications.Count)
             return;
 
-        _popup.PopupClient(Loc.GetString("pda-new-notification"), receiver.Owner, PopupType.Medium);
+        _popup.PopupClient(Loc.GetString("generic-notification-popup"), receiver.Owner, PopupType.Medium);
     }
 }

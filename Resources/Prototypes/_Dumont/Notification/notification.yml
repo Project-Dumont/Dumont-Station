@@ -7,14 +7,17 @@
 
 - type: notificationGroup
   id: StationAlerts
+  popupMessage: noti-popup-station-alerts
 
 - type: notificationGroup
   id: CaptainOnly
+  popupMessage: noti-popup-captain-only
   access:
   - Captain
 
 - type: notificationGroup
   id: JanitorAlerts
+  popupMessage: noti-popup-janitor-alert
   access:
   - Janitor
 
@@ -28,25 +31,30 @@
 
 - type: notificationGroup
   id: MedicalDepartment
+  popupMessage: noti-popup-medical-department
   accessGroups:
   - Medical
 
 - type: notificationGroup
   id: CargoDepartment
+  popupMessage: noti-popup-cargo-department
   accessGroups:
   - Cargo
 
 - type: notificationGroup
   id: ScienceDepartment
+  popupMessage: noti-popup-science-department
   accessGroups:
   - Research
 
 - type: notificationGroup
   id: SecurityDepartment
+  popupMessage: noti-popup-security-department
   accessGroups:
   - Security
 
 - type: notificationGroup
   id: ServiceDepartment
+  popupMessage: noti-popup-service-department
   accessGroups:
   - Service
