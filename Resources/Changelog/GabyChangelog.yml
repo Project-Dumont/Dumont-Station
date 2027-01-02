@@ -5571,3 +5571,9 @@ Entries:
       message: Novas skins de DinoBorgs! Rawr.
   id: 673
   time: '2027-01-01T12:18:09.0000000+00:00'
+- author: Kion
+  changes:
+    - type: Remove
+      message: Removido natal. Tchau velho do saco vermelho.
+  id: 674
+  time: '2027-01-02T18:44:20.0000000+00:00'
