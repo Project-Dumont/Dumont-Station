@@ -916,11 +916,11 @@
   description: A heavily armored hardsuit designed for work in special operations. Property of Gorlex Marauders.
   components:
   - type: Sprite
-    sprite: _Dumont/Christmas/Clothing/OuterClothing/Hardsuits/syndicate.rsi # Dumont // Revert post christmas
+    sprite: Clothing/OuterClothing/Hardsuits/syndicate.rsi
   - type: Item
     size: Huge
   - type: Clothing
-    sprite: _Dumont/Christmas/Clothing/OuterClothing/Hardsuits/syndicate.rsi # Dumont // Revert post christmas
+    sprite: Clothing/OuterClothing/Hardsuits/syndicate.rsi
   - type: PressureProtection
     highPressureMultiplier: 0.05
     lowPressureMultiplier: 1000
@@ -971,9 +971,9 @@
   description: A heavily armored and agile advanced hardsuit specifically designed for field medic operations.
   components:
   - type: Sprite
-    sprite: _Dumont/Christmas/Clothing/OuterClothing/Hardsuits/syndiemedic.rsi # Dumont // Revert post christmas
+    sprite: Clothing/OuterClothing/Hardsuits/syndiemedic.rsi
   - type: Clothing
-    sprite: _Dumont/Christmas/Clothing/OuterClothing/Hardsuits/syndiemedic.rsi # Dumont // Revert post christmas
+    sprite: Clothing/OuterClothing/Hardsuits/syndiemedic.rsi
   - type: ToggleableClothing # Goobstation - Modsuits change
     clothingPrototypes:
       head: ClothingHeadHelmetHardsuitSyndieMedic
@@ -995,9 +995,9 @@
   description: An elite version of the blood-red hardsuit, with improved mobility and fireproofing. Property of Gorlex Marauders. # Goob edit
   components:
   - type: Sprite
-    sprite: _Dumont/Christmas/Clothing/OuterClothing/Hardsuits/syndieelite.rsi # Dumont // Revert post christmas
+    sprite: Clothing/OuterClothing/Hardsuits/syndieelite.rsi
   - type: Clothing
-    sprite: _Dumont/Christmas/Clothing/OuterClothing/Hardsuits/syndieelite.rsi # Dumont // Revert post christmas
+    sprite: Clothing/OuterClothing/Hardsuits/syndieelite.rsi
   - type: PressureProtection
     highPressureMultiplier: 0.02
     lowPressureMultiplier: 1000
@@ -1050,9 +1050,9 @@
   description: A bulked up version of the blood-red hardsuit, purpose-built for the commander of a syndicate operative squad. Has significantly improved armor for those deadly front-lines firefights. # Goob edit
   components:
   - type: Sprite
-    sprite: _Dumont/Christmas/Clothing/OuterClothing/Hardsuits/syndiecommander.rsi # Dumont // Revert post christmas
+    sprite: Clothing/OuterClothing/Hardsuits/syndiecommander.rsi
   - type: Clothing
-    sprite: _Dumont/Christmas/Clothing/OuterClothing/Hardsuits/syndiecommander.rsi # Dumont // Revert post christmas
+    sprite: Clothing/OuterClothing/Hardsuits/syndiecommander.rsi
   - type: PressureProtection
     highPressureMultiplier: 0.05
     lowPressureMultiplier: 1000
@@ -1099,9 +1099,9 @@
   description: A suit made by the cutting edge R&D department at Cybersun to be hyper resilient.
   components:
   - type: Sprite
-    sprite: _Dumont/Christmas/Clothing/OuterClothing/Hardsuits/cybersun.rsi # Dumont // Revert post christmas
+    sprite: Clothing/OuterClothing/Hardsuits/cybersun.rsi
   - type: Clothing
-    sprite: _Dumont/Christmas/Clothing/OuterClothing/Hardsuits/cybersun.rsi # Dumont // Revert post christmas
+    sprite: Clothing/OuterClothing/Hardsuits/cybersun.rsi
     equipSound: /Audio/Mecha/mechmove03.ogg #starlight
     unequipSound: /Audio/Mecha/mechmove03.ogg #starlight
     equipDelay: 3 #starlight

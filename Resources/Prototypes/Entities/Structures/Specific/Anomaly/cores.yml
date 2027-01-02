@@ -259,7 +259,7 @@
   suffix: Santa
   components:
   - type: Sprite
-    sprite: _Impstation/Structures/Specific/Anomalies/Cores/santa_core.rsi # Impstation: Christmas Resprite
+    sprite: Structures/Specific/Anomalies/Cores/santa_core.rsi
   - type: PointLight
     radius: 1.5
     energy: 2.0
@@ -487,7 +487,7 @@
   suffix: Santa, Inert
   components:
   - type: Sprite
-    sprite: _Impstation/Structures/Specific/Anomalies/Cores/santa_core.rsi # Impstation: Christmas Resprite
+    sprite: Structures/Specific/Anomalies/Cores/santa_core.rsi
   - type: PointLight
     radius: 1.5
     energy: 2.0

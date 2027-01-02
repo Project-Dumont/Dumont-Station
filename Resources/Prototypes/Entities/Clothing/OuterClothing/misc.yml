@@ -266,9 +266,9 @@
   description: Ho ho ho!
   components:
   - type: Sprite
-    sprite: _Impstation/Clothing/OuterClothing/Misc/santa.rsi # Impstation: Christmas Resprite
+    sprite: Clothing/OuterClothing/Misc/santa.rsi
   - type: Clothing
-    sprite: _Impstation/Clothing/OuterClothing/Misc/santa.rsi # Impstation: Christmas Resprite
+    sprite: Clothing/OuterClothing/Misc/santa.rsi
   - type: HideClothingLayerClothing
     hiddenSlots:
     - jumpsuit
