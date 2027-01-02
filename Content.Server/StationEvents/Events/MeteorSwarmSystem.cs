@@ -42,7 +42,7 @@ public sealed partial class MeteorSwarmSystem : GameRuleSystem<MeteorSwarmCompon
 
         // Dumont Begin
         if (component.Announcement is { } locId) {
-            var ev = new PdaNotificationEvent(Loc.GetString(locId), "StationAlerts", true, _station.GetOwningStation(uid));
+            var ev = new NotificationEvent(Loc.GetString(locId), "StationAlerts", true, _station.GetOwningStation(uid));
             RaiseLocalEvent(ev);
         }
         // Dumont End
