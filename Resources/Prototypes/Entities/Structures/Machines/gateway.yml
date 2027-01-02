@@ -50,6 +50,9 @@
         - WallLayer
         hard: false
   - type: Appearance
+  - type: OverheatMachine #Dumont - Start
+    temperatureShutdown: null
+    heatDamageTemperature: null # Dumont - End
 
 - type: entity
   parent: BaseGateway

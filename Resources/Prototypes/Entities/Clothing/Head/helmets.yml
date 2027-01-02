@@ -661,9 +661,9 @@
   description: An armored helmet for use with the syndicate raid suit. Very stylish.
   components:
   - type: Sprite
-    sprite: Clothing/Head/Helmets/syndie-raid.rsi
+    sprite: _Dumont/Christmas/Clothing/Head/Helmets/syndie-raid.rsi # Dumont // Revert post christmas
   - type: Clothing
-    sprite: Clothing/Head/Helmets/syndie-raid.rsi
+    sprite: _Dumont/Christmas/Clothing/Head/Helmets/syndie-raid.rsi # Dumont // Revert post christmas
   - type: Armor
     coverage:
     - Head

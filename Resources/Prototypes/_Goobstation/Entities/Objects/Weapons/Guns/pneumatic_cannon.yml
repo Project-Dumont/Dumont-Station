@@ -164,10 +164,18 @@
   description: The only thing you'll need to spread christmas cheer!
   components:
   - type: BasicEntityAmmoProvider
-    proto: PresentRandomUnsafe
+    proto: null # Dumon
+    prototypes: SantaCannonPresents # Dumont - better than goob one!
     capacity: 2
     count: 2
   - type: RechargeBasicEntityAmmo
     rechargeCooldown: 5
     rechargeSound:
       path: /Audio/_Goobstation/Weapons/Guns/Gunshots/merrychristmas.ogg
+  # Dumont start
+  - type: RestrictGunshotsByUserTag
+    contains:
+    - SantaClaus
+    messages:
+    - santa-cannon-not-santa
+  # Dumont end

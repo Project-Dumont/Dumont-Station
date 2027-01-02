@@ -353,6 +353,8 @@
     - NanoChatCartridge # DeltaV
     - NanoBankCartridge # Gabystation
     - SOSCartridge # Imp
+    - JaniCallerCartridge
+
 
 - type: entity
   parent: BasePDA
@@ -369,6 +371,7 @@
       - MedTekCartridge
       - NanoChatCartridge # DeltaV
       - NanoBankCartridge # Gabystation
+      - JaniCallerCartridge
 
 - type: entity
   parent: BasePDA
@@ -688,6 +691,7 @@
     - NanoChatCartridge # DeltaV
     - NanoBankCartridge # Gabystation
     - SOSCartridge # Imp
+    - JaniCallerCartridge
 
 - type: entity
   parent: BasePDA
@@ -713,6 +717,7 @@
     - NewsReaderCartridge
     - NanoChatCartridge # DeltaV
 #    - SOSCartridge # Imp
+    - JaniCallerCartridge
 
 - type: entity
   parent: BasePDA
@@ -743,6 +748,7 @@
       - NanoChatCartridge # DeltaV
       - NanoBankCartridge # Gabystation
 #      - SOSCartridge # Imp
+      - JaniCallerCartridge
 
 - type: entity
   parent: BasePDA
@@ -883,6 +889,7 @@
       - NanoChatCartridge # DeltaV
       - NanoBankCartridge # Gabystation
       - SOSCartridge # Imp
+      - JaniCallerCartridge
 
 - type: entity
   parent: BasePDA
@@ -918,6 +925,7 @@
       - NanoChatCartridge # DeltaV
       - NanoBankCartridge # Gabystation
       - SOSCartridge # Imp
+      - JaniCallerCartridge
 
 - type: entity
   parent: BasePDA
@@ -947,6 +955,7 @@
       - NanoChatCartridge # DeltaV
       - NanoBankCartridge # Gabystation
       - SOSCartridge # Imp
+      - JaniCallerCartridge
 
 - type: entity
   parent: BasePDA
@@ -997,6 +1006,7 @@
       - NanoChatCartridge # DeltaV
       - NanoBankCartridge # Gabystation
       - SOSCartridge # Imp
+      - JaniCallerCartridge
 
 - type: entity
   parent: BaseMedicalPDA
@@ -1095,6 +1105,7 @@
       - NewsReaderCartridge
       - NanoChatCartridge # DeltaV
       - SOSCartridge # Imp
+      - JaniCallerCartridge
 
 - type: entity
   parent: BasePDA
@@ -1144,6 +1155,7 @@
     - NanoChatCartridge # DeltaV
     - NanoBankCartridge # Gabystation
     - SOSCartridge # Imp
+    - JaniCallerCartridge
 
 - type: entity
   parent: BaseSecurityPDA
@@ -1207,7 +1219,7 @@
     state: pda-centcom
   - type: CartridgeLoader
     uiKey: enum.PdaUiKey.Key
-    diskSpace: 12 # DeltaV
+    diskSpace: 13 # DeltaV
     preinstalled:
       - CrewManifestCartridge
       - NotekeeperCartridge
@@ -1220,6 +1232,7 @@
       - NanoChatCartridge # DeltaV
       - NanoBankCartridge # Gabystation
       - SOSCartridge # Imp
+      - JaniCallerCartridge
 
 - type: entity
   parent: CentcomPDA
@@ -1237,7 +1250,7 @@
   - type: CartridgeLoader
     uiKey: enum.PdaUiKey.Key
     notificationsEnabled: false
-    diskSpace: 12 # DeltaV
+    diskSpace: 13 # DeltaV
     preinstalled:
       - CrewManifestCartridge
       - NotekeeperCartridge
@@ -1250,6 +1263,7 @@
       - NanoChatCartridge # DeltaV
       - NanoBankCartridge # Gabystation
       - SOSCartridge # Imp
+      - JaniCallerCartridge
   - type: Tag #  Ignore Chameleon tags
     tags:
     - DoorBumpOpener
@@ -1522,6 +1536,8 @@
     - NanoChatCartridge # DeltaV
     - NanoBankCartridge # Gabystation
 #    - SOSCartridge # Imp
+    - JaniCallerCartridge
+
 
 - type: entity
   parent: BasePDA
@@ -1588,6 +1604,8 @@
     - NanoChatCartridge # DeltaV
     - NanoBankCartridge # Gabystation
     - SOSCartridge # Imp
+    - JaniCallerCartridge
+
 
 - type: entity
   parent: BaseMedicalPDA
@@ -1619,6 +1637,8 @@
     - NanoChatCartridge # DeltaV
     - NanoBankCartridge # Gabystation
     - SOSCartridge # Imp
+    - JaniCallerCartridge
+
 
 - type: entity
   parent: ClownPDA

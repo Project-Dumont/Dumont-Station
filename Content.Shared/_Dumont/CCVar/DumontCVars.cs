@@ -1,3 +1,7 @@
+// SPDX-FileCopyrightText: 2026 Space Station 14 Contributors
+//
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
 using Robust.Shared.Configuration;
 
 namespace Content.Shared._Dumont.CCVar;
@@ -64,8 +68,8 @@ public sealed partial class DumontCVars
         CVarDef.Create("election.test_duration", 60f, CVar.SERVERONLY);
 
     /// <summary>
-    /// weather the smes have infinite power when there are no engineers
+    /// Amount of necessary online players for checking if there are enough dead head of departments for certain alerts.
     /// </summary>
-    public static readonly CVarDef<bool> SmesAutoRecharge =
-        CVarDef.Create("dumont.auto_smes_recharge", true, CVar.SERVERONLY);
+    public static readonly CVarDef<int> PlayersOnlineForAlertCheck =
+        CVarDef.Create("alert.players_online_check", 20, CVar.SERVERONLY);
 }

@@ -16,6 +16,7 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 using Content.Shared.Administration.Logs;
+using Content.Shared.Atmos.Components;
 using Content.Shared.Examine;
 using Content.Shared.Construction.Components;
 using Content.Shared.Containers.ItemSlots;
@@ -343,10 +344,10 @@ public sealed partial class AnchorableSystem : EntitySystem
         DebugTools.Assert(!Transform(uid).Anchored);
 
         // If we are unstackable, iterate through any other entities anchored on the current square
-        return _tagSystem.HasTag(uid, Unstackable) && AnyUnstackablesAnchoredAt(location);
+        return _tagSystem.HasTag(uid, Unstackable) && AnyUnstackablesAnchoredAt(location, GetUnstackableLayer(uid)); // Dumont
     }
 
-    public bool AnyUnstackablesAnchoredAt(EntityCoordinates location)
+    public bool AnyUnstackablesAnchoredAt(EntityCoordinates location, AtmosPipeLayer? layer = null) // Dumont
     {
         var gridUid = _transformSystem.GetGrid(location);
 
@@ -358,7 +359,7 @@ public sealed partial class AnchorableSystem : EntitySystem
         while (enumerator.MoveNext(out var entity))
         {
             // If we find another unstackable here, return true.
-            if (_tagSystem.HasTag(entity.Value, Unstackable))
+            if (_tagSystem.HasTag(entity.Value, Unstackable) && BlocksLayer(entity.Value, layer)) // Dumont
                 return true;
         }
 

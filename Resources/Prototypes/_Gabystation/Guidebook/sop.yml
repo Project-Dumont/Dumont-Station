@@ -212,7 +212,6 @@
   - POPChemist
   - POPParamedic
   - POPPsychologist
-  - POPGeneticist
 
 - type: guideEntry
   id: POPChiefMedicalOfficer
@@ -247,7 +246,7 @@
 - type: guideEntry
   id: POPGeneticist
   name: guide-entry-pop-geneticist
-  text: "/ServerInfo/_Gabystation/Guidebook/POP/Medic/GeneticistSOP.xml"
+  text: "/ServerInfo/_Gabystation/Guidebook/POP/Science/GeneticistSOP.xml"
   priority: 12
 
 - type: guideEntry
@@ -259,6 +258,7 @@
   - POPResearchDirector
   - POPScientist
   - POPRoboticist
+  - POPGeneticist
 
 - type: guideEntry
   id: POPResearchDirector
